@@ -3,6 +3,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { normalizeReelDate } from '../lib/reel-date.mjs';
 import { savedReelRows } from '../lib/saved-observations.mjs';
+import { summarizeProfileTable } from '../lib/profile-totals.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const source = join(root, 'snapshot');
@@ -256,10 +257,11 @@ const zeroReelProfiles = new Set([...fullProfiles, ...profileLevelProfiles].filt
 const numberMetric = (value) => Number.isFinite(value?.value) ? value.value : null;
 const publishedSnapshotProfiles = [...fullProfiles, ...profileLevelProfiles, ...retainedMetricProfiles];
 const profileInstagramUrl = (username) => snapshotData.get(username)?.profile?.url || instagram(username);
-const publishedReelRows = publishedSnapshotProfiles.flatMap((username) => {
+const profileTableData = publishedSnapshotProfiles.map((username) => {
   const snapshot = snapshotData.get(username);
-  return savedReelRows(snapshot.discovery, snapshot.items).map((item) => ({ username, ...item }));
+  return { username, ...snapshot, observations: savedReelRows(snapshot.discovery, snapshot.items) };
 });
+const publishedReelRows = profileTableData.flatMap(({ username, observations }) => observations.map(item => ({ username, ...item })));
 // Discovery is historical: excluding an account must not erase its saved URLs.
 const publishedReelUrls = snapshotProfiles.reduce((sum, username) => sum + (snapshotData.get(username).discovery.reel.items || []).length, 0);
 const resolvedReelStatuses = new Set(['archived', 'metrics_unavailable']);
@@ -312,13 +314,14 @@ const hashtagRows = countValues(completeReels.flatMap((item) => item.hashtags ||
 const topReels = [...publishedReelRows].filter((item) => numberMetric(item.views) !== null)
   .sort((a, b) => numberMetric(b.views) - numberMetric(a.views)).slice(0, 10);
 const exactPostRows = publishedSnapshotProfiles.map((username) => snapshotData.get(username).profile.posts_count).filter((value) => numberMetric(value) !== null);
+const tableTotals = summarizeProfileTable(profileTableData);
 const overview = {
   publicRecords: publishedProfiles.length,
   completelyAnalyzedProfiles: completelyAnalyzedProfiles.size,
   profileRecords: publishedSnapshotProfiles.length,
   excludedRecords: excludedProfiles.length,
   futureCandidates: index.profile_keys.length - publishedProfiles.length,
-  nearTerm: [...partialPublishedProfiles, ...profileLevelProfiles].length,
+  nearTerm: tableTotals.nextToAnalyze,
   reelUrls: publishedReelUrls,
   reelDetails: completeReels.length,
   reelPending: publishedSnapshotProfiles.reduce((total, username) => {
@@ -389,14 +392,12 @@ const publicCatalogHtml = catalogHtmlForOutput
   .replaceAll('href="./profiles/', 'href="./');
 
 const overviewBars = (rows, total) => rows.length ? rows.slice(0, 8).map(([name, count]) => `<div class="bar-row"><div><span>${esc(name)}</span><strong>${fmt(count)}</strong></div><div class="bar-track"><span style="width:${Math.max(5, Math.round(count / Math.max(total, 1) * 100))}%"></span></div></div>`).join('') : '<p class="muted">No completed data yet.</p>';
-const overviewAccountRows = publishedSnapshotProfiles.map((username) => {
-  const { profile, discovery, items } = snapshotData.get(username);
+const overviewAccountRows = profileTableData.map(({ username, profile, discovery, items, observations }) => {
   const reels = discovery.reel.items || [];
   const details = items.filter((item) => item.kind === 'reel');
   const complete = details.filter(isCompleteReel).length;
   const handled = details.filter((item) => isCompleteReel(item) || isResolvedReel(item)).length;
   const status = retainedMetricSet.has(username) ? 'Unavailable; historical metrics retained' : profileLevelSet.has(username) ? (discovery.reel.complete ? 'Profile and reel grid complete' : 'Profile details complete; reel grid pending') : partialPublishedProfiles.has(username) ? 'Partial reel coverage' : 'Reel analysis complete';
-  const observations = savedReelRows(discovery, items);
   const totalFor = field => discovery.reel.complete && reels.length === 0
     ? { display: '0', actual: '0', title: 'Confirmed empty reel grid; total is zero.' }
     : metricTotal(observations, 'reel', field);
@@ -454,13 +455,34 @@ if (profileStatusTotal !== index.profile_keys.length) throw new Error(`Profile s
 const profileStatusBar = profileStatusRows.map((row) => `<span class="profile-status-segment ${row.className}" style="width:${row.count / Math.max(profileStatusTotal, 1) * 100}%" title="${esc(`${row.label}: ${row.count}`)}"></span>`).join('');
 const profileStatusLegend = profileStatusRows.map((row) => `<div class="profile-status-key"><div><span class="profile-status-swatch ${row.className}" aria-hidden="true"></span><strong>${fmt(row.count)}</strong><span>${esc(row.label)}</span></div><small>${esc(row.note)}</small></div>`).join('');
 const profileStatusBreakdownHtml = `<section class="profile-status-breakdown" aria-labelledby="profile-status-heading"><div class="section-head"><div><span class="overline">PROFILE STATUS / ${fmt(profileStatusTotal)} RECORDS</span><h2 id="profile-status-heading">Where every profile stands.</h2><p>The complete catalog, separated by the deepest collection state currently saved.</p></div></div><div class="profile-status-bar" role="img" aria-label="${esc(profileStatusRows.map((row) => `${row.label}: ${row.count}`).join('; '))}">${profileStatusBar}</div><div class="profile-status-legend">${profileStatusLegend}</div></section>`;
+const profileTotalMetric = (summary, label) => totalCell({
+  display: summary.covered ? compactTotal(summary.value) : 'Unavailable',
+  actual: summary.covered ? fmt(summary.value) : 'Unavailable',
+  title: summary.covered ? `Full stored total: ${fmt(summary.value)}${summary.approximate ? ' · Some source labels were abbreviated by Instagram.' : ''}` : 'No saved value is available.'
+}, label);
+const collectedMetricCard = (label, value, note) => `<div><span>${label}</span><strong>${value}</strong><small>${note}</small></div>`;
+const collectedMetricsHtml = `<section class="stat-strip overview-stat-strip secondary-stats" aria-label="Totals for the profile performance table">${[
+  collectedMetricCard('PROFILES IN TABLE', fmt(tableTotals.profiles), 'Profiles included in these totals'),
+  collectedMetricCard('COUNTRIES REPRESENTED', fmt(tableTotals.countries), `${fmt(tableTotals.countryCoverage)} profiles with a shared country`),
+  collectedMetricCard('JOIN DATES SAVED', fmt(tableTotals.joinedCoverage), `Of ${fmt(tableTotals.profiles)} profiles in the table`),
+  collectedMetricCard('INSTAGRAM POSTS', fmt(tableTotals.posts.value), `${fmt(tableTotals.posts.covered)} profiles with saved counts`),
+  collectedMetricCard('REELS FOUND', fmt(tableTotals.reelsFound), 'Saved URLs across these profiles'),
+  collectedMetricCard('REELS ANALYZED / RESOLVED', fmt(tableTotals.reelsAnalyzed), `${fmt(tableTotals.reelsComplete)} full records · ${fmt(tableTotals.reelsResolved)} resolved`),
+  collectedMetricCard('TOTAL FOLLOWERS', profileTotalMetric(tableTotals.followers, 'Total followers'), `Sum of ${fmt(tableTotals.followers.covered)} saved follower counts`),
+  collectedMetricCard('TOTAL REEL VIEWS', profileTotalMetric(tableTotals.views, 'Total reel views'), `${fmt(tableTotals.views.covered)} reels with readable views`),
+  collectedMetricCard('TOTAL REEL LIKES', profileTotalMetric(tableTotals.likes, 'Total reel likes'), `${fmt(tableTotals.likes.covered)} reels with readable likes`),
+  collectedMetricCard('TOTAL REEL COMMENTS', profileTotalMetric(tableTotals.comments, 'Total reel comments'), `${fmt(tableTotals.comments.covered)} reels with readable comments`),
+  collectedMetricCard('NEXT TO ANALYZE', fmt(tableTotals.nextToAnalyze), 'Profiles with collection work remaining')
+].join('')}</section>`;
+const overviewAccountTotals = `<tfoot><tr><th scope="row">TOTALS<small class="cell-note">${fmt(tableTotals.profiles)} profiles</small></th><td>${fmt(tableTotals.countries)} countries<small class="cell-note">${fmt(tableTotals.countryCoverage)} profiles with a shared country</small></td><td>${fmt(tableTotals.joinedCoverage)} saved<small class="cell-note">Join-date records</small></td><td>${fmt(tableTotals.posts.value)}</td><td>${fmt(tableTotals.reelsFound)}</td><td>${fmt(tableTotals.reelsAnalyzed)} / ${fmt(tableTotals.reelsFound)}<small class="cell-note">Full records + resolved</small></td><td>${profileTotalMetric(tableTotals.likes,'Total reel likes')}</td><td>${profileTotalMetric(tableTotals.comments,'Total reel comments')}</td><td>${profileTotalMetric(tableTotals.views,'Total reel views')}</td><td>${profileTotalMetric(tableTotals.followers,'Total followers')}</td></tr></tfoot>`;
+
 const overviewHtml = shell({ title: 'How dead is the internet? One reel at a time. · dedgram atlas', description: 'A public snapshot testing the theory that bot accounts are creating an internet of bots, one reel at a time.', base: '../', active: 'overview', content: `
   <section class="hero overview-hero"><div class="hero-copy"><div class="eyebrow">BOT CULTURE / PUBLIC SNAPSHOT</div><h1><span class="headline-line">How dead is the <em>internet?</em></span><br><span class="headline-line"><em>One reel at a time.</em></span></h1><p>This atlas tests a theory: the internet is filling with bot accounts posting for other bot accounts, manufacturing the views and likes that keep the cycle going. These totals reflect the research records currently available on the public site.</p><div class="hero-actions"><a class="button primary" href="../">View published profiles</a><a class="button secondary" href="../#future">Show future candidates</a></div></div><div class="hero-count" aria-label="${fmt(overview.completelyAnalyzedProfiles)} public records completely analyzed"><strong>${fmt(overview.completelyAnalyzedProfiles)}</strong><span>PUBLIC RECORDS COMPLETELY ANALYZED</span></div></section>
   <section class="stat-strip overview-stat-strip availability-stat-strip" aria-label="Overall collection statistics"><div><span>AVAILABLE PROFILES</span><strong>${fmt(overview.publicRecords - overview.excludedRecords - retainedMetricProfiles.length)}/${fmt(overview.publicRecords)}</strong><small>Identified profiles available on Instagram</small></div><div><span>REELS DISCOVERED</span><strong>${fmt(overview.reelUrls)}</strong></div><div><span>REELS ANALYZED</span><strong>${fmt(overview.reelDetails)}</strong><small>Full reel information captured</small></div><div><span>REELS PENDING</span><strong>${fmt(overview.reelPending)}</strong><small>URLs saved; reel-detail collection not completed</small></div><div><span>PARTIALLY ANALYZED</span><strong>${fmt(overview.reelPartial)}</strong><small>Some details collected; required information missing</small></div><div><span>REELS FAILED</span><strong>${fmt(overview.reelFailed)}</strong><small>Collection attempts failed</small></div><div><span>ACCESS / CAPTURE REVIEW</span><strong>${fmt(overview.reelAccessReview)}</strong><small>Access confirmation or uncertain extraction needs review</small></div><div><span>REELS RESOLVED</span><strong>${fmt(overview.reelResolved)}</strong><small>Unavailable reels or metrics; no further collection</small></div><div><span>REELS EXCLUDED</span><strong>${fmt(overview.reelExcluded)}</strong><small>Saved URLs from profiles excluded from analysis</small></div></section>
-  <section class="metric-note"><span class="overline">ACTUAL STORED NUMBERS</span><h2>Engagement totals are not rounded estimates</h2><p>They are the values stored from the collected reel records. Hover over a compact total to see the full stored number.</p></section>
-  <section class="stat-strip overview-stat-strip secondary-stats" aria-label="Collected metrics"><div><span>INSTAGRAM POSTS</span><strong>${fmt(overview.posts)}</strong><small>${fmt(overview.profileRecords)} profiles with saved counts</small></div><div><span>TOTAL REEL VIEWS</span><strong class="compact-total" title="Full stored total: ${fmt(overview.views)}${overview.viewsApproximate ? ' · Some source labels were abbreviated by Instagram.' : ''}" aria-label="Total reel views: ${fmt(overview.views)}">${compactTotal(overview.views)}</strong><small>${fmt(overview.viewsCovered)} reels with readable views</small></div><div><span>TOTAL REEL LIKES</span><strong class="compact-total" title="Full stored total: ${fmt(overview.likes)}${overview.likesApproximate ? ' · Some source labels were abbreviated by Instagram.' : ''}" aria-label="Total reel likes: ${fmt(overview.likes)}">${compactTotal(overview.likes)}</strong><small>${fmt(overview.likesCovered)} reels with readable likes</small></div><div><span>TOTAL REEL COMMENTS</span><strong class="compact-total" title="Full stored total: ${fmt(overview.comments)}${overview.commentsApproximate ? ' · Some source labels were abbreviated by Instagram.' : ''}" aria-label="Total reel comments: ${fmt(overview.comments)}">${compactTotal(overview.comments)}</strong><small>${fmt(overview.commentsCovered)} reels with readable comments</small></div><div><span>NEXT TO ANALYZE</span><strong>${fmt(overview.nearTerm)}</strong><small>Published profiles with more work queued</small></div></section>
+  <section class="metric-note"><span class="overline">ACTUAL STORED NUMBERS</span><h2>Saved profile and reel totals</h2><p>These totals cover the profiles in the performance table below. Hover over a compact total for the full stored number. Counts retain the precision captured from Instagram.</p></section>
+  ${collectedMetricsHtml}
   <section class="overview-grid"><div class="overview-panel"><span class="overline">PROFILE MAP</span><h2>Accounts by country</h2>${overviewBars(countryRows, overview.profileRecords)}</div><div class="overview-panel"><span class="overline">REEL LANGUAGE</span><h2>Frequent hashtags</h2>${overviewBars(hashtagRows, completeReels.length)}<p class="panel-foot">From completed reel captions.</p></div></section>
-  <section class="overview-table"><div class="section-head"><div><span class="overline">ANALYZED PROFILES</span><h2>Profile performance</h2><p>This table contains saved profile information and reel analysis. The post figure is the profile’s total post count; individual posts are not analyzed.</p></div></div><div class="table-wrap"><table><thead><tr><th>PROFILE</th><th>COUNTRY</th><th>JOINED INSTAGRAM</th><th>POSTS</th><th>REELS FOUND</th><th>REELS ANALYZED</th><th>TOTAL REEL LIKES</th><th>TOTAL REEL COMMENTS</th><th>TOTAL REEL VIEWS</th><th>FOLLOWERS</th></tr></thead><tbody>${overviewAccountRows}</tbody></table></div></section>
+  <section class="overview-table"><div class="section-head"><div><span class="overline">ANALYZED PROFILES</span><h2>Profile performance</h2><p>This table contains saved profile information and reel analysis. The post figure is the profile’s total post count; individual posts are not analyzed.</p></div></div><div class="table-wrap"><table><thead><tr><th>PROFILE</th><th>COUNTRY</th><th>JOINED INSTAGRAM</th><th>POSTS</th><th>REELS FOUND</th><th>REELS ANALYZED</th><th>TOTAL REEL LIKES</th><th>TOTAL REEL COMMENTS</th><th>TOTAL REEL VIEWS</th><th>FOLLOWERS</th></tr></thead><tbody>${overviewAccountRows}</tbody>${overviewAccountTotals}</table></div></section>
   <section class="status-panels" aria-label="Profiles excluded from analysis"><div class="status-intro"><span class="overline">PROFILES NO LONGER AVAILABLE FOR ANALYSIS</span><p>These profiles were available during the initial scan. They were later found unavailable under the original username, age-restricted, or incorrectly identified, so they are kept as status records and excluded from the analysis totals below.</p></div><div class="status-panel-grid"><section class="status-panel"><span class="overline">DELETED OR RENAMED PROFILES</span><h3>Original username unavailable</h3><p>Collected first, then found unavailable under the original username. The account may have been deleted or the username may have changed.</p><div class="table-wrap"><table><thead><tr><th>USERNAME</th><th>COLLECTED ON</th><th>FLAGGED AS UNAVAILABLE</th></tr></thead><tbody>${overviewDeletedRows}</tbody></table></div></section><section class="status-panel"><span class="overline">AGE-RESTRICTED PROFILES</span><h3>Later became age-restricted</h3><p>Collected first, then found behind Instagram’s age restriction.</p><div class="table-wrap"><table><thead><tr><th>USERNAME</th><th>AGE REQUIREMENT</th><th>COLLECTED ON</th><th>FLAGGED AS AGE-RESTRICTED</th></tr></thead><tbody>${overviewAgeRestrictedRows}</tbody></table></div></section><section class="status-panel status-panel-full"><span class="overline">FALSE IDENTIFICATION</span><h3>Removed from the analysis set</h3><p>This capture did not provide enough evidence that the username represented a real Instagram profile.</p><div class="table-wrap"><table><thead><tr><th>USERNAME</th><th>COLLECTED ON</th><th>FLAGGED AS FALSE IDENTIFICATION</th><th>REASON</th></tr></thead><tbody>${overviewFalseIdentificationRows}</tbody></table></div></section></div></section>
   <section class="overview-table"><div class="section-head"><div><span class="overline">TOP REELS</span><h2>Most viewed reels</h2><p>Based on view counts captured from Instagram.</p></div></div><div class="table-wrap"><table><thead><tr><th>REEL</th><th>PROFILE</th><th>POSTED ON</th><th>VIEWS</th><th>LIKES</th><th>COMMENTS</th></tr></thead><tbody>${overviewReelRows || '<tr><td colspan="6">No reel information is available yet.</td></tr>'}</tbody></table></div></section>
   <section class="process-note"><div><h2>${fmt(overview.futureCandidates)} future candidates are hidden by default</h2><p>They are indexed but do not have a public saved record yet. Use the Profiles tab or the button above to reveal them.</p></div></section>

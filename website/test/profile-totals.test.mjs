@@ -1,0 +1,45 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { summarizeProfileTable } from '../lib/profile-totals.mjs';
+const metric=(value,approximate=false)=>({value,approximate});
+const row=(profile={},items=[],extra={})=>({profile,items,discovery:{reel:{items:items.map(item=>({url:item.url})),complete:true}},observations:items,run:{},...extra});
+const reel=(status,values={})=>({kind:'reel',status,...values});
+
+test('totals use readable values and keep zero, missingness and source precision distinct',()=>{
+  const result=summarizeProfileTable([
+    row({posts_count:metric(7),followers_count:metric(1200,true)},[reel('complete',{likes:metric(0),comments:metric(3),views:metric(900)})]),
+    row({posts_count:metric(0),followers_count:metric(0)},[reel('pending',{likes:null,comments:null,views:metric(2000,true)})]),
+    row({posts_count:null,followers_count:null})
+  ]);
+  assert.deepEqual(result.posts,{value:7,covered:2,approximate:false});
+  assert.deepEqual(result.followers,{value:1200,covered:2,approximate:true});
+  assert.deepEqual(result.likes,{value:0,covered:1,approximate:false});
+  assert.deepEqual(result.views,{value:2900,covered:2,approximate:true});
+  assert.equal(result.reelsFound,2);assert.equal(result.reelsAnalyzed,1);
+});
+test('country and join-date totals count coverage rather than summing labels',()=>{
+  const result=summarizeProfileTable([
+    row({account_based_in:'India',date_joined:'October 2026'}),
+    row({account_based_in:' india ',date_joined:'Not shared'}),
+    row({account_based_in:'United States',date_joined:'June 2025'}),
+    row({account_based_in:'Not shared',date_joined:null})
+  ]);
+  assert.equal(result.profiles,4);assert.equal(result.countries,2);
+  assert.equal(result.countryCoverage,3);assert.equal(result.joinedCoverage,2);
+});
+test('analyzed totals include resolved reels and exclude failed or gated records',()=>{
+  const result=summarizeProfileTable([row({},[
+    reel('complete'),reel('metrics_unavailable'),reel('archived'),reel('failed'),
+    reel('metrics_unavailable',{access_review:{kind:'age_restricted'}})
+  ])]);
+  assert.equal(result.reelsComplete,1);assert.equal(result.reelsResolved,2);assert.equal(result.reelsAnalyzed,3);
+  assert.equal(result.nextToAnalyze,1);
+});
+test('work-remaining excludes confirmed empty grids, resolved profiles and stopped historical profiles',()=>{
+  const result=summarizeProfileTable([
+    row(),row({},[reel('metrics_unavailable')]),
+    row({excluded_from_collection:true},[reel('pending')]),
+    row({},[reel('pending')]),row({},[],{discovery:{reel:{items:[],complete:false}}})
+  ]);
+  assert.equal(result.nextToAnalyze,2);
+});
