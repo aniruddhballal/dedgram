@@ -69,6 +69,22 @@ public final class CompleteAnalysisExtractor {
         if((grid.getActions()&AccessibilityNodeInfo.ACTION_SCROLL_BACKWARD)==0){grid.recycle();return 0;}
         boolean moved=grid.performAction(AccessibilityNodeInfo.ACTION_SCROLL_BACKWARD);grid.recycle();return moved?1:-1;
     }
+    public static int advanceGrid(AccessibilityNodeInfo root){
+        AccessibilityNodeInfo grid=find(root,"clips_grid_recyclerview");if(grid==null)return 0;
+        boolean can=(grid.getActions()&AccessibilityNodeInfo.ACTION_SCROLL_FORWARD)!=0;
+        boolean moved=can&&grid.performAction(AccessibilityNodeInfo.ACTION_SCROLL_FORWARD);
+        grid.recycle();return moved?1:can?-1:0;
+    }
+    public static int gridCollectionCount(AccessibilityNodeInfo root){
+        AccessibilityNodeInfo grid=find(root,"clips_grid_recyclerview");if(grid==null)return -1;
+        AccessibilityNodeInfo.CollectionInfo info=grid.getCollectionInfo();
+        int count=info==null?-1:info.getRowCount()*Math.max(1,info.getColumnCount());
+        grid.recycle();return count>0?count:-1;
+    }
+    public static boolean hasGrid(AccessibilityNodeInfo root){
+        AccessibilityNodeInfo grid=find(root,"clips_grid_recyclerview");
+        if(grid==null)return false;grid.recycle();return true;
+    }
     public static boolean emptyGrid(AccessibilityNodeInfo root){
         if(!selectedReels(root))return false;
         return exactText(root,"No reels yet") || exactText(root,"No reels") || exactText(root,"No videos yet");

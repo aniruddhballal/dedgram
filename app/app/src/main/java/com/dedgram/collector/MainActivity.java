@@ -21,10 +21,15 @@ import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Switch;
+import android.widget.CheckBox;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
+import java.util.HashSet;
+import java.util.Set;
+import org.json.JSONArray;
+import org.json.JSONObject;
 
 public final class MainActivity extends Activity {
     private LinearLayout profileList;
@@ -38,6 +43,10 @@ public final class MainActivity extends Activity {
     private long pendingRefresh;
     private boolean startAfterFolder;
     private static final int PICK_PENDING_REELS = 901;
+    private static final int IMPORT_DISCOVERED_REELS = 902;
+    private static final int IMPORT_PROFILE_CATALOG = 903;
+    private final Set<String> selectedProfiles = new HashSet<>();
+    private TextView selectedCount;
     private TextView profileModeButton;
     private TextView reelModeButton;
     private Switch captureToggle;
@@ -56,10 +65,14 @@ public final class MainActivity extends Activity {
     private boolean keyboardVisible;
     private int scrollBeforeKeyboard;
     private boolean reelMode;
+    private boolean showExcluded;
+    private boolean smallestFirst;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        String selected=getSharedPreferences("catalog_selection",0).getString("usernames","");
+        for(String name:selected.split(","))if(!ProfileStore.normalizeUsername(name).isEmpty())selectedProfiles.add(name);
         getWindow().setStatusBarColor(Color.WHITE);
         getWindow().setNavigationBarColor(Color.WHITE);
         getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
@@ -175,6 +188,15 @@ public final class MainActivity extends Activity {
         LinearLayout.LayoutParams searchParams = new LinearLayout.LayoutParams(-1, UiStyles.dp(this, 56));
         searchParams.setMargins(0, UiStyles.dp(this, 10), 0, 0);
         container.addView(searchInput, searchParams);
+        selectedCount=UiStyles.utility(this,"0 SELECTED");
+        LinearLayout controls=new LinearLayout(this);controls.setOrientation(LinearLayout.HORIZONTAL);controls.setGravity(Gravity.CENTER_VERTICAL);
+        controls.addView(compactAction("+","Add",v -> showAddProfiles()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        controls.addView(compactAction("✓","Select",v -> selectMatches()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        controls.addView(compactAction("×","Clear",v -> {selectedProfiles.clear();persistSelection();renderProfiles();}),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        controls.addView(compactAction("⇅","Sort",v -> {smallestFirst=!smallestFirst;renderProfiles();}),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        controls.addView(compactAction("⋯","More",v -> showProfileActions()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        container.addView(controls,margin(0,8,0,0));
+        container.addView(selectedCount,margin(0,4,0,0));
         profileList = new LinearLayout(this);
         profileList.setOrientation(LinearLayout.VERTICAL);
         container.addView(profileList, margin(0, 10, 0, 0));
@@ -189,9 +211,16 @@ public final class MainActivity extends Activity {
         LinearLayout queueRow = new LinearLayout(this);queueRow.setGravity(Gravity.CENTER_VERTICAL);
         pendingCount = UiStyles.text(this, "No queue", 15, Color.BLACK, true);
         queueRow.addView(pendingCount,new LinearLayout.LayoutParams(0,-2,1));
-        pendingStart = UiStyles.button(this, "START / RESUME", v -> startPendingQueue(), true);queueRow.addView(pendingStart);
+        pendingStart = UiStyles.button(this, "RUN", v -> startPendingQueue(), true);queueRow.addView(pendingStart);
         container.addView(queueRow,margin(0,10,0,0));
-        container.addView(UiStyles.button(this,"CHOOSE DEDGRAM FOLDER",v -> choosePendingQueue(), false),margin(0,8,0,0));
+        LinearLayout reelTools=new LinearLayout(this);reelTools.setOrientation(LinearLayout.HORIZONTAL);
+        reelTools.addView(compactAction("▣","Folder",v -> choosePendingQueue()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        reelTools.addView(compactAction("↓","Import",v -> chooseDiscoveredReels()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        reelTools.addView(compactAction("◎","All",v -> {
+            try{PendingReelStore.selectProfiles(this,null);refreshPendingQueue();}
+            catch(Exception error){android.widget.Toast.makeText(this,error.getMessage(),android.widget.Toast.LENGTH_LONG).show();}
+        }),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        container.addView(reelTools,margin(0,8,0,0));
         pendingProgress = UiStyles.text(this,"",12,0xFF555555,false);
         container.addView(pendingProgress,margin(0,8,0,0));
         container.addView(spacer(22));
@@ -209,10 +238,26 @@ public final class MainActivity extends Activity {
         container.addView(reelList, margin(0, 10, 0, 0));
         return container;
     }
+    private View compactAction(String icon,String label,View.OnClickListener action){
+        LinearLayout item=new LinearLayout(this);item.setOrientation(LinearLayout.VERTICAL);item.setGravity(Gravity.CENTER);
+        TextView symbol=UiStyles.text(this,icon,24,Color.BLACK,true);symbol.setGravity(Gravity.CENTER);item.addView(symbol);
+        TextView title=UiStyles.text(this,label.toUpperCase(Locale.ROOT),9,0xFF555555,true);title.setGravity(Gravity.CENTER);item.addView(title);
+        item.setContentDescription(label);item.setOnClickListener(action);
+        android.util.TypedValue ripple=new android.util.TypedValue();getTheme().resolveAttribute(android.R.attr.selectableItemBackgroundBorderless,ripple,true);
+        if(ripple.resourceId!=0)item.setBackgroundResource(ripple.resourceId);
+        return item;
+    }
+    private void showProfileActions(){
+        String[] actions={"Run profile details","Count reel grids","Run reel details","Import laptop catalog","Show / hide archived"};
+        new AlertDialog.Builder(this).setTitle(selectedProfiles.size()+" selected profiles").setItems(actions,(dialog,which)->{
+            if(which==0)startSelectedProfiles();else if(which==1)startSelectedCounts();
+            else if(which==2)startSelectedReels();else if(which==3)chooseProfileCatalog();else{showExcluded=!showExcluded;renderProfiles();}
+        }).show();
+    }
 
     private void refreshPendingQueue() {
         pendingRefresh=android.os.SystemClock.elapsedRealtime();if(pendingCount==null)return;
-        try { PendingReels q=PendingReelStore.read(this);pendingCount.setText((q.reels.length()-q.done())+" pending / "+q.reels.length()+" total");pendingStart.setEnabled(q.next()!=null);pendingProgress.setText(PendingReelStore.progress(this)); }
+        try { PendingReels q=PendingReelStore.read(this);pendingCount.setText((q.reels.length()-q.done())+" pending / "+q.reels.length()+" total"+(q.document.optJSONArray("active_profiles")==null?"":" · selected profiles only"));pendingStart.setEnabled(q.next()!=null);pendingProgress.setText(PendingReelStore.progress(this)); }
         catch(Exception e){pendingCount.setText(SharedReelDocuments.folder(this)==null?"No queue":"Queue unavailable");pendingStart.setEnabled(false);pendingProgress.setText(SharedReelDocuments.folder(this)==null?"":e.getMessage());}
         pendingProgress.setVisibility(TextUtils.isEmpty(pendingProgress.getText())?View.GONE:View.VISIBLE);
     }
@@ -225,6 +270,46 @@ public final class MainActivity extends Activity {
     @Override protected void onActivityResult(int request,int result,Intent data) {
         super.onActivityResult(request,result,data);
         if(request==PICK_PENDING_REELS&&result==RESULT_OK&&data!=null&&data.getData()!=null){try{SharedReelDocuments.choose(this,data.getData());if(startAfterFolder){startAfterFolder=false;startPendingQueue();}}catch(Exception e){startAfterFolder=false;android.widget.Toast.makeText(this,e.getMessage(),android.widget.Toast.LENGTH_LONG).show();}refreshPendingQueue();}
+        if(request==IMPORT_DISCOVERED_REELS&&result==RESULT_OK&&data!=null&&data.getData()!=null){
+            try(java.io.InputStream input=getContentResolver().openInputStream(data.getData());java.io.ByteArrayOutputStream out=new java.io.ByteArrayOutputStream()){
+                if(input==null)throw new java.io.IOException("Import file could not be opened");
+                byte[] buffer=new byte[8192];int count;
+                while((count=input.read(buffer))!=-1){out.write(buffer,0,count);if(out.size()>4*1024*1024)throw new java.io.IOException("Import exceeds 4 MB");}
+                Object parsed=new org.json.JSONTokener(out.toString("UTF-8")).nextValue();
+                JSONArray records=parsed instanceof JSONArray?(JSONArray)parsed:((JSONObject)parsed).getJSONArray("reels");
+                int added=PendingReelStore.mergeDiscovered(this,records);
+                android.widget.Toast.makeText(this,added+" new URLs merged; saved results kept",android.widget.Toast.LENGTH_LONG).show();
+                refreshPendingQueue();
+            }catch(Exception error){android.widget.Toast.makeText(this,"Import failed: "+error.getMessage(),android.widget.Toast.LENGTH_LONG).show();}
+        }
+        if(request==IMPORT_PROFILE_CATALOG&&result==RESULT_OK&&data!=null&&data.getData()!=null){
+            try(java.io.InputStream input=getContentResolver().openInputStream(data.getData());java.io.ByteArrayOutputStream out=new java.io.ByteArrayOutputStream()){
+                if(input==null)throw new java.io.IOException("Catalog could not be opened");
+                byte[] buffer=new byte[8192];int count;
+                while((count=input.read(buffer))!=-1){out.write(buffer,0,count);if(out.size()>4*1024*1024)throw new java.io.IOException("Catalog exceeds 4 MB");}
+                JSONArray records=new JSONObject(out.toString("UTF-8")).getJSONArray("profiles");
+                int added=ProfileStore.mergeCatalog(this,records);
+                if(added<0)throw new java.io.IOException("Profiles could not be saved");
+                android.widget.Toast.makeText(this,added+" new profiles merged",android.widget.Toast.LENGTH_LONG).show();refreshScreen();
+            }catch(Exception error){android.widget.Toast.makeText(this,"Catalog import failed: "+error.getMessage(),android.widget.Toast.LENGTH_LONG).show();}
+        }
+    }
+    private void chooseDiscoveredReels(){
+        Intent intent=new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("application/json").addCategory(Intent.CATEGORY_OPENABLE);
+        startActivityForResult(intent,IMPORT_DISCOVERED_REELS);
+    }
+    private void chooseProfileCatalog(){
+        Intent intent=new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("application/json").addCategory(Intent.CATEGORY_OPENABLE);
+        startActivityForResult(intent,IMPORT_PROFILE_CATALOG);
+    }
+    private void showAddProfiles(){
+        EditText input=new EditText(this);input.setMinLines(4);input.setHint("Paste usernames or Instagram profile URLs, separated by spaces or lines");
+        new AlertDialog.Builder(this).setTitle("Add profiles").setView(input).setNegativeButton("CANCEL",null)
+                .setPositiveButton("ADD",(dialog,which)->{
+                    int added=ProfileStore.addMany(this,input.getText().toString());
+                    android.widget.Toast.makeText(this,added<0?"Could not save profiles":added+" profiles added",android.widget.Toast.LENGTH_LONG).show();
+                    refreshScreen();
+                }).show();
     }
     private void startPendingQueue() {
         try {if(SharedReelDocuments.folder(this)==null){startAfterFolder=true;choosePendingQueue();return;}if(PendingReelStore.read(this).next()==null)return;
@@ -426,11 +511,16 @@ public final class MainActivity extends Activity {
         query = normalizeSearchQuery(query);
         List<Profile> matches = new ArrayList<>();
         for (Profile profile : loadedProfiles) {
+            if (!showExcluded && profile.details.optBoolean("excluded_from_collection")) continue;
             String url = "instagram.com/" + profile.normalizedUsername + "/";
             String searchable = ("@" + profile.username + " " + profile.normalizedUsername + " " + url)
                     .toLowerCase(Locale.ROOT);
             if (query.isEmpty() || searchable.contains(query)) matches.add(profile);
         }
+        if(smallestFirst)matches.sort((a,b)->{
+            int ca=savedReelCount(a),cb=savedReelCount(b);
+            return ca==cb?a.normalizedUsername.compareTo(b.normalizedUsername):Integer.compare(ca,cb);
+        });
 
         if (profileCount != null) {
             if (query.isEmpty()) {
@@ -443,7 +533,56 @@ public final class MainActivity extends Activity {
             profileList.addView(buildNoMatchesState());
             return;
         }
-        for (Profile profile : matches) profileList.addView(buildProfileRow(profile));
+        if(selectedCount!=null)selectedCount.setText(selectedProfiles.size()+" SELECTED");
+        for (Profile profile : matches) {
+            LinearLayout line=new LinearLayout(this);line.setOrientation(LinearLayout.HORIZONTAL);line.setGravity(Gravity.CENTER_VERTICAL);
+            CheckBox select=new CheckBox(this);select.setChecked(selectedProfiles.contains(profile.normalizedUsername));
+            select.setContentDescription("Select @"+profile.username);
+            select.setOnCheckedChangeListener((button,checked)->{if(checked)selectedProfiles.add(profile.normalizedUsername);else selectedProfiles.remove(profile.normalizedUsername);persistSelection();selectedCount.setText(selectedProfiles.size()+" SELECTED");});
+            line.addView(select);
+            line.addView(buildProfileRow(profile),new LinearLayout.LayoutParams(0,-2,1));
+            profileList.addView(line);
+        }
+    }
+    private void selectMatches(){
+        String query=normalizeSearchQuery(searchInput==null?"":searchInput.getText().toString().trim().toLowerCase(Locale.ROOT));
+        for(Profile profile:loadedProfiles)if((showExcluded||!profile.details.optBoolean("excluded_from_collection"))&&(query.isEmpty()||profile.normalizedUsername.contains(query)))selectedProfiles.add(profile.normalizedUsername);
+        persistSelection();
+        renderProfiles();
+    }
+    private void persistSelection(){getSharedPreferences("catalog_selection",0).edit().putString("usernames",TextUtils.join(",",selectedProfiles)).commit();}
+    private void startSelectedReels(){
+        if(selectedProfiles.isEmpty()){android.widget.Toast.makeText(this,"Select profiles first",android.widget.Toast.LENGTH_LONG).show();return;}
+        List<Profile> sorted=new ArrayList<>();
+        for(Profile profile:loadedProfiles)if(selectedProfiles.contains(profile.normalizedUsername)&&!profile.details.optBoolean("excluded_from_collection"))sorted.add(profile);
+        sorted.sort((a,b)->{int ca=savedReelCount(a),cb=savedReelCount(b);return ca==cb?a.normalizedUsername.compareTo(b.normalizedUsername):Integer.compare(ca,cb);});
+        List<String> owners=new ArrayList<>();for(Profile profile:sorted)owners.add(profile.normalizedUsername);
+        try{
+            PendingReelStore.selectProfiles(this,owners);
+            reelMode=true;applyMode();startPendingQueue();
+        }catch(Exception error){android.widget.Toast.makeText(this,"Could not select queue: "+error.getMessage(),android.widget.Toast.LENGTH_LONG).show();}
+    }
+    private void startSelectedProfiles(){
+        List<String> owners=new ArrayList<>();
+        for(Profile profile:loadedProfiles)if(selectedProfiles.contains(profile.normalizedUsername)&&!profile.details.optBoolean("excluded_from_collection"))owners.add(profile.normalizedUsername);
+        if(owners.isEmpty()){android.widget.Toast.makeText(this,"Select active profiles first",android.widget.Toast.LENGTH_LONG).show();return;}
+        ProfileAccessibilityService.stopCapture();
+        ProfileAccessibilityService.prepareCaptureSession(this);
+        ProfileBatchRunner.arm(this,owners);
+        startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
+    }
+    private void startSelectedCounts(){
+        List<String> owners=new ArrayList<>();
+        for(Profile profile:loadedProfiles)if(selectedProfiles.contains(profile.normalizedUsername)&&!profile.details.optBoolean("excluded_from_collection")&&"complete".equals(profile.details.optString("capture_status")))owners.add(profile.normalizedUsername);
+        if(owners.isEmpty()){android.widget.Toast.makeText(this,"Select profiles with saved profile details first",android.widget.Toast.LENGTH_LONG).show();return;}
+        ProfileAccessibilityService.stopCapture();ProfileAccessibilityService.prepareCaptureSession(this);GridCountBatchRunner.arm(this,owners);
+        startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
+    }
+    private int savedReelCount(Profile profile){
+        JSONObject analysis=profile.details.optJSONObject("complete_analysis");
+        if(analysis!=null && analysis.optBoolean("scan_complete"))return analysis.optInt("total_reels",Integer.MAX_VALUE);
+        if(profile.details.has("reels_count") && !profile.details.isNull("reels_count"))return profile.details.optInt("reels_count",Integer.MAX_VALUE);
+        return Integer.MAX_VALUE;
     }
 
     private void renderReels() {
@@ -545,12 +684,30 @@ public final class MainActivity extends Activity {
         LinearLayout row = new LinearLayout(this);
         row.setOrientation(LinearLayout.VERTICAL);
         row.setPadding(0, UiStyles.dp(this, 14), 0, UiStyles.dp(this, 14));
+        boolean archived=profile.details.optBoolean("excluded_from_collection");
+        row.addView(UiStyles.button(this,archived?"RESTORE PROFILE":"ARCHIVE PROFILE",v->{
+            if(ProfileStore.setExcluded(this,profile.normalizedUsername,!archived))refreshScreen();
+            else android.widget.Toast.makeText(this,"Could not update profile",android.widget.Toast.LENGTH_LONG).show();
+        },false),margin(0,0,0,10));
+        if(!profile.details.has("capture_status"))row.addView(UiStyles.button(this,"EDIT USERNAME",v->{
+            EditText input=new EditText(this);input.setText(profile.username);
+            new AlertDialog.Builder(this).setTitle("Edit username").setView(input).setNegativeButton("CANCEL",null)
+                    .setPositiveButton("SAVE",(dialog,which)->{
+                        if(ProfileStore.renameUncaptured(this,profile.normalizedUsername,input.getText().toString())){
+                            selectedProfiles.remove(profile.normalizedUsername);refreshScreen();
+                        }else android.widget.Toast.makeText(this,"Cannot rename a captured or existing profile",android.widget.Toast.LENGTH_LONG).show();
+                    }).show();
+        },false),margin(0,0,0,10));
         String captureStatus = profile.details.optString("capture_status", "username_only");
         row.addView(UiStyles.text(this, "failed".equals(captureStatus) ? "Profile fetch failed"
                 : "complete".equals(captureStatus) ? "Profile details saved"
                 : "Username only", 12,
                 profile.captureFailed() ? 0xFF9A3412 : 0xFF555555, true), margin(0, 5, 0, 0));
         row.addView(UiStyles.text(this, "instagram.com/" + profile.normalizedUsername + "/", 12, 0xFF555555, false), margin(0, 5, 0, 0));
+        if(profile.details.has("reels_count")&&!profile.details.isNull("reels_count"))
+            row.addView(UiStyles.text(this,"Verified reel count · "+profile.details.optInt("reels_count"),12,Color.BLACK,true),margin(0,7,0,0));
+        if(profile.details.has("batch_issue"))
+            row.addView(UiStyles.text(this,"Last batch issue · "+profile.details.optString("batch_issue"),12,0xFF9A3412,false),margin(0,7,0,0));
         row.addView(ProfileDetailsView.create(this, profile), margin(0, 10, 0, 0));
         row.addView(UiStyles.rule(this, 0xFFDDDDDD, 1), ruleMargin(0xFFDDDDDD, 1, 0, 14, 0, 0));
         return row;

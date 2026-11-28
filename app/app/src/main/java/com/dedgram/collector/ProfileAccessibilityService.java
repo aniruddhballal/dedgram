@@ -53,6 +53,8 @@ public final class ProfileAccessibilityService extends AccessibilityService {
     private TextView profileStatus;
     private final Runnable hideProfileStatus = this::removeProfileStatus;
     private PendingQueueRunner pendingQueue;
+    private ProfileBatchRunner profileBatch;
+    private GridCountBatchRunner gridCountBatch;
     private CaptureProgressView queueBubble;
     private boolean screenReceiverRegistered;
     private final BroadcastReceiver screenReceiver = new BroadcastReceiver() {
@@ -107,6 +109,30 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                 public void progress(String text) { updateQueueBubble(text); }
             });
             pendingQueue.start();
+        } else {
+            profileBatch=ProfileBatchRunner.consume(this,new ProfileBatchRunner.Host(){
+                public AccessibilityNodeInfo root(){return currentInstagramRoot();}
+                public void open(String username){
+                    Intent intent=new Intent(Intent.ACTION_VIEW,android.net.Uri.parse("https://www.instagram.com/"+username+"/"));
+                    intent.setPackage(INSTAGRAM_PACKAGE);intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);startActivity(intent);
+                }
+                public void capture(){captureCurrentProfile(bubble,0);}
+                public void progress(String message){showProfileStatus(message,false);}
+                public void stopSession(){stopCaptureSession();}
+            });
+            if(profileBatch!=null)profileBatch.start();
+            else {
+                gridCountBatch=GridCountBatchRunner.consume(this,new GridCountBatchRunner.Host(){
+                    public AccessibilityNodeInfo root(){return currentInstagramRoot();}
+                    public void open(String username){
+                        Intent intent=new Intent(Intent.ACTION_VIEW,android.net.Uri.parse("https://www.instagram.com/"+username+"/"));
+                        intent.setPackage(INSTAGRAM_PACKAGE);intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);startActivity(intent);
+                    }
+                    public void progress(String message){showProfileStatus(message,false);}
+                    public void stopSession(){stopCaptureSession();}
+                });
+                if(gridCountBatch!=null)gridCountBatch.start();
+            }
         }
     }
 
@@ -115,6 +141,10 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         if (event == null || session == null || session.isStopped()) return;
         boolean instagramEvent = INSTAGRAM_PACKAGE.equals(String.valueOf(event.getPackageName()));
         if (instagramEvent) {
+            if(gridCountBatch!=null&&gridCountBatch.isRunning()&&event.getEventType()==AccessibilityEvent.TYPE_VIEW_SCROLLED){
+                AccessibilityNodeInfo source=event.getSource();
+                if(source!=null){if(String.valueOf(source.getViewIdResourceName()).endsWith(":id/clips_grid_recyclerview"))gridCountBatch.observeScroll(event.getItemCount());source.recycle();}
+            }
             if(completeAnalysis!=null && completeAnalysis.isRunning() && event.getEventType()==AccessibilityEvent.TYPE_VIEW_SCROLLED){
                 AccessibilityNodeInfo source=event.getSource();
                 if(source!=null){
@@ -192,6 +222,8 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         removeAnalysisProgress();
         if(reelLinkCapture!=null)reelLinkCapture.cancel();
         if(reelClipboard!=null)reelClipboard.close();
+        if(profileBatch!=null)profileBatch.stop();
+        if(gridCountBatch!=null)gridCountBatch.stop();
         if (profileCapture != null) profileCapture.cancel();
         removeProfileStatus();
         if (pendingQueue != null) pendingQueue.stop("Paused; start the queue again to resume null-status entries");
@@ -234,7 +266,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                 && !session.expire(SystemClock.elapsedRealtime())){
             if(root!=null)root.recycle();return null; // Do not traverse our temporary clipboard-focus overlay.
         }
-        if ((packageName == null || "null".equals(packageName)) && pendingQueue != null && pendingQueue.isNavigating()
+        if ((packageName == null || "null".equals(packageName)) && ((pendingQueue != null && pendingQueue.isNavigating()) || (profileBatch!=null && profileBatch.isNavigating()) || (gridCountBatch!=null&&gridCountBatch.isNavigating()))
                 && !session.expire(SystemClock.elapsedRealtime())) {
             if(root != null)root.recycle();
             return null; // No traversal or action while Instagram replaces its window.
@@ -251,7 +283,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
     private boolean captureBusy() {
         return reelCaptureInProgress || (profileCapture!=null && profileCapture.isRunning())
                 || (completeAnalysis!=null && completeAnalysis.isRunning())
-                || (pendingQueue!=null && pendingQueue.isRunning());
+                || (pendingQueue!=null && pendingQueue.isRunning()) || (profileBatch!=null && profileBatch.isRunning()) || (gridCountBatch!=null&&gridCountBatch.isRunning());
     }
     private void showBubble() {
         if(quickBall==null && windowManager!=null){
@@ -376,6 +408,9 @@ public final class ProfileAccessibilityService extends AccessibilityService {
             }
             public void finished(ProfileCaptureRecord record) {
                 restoreProfileCaptureControls();
+                if(profileBatch!=null && profileBatch.isRunning()){
+                    profileBatch.finished(record);return;
+                }
                 boolean analysis=completeAnalysis!=null && completeAnalysis.awaitingProfile();
                 if(analysis){
                     boolean saved=record!=null && ProfileStore.saveCapture(getApplicationContext(),record.finish());

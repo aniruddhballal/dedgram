@@ -139,3 +139,11 @@ Added per-metric availability evidence for comments/reposts/shares/saves when tw
 Queue load/identity timeouts and identity changes are checkpointed as failed, with diagnostic context, and the next pending URL is attempted without retrying the failed URL. Unresolved reel-specific content warnings are review entries rather than batch blockers. Rate limits, login/security checkpoints, failed saves, Stop and session boundaries remain hard stops. Capture callbacks are cancelled before advancing so stale work cannot leak into another reel.
 
 Replaced the purple queue and account-analysis panels with a compact charcoal surface, visible progress and an explicit Stop control. Refined the dockable Quick Ball handle, neutral pill actions, outline icons, spacing and opening animation. The optimized preview build remains synchronized to app/dedgram.apk and uses an in-place install.
+## 3.0.0 - Selected profile pipeline and shared reel queue
+
+Added bulk catalog entry, search selection, sort by confirmed reel count, reversible archival and selected profile-only batches. Profile captures use the existing verified extractor and save after each account. A separate grid scan counts reels without opening them; it stores a total only when Instagram exposes its item count and the grid end is observed. Ambiguous counts remain unresolved.
+
+Selected reel-detail batches use the existing per-reel queue and run profiles in ascending confirmed-count order. Queue outcomes remain durable after every reel. A laptop export can be imported into Documents/dedgram/pending_reels.json, merging by shortcode without resetting phone results. The shared folder now initializes an empty queue if needed.
+
+The existing 30-minute, Instagram-only accessibility session, explicit Stop, and rate-limit hard stop remain in force. The preview APK is minified and resource-shrunk with the same in-place upgrade signing key.
+

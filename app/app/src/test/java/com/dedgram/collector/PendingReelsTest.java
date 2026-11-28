@@ -22,5 +22,30 @@ public class PendingReelsTest {
  @Test public void incompleteRetryRetainsOldValuesAndTheirActualTime()throws Exception{Reel old=complete();old.capturedAt="100";Reel latest=new Reel();latest.capturedAt="200";latest.likesError="Unavailable on latest capture";latest.retainMissingFrom(old);assertEquals(old.likes,latest.likes);assertEquals("Unavailable on latest capture",latest.likesError);assertEquals("100",latest.retainedObservations.getJSONObject("likes").getString("captured_at"));Reel copy=Reel.fromJson(latest.toJson());assertEquals("100",copy.retainedObservations.getJSONObject("likes").getString("captured_at"));}
  @Test public void validZeroAndNewValuesAreNeverReplacedByOlderOnes(){Reel old=complete();old.likes=20L;Reel latest=complete();latest.likes=0L;latest.retainMissingFrom(old);assertEquals(Long.valueOf(0),latest.likes);}
  @Test public void sharedFolderScopeIsExact(){assertTrue(SharedReelDocuments.validFolderId("primary:Documents/dedgram"));assertFalse(SharedReelDocuments.validFolderId("primary:Documents"));assertFalse(SharedReelDocuments.validFolderId("primary:Download/dedgram"));assertFalse(SharedReelDocuments.validFolderId("primary:Documents/dedgram-other"));}
+ @Test public void desktopMergeKeepsCompletedPhoneRecordAndNormalizesNewUrl()throws Exception{
+  PendingReels q=new PendingReels("{\"source\":\"phone\",\"reels\":[{\"url\":\"https://www.instagram.com/reel/ONE/\",\"username\":\"owner\",\"status\":\"collected\",\"captured_at\":\"123\"}]}");
+  JSONArray laptop=new JSONArray("[{\"url\":\"https://instagram.com/p/ONE/\",\"username\":\"owner\"},{\"url\":\"https://instagram.com/reel/TWO/?igsh=tracking\",\"username\":\"Owner\",\"status\":\"collected\"}]");
+  assertEquals(1,q.mergeDiscovered(laptop));assertEquals(2,q.reels.length());
+  assertEquals("123",q.reels.getJSONObject(0).getString("captured_at"));
+  assertEquals("phone",q.document.getString("source"));
+  assertTrue(q.reels.getJSONObject(1).isNull("status"));
+  assertEquals("owner",q.reels.getJSONObject(1).getString("username"));
+  assertEquals("https://www.instagram.com/reel/TWO/",q.reels.getJSONObject(1).getString("url"));
+ }
+ @Test public void invalidDesktopRecordDoesNotPartiallyMutateQueue()throws Exception{
+  PendingReels q=new PendingReels("{\"reels\":[]}");
+  try{q.mergeDiscovered(new JSONArray("[{\"url\":\"https://instagram.com/reel/ONE/\",\"username\":\"owner\"},{\"url\":\"https://evil.example/reel/TWO/\",\"username\":\"owner\"}]"));fail();}catch(JSONException expected){}
+  assertEquals(0,q.reels.length());
+ }
+ @Test public void selectedProfilesRunInChosenOrderAndCanResetWithoutLosingResults()throws Exception{
+  PendingReels q=new PendingReels("{\"reels\":[{\"url\":\"https://instagram.com/reel/A/\",\"username\":\"large\",\"status\":null},{\"url\":\"https://instagram.com/reel/B/\",\"username\":\"small\",\"status\":null},{\"url\":\"https://instagram.com/reel/C/\",\"username\":\"small\",\"status\":null}]}");
+  q.selectProfiles(java.util.Arrays.asList("small","large"));
+  assertEquals("B",PendingReels.shortcode(q.next().getString("url")));
+  q.result(q.next().getString("url"),"collected",null,"123");
+  assertEquals("C",PendingReels.shortcode(q.next().getString("url")));
+  q.selectProfiles(null);
+  assertEquals("A",PendingReels.shortcode(q.next().getString("url")));
+  assertEquals("collected",q.reels.getJSONObject(1).getString("status"));
+ }
  static Reel complete(){Reel r=new Reel();r.account="owner";r.capturedAt="123";r.caption="Caption";r.captionExpanded=true;r.datePosted="16h";r.likes=1L;r.comments=0L;r.viewsOrPlays=4L;r.shares=1L;r.reposts=0L;r.saves=0L;return r;}
 }

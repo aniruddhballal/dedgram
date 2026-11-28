@@ -10,7 +10,13 @@ public final class SharedReelDocuments {
   if(!validFolderId(DocumentsContract.getTreeDocumentId(tree)))throw new IOException("Choose Documents/dedgram, not another directory");
   c.getContentResolver().takePersistableUriPermission(tree,Intent.FLAG_GRANT_READ_URI_PERMISSION|Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
   Uri pending=file(c,tree,"pending_reels.json",false);
-  if(pending==null)throw new IOException("Put pending_reels.json in Documents/dedgram first");
+  if(pending==null){
+   pending=file(c,tree,"pending_reels.json",true);
+   try(java.io.OutputStream out=c.getContentResolver().openOutputStream(pending,"rwt")){
+    if(out==null)throw new IOException("Cannot initialize pending_reels.json");
+    out.write("{\"version\":1,\"reels\":[]}\n".getBytes(java.nio.charset.StandardCharsets.UTF_8));out.flush();
+   }
+  }
   PendingReelStore.read(c,pending);
   c.getSharedPreferences(PREFS,0).edit().putString("folder",tree.toString()).commit();
  }

@@ -26,6 +26,39 @@ public final class PendingReelStore {
         try(OutputStream out=c.getContentResolver().openOutputStream(uri(c),"rwt")){if(out==null)throw new IOException("Queue is not writable");out.write(bytes);out.flush();}
         PendingReels verified=read(c);if(verified.done()!=q.done())throw new IOException("Queue write verification failed");
     }
+    public static synchronized int mergeDiscovered(Context c,JSONArray incoming)throws Exception{
+        PendingReels queue=read(c);
+        int original=queue.reels.length();
+        int added=queue.mergeDiscovered(incoming);
+        if(added==0)return 0;
+        try(FileOutputStream backup=c.openFileOutput("pending-reels-last-good.json",0)){
+            PendingReels before=read(c);
+            backup.write((before.document.toString(2)+"\n").getBytes(StandardCharsets.UTF_8));backup.getFD().sync();
+        }
+        Uri target=uri(c);
+        try(OutputStream out=c.getContentResolver().openOutputStream(target,"rwt")){
+            if(out==null)throw new IOException("Queue is not writable");
+            out.write((queue.document.toString(2)+"\n").getBytes(StandardCharsets.UTF_8));out.flush();
+        }
+        PendingReels check=read(c);
+        if(check.reels.length()!=original+added)throw new IOException("Merged queue could not be verified");
+        return added;
+    }
+    public static synchronized void selectProfiles(Context c,java.util.List<String> owners)throws Exception{
+        PendingReels queue=read(c);
+        String previous=queue.document.toString(2)+"\n";
+        queue.selectProfiles(owners);
+        try(FileOutputStream backup=c.openFileOutput("pending-reels-last-good.json",0)){
+            backup.write(previous.getBytes(StandardCharsets.UTF_8));backup.getFD().sync();
+        }
+        try(OutputStream out=c.getContentResolver().openOutputStream(uri(c),"rwt")){
+            if(out==null)throw new IOException("Queue is not writable");
+            out.write((queue.document.toString(2)+"\n").getBytes(StandardCharsets.UTF_8));out.flush();
+        }
+        PendingReels check=read(c);
+        JSONArray selected=check.document.optJSONArray("active_profiles");
+        if(owners==null ? selected!=null : selected==null||selected.length()!=owners.size())throw new IOException("Selected profiles could not be verified");
+    }
     public static void progress(Context c,String text){c.getSharedPreferences(PREFS,0).edit().putString("progress",text).apply();}
     public static String progress(Context c){return c.getSharedPreferences(PREFS,0).getString("progress","Ready");}
     public static void arm(Context c){c.getSharedPreferences(PREFS,0).edit().putBoolean("armed",true).putLong("armed_at",System.currentTimeMillis()).commit();}

@@ -53,6 +53,137 @@ public final class ProfileStore {
         return normalized;
     }
 
+    public static String usernameFromInput(String value) {
+        if (value == null) return "";
+        String input = value.trim();
+        if (input.startsWith("https://www.instagram.com/") || input.startsWith("https://instagram.com/")) {
+            try {
+                java.net.URI uri = new java.net.URI(input);
+                String[] parts = uri.getPath().split("/");
+                if (parts.length != 2 || !uri.getPath().matches("/[^/]+/?")) return "";
+                return normalizeUsername(parts[1]);
+            } catch (Exception ignored) { return ""; }
+        }
+        return normalizeUsername(input);
+    }
+
+    /** One verified write for a whole pasted list; duplicate inputs and saved records retain their first-seen time. */
+    public static int addMany(Context context, String input) {
+        synchronized (LOCK) {
+            List<Profile> profiles = read(context);
+            if (readFailed) return -1;
+            Set<String> seen = new HashSet<>();
+            for (Profile profile : profiles) seen.add(profile.normalizedUsername);
+            int added = 0;
+            for (String token : input.split("[,\\s]+")) {
+                String username = usernameFromInput(token);
+                if (username.isEmpty() || !seen.add(username)) continue;
+                profiles.add(new Profile(username, username, Long.toString(System.currentTimeMillis())));
+                added++;
+            }
+            return added == 0 ? 0 : write(context, profiles) ? added : -1;
+        }
+    }
+    /** Merge a laptop catalog without replacing captures or first-seen times already on the phone. */
+    public static int mergeCatalog(Context context, JSONArray incoming) {
+        synchronized(LOCK){
+            List<Profile> profiles=read(context);if(readFailed)return -1;
+            java.util.Map<String,Integer> positions=new java.util.HashMap<>();
+            for(int i=0;i<profiles.size();i++)positions.put(profiles.get(i).normalizedUsername,i);
+            int added=0;
+            try{
+                for(int i=0;i<incoming.length();i++){
+                    JSONObject item=incoming.getJSONObject(i);
+                    String name=usernameFromInput(item.optString("username", ""));
+                    if(name.isEmpty())throw new JSONException("Invalid catalog username at entry "+i);
+                    Integer index=positions.get(name);
+                    JSONObject desktop=item.optJSONObject("collector_profile");
+                    if(index!=null){
+                        Profile old=profiles.get(index);JSONObject details=new JSONObject(old.details.toString());
+                        if(desktop!=null)details.put("desktop_profile",new JSONObject(desktop.toString()));
+                        profiles.set(index,new Profile(old.username,old.normalizedUsername,old.firstSeenAt,details));
+                    }else{
+                        JSONObject details=new JSONObject();if(desktop!=null)details.put("desktop_profile",new JSONObject(desktop.toString()));
+                        if(item.optBoolean("excluded_from_collection"))details.put("excluded_from_collection",true);
+                        String seen=item.isNull("first_seen_at")?Long.toString(System.currentTimeMillis()):item.optString("first_seen_at",Long.toString(System.currentTimeMillis()));
+                        positions.put(name,profiles.size());profiles.add(new Profile(name,name,seen,details));added++;
+                    }
+                }
+                return write(context,profiles)?added:-1;
+            }catch(Exception error){return -1;}
+        }
+    }
+
+    /** Rename only username-only records; captured identities are linked to reel evidence. */
+    public static boolean renameUncaptured(Context context, String oldName, String newInput) {
+        String oldKey = normalizeUsername(oldName), newKey = usernameFromInput(newInput);
+        if (oldKey.isEmpty() || newKey.isEmpty()) return false;
+        synchronized (LOCK) {
+            List<Profile> profiles = read(context);
+            if (readFailed || profiles.stream().anyMatch(p -> p.normalizedUsername.equals(newKey))) return false;
+            for (int i = 0; i < profiles.size(); i++) {
+                Profile p = profiles.get(i);
+                if (!p.normalizedUsername.equals(oldKey)) continue;
+                if (p.details.has("capture_status") || p.details.has("complete_analysis")) return false;
+                profiles.set(i, new Profile(newKey, newKey, p.firstSeenAt, p.details));
+                return write(context, profiles);
+            }
+            return false;
+        }
+    }
+
+    /** Archive a record in the catalog without discarding its captures or reel history. */
+    public static boolean setExcluded(Context context, String username, boolean excluded) {
+        synchronized (LOCK) {
+            List<Profile> profiles = read(context);
+            if (readFailed) return false;
+            String key = normalizeUsername(username);
+            for (int i = 0; i < profiles.size(); i++) {
+                Profile p = profiles.get(i);
+                if (!p.normalizedUsername.equals(key)) continue;
+                try {
+                    JSONObject details = new JSONObject(p.details.toString());
+                    details.put("excluded_from_collection", excluded);
+                    profiles.set(i, new Profile(p.username, p.normalizedUsername, p.firstSeenAt, details));
+                    return write(context, profiles);
+                } catch (JSONException ignored) { return false; }
+            }
+            return false;
+        }
+    }
+    public static boolean saveBatchIssue(Context context,String username,String issue){
+        synchronized(LOCK){
+            List<Profile> profiles=read(context);if(readFailed)return false;
+            for(int i=0;i<profiles.size();i++){
+                Profile p=profiles.get(i);if(!p.normalizedUsername.equals(normalizeUsername(username)))continue;
+                try{
+                    JSONObject details=new JSONObject(p.details.toString());
+                    details.put("batch_issue",issue).put("batch_issue_at",System.currentTimeMillis());
+                    profiles.set(i,new Profile(p.username,p.normalizedUsername,p.firstSeenAt,details));
+                    return write(context,profiles);
+                }catch(JSONException error){return false;}
+            }
+            return false;
+        }
+    }
+    public static boolean saveCount(Context context,String username,int count,String evidence){
+        if(count<0)return false;
+        synchronized(LOCK){
+            List<Profile> profiles=read(context);if(readFailed)return false;
+            for(int i=0;i<profiles.size();i++){
+                Profile p=profiles.get(i);if(!p.normalizedUsername.equals(normalizeUsername(username)))continue;
+                try{
+                    JSONObject details=new JSONObject(p.details.toString());
+                    details.put("reels_count",count).put("reels_count_observed_at",System.currentTimeMillis());
+                    details.put("reels_count_evidence",evidence).remove("reels_count_issue");
+                    profiles.set(i,new Profile(p.username,p.normalizedUsername,p.firstSeenAt,details));
+                    return write(context,profiles);
+                }catch(JSONException error){return false;}
+            }
+            return false;
+        }
+    }
+
     public static List<Profile> read(Context context) {
         synchronized (LOCK) {
             readFailed = false;
