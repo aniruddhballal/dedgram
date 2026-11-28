@@ -3,10 +3,19 @@ import { contentBarrier, confirmedMetricAbsence } from './content-access.mjs';
 export { dayFromDescription, normalizeReelDate };
 
 export const now = () => new Date().toISOString();
+export function publicationDateCaptured(record) {
+  if (record.date != null) return true;
+  const capture=record.raw?.android_capture, observation=capture?.publication_observation;
+  return Boolean(capture?.caption_expanded && !capture.navigation_error && !capture.date_posted?.error
+    && capture.date_posted?.value && observation?.raw_text===capture.date_posted.value
+    && ['instagram_android_expanded_caption_footer','manual_instagram_android_expanded_caption_footer'].includes(observation.source)
+    && Number.isSafeInteger(observation.observed_at_epoch_ms) && observation.observed_at_epoch_ms>0
+    && observation.timezone && record.raw?.capture_checks?.access_clear===true && record.raw.capture_checks.stable===true);
+}
 export const itemAnalysisHandled = (item) => {
   if (!item || item.last_error || item.access_review) return false;
   if (['complete', 'archived'].includes(item.status)) return true;
-  if (item.status !== 'metrics_unavailable' || item.date == null) return false;
+  if (item.status !== 'metrics_unavailable' || !publicationDateCaptured(item)) return false;
   const missing = ['likes', 'comments', 'views'].filter(field => item[field] == null);
   const userResolved = /^user_/.test(item.analysis_resolution?.source || '') && item.analysis_resolution?.status === 'resolved';
   return userResolved || missing.every(field => confirmedMetricAbsence(item, field));
@@ -14,7 +23,7 @@ export const itemAnalysisHandled = (item) => {
 export const clean = (value) => String(value ?? '').replace(/\u00a0/g, ' ').replace(/[\t ]+/g, ' ').trim();
 
 export function resolveMetricAvailability(record) {
-  const missing = ['date', 'likes', 'comments', 'views'].filter(field => record[field] == null);
+  const missing = ['date', 'likes', 'comments', 'views'].filter(field => field==='date'?!publicationDateCaptured(record):record[field] == null);
   const result = { ...record, missing, missing_reasons: reasonsForMissing(missing, record) };
   const text = record.raw?.article_text?.trim() || '';
   const barrier = record.access_review?.kind || contentBarrier(text);

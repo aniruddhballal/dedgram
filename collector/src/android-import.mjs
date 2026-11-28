@@ -26,6 +26,17 @@ function preferRecent(previous, current, previousTime) {
 export function mergeAndroidCapture(previous, capture, queueEntry, importedAt) {
   if (capture.shortcode !== previous.shortcode || !capture.url?.includes(`/reel/${previous.shortcode}/`)) throw new Error('Reel shortcode mismatch');
   if (!queueEntry || captureTime(queueEntry.captured_at) !== captureTime(capture.captured_at)) throw new Error('Queue/result checkpoint mismatch');
+  if (['failed','needs_review','deleted','rate_limited'].includes(queueEntry.status)) {
+    if(capture.identity_source!=='queue_requested_url_unverified'||capture.capture_stage!=='queue_issue')throw new Error('Invalid issue capture');
+    const issue={...previous,last_attempt_at:captureTime(capture.captured_at),
+      status:queueEntry.status==='deleted'?'archived':queueEntry.status,
+      last_error:queueEntry.status==='deleted'?null:(queueEntry.detail||capture.caption?.error||'Unverified Android capture'),
+      android_import:{imported_at:importedAt,captured_at:captureTime(capture.captured_at),phone_status:queueEntry.status,source:'Documents/dedgram/reels.json'},
+      raw:{...previous.raw,android_capture:capture}};
+    // Issue stubs contain no verified new metrics. Older valid observations stay.
+    if(['needs_review','rate_limited'].includes(queueEntry.status))issue.access_review={kind:queueEntry.status,reason:issue.last_error};
+    return issue;
+  }
   if (!['collected', 'partial'].includes(queueEntry.status)) throw new Error('Unverified capture cannot replace a collector item');
   if (!capture.caption_expanded || capture.caption?.error || !capture.caption?.value || capture.navigation_error
       || !capture.account || !['queue_deep_link_and_account_check', 'manual_copy_link_and_account_confirmation'].includes(capture.identity_source)) {

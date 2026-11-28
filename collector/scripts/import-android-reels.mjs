@@ -17,19 +17,23 @@ if(!Array.isArray(captures.reels)||!Array.isArray(queue.reels))throw new Error('
 const groups=new Map(), index=new Map();
 for(const dir of await readdir(join(root,'data'),{withFileTypes:true})) {
   if(!dir.isDirectory())continue;
-  const path=paths(root,dir.name), items=await readJson(path.items,null);
+  const path=paths(root,dir.name), items=await readJson(path.items,[]), discovery=await readJson(path.discovery,{});
   if(!Array.isArray(items))continue;
-  const data={username:dir.name,path,items};groups.set(dir.name,data);
-  for(const item of items){if(!index.has(item.shortcode))index.set(item.shortcode,[]);index.get(item.shortcode).push({data,item});}
+  const inventory=new Map((discovery.reel?.items||[]).map(item=>[item.url,{...item,kind:'reel',status:'pending'}]));
+  for(const item of items)inventory.set(item.url,item);
+  if(!inventory.size)continue;
+  const data={username:dir.name,path,items:[...inventory.values()]};groups.set(dir.name,data);
+  for(const item of data.items){if(!index.has(item.shortcode))index.set(item.shortcode,[]);index.get(item.shortcode).push({data,item});}
 }
-const seen=new Set(), importedAt=new Date().toISOString(), changes=[];
+const seen=new Set(), importedAt=new Date().toISOString(), changes=[], ignored=[];
 for(const capture of captures.reels) {
+  const queued=queue.reels.filter(entry=>entry.url===capture.url && entry.status!=null);
+  if(!queued.length){ignored.push({shortcode:capture.shortcode||null,reason:'No completed queue checkpoint; original capture archived without attribution'});continue;}
+  if(queued.length!==1)throw new Error('Ambiguous queue checkpoint');
   if(seen.has(capture.shortcode))throw new Error('Duplicate phone shortcode');seen.add(capture.shortcode);
   const matches=index.get(capture.shortcode)||[];
   if(matches.length!==1)throw new Error(`Expected unique saved match for ${capture.shortcode}, found ${matches.length}`);
   const {data,item}=matches[0];
-  const queued=queue.reels.filter(entry=>entry.url===capture.url);
-  if(queued.length!==1)throw new Error('Missing or ambiguous queue checkpoint');
   const next=mergeAndroidCapture(item,capture,queued[0],importedAt);
   if(item.android_import?.captured_at===captureTime(capture.captured_at)
       && JSON.stringify(item.raw?.android_capture)===JSON.stringify(capture))continue;
@@ -46,7 +50,7 @@ if(process.argv.includes('--apply')&&changes.length) {
   await writeFile(join(batch,'reels.json'),resultText,'utf8');
   await writeFile(join(batch,'pending_reels.json'),queueText,'utf8');
   const manifest={schema_version:1,imported_at:importedAt,source:'ADB Documents/dedgram',
-    sha256:{reels:createHash('sha256').update(resultText).digest('hex'),queue:createHash('sha256').update(queueText).digest('hex')},changes,profiles:[]};
+    sha256:{reels:createHash('sha256').update(resultText).digest('hex'),queue:createHash('sha256').update(queueText).digest('hex')},changes,ignored,profiles:[]};
   for(const data of groups.values()) {
     if(!data.changes)continue;
     const {path,username,items}=data;

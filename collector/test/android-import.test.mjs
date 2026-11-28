@@ -39,3 +39,16 @@ test('older retained phone observations do not overwrite newer valid collector n
   const f=fixture();f.capture.retained_observations={likes:{captured_at:String(at-100000)}};f.previous.likes={value:90,observed_at:new Date(at-1000).toISOString()};
   assert.equal(merge(f).likes.value,90);
 });
+test('verified yearless date labels fulfill capture without inventing a calendar date',()=>{
+  const f=fixture();delete f.previous.date;f.previous.status='pending';
+  f.capture.publication_observation.source='instagram_android_expanded_caption_footer';
+  const r=merge(f);assert.equal(r.status,'complete');assert.equal(r.date,undefined);
+  assert.equal(r.publication_observation.raw_text,'29 September');assert(itemAnalysisHandled(r));
+  delete f.capture.publication_observation.timezone;assert.equal(merge(f).status,'partial');
+});
+test('an unverified failed attempt imports its diagnostic without attributing displayed metrics',()=>{
+  const f=fixture();f.queue.status='failed';f.queue.detail='Account mismatch';
+  f.capture.identity_source='queue_requested_url_unverified';f.capture.capture_stage='queue_issue';
+  const r=merge(f);assert.equal(r.status,'failed');assert.equal(r.last_error,'Account mismatch');
+  assert.equal(r.views.value,8000000);assert.equal(r.likes,undefined);assert.equal(r.fetched_at,undefined);
+});
