@@ -98,12 +98,16 @@ public final class ProfileStore {
                     if(name.isEmpty())throw new JSONException("Invalid catalog username at entry "+i);
                     Integer index=positions.get(name);
                     JSONObject desktop=item.optJSONObject("collector_profile");
+                    JSONObject workflow=item.optJSONObject("collector_workflow");
                     if(index!=null){
                         Profile old=profiles.get(index);JSONObject details=new JSONObject(old.details.toString());
                         if(desktop!=null)details.put("desktop_profile",new JSONObject(desktop.toString()));
+                        if(workflow!=null)details.put("desktop_workflow",new JSONObject(workflow.toString()));
+                        if(item.optBoolean("excluded_from_collection"))details.put("excluded_from_collection",true);
                         profiles.set(index,new Profile(old.username,old.normalizedUsername,old.firstSeenAt,details));
                     }else{
                         JSONObject details=new JSONObject();if(desktop!=null)details.put("desktop_profile",new JSONObject(desktop.toString()));
+                        if(workflow!=null)details.put("desktop_workflow",new JSONObject(workflow.toString()));
                         if(item.optBoolean("excluded_from_collection"))details.put("excluded_from_collection",true);
                         String seen=item.isNull("first_seen_at")?Long.toString(System.currentTimeMillis()):item.optString("first_seen_at",Long.toString(System.currentTimeMillis()));
                         positions.put(name,profiles.size());profiles.add(new Profile(name,name,seen,details));added++;

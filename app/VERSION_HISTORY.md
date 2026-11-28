@@ -147,3 +147,5 @@ Selected reel-detail batches use the existing per-reel queue and run profiles in
 
 The existing 30-minute, Instagram-only accessibility session, explicit Stop, and rate-limit hard stop remain in force. The preview APK is minified and resource-shrunk with the same in-place upgrade signing key.
 
+The catalog screen filters profiles by next collection stage and failure/review state, displays counts for each filter, and can order results by confirmed reel count or username. Select results selects exactly the visible filtered profiles. Laptop catalog exports include the collector's saved workflow evidence so phone filters can reflect previously completed work.
+

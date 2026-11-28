@@ -1,0 +1,40 @@
+package com.dedgram.collector;
+
+import org.json.JSONObject;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import org.robolectric.RobolectricTestRunner;
+import org.robolectric.annotation.Config;
+import static org.junit.Assert.*;
+
+@RunWith(RobolectricTestRunner.class) @Config(sdk=28)
+public class ProfileWorkflowStateTest {
+    private Profile profile(String details)throws Exception{return new Profile("owner","owner","1",new JSONObject(details));}
+    private PendingReels queue(String... statuses)throws Exception{
+        org.json.JSONArray entries=new org.json.JSONArray();
+        for(int i=0;i<statuses.length;i++)entries.put(new JSONObject().put("url","https://instagram.com/reel/CODE"+i+"/").put("username","owner")
+                .put("status",statuses[i]==null?JSONObject.NULL:statuses[i]));
+        return new PendingReels(new JSONObject().put("reels",entries).toString());
+    }
+    @Test public void separatesProfileGridUrlAndDetailStages()throws Exception{
+        assertEquals(ProfileWorkflowState.Stage.PROFILE,ProfileWorkflowState.of(profile("{}"),null).stage);
+        assertEquals(ProfileWorkflowState.Stage.GRID_COUNT,ProfileWorkflowState.of(profile("{\"capture_status\":\"complete\"}"),null).stage);
+        Profile withCount=profile("{\"capture_status\":\"complete\",\"reels_count\":3}");
+        assertEquals(ProfileWorkflowState.Stage.REEL_URLS,ProfileWorkflowState.of(withCount,queue("collected")).stage);
+        assertEquals(ProfileWorkflowState.Stage.REEL_DETAILS,ProfileWorkflowState.of(withCount,queue("collected",null,"failed")).stage);
+        assertEquals(ProfileWorkflowState.Stage.COMPLETE,ProfileWorkflowState.of(withCount,queue("collected","collected","deleted")).stage);
+    }
+    @Test public void distinguishesFailuresReviewAndExcludedHistory()throws Exception{
+        Profile count=profile("{\"capture_status\":\"complete\",\"reels_count\":2}");
+        assertEquals(ProfileWorkflowState.Issue.REEL_FAILED,ProfileWorkflowState.of(count,queue("partial","failed")).issue);
+        assertEquals(ProfileWorkflowState.Issue.MANUAL_REVIEW,ProfileWorkflowState.of(count,queue("needs_review",null)).issue);
+        Profile excluded=profile("{\"capture_status\":\"complete\",\"excluded_from_collection\":true,\"account_status\":\"deleted\"}");
+        assertEquals(ProfileWorkflowState.Stage.EXCLUDED,ProfileWorkflowState.of(excluded,null).stage);
+        assertEquals(ProfileWorkflowState.Issue.ACCOUNT_UNAVAILABLE,ProfileWorkflowState.of(excluded,null).issue);
+    }
+    @Test public void desktopWorkflowFillsGapsWithoutOverridingPhoneQueue()throws Exception{
+        Profile fromLaptop=profile("{\"desktop_workflow\":{\"profile_complete\":true,\"grid_complete\":true,\"reel_count\":2,\"urls_found\":2,\"collected\":2}}");
+        assertEquals(ProfileWorkflowState.Stage.COMPLETE,ProfileWorkflowState.of(fromLaptop,null).stage);
+        assertEquals(ProfileWorkflowState.Stage.REEL_DETAILS,ProfileWorkflowState.of(fromLaptop,queue("collected",null)).stage);
+    }
+}

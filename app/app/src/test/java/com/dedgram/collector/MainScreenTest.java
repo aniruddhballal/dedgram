@@ -70,6 +70,17 @@ public class MainScreenTest {
         android.widget.EditText search=ReflectionHelpers.getField(activity,"searchInput");search.setText("one");
         assertEquals("2 PROFILES / 3 REELS",header.getText().toString());
     }
+    @Test public void selectResultsUsesStageAndSearchTogether()throws Exception{
+        Profile pending=new Profile("pending","pending","1");
+        Profile details=new Profile("details","details","2",new org.json.JSONObject("{\"capture_status\":\"complete\"}"));
+        Profile other=new Profile("other","other","3");
+        ReflectionHelpers.setField(activity,"loadedProfiles",java.util.Arrays.asList(pending,details,other));
+        ReflectionHelpers.setField(activity,"stageFilter",ProfileWorkflowState.Stage.PROFILE);
+        android.widget.EditText search=ReflectionHelpers.getField(activity,"searchInput");search.setText("pending");
+        ReflectionHelpers.callInstanceMethod(activity,"selectMatches");
+        java.util.Set<?> selected=ReflectionHelpers.getField(activity,"selectedProfiles");
+        assertEquals(1,selected.size());assertTrue(selected.contains("pending"));
+    }
     @Test public void infoIconDoesNotIncreaseHeaderHeightOrMoveVersionAndCounts(){
         View root=activity.getWindow().getDecorView();
         TextView label=text(root,"BOT SCRAPER");View info=description(root,"App information");

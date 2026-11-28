@@ -65,8 +65,11 @@ public final class MainActivity extends Activity {
     private boolean keyboardVisible;
     private int scrollBeforeKeyboard;
     private boolean reelMode;
-    private boolean showExcluded;
-    private boolean smallestFirst;
+    private ProfileWorkflowState.Stage stageFilter;
+    private ProfileWorkflowState.Issue issueFilter;
+    private int orderMode=1;
+    private PendingReels catalogQueue;
+    private TextView filterSummary;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -191,12 +194,14 @@ public final class MainActivity extends Activity {
         selectedCount=UiStyles.utility(this,"0 SELECTED");
         LinearLayout controls=new LinearLayout(this);controls.setOrientation(LinearLayout.HORIZONTAL);controls.setGravity(Gravity.CENTER_VERTICAL);
         controls.addView(compactAction("+","Add",v -> showAddProfiles()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
-        controls.addView(compactAction("✓","Select",v -> selectMatches()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        controls.addView(compactAction("✓","Results",v -> selectMatches()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
         controls.addView(compactAction("×","Clear",v -> {selectedProfiles.clear();persistSelection();renderProfiles();}),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
-        controls.addView(compactAction("⇅","Sort",v -> {smallestFirst=!smallestFirst;renderProfiles();}),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        controls.addView(compactAction("⇅","Filter",v -> showCatalogFilters()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
         controls.addView(compactAction("⋯","More",v -> showProfileActions()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
         container.addView(controls,margin(0,8,0,0));
         container.addView(selectedCount,margin(0,4,0,0));
+        filterSummary=UiStyles.text(this,"All stages · All issues · Fewest reels first",11,0xFF555555,false);
+        container.addView(filterSummary,margin(0,4,0,0));
         profileList = new LinearLayout(this);
         profileList.setOrientation(LinearLayout.VERTICAL);
         container.addView(profileList, margin(0, 10, 0, 0));
@@ -248,10 +253,10 @@ public final class MainActivity extends Activity {
         return item;
     }
     private void showProfileActions(){
-        String[] actions={"Run profile details","Count reel grids","Run reel details","Import laptop catalog","Show / hide archived"};
+        String[] actions={"Run profile details","Count reel grids","Run reel details","Import laptop catalog"};
         new AlertDialog.Builder(this).setTitle(selectedProfiles.size()+" selected profiles").setItems(actions,(dialog,which)->{
             if(which==0)startSelectedProfiles();else if(which==1)startSelectedCounts();
-            else if(which==2)startSelectedReels();else if(which==3)chooseProfileCatalog();else{showExcluded=!showExcluded;renderProfiles();}
+            else if(which==2)startSelectedReels();else chooseProfileCatalog();
         }).show();
     }
 
@@ -428,6 +433,7 @@ public final class MainActivity extends Activity {
 
     private void refreshScreen() {
         loadedProfiles = ProfileStore.read(this);
+        try{catalogQueue=PendingReelStore.read(this);}catch(Exception ignored){catalogQueue=null;}
         updateHeaderCount();
         refreshCaptureStatus();
         renderProfiles();
@@ -507,23 +513,12 @@ public final class MainActivity extends Activity {
             return;
         }
 
-        String query = searchInput == null ? "" : searchInput.getText().toString().trim().toLowerCase(Locale.ROOT);
-        query = normalizeSearchQuery(query);
-        List<Profile> matches = new ArrayList<>();
-        for (Profile profile : loadedProfiles) {
-            if (!showExcluded && profile.details.optBoolean("excluded_from_collection")) continue;
-            String url = "instagram.com/" + profile.normalizedUsername + "/";
-            String searchable = ("@" + profile.username + " " + profile.normalizedUsername + " " + url)
-                    .toLowerCase(Locale.ROOT);
-            if (query.isEmpty() || searchable.contains(query)) matches.add(profile);
-        }
-        if(smallestFirst)matches.sort((a,b)->{
-            int ca=savedReelCount(a),cb=savedReelCount(b);
-            return ca==cb?a.normalizedUsername.compareTo(b.normalizedUsername):Integer.compare(ca,cb);
-        });
+        String query=normalizeSearchQuery(searchInput==null?"":searchInput.getText().toString().trim().toLowerCase(Locale.ROOT));
+        List<Profile> matches=filteredProfiles();
+        if(filterSummary!=null)filterSummary.setText((stageFilter==null?"All stages":stageLabel(stageFilter))+" · "+(issueFilter==null?"All issues":issueLabel(issueFilter))+" · "+orderLabel());
 
         if (profileCount != null) {
-            if (query.isEmpty()) {
+            if (query.isEmpty()&&stageFilter==null&&issueFilter==null) {
                 profileCount.setText(loadedProfiles.size() + (loadedProfiles.size() == 1 ? " PROFILE" : " PROFILES"));
             } else {
                 profileCount.setText(matches.size() + (matches.size() == 1 ? " MATCH" : " MATCHES"));
@@ -545,10 +540,59 @@ public final class MainActivity extends Activity {
         }
     }
     private void selectMatches(){
-        String query=normalizeSearchQuery(searchInput==null?"":searchInput.getText().toString().trim().toLowerCase(Locale.ROOT));
-        for(Profile profile:loadedProfiles)if((showExcluded||!profile.details.optBoolean("excluded_from_collection"))&&(query.isEmpty()||profile.normalizedUsername.contains(query)))selectedProfiles.add(profile.normalizedUsername);
+        for(Profile profile:filteredProfiles())selectedProfiles.add(profile.normalizedUsername);
         persistSelection();
         renderProfiles();
+    }
+    private List<Profile> filteredProfiles(){
+        String query=normalizeSearchQuery(searchInput==null?"":searchInput.getText().toString().trim().toLowerCase(Locale.ROOT));
+        List<Profile> result=new ArrayList<>();
+        for(Profile profile:loadedProfiles){
+            ProfileWorkflowState state=ProfileWorkflowState.of(profile,catalogQueue);
+            if(stageFilter!=null&&state.stage!=stageFilter)continue;
+            if(issueFilter!=null&&state.issue!=issueFilter)continue;
+            String searchable=("@"+profile.username+" "+profile.normalizedUsername+" instagram.com/"+profile.normalizedUsername+"/").toLowerCase(Locale.ROOT);
+            if(query.isEmpty()||searchable.contains(query))result.add(profile);
+        }
+        result.sort((a,b)->{
+            if(orderMode==0)return a.normalizedUsername.compareTo(b.normalizedUsername);
+            int ac=savedReelCount(a),bc=savedReelCount(b);
+            if(ac==bc)return a.normalizedUsername.compareTo(b.normalizedUsername);
+            if(ac==Integer.MAX_VALUE)return 1;if(bc==Integer.MAX_VALUE)return -1;
+            return orderMode==2?Integer.compare(bc,ac):Integer.compare(ac,bc);
+        });
+        return result;
+    }
+    private String stageLabel(ProfileWorkflowState.Stage stage){
+        switch(stage){case PROFILE:return "Profile details pending";case GRID_COUNT:return "Grid count pending";
+            case REEL_URLS:return "Reel URLs pending";case REEL_DETAILS:return "Reel details pending";
+            case COMPLETE:return "Complete";default:return "Excluded";}
+    }
+    private String issueLabel(ProfileWorkflowState.Issue issue){
+        switch(issue){case PROFILE_FAILED:return "Profile failed";case GRID_FAILED:return "Grid failed";
+            case REEL_FAILED:return "Reel failed/partial";case MANUAL_REVIEW:return "Manual review";
+            case ACCOUNT_UNAVAILABLE:return "Account unavailable";default:return "No issue";}
+    }
+    private String orderLabel(){return orderMode==0?"Username A-Z":orderMode==2?"Most reels first":"Fewest reels first";}
+    private void showCatalogFilters(){
+        List<String> labels=new ArrayList<>();List<Runnable> actions=new ArrayList<>();
+        labels.add("Stage · All ("+loadedProfiles.size()+")");actions.add(()->stageFilter=null);
+        for(ProfileWorkflowState.Stage stage:ProfileWorkflowState.Stage.values()){
+            int count=0;for(Profile profile:loadedProfiles)if(ProfileWorkflowState.of(profile,catalogQueue).stage==stage)count++;
+            labels.add("Stage · "+stageLabel(stage)+" ("+count+")");actions.add(()->stageFilter=stage);
+        }
+        labels.add("Issue · All");actions.add(()->issueFilter=null);
+        for(ProfileWorkflowState.Issue issue:ProfileWorkflowState.Issue.values()){
+            int count=0;for(Profile profile:loadedProfiles)if(ProfileWorkflowState.of(profile,catalogQueue).issue==issue)count++;
+            labels.add("Issue · "+issueLabel(issue)+" ("+count+")");actions.add(()->issueFilter=issue);
+        }
+        for(int mode=0;mode<3;mode++){
+            final int selected=mode;String name=mode==0?"Username A-Z":mode==1?"Fewest reels first":"Most reels first";
+            labels.add("Order · "+name);actions.add(()->orderMode=selected);
+        }
+        new AlertDialog.Builder(this).setTitle("Filter profiles").setItems(labels.toArray(new String[0]),(dialog,which)->{
+            actions.get(which).run();renderProfiles();
+        }).show();
     }
     private void persistSelection(){getSharedPreferences("catalog_selection",0).edit().putString("usernames",TextUtils.join(",",selectedProfiles)).commit();}
     private void startSelectedReels(){
@@ -573,7 +617,8 @@ public final class MainActivity extends Activity {
     }
     private void startSelectedCounts(){
         List<String> owners=new ArrayList<>();
-        for(Profile profile:loadedProfiles)if(selectedProfiles.contains(profile.normalizedUsername)&&!profile.details.optBoolean("excluded_from_collection")&&"complete".equals(profile.details.optString("capture_status")))owners.add(profile.normalizedUsername);
+        for(Profile profile:loadedProfiles)if(selectedProfiles.contains(profile.normalizedUsername)&&ProfileWorkflowState.of(profile,catalogQueue).stage!=ProfileWorkflowState.Stage.EXCLUDED&&
+                ("complete".equals(profile.details.optString("capture_status"))||profile.details.optJSONObject("desktop_profile")!=null))owners.add(profile.normalizedUsername);
         if(owners.isEmpty()){android.widget.Toast.makeText(this,"Select profiles with saved profile details first",android.widget.Toast.LENGTH_LONG).show();return;}
         ProfileAccessibilityService.stopCapture();ProfileAccessibilityService.prepareCaptureSession(this);GridCountBatchRunner.arm(this,owners);
         startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
@@ -582,6 +627,8 @@ public final class MainActivity extends Activity {
         JSONObject analysis=profile.details.optJSONObject("complete_analysis");
         if(analysis!=null && analysis.optBoolean("scan_complete"))return analysis.optInt("total_reels",Integer.MAX_VALUE);
         if(profile.details.has("reels_count") && !profile.details.isNull("reels_count"))return profile.details.optInt("reels_count",Integer.MAX_VALUE);
+        JSONObject desktop=profile.details.optJSONObject("desktop_workflow");
+        if(desktop!=null&&desktop.optBoolean("grid_complete"))return desktop.optInt("reel_count",Integer.MAX_VALUE);
         return Integer.MAX_VALUE;
     }
 
@@ -672,10 +719,9 @@ public final class MainActivity extends Activity {
     }
 
     private View buildProfileRow(Profile profile) {
-        org.json.JSONObject analysis=profile.details.optJSONObject("complete_analysis");
-        String label="@"+profile.username;
-        if(analysis!=null)label+=analysis.optBoolean("scan_complete")?" · "+analysis.optInt("total_reels")+" reels":" · "+analysis.optInt("captured_count")+" captured";
-        boolean partial=analysis!=null && !"complete".equals(analysis.optString("status"));
+        ProfileWorkflowState state=ProfileWorkflowState.of(profile,catalogQueue);
+        String label="@"+profile.username+" · "+state.summary();
+        boolean partial=state.issue!=ProfileWorkflowState.Issue.NONE;
         return CollapsibleEntryView.create(this,"profile:"+profile.normalizedUsername,label,
                 "profile @"+profile.username,profile.captureFailed()||partial,Color.BLACK,()->buildProfileDetails(profile));
     }
