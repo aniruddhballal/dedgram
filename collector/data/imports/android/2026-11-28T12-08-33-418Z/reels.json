@@ -1,0 +1,1261 @@
+{
+  "version": 1,
+  "reels": [
+    {
+      "shortcode": "DfpuZdFhPiw",
+      "url": "https:\/\/www.instagram.com\/reel\/DfpuZdFhPiw\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_requested_url_unverified",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "duck.1197157",
+      "captured_at": "1795867407800",
+      "likes": {
+        "value": null,
+        "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+      },
+      "comments": {
+        "value": null,
+        "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+      },
+      "views_or_plays": {
+        "value": null,
+        "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+      },
+      "shares": {
+        "value": null,
+        "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+      },
+      "reposts": {
+        "value": null,
+        "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+      },
+      "saves": {
+        "value": null,
+        "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+      },
+      "date_posted": {
+        "value": "",
+        "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+      },
+      "caption": {
+        "value": "",
+        "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+      },
+      "publication_observation": null,
+      "caption_expanded": false,
+      "navigation_error": null,
+      "capture_stage": "queue_issue",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "Dfps-ESzun7",
+      "url": "https:\/\/www.instagram.com\/reel\/Dfps-ESzun7\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": {
+        "comments": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1795867354569,
+          "confirmed_at": 1795867357327,
+          "control_evidence": "visible_comment_control_without_count_before_repost",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867354535",
+      "likes": {
+        "value": 277,
+        "error": null
+      },
+      "comments": {
+        "value": null,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 20746,
+        "error": null
+      },
+      "shares": {
+        "value": 577,
+        "error": null
+      },
+      "reposts": {
+        "value": 7,
+        "error": null
+      },
+      "saves": {
+        "value": 34,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:02:36.354Z",
+        "observed_at_epoch_ms": 1795867356355,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DfptCVUTmLT",
+      "url": "https:\/\/www.instagram.com\/reel\/DfptCVUTmLT\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867342789",
+      "likes": {
+        "value": 4656,
+        "error": null
+      },
+      "comments": {
+        "value": 67,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 467969,
+        "error": null
+      },
+      "shares": {
+        "value": 2358,
+        "error": null
+      },
+      "reposts": {
+        "value": 119,
+        "error": null
+      },
+      "saves": {
+        "value": 562,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:02:24.970Z",
+        "observed_at_epoch_ms": 1795867344970,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DfptD-TzYgn",
+      "url": "https:\/\/www.instagram.com\/reel\/DfptD-TzYgn\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867331889",
+      "likes": {
+        "value": 993,
+        "error": null
+      },
+      "comments": {
+        "value": 3,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 45292,
+        "error": null
+      },
+      "shares": {
+        "value": 41,
+        "error": null
+      },
+      "reposts": {
+        "value": 10,
+        "error": null
+      },
+      "saves": {
+        "value": 34,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:02:13.795Z",
+        "observed_at_epoch_ms": 1795867333795,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DfptIJozRZC",
+      "url": "https:\/\/www.instagram.com\/reel\/DfptIJozRZC\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867319402",
+      "likes": {
+        "value": 358,
+        "error": null
+      },
+      "comments": {
+        "value": 1,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 26366,
+        "error": null
+      },
+      "shares": {
+        "value": 527,
+        "error": null
+      },
+      "reposts": {
+        "value": 7,
+        "error": null
+      },
+      "saves": {
+        "value": 36,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:02:00.999Z",
+        "observed_at_epoch_ms": 1795867320999,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DfpwqGAzKGR",
+      "url": "https:\/\/www.instagram.com\/reel\/DfpwqGAzKGR\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867307712",
+      "likes": {
+        "value": 41,
+        "error": null
+      },
+      "comments": {
+        "value": 1,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 7132,
+        "error": null
+      },
+      "shares": {
+        "value": 11,
+        "error": null
+      },
+      "reposts": {
+        "value": 3,
+        "error": null
+      },
+      "saves": {
+        "value": 20,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:01:49.686Z",
+        "observed_at_epoch_ms": 1795867309686,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DfpwvSxzFLT",
+      "url": "https:\/\/www.instagram.com\/reel\/DfpwvSxzFLT\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867295135",
+      "likes": {
+        "value": 25,
+        "error": null
+      },
+      "comments": {
+        "value": 1,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 6674,
+        "error": null
+      },
+      "shares": {
+        "value": 21,
+        "error": null
+      },
+      "reposts": {
+        "value": 1,
+        "error": null
+      },
+      "saves": {
+        "value": 3,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:01:37.637Z",
+        "observed_at_epoch_ms": 1795867297638,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "Dfp3-xiznWV",
+      "url": "https:\/\/www.instagram.com\/reel\/Dfp3-xiznWV\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867282796",
+      "likes": {
+        "value": 144,
+        "error": null
+      },
+      "comments": {
+        "value": 5,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 10675,
+        "error": null
+      },
+      "shares": {
+        "value": 7,
+        "error": null
+      },
+      "reposts": {
+        "value": 2,
+        "error": null
+      },
+      "saves": {
+        "value": 9,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:01:25.122Z",
+        "observed_at_epoch_ms": 1795867285122,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "Dfp3_1zzALk",
+      "url": "https:\/\/www.instagram.com\/reel\/Dfp3_1zzALk\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": {
+        "comments": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1795867271330,
+          "confirmed_at": 1795867274472,
+          "control_evidence": "visible_comment_control_without_count_before_repost",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867271280",
+      "likes": {
+        "value": 106,
+        "error": null
+      },
+      "comments": {
+        "value": null,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 10066,
+        "error": null
+      },
+      "shares": {
+        "value": 12,
+        "error": null
+      },
+      "reposts": {
+        "value": 2,
+        "error": null
+      },
+      "saves": {
+        "value": 9,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:01:13.507Z",
+        "observed_at_epoch_ms": 1795867273507,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "Dfp4GdUTbUq",
+      "url": "https:\/\/www.instagram.com\/reel\/Dfp4GdUTbUq\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867259873",
+      "likes": {
+        "value": 436,
+        "error": null
+      },
+      "comments": {
+        "value": 4,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 22836,
+        "error": null
+      },
+      "shares": {
+        "value": 50,
+        "error": null
+      },
+      "reposts": {
+        "value": 5,
+        "error": null
+      },
+      "saves": {
+        "value": 40,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:01:02.026Z",
+        "observed_at_epoch_ms": 1795867262027,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "Dfp4KcyzIF6",
+      "url": "https:\/\/www.instagram.com\/reel\/Dfp4KcyzIF6\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": {
+        "comments": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1795867250364,
+          "confirmed_at": 1795867252424,
+          "control_evidence": "visible_comment_control_without_count_before_repost",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867250349",
+      "likes": {
+        "value": 21,
+        "error": null
+      },
+      "comments": {
+        "value": null,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 7172,
+        "error": null
+      },
+      "shares": {
+        "value": 15,
+        "error": null
+      },
+      "reposts": {
+        "value": 1,
+        "error": null
+      },
+      "saves": {
+        "value": 2,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:00:51.670Z",
+        "observed_at_epoch_ms": 1795867251670,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "Dfp4MoHzlOV",
+      "url": "https:\/\/www.instagram.com\/reel\/Dfp4MoHzlOV\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": {
+        "comments": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1795867239149,
+          "confirmed_at": 1795867241760,
+          "control_evidence": "visible_comment_control_without_count_before_repost",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867239130",
+      "likes": {
+        "value": 36,
+        "error": null
+      },
+      "comments": {
+        "value": null,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 7327,
+        "error": null
+      },
+      "shares": {
+        "value": 5,
+        "error": null
+      },
+      "reposts": {
+        "value": 2,
+        "error": null
+      },
+      "saves": {
+        "value": 8,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:00:40.715Z",
+        "observed_at_epoch_ms": 1795867240715,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "Dfp4XF3zJ4L",
+      "url": "https:\/\/www.instagram.com\/reel\/Dfp4XF3zJ4L\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "chipmunk.46149483",
+      "captured_at": "1795867227499",
+      "likes": {
+        "value": 60,
+        "error": null
+      },
+      "comments": {
+        "value": 1,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 7863,
+        "error": null
+      },
+      "shares": {
+        "value": 11,
+        "error": null
+      },
+      "reposts": {
+        "value": 4,
+        "error": null
+      },
+      "saves": {
+        "value": 17,
+        "error": null
+      },
+      "date_posted": {
+        "value": "13 November",
+        "error": null
+      },
+      "caption": {
+        "value": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中\/ブルーレイ&DVD発売中",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "13 November",
+        "observed_at": "2026-11-28T12:00:29.460Z",
+        "observed_at_epoch_ms": 1795867229461,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DeIlKi0hCe_",
+      "url": "https:\/\/www.instagram.com\/reel\/DeIlKi0hCe_\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "missp.riyax1",
+      "captured_at": "1795867214013",
+      "likes": {
+        "value": 179,
+        "error": null
+      },
+      "comments": {
+        "value": 23,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 31233,
+        "error": null
+      },
+      "shares": {
+        "value": 265,
+        "error": null
+      },
+      "reposts": {
+        "value": 6,
+        "error": null
+      },
+      "saves": {
+        "value": 52,
+        "error": null
+      },
+      "date_posted": {
+        "value": "6 October",
+        "error": null
+      },
+      "caption": {
+        "value": "🚨 ESCALA 6X1 PODE ESTAR PERTO DE MUDAR NO BRASIL! 🚨\nA discussão que tomou conta das redes acaba de ganhar um novo capítulo.👀🇧🇷 A proposta que prevê mudanças na escala 6x1 avançou no Senado e agora segue para votação no Plenário.\nO texto prevê jornada máxima de 40 horas semanais e dois dias de descanso, sem redução salarial. Na prática, milhões de trabalhadores acompanham de perto uma discussão que pode mudar completamente a organização da semana de trabalho. ⏰\nDe um lado, defensores da mudança destacam mais tempo para descanso, família e vida pessoal. 🏡❤️ Do outro, há quem levante dúvidas sobre como empresas e diferentes setores conseguiriam reorganizar escalas e horários. 📊\n⚠️ IMPORTANTE: a mudança ainda não está valendo. A proposta ainda precisa passar pelas próximas etapas no Senado. Agora quero saber de quem realmente vive essa rotina: Se você trabalha ou já trabalhou na escala 6x1, o que mudaria na sua vida tendo dois dias de folga? 👇💬\n#escala6x1 #fimdaescala6x1",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "6 October",
+        "observed_at": "2026-11-28T12:00:18.067Z",
+        "observed_at_epoch_ms": 1795867218067,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DeIlMpQBehF",
+      "url": "https:\/\/www.instagram.com\/reel\/DeIlMpQBehF\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": {
+        "reposts": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1795867201180,
+          "confirmed_at": 1795867205769,
+          "control_evidence": "visible_repost_control_without_count_before_share",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "missp.riyax1",
+      "captured_at": "1795867201164",
+      "likes": {
+        "value": 12,
+        "error": null
+      },
+      "comments": {
+        "value": 7,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 10828,
+        "error": null
+      },
+      "shares": {
+        "value": 18,
+        "error": null
+      },
+      "reposts": {
+        "value": null,
+        "error": null
+      },
+      "saves": {
+        "value": 10,
+        "error": null
+      },
+      "date_posted": {
+        "value": "6 October",
+        "error": null
+      },
+      "caption": {
+        "value": "🚨 ESCALA 6X1 PODE ESTAR PERTO DE MUDAR NO BRASIL! 🚨\nA discussão que tomou conta das redes acaba de ganhar um novo capítulo.👀🇧🇷 A proposta que prevê mudanças na escala 6x1 avançou no Senado e agora segue para votação no Plenário.\nO texto prevê jornada máxima de 40 horas semanais e dois dias de descanso, sem redução salarial. Na prática, milhões de trabalhadores acompanham de perto uma discussão que pode mudar completamente a organização da semana de trabalho. ⏰\nDe um lado, defensores da mudança destacam mais tempo para descanso, família e vida pessoal. 🏡❤️ Do outro, há quem levante dúvidas sobre como empresas e diferentes setores conseguiriam reorganizar escalas e horários. 📊\n⚠️ IMPORTANTE: a mudança ainda não está valendo. A proposta ainda precisa passar pelas próximas etapas no Senado. Agora quero saber de quem realmente vive essa rotina: Se você trabalha ou já trabalhou na escala 6x1, o que mudaria na sua vida tendo dois dias de folga? 👇💬\n#escala6x1 #fimdaescala6x1",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "6 October",
+        "observed_at": "2026-11-28T12:00:05.064Z",
+        "observed_at_epoch_ms": 1795867205064,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DeIlOc7B0sh",
+      "url": "https:\/\/www.instagram.com\/reel\/DeIlOc7B0sh\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": {
+        "reposts": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1795867189432,
+          "confirmed_at": 1795867193686,
+          "control_evidence": "visible_repost_control_without_count_before_share",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "missp.riyax1",
+      "captured_at": "1795867189414",
+      "likes": {
+        "value": 12,
+        "error": null
+      },
+      "comments": {
+        "value": 7,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 13120,
+        "error": null
+      },
+      "shares": {
+        "value": 7,
+        "error": null
+      },
+      "reposts": {
+        "value": null,
+        "error": null
+      },
+      "saves": {
+        "value": 5,
+        "error": null
+      },
+      "date_posted": {
+        "value": "6 October",
+        "error": null
+      },
+      "caption": {
+        "value": "🚨 ESCALA 6X1 PODE ESTAR PERTO DE MUDAR NO BRASIL! 🚨\nA discussão que tomou conta das redes acaba de ganhar um novo capítulo.👀🇧🇷 A proposta que prevê mudanças na escala 6x1 avançou no Senado e agora segue para votação no Plenário.\nO texto prevê jornada máxima de 40 horas semanais e dois dias de descanso, sem redução salarial. Na prática, milhões de trabalhadores acompanham de perto uma discussão que pode mudar completamente a organização da semana de trabalho. ⏰\nDe um lado, defensores da mudança destacam mais tempo para descanso, família e vida pessoal. 🏡❤️ Do outro, há quem levante dúvidas sobre como empresas e diferentes setores conseguiriam reorganizar escalas e horários. 📊\n⚠️ IMPORTANTE: a mudança ainda não está valendo. A proposta ainda precisa passar pelas próximas etapas no Senado. Agora quero saber de quem realmente vive essa rotina: Se você trabalha ou já trabalhou na escala 6x1, o que mudaria na sua vida tendo dois dias de folga? 👇💬\n#escala6x1 #fimdaescala6x1",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "6 October",
+        "observed_at": "2026-11-28T11:59:52.998Z",
+        "observed_at_epoch_ms": 1795867192998,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DeIlQBIhz3g",
+      "url": "https:\/\/www.instagram.com\/reel\/DeIlQBIhz3g\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": {
+        "reposts": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1795867176568,
+          "confirmed_at": 1795867180950,
+          "control_evidence": "visible_repost_control_without_count_before_share",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "missp.riyax1",
+      "captured_at": "1795867176556",
+      "likes": {
+        "value": 20,
+        "error": null
+      },
+      "comments": {
+        "value": 7,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 13618,
+        "error": null
+      },
+      "shares": {
+        "value": 8,
+        "error": null
+      },
+      "reposts": {
+        "value": null,
+        "error": null
+      },
+      "saves": {
+        "value": 3,
+        "error": null
+      },
+      "date_posted": {
+        "value": "6 October",
+        "error": null
+      },
+      "caption": {
+        "value": "🚨 ESCALA 6X1 PODE ESTAR PERTO DE MUDAR NO BRASIL! 🚨\nA discussão que tomou conta das redes acaba de ganhar um novo capítulo.👀🇧🇷 A proposta que prevê mudanças na escala 6x1 avançou no Senado e agora segue para votação no Plenário.\nO texto prevê jornada máxima de 40 horas semanais e dois dias de descanso, sem redução salarial. Na prática, milhões de trabalhadores acompanham de perto uma discussão que pode mudar completamente a organização da semana de trabalho. ⏰\nDe um lado, defensores da mudança destacam mais tempo para descanso, família e vida pessoal. 🏡❤️ Do outro, há quem levante dúvidas sobre como empresas e diferentes setores conseguiriam reorganizar escalas e horários. 📊\n⚠️ IMPORTANTE: a mudança ainda não está valendo. A proposta ainda precisa passar pelas próximas etapas no Senado. Agora quero saber de quem realmente vive essa rotina: Se você trabalha ou já trabalhou na escala 6x1, o que mudaria na sua vida tendo dois dias de folga? 👇💬\n#escala6x1 #fimdaescala6x1",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "6 October",
+        "observed_at": "2026-11-28T11:59:40.045Z",
+        "observed_at_epoch_ms": 1795867180046,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DeIlRe_hDVb",
+      "url": "https:\/\/www.instagram.com\/reel\/DeIlRe_hDVb\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": {
+        "reposts": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1795867166831,
+          "confirmed_at": 1795867169065,
+          "control_evidence": "visible_repost_control_without_count_before_share",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "missp.riyax1",
+      "captured_at": "1795867166811",
+      "likes": {
+        "value": 17,
+        "error": null
+      },
+      "comments": {
+        "value": 7,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 12410,
+        "error": null
+      },
+      "shares": {
+        "value": 2,
+        "error": null
+      },
+      "reposts": {
+        "value": null,
+        "error": null
+      },
+      "saves": {
+        "value": 1,
+        "error": null
+      },
+      "date_posted": {
+        "value": "6 October",
+        "error": null
+      },
+      "caption": {
+        "value": "終焉の先で、静かに王は目を覚ます。偽りの光を焼き払い、無の闇から新たな支配を刻む。追従も赦しも拒絶する。これが③bwwwd1の描く、揺るぎなき絶対領域だ。👁️⚔️🔥",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "6 October",
+        "observed_at": "2026-11-28T11:59:28.374Z",
+        "observed_at_epoch_ms": 1795867168375,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DeIlSgEBnDS",
+      "url": "https:\/\/www.instagram.com\/reel\/DeIlSgEBnDS\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "missp.riyax1",
+      "captured_at": "1795867153483",
+      "likes": {
+        "value": 1031,
+        "error": null
+      },
+      "comments": {
+        "value": 99,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 176281,
+        "error": null
+      },
+      "shares": {
+        "value": 164,
+        "error": null
+      },
+      "reposts": {
+        "value": 11,
+        "error": null
+      },
+      "saves": {
+        "value": 161,
+        "error": null
+      },
+      "date_posted": {
+        "value": "6 October",
+        "error": null
+      },
+      "caption": {
+        "value": "終焉の先で、静かに王は目を覚ます。偽りの光を焼き払い、無の闇から新たな支配を刻む。追従も赦しも拒絶する。これが③bwwwd1の描く、揺るぎなき絶対領域だ。👁️⚔️🔥",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "6 October",
+        "observed_at": "2026-11-28T11:59:15.912Z",
+        "observed_at_epoch_ms": 1795867155913,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "DeIlUP5B6_n",
+      "url": "https:\/\/www.instagram.com\/reel\/DeIlUP5B6_n\/",
+      "url_error": null,
+      "url_observation": null,
+      "identity_source": "queue_deep_link_and_account_check",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "missp.riyax1",
+      "captured_at": "1795867141315",
+      "likes": {
+        "value": 7545,
+        "error": null
+      },
+      "comments": {
+        "value": 884,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 493855,
+        "error": null
+      },
+      "shares": {
+        "value": 7087,
+        "error": null
+      },
+      "reposts": {
+        "value": 112,
+        "error": null
+      },
+      "saves": {
+        "value": 2170,
+        "error": null
+      },
+      "date_posted": {
+        "value": "6 October",
+        "error": null
+      },
+      "caption": {
+        "value": "終焉の先で、静かに王は目を覚ます。偽りの光を焼き払い、無の闇から新たな支配を刻む。追従も赦しも拒絶する。これが③bwwwd1の描く、揺るぎなき絶対領域だ。👁️⚔️🔥",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "6 October",
+        "observed_at": "2026-11-28T11:59:03.243Z",
+        "observed_at_epoch_ms": 1795867143244,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "",
+      "url": "",
+      "url_error": "A fresh copied reel link was not readable; stale clipboard content was ignored.",
+      "url_observation": null,
+      "identity_source": "accessibility",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "missp.riyax1",
+      "captured_at": "1794841676147",
+      "likes": {
+        "value": 7588,
+        "error": null
+      },
+      "comments": {
+        "value": 857,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 488811,
+        "error": null
+      },
+      "shares": {
+        "value": 7045,
+        "error": null
+      },
+      "reposts": {
+        "value": 113,
+        "error": null
+      },
+      "saves": {
+        "value": 2177,
+        "error": null
+      },
+      "date_posted": {
+        "value": "6 October",
+        "error": null
+      },
+      "caption": {
+        "value": "終焉の先で、静かに王は目を覚ます。偽りの光を焼き払い、無の闇から新たな支配を刻む。追従も赦しも拒絶する。これが③bwwwd1の描く、揺るぎなき絶対領域だ。👁️⚔️🔥",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "6 October",
+        "observed_at": "2026-11-16T15:08:05.096Z",
+        "observed_at_epoch_ms": 1794841685096,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    }
+  ]
+}

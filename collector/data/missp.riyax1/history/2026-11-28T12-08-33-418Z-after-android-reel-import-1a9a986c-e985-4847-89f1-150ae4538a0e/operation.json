@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "source_batch": "data/imports/android/2026-11-28T12-08-33-418Z",
+  "changes": [
+    {
+      "shortcode": "DeIlKi0hCe_",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "missp.riyax1",
+      "phone_date_label": "6 October"
+    },
+    {
+      "shortcode": "DeIlMpQBehF",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "missp.riyax1",
+      "phone_date_label": "6 October"
+    },
+    {
+      "shortcode": "DeIlOc7B0sh",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "missp.riyax1",
+      "phone_date_label": "6 October"
+    },
+    {
+      "shortcode": "DeIlQBIhz3g",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "missp.riyax1",
+      "phone_date_label": "6 October"
+    },
+    {
+      "shortcode": "DeIlRe_hDVb",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "missp.riyax1",
+      "phone_date_label": "6 October"
+    },
+    {
+      "shortcode": "DeIlSgEBnDS",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "missp.riyax1",
+      "phone_date_label": "6 October"
+    },
+    {
+      "shortcode": "DeIlUP5B6_n",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "missp.riyax1",
+      "phone_date_label": "6 October"
+    }
+  ],
+  "before_snapshot": "data\\missp.riyax1\\history\\2026-11-28T12-08-33-418Z-before-android-reel-import-cbb1e427-46d1-4739-a9e2-f254f220ed1f",
+  "after_snapshot": "data\\missp.riyax1\\history\\2026-11-28T12-08-33-418Z-after-android-reel-import-1a9a986c-e985-4847-89f1-150ae4538a0e"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source_batch": "data/imports/android/2026-11-28T12-08-33-418Z",
+  "changes": [
+    {
+      "shortcode": "DfpuZdFhPiw",
+      "before_status": "pending",
+      "after_status": "failed",
+      "observed_account": "duck.1197157",
+      "phone_date_label": null
+    }
+  ],
+  "before_snapshot": "data\\duck.1197157\\history\\2026-11-28T12-08-33-418Z-before-android-reel-import-378f37f6-6a86-4c9b-906d-e34af5c8b07b",
+  "after_snapshot": "data\\duck.1197157\\history\\2026-11-28T12-08-33-418Z-after-android-reel-import-ca25c2cc-b8c2-4f35-8e41-5013ee68ec28"
+}

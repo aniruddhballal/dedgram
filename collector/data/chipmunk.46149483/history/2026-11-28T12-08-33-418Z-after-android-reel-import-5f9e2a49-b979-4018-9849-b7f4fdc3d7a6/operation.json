@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "source_batch": "data/imports/android/2026-11-28T12-08-33-418Z",
+  "changes": [
+    {
+      "shortcode": "Dfps-ESzun7",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    },
+    {
+      "shortcode": "DfptCVUTmLT",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    },
+    {
+      "shortcode": "DfptD-TzYgn",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    },
+    {
+      "shortcode": "DfptIJozRZC",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    },
+    {
+      "shortcode": "DfpwqGAzKGR",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    },
+    {
+      "shortcode": "DfpwvSxzFLT",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    },
+    {
+      "shortcode": "Dfp3-xiznWV",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    },
+    {
+      "shortcode": "Dfp3_1zzALk",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    },
+    {
+      "shortcode": "Dfp4GdUTbUq",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    },
+    {
+      "shortcode": "Dfp4KcyzIF6",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    },
+    {
+      "shortcode": "Dfp4MoHzlOV",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    },
+    {
+      "shortcode": "Dfp4XF3zJ4L",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "chipmunk.46149483",
+      "phone_date_label": "13 November"
+    }
+  ],
+  "before_snapshot": "data\\chipmunk.46149483\\history\\2026-11-28T12-08-33-418Z-before-android-reel-import-5ca7c8cd-2682-4132-ab78-e2382ec2990c",
+  "after_snapshot": "data\\chipmunk.46149483\\history\\2026-11-28T12-08-33-418Z-after-android-reel-import-5f9e2a49-b979-4018-9849-b7f4fdc3d7a6"
+}

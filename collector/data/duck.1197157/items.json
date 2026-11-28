@@ -1,1 +1,156 @@
-[]
+[
+  {
+    "kind": "reel",
+    "shortcode": "DfpuZdFhPiw",
+    "url": "https://www.instagram.com/reel/DfpuZdFhPiw/",
+    "grid_views_raw": "75.8K",
+    "grid_views_issue": null,
+    "status": "failed",
+    "last_attempt_at": "2026-11-28T12:03:27.800Z",
+    "last_error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry.",
+    "android_import": {
+      "imported_at": "2026-11-28T12:08:33.418Z",
+      "captured_at": "2026-11-28T12:03:27.800Z",
+      "phone_status": "failed",
+      "source": "Documents/dedgram/reels.json"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DfpuZdFhPiw",
+        "url": "https://www.instagram.com/reel/DfpuZdFhPiw/",
+        "url_error": null,
+        "url_observation": null,
+        "identity_source": "queue_requested_url_unverified",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "duck.1197157",
+        "captured_at": "1795867407800",
+        "likes": {
+          "value": null,
+          "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+        },
+        "comments": {
+          "value": null,
+          "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+        },
+        "shares": {
+          "value": null,
+          "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+        },
+        "saves": {
+          "value": null,
+          "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+        },
+        "caption": {
+          "value": "",
+          "error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "queue_issue",
+        "likes_availability": "unknown"
+      }
+    }
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DfpuYSoBn3X",
+    "url": "https://www.instagram.com/reel/DfpuYSoBn3X/",
+    "grid_views_raw": "9,453",
+    "grid_views_issue": null,
+    "status": "pending"
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DfpuWM1h4k4",
+    "url": "https://www.instagram.com/reel/DfpuWM1h4k4/",
+    "grid_views_raw": "13.9K",
+    "grid_views_issue": null,
+    "status": "pending"
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DfpuU73BY-o",
+    "url": "https://www.instagram.com/reel/DfpuU73BY-o/",
+    "grid_views_raw": "3,919",
+    "grid_views_issue": null,
+    "status": "pending"
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DfpuTHwB3O8",
+    "url": "https://www.instagram.com/reel/DfpuTHwB3O8/",
+    "grid_views_raw": "5,943",
+    "grid_views_issue": null,
+    "status": "pending"
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DfpuQ4ohUzo",
+    "url": "https://www.instagram.com/reel/DfpuQ4ohUzo/",
+    "grid_views_raw": "10K",
+    "grid_views_issue": null,
+    "status": "pending"
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DfpuOOSB7LR",
+    "url": "https://www.instagram.com/reel/DfpuOOSB7LR/",
+    "grid_views_raw": "6,444",
+    "grid_views_issue": null,
+    "status": "pending"
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DfpuMnohf2R",
+    "url": "https://www.instagram.com/reel/DfpuMnohf2R/",
+    "grid_views_raw": "3,930",
+    "grid_views_issue": null,
+    "status": "pending"
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DfpuLHuBj4M",
+    "url": "https://www.instagram.com/reel/DfpuLHuBj4M/",
+    "grid_views_raw": "3,988",
+    "grid_views_issue": null,
+    "status": "pending"
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DfpuJn2hVgo",
+    "url": "https://www.instagram.com/reel/DfpuJn2hVgo/",
+    "grid_views_raw": "1,179",
+    "grid_views_issue": null,
+    "status": "pending"
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DfpuHebByfQ",
+    "url": "https://www.instagram.com/reel/DfpuHebByfQ/",
+    "grid_views_raw": "5,828",
+    "grid_views_issue": null,
+    "status": "pending"
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DfpuFluBCpR",
+    "url": "https://www.instagram.com/reel/DfpuFluBCpR/",
+    "grid_views_raw": "2,409",
+    "grid_views_issue": null,
+    "status": "pending"
+  }
+]
