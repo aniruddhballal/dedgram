@@ -47,12 +47,13 @@ public final class ProfileAccessibilityService extends AccessibilityService {
     private ReelClipboardReader reelClipboard;
     private ProfileCaptureRunner profileCapture;
     private CompleteAnalysisRunner completeAnalysis;
-    private TextView analysisBubble,analysisProgress;
+    private TextView analysisBubble;
+    private CaptureProgressView analysisProgress;
     private boolean clearingSession;
     private TextView profileStatus;
     private final Runnable hideProfileStatus = this::removeProfileStatus;
     private PendingQueueRunner pendingQueue;
-    private TextView queueBubble;
+    private CaptureProgressView queueBubble;
     private boolean screenReceiverRegistered;
     private final BroadcastReceiver screenReceiver = new BroadcastReceiver() {
         @Override public void onReceive(Context context, Intent intent) {
@@ -94,6 +95,13 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                     startActivity(intent);
                 }
                 public void capture() { reelCaptureInProgress = true; captureCurrentReel(reelBubble, 0); }
+                public void cancelCapture() {
+                    if(reelLinkCapture!=null)reelLinkCapture.cancel();
+                    if(reelClipboard!=null)reelClipboard.close();
+                    mainHandler.removeCallbacksAndMessages(null);
+                    reelCaptureInProgress=false;
+                    if(session!=null&&!session.isStopped())mainHandler.post(foregroundCheck);
+                }
                 public void stopService() { stopCaptureSession(); }
                 public boolean save(Reel reel) { return ReelStore.addOrReplace(getApplicationContext(), reel); }
                 public void progress(String text) { updateQueueBubble(text); }
@@ -302,14 +310,13 @@ public final class ProfileAccessibilityService extends AccessibilityService {
     private void updateAnalysisProgress(String message){
         if(windowManager==null)return;
         if(analysisProgress==null){
-            TextView view=new TextView(this);view.setTextSize(12);view.setTextColor(android.graphics.Color.WHITE);view.setBackgroundColor(0xEE312E81);
-            view.setPadding(dp(12),dp(10),dp(12),dp(10));view.setContentDescription("Stop complete analysis");view.setOnClickListener(v->stopCaptureSession());
-            WindowManager.LayoutParams params=new WindowManager.LayoutParams(dp(240),WindowManager.LayoutParams.WRAP_CONTENT,overlayType(),
+            CaptureProgressView view=new CaptureProgressView(this,"Account analysis",this::stopCaptureSession);
+            WindowManager.LayoutParams params=new WindowManager.LayoutParams(dp(248),WindowManager.LayoutParams.WRAP_CONTENT,overlayType(),
                     WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE|WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL,PixelFormat.TRANSLUCENT);
             params.gravity=Gravity.TOP|Gravity.END;params.x=dp(12);params.y=dp(85);params.setTitle("dedgram complete analysis progress");
             try{windowManager.addView(view,params);analysisProgress=view;}catch(RuntimeException ignored){}
         }
-        if(analysisProgress!=null)analysisProgress.setText("COMPLETE ANALYSIS\n"+message+"\nTAP TO STOP");
+        if(analysisProgress!=null)analysisProgress.update(message);
     }
     private void removeAnalysisProgress(){
         if(analysisProgress!=null && windowManager!=null)try{windowManager.removeView(analysisProgress);}catch(RuntimeException ignored){}
@@ -740,16 +747,15 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         AccessibilityNodeInfo visible = currentInstagramRoot();
         if (visible == null) { removeQueueBubble(); return; } visible.recycle();
         if (queueBubble == null && windowManager != null) {
-            TextView view = new TextView(this);view.setTextSize(12);view.setTextColor(android.graphics.Color.WHITE);
-            view.setBackgroundColor(0xEE312E81);view.setPadding(dp(10),dp(8),dp(10),dp(8));
-            view.setContentDescription("Stop pending reel queue");view.setOnClickListener(v -> stopCaptureSession());
-            WindowManager.LayoutParams params = new WindowManager.LayoutParams(dp(190), -2,
+            CaptureProgressView view = new CaptureProgressView(this,"Reel collection",this::stopCaptureSession);
+            WindowManager.LayoutParams params = new WindowManager.LayoutParams(dp(248), -2,
                     WindowManager.LayoutParams.TYPE_ACCESSIBILITY_OVERLAY,
                     WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE | WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL, PixelFormat.TRANSLUCENT);
-            params.gravity = Gravity.TOP | Gravity.START;params.x = dp(16);params.y = dp(390);
+            params.gravity = Gravity.TOP | Gravity.END;params.x = dp(12);params.y = dp(88);
+            params.setTitle("dedgram reel collection progress");
             try { windowManager.addView(view,params);queueBubble=view; } catch (RuntimeException ignored) { }
         }
-        if (queueBubble != null) queueBubble.setText(text+"\nTAP TO STOP");
+        if (queueBubble != null) queueBubble.update(text);
     }
     private void removeQueueBubble() {
         if (queueBubble != null && windowManager != null) try { windowManager.removeView(queueBubble); } catch (RuntimeException ignored) { }

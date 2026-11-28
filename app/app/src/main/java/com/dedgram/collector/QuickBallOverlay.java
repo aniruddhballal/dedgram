@@ -48,14 +48,14 @@ final class QuickBallOverlay {
         p.gravity=Gravity.TOP|Gravity.LEFT;p.setTitle(title);return p;
     }
     private TextView button(String label,String description,int kind){
-        TextView v=new TextView(context);v.setText(label);v.setTextSize(12);v.setTextColor(0xFFF2F5FA);
-        v.setGravity(Gravity.TOP|Gravity.CENTER_HORIZONTAL);v.setTypeface(android.graphics.Typeface.DEFAULT,android.graphics.Typeface.BOLD);
-        v.setContentDescription(description);v.setCompoundDrawablePadding(dp(6));
-        QuickBallDrawable icon=new QuickBallDrawable(kind);icon.setBounds(0,0,dp(48),dp(48));v.setCompoundDrawables(null,icon,null,null);
-        v.setElevation(dp(6));v.setPadding(0,dp(2),0,0);
-        v.setBackground(new QuickBallDrawable(QuickBallDrawable.LABEL));
-        android.util.TypedValue ripple=new android.util.TypedValue();
-        if(context.getTheme().resolveAttribute(android.R.attr.selectableItemBackgroundBorderless,ripple,true))v.setForeground(context.getDrawable(ripple.resourceId));
+        TextView v=new TextView(context);v.setText(label);v.setTextSize(13);v.setTextColor(0xFFF3F5F7);
+        v.setGravity(Gravity.CENTER_VERTICAL);v.setTypeface(android.graphics.Typeface.create("sans-serif-medium",android.graphics.Typeface.NORMAL));
+        v.setContentDescription(description);v.setCompoundDrawablePadding(dp(8));
+        QuickBallDrawable icon=new QuickBallDrawable(kind);icon.setBounds(0,0,dp(32),dp(32));v.setCompoundDrawables(icon,null,null,null);
+        v.setElevation(dp(10));v.setPadding(dp(10),0,dp(14),0);
+        android.graphics.drawable.GradientDrawable surface=new android.graphics.drawable.GradientDrawable();
+        surface.setColor(0xF21C2026);surface.setCornerRadius(dp(24));surface.setStroke(dp(1),0x26FFFFFF);
+        v.setBackground(new android.graphics.drawable.RippleDrawable(android.content.res.ColorStateList.valueOf(0x26FFFFFF),surface,null));
         return v;
     }
     void show(){
@@ -80,29 +80,30 @@ final class QuickBallOverlay {
     void state(boolean saved,boolean busy){
         this.saved=saved;this.busy=busy;handleIcon.state(right,saved,busy);
         for(TextView v:new TextView[]{profileButton,reelButton,analysisButton}){v.setEnabled(!busy);v.setAlpha(busy?0.45f:1f);}
-        ((QuickBallDrawable)profileButton.getCompoundDrawables()[1]).state(false,saved,busy);
+        ((QuickBallDrawable)profileButton.getCompoundDrawables()[0]).state(false,saved,busy);
     }
     void hidden(boolean hidden){this.hidden=hidden;if(hidden)collapse();handle.setVisibility(hidden?View.INVISIBLE:View.VISIBLE);}
     void expand(){
         if(!attached || disposed || hidden || menu!=null)return;
-        FrameLayout panel=new FrameLayout(context);panel.setBackgroundColor(0x55000000);
+        FrameLayout panel=new FrameLayout(context);panel.setBackgroundColor(0x1A000000);
         panel.setContentDescription("dedgram capture actions. Tap outside to close.");panel.setOnClickListener(v->collapse());
         int center=bound(position.y+position.height/2,dp(144),Math.max(dp(144),height-dp(176)));
-        add(panel,profileButton,dp(82),center-dp(76));add(panel,reelButton,dp(130),center);add(panel,analysisButton,dp(82),center+dp(76));
+        add(panel,profileButton,dp(86),center-dp(64));add(panel,reelButton,dp(124),center);add(panel,analysisButton,dp(86),center+dp(64));
         TextView close=new TextView(context);close.setBackground(new QuickBallDrawable(QuickBallDrawable.CLOSE));
         close.setContentDescription("Close capture menu");close.setOnClickListener(v->collapse());
         FrameLayout.LayoutParams hub=new FrameLayout.LayoutParams(dp(44),dp(44));hub.leftMargin=right?width-dp(44):0;hub.topMargin=center-dp(22);panel.addView(close,hub);
         try{
             windows.addView(panel,params(-1,-1,"dedgram quick menu"));menu=panel;handle.setVisibility(View.INVISIBLE);
-            for(TextView v:new TextView[]{profileButton,reelButton,analysisButton}){
-                v.setAlpha(0);v.setTranslationX(right?dp(18):-dp(18));
-                v.animate().alpha(busy?0.45f:1f).translationX(0).setDuration(160).start();
+            int stagger=0;for(TextView v:new TextView[]{profileButton,reelButton,analysisButton}){
+                v.setAlpha(0);v.setTranslationX(right?dp(14):-dp(14));v.setScaleX(0.94f);v.setScaleY(0.94f);
+                v.animate().alpha(busy?0.45f:1f).translationX(0).scaleX(1).scaleY(1).setStartDelay(stagger).setDuration(180)
+                    .setInterpolator(new android.view.animation.DecelerateInterpolator()).start();stagger+=25;
             }
         }catch(WindowManager.BadTokenException|SecurityException ignored){detachButtons(panel);}
     }
     private void add(FrameLayout panel,TextView button,int distance,int center){
-        FrameLayout.LayoutParams layout=new FrameLayout.LayoutParams(dp(84),dp(76));
-        layout.leftMargin=right?width-distance-dp(42):distance-dp(42);layout.topMargin=center-dp(34);panel.addView(button,layout);
+        FrameLayout.LayoutParams layout=new FrameLayout.LayoutParams(dp(136),dp(48));
+        layout.leftMargin=right?width-distance-dp(68):distance-dp(68);layout.topMargin=center-dp(24);panel.addView(button,layout);
     }
     private void detachButtons(FrameLayout panel){
         for(TextView v:new TextView[]{profileButton,reelButton,analysisButton}){v.animate().cancel();panel.removeView(v);}

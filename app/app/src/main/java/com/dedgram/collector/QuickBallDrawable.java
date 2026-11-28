@@ -24,16 +24,15 @@ final class QuickBallDrawable extends Drawable {
             paint.setColor(0xF2171C27);canvas.drawRoundRect(new RectF(4,35,44,48),6,6,paint);
         }else if(kind==HANDLE){
             if(right){canvas.translate(48,0);canvas.scale(-1,1);}
-            Path crescent=new Path();crescent.moveTo(3,9);crescent.cubicTo(35,14,35,34,3,39);
+            paint.setColor(0xED1C2026);canvas.drawRoundRect(new RectF(-12,8,37,40),15,15,paint);
             paint.setStyle(Paint.Style.STROKE);paint.setStrokeCap(Paint.Cap.ROUND);
-            paint.setStrokeWidth(8);paint.setColor(0xA6171C27);canvas.drawPath(crescent,paint);
-            paint.setColor(busy?0xFF8DDDF7:saved?0xFF9EE6BC:0xFFDEE5F0);
-            paint.setStrokeWidth(3.2f);canvas.drawPath(crescent,paint);
+            paint.setColor(0xCCEEF2F6);paint.setStrokeWidth(2.5f);
+            canvas.drawLine(17,20,24,24,paint);canvas.drawLine(24,24,17,28,paint);
+            if(saved||busy){paint.setStyle(Paint.Style.FILL);paint.setColor(saved?0xFF9BCBB7:0xFFB5BDC8);canvas.drawCircle(20,13,2,paint);}
         }else{
-            paint.setColor(0xF21A202D);canvas.drawCircle(24,24,23,paint);
-            paint.setStyle(Paint.Style.STROKE);paint.setStrokeWidth(1);paint.setColor(0xFF465064);canvas.drawCircle(24,24,22.5f,paint);
-            paint.setStrokeWidth(1.8f);paint.setStrokeCap(Paint.Cap.ROUND);paint.setStrokeJoin(Paint.Join.ROUND);
-            paint.setColor(kind==PROFILE?(saved?0xFF9EE6BC:0xFFDEE5F0):kind==REEL?0xFF9BDCF6:kind==ANALYSIS?0xFFC6B7FF:0xFFDEE5F0);
+            if(kind==CLOSE){paint.setColor(0xF21C2026);canvas.drawCircle(24,24,23,paint);}
+            paint.setStyle(Paint.Style.STROKE);paint.setStrokeWidth(2.1f);paint.setStrokeCap(Paint.Cap.ROUND);paint.setStrokeJoin(Paint.Join.ROUND);
+            paint.setColor(kind==PROFILE&&saved?0xFF9BCBB7:0xFFE7EBF0);
             if(kind==PROFILE){canvas.drawCircle(24,19,4.2f,paint);canvas.drawArc(new RectF(15,25,33,37),185,170,false,paint);}
             else if(kind==REEL){
                 canvas.drawRoundRect(new RectF(14,14,34,34),5,5,paint);

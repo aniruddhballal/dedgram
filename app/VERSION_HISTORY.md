@@ -133,3 +133,9 @@ The queue can semantically click the exact See reel control on a verified Sensit
 ## 2.4.2 - Distinguish verified unexposed counts from capture failures
 
 Added per-metric availability evidence for comments/reposts/shares/saves when two intact action-strip observations show no count and the caption/date/likes/plays pipeline succeeds. Such null metrics are resolved and do not force partial status; unreadable nodes, placeholders, missing controls, failed panels and navigation errors remain blockers. The reel list labels verified absence Not exposed. Retained older numbers and additional record metadata survive rewrites. Existing partial records require new evidence before promotion.
+
+## 2.7.1 - Continue past individual queue failures and refine capture overlays
+
+Queue load/identity timeouts and identity changes are checkpointed as failed, with diagnostic context, and the next pending URL is attempted without retrying the failed URL. Unresolved reel-specific content warnings are review entries rather than batch blockers. Rate limits, login/security checkpoints, failed saves, Stop and session boundaries remain hard stops. Capture callbacks are cancelled before advancing so stale work cannot leak into another reel.
+
+Replaced the purple queue and account-analysis panels with a compact charcoal surface, visible progress and an explicit Stop control. Refined the dockable Quick Ball handle, neutral pill actions, outline icons, spacing and opening animation. The optimized preview build remains synchronized to app/dedgram.apk and uses an in-place install.

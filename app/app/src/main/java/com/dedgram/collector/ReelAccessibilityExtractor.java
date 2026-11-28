@@ -96,6 +96,11 @@ public final class ReelAccessibilityExtractor {
             return null;
         }
 
+        public boolean hasBlockingSessionGate() {
+            for(Entry entry:entries)if(entry.display().toLowerCase(Locale.ROOT).matches(".*(?:log in to continue|log in or sign up|login required|security checkpoint|checkpoint_required).*"))return true;
+            return false;
+        }
+
         public String queueIssue() {
             // Throttling takes priority even when a warning is also present.
             for (Entry e : entries) {
