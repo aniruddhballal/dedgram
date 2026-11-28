@@ -999,7 +999,36 @@
     {
       "username": "duck.1197157",
       "normalized_username": "duck.1197157",
-      "first_seen_at": "2026-11-12T21:22:07.615Z"
+      "first_seen_at": "2026-11-12T21:22:07.615Z",
+      "status": "Deleted or username changed",
+      "account_status": "deleted",
+      "account_status_observed_at": "2026-11-28T12:25:10.588Z",
+      "excluded_from_analysis": false,
+      "excluded_from_collection": true,
+      "retained_metrics_in_analysis": true,
+      "collection_stopped_at": "2026-11-28T12:25:10.588Z",
+      "resolution_note": "User reports that the profile page says Sorry, this page is not available and its reel links are unavailable, and concludes the account was deleted. Deletion versus a username change is not independently confirmed. Stop future collection and retries; retain the 12 saved reel URLs, grid observations and profile metrics for historical analysis. Missing values remain unknown, not zero.",
+      "exclusion": {
+        "reason": "unavailable_deleted_or_renamed",
+        "source": "user_manual_profile_check",
+        "recorded_at": "2026-11-28T12:25:10.588Z",
+        "deleted_confirmed": false,
+        "username_change_confirmed": false,
+        "user_assessment": "deleted",
+        "saved_reel_urls": 12,
+        "network_verification_performed": false,
+        "checked_urls": [
+          "https://www.instagram.com/duck.1197157/"
+        ],
+        "scope": "future_collection_only"
+      },
+      "deletion_assessment": {
+        "status": "suspected_deleted",
+        "source": "user_manual_profile_check",
+        "recorded_at": "2026-11-28T12:25:10.588Z",
+        "user_conclusion": "deleted",
+        "profile_message": "Sorry, this page isn't available. The link you followed may be broken, or the page may have been removed."
+      }
     },
     {
       "username": "cora.deep_125",

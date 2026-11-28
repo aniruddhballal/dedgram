@@ -1,0 +1,9 @@
+{
+  "source": "user_manual_profile_check",
+  "observed_at": "2026-11-28T12:25:10.588Z",
+  "reason": "User reports that the profile page says Sorry, this page is not available and its reel links are unavailable, and concludes the account was deleted. Deletion versus a username change is not independently confirmed. Stop future collection and retries; retain the 12 saved reel URLs, grid observations and profile metrics for historical analysis. Missing values remain unknown, not zero.",
+  "before_snapshot": "collector\\data\\duck.1197157\\history\\2026-11-28T12-25-10-588Z-before-user-unavailable-assessment-ff02c19b-db34-437e-9c45-23c477ab596a",
+  "after_snapshot": "collector\\data\\duck.1197157\\history\\2026-11-28T12-25-10-588Z-after-user-unavailable-assessment-9d67db11-7fe5-402b-a087-2a80b3ac747f",
+  "preserved_reel_urls": 12,
+  "failed_attempts_retained": 6
+}

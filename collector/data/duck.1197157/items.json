@@ -9,7 +9,7 @@
     "last_attempt_at": "2026-11-28T12:03:27.800Z",
     "last_error": "Reel did not load or identity could not be verified within 45 seconds. Queue stopped without retry.",
     "android_import": {
-      "imported_at": "2026-11-28T12:08:33.418Z",
+      "imported_at": "2026-11-28T12:25:10.588Z",
       "captured_at": "2026-11-28T12:03:27.800Z",
       "phone_status": "failed",
       "source": "Documents/dedgram/reels.json"
@@ -63,6 +63,14 @@
         "capture_stage": "queue_issue",
         "likes_availability": "unknown"
       }
+    },
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
     }
   },
   {
@@ -71,7 +79,73 @@
     "url": "https://www.instagram.com/reel/DfpuYSoBn3X/",
     "grid_views_raw": "9,453",
     "grid_views_issue": null,
-    "status": "pending"
+    "status": "failed",
+    "last_attempt_at": "2026-11-28T12:18:23.422Z",
+    "last_error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: myfans_n_; observed shortcode: . Marked failed; continuing without retry.",
+    "android_import": {
+      "imported_at": "2026-11-28T12:25:10.588Z",
+      "captured_at": "2026-11-28T12:18:23.422Z",
+      "phone_status": "failed",
+      "source": "Documents/dedgram/reels.json"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DfpuYSoBn3X",
+        "url": "https://www.instagram.com/reel/DfpuYSoBn3X/",
+        "url_error": null,
+        "url_observation": null,
+        "identity_source": "queue_requested_url_unverified",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "duck.1197157",
+        "captured_at": "1795868303422",
+        "likes": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: myfans_n_; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "comments": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: myfans_n_; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: myfans_n_; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "shares": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: myfans_n_; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: myfans_n_; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "saves": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: myfans_n_; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: myfans_n_; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "caption": {
+          "value": "",
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: myfans_n_; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "queue_issue",
+        "likes_availability": "unknown"
+      }
+    },
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
+    }
   },
   {
     "kind": "reel",
@@ -79,7 +153,73 @@
     "url": "https://www.instagram.com/reel/DfpuWM1h4k4/",
     "grid_views_raw": "13.9K",
     "grid_views_issue": null,
-    "status": "pending"
+    "status": "failed",
+    "last_attempt_at": "2026-11-28T12:19:12.151Z",
+    "last_error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: tyleerkelly; observed shortcode: . Marked failed; continuing without retry.",
+    "android_import": {
+      "imported_at": "2026-11-28T12:25:10.588Z",
+      "captured_at": "2026-11-28T12:19:12.151Z",
+      "phone_status": "failed",
+      "source": "Documents/dedgram/reels.json"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DfpuWM1h4k4",
+        "url": "https://www.instagram.com/reel/DfpuWM1h4k4/",
+        "url_error": null,
+        "url_observation": null,
+        "identity_source": "queue_requested_url_unverified",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "duck.1197157",
+        "captured_at": "1795868352151",
+        "likes": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: tyleerkelly; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "comments": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: tyleerkelly; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: tyleerkelly; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "shares": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: tyleerkelly; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: tyleerkelly; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "saves": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: tyleerkelly; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: tyleerkelly; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "caption": {
+          "value": "",
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: tyleerkelly; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "queue_issue",
+        "likes_availability": "unknown"
+      }
+    },
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
+    }
   },
   {
     "kind": "reel",
@@ -87,7 +227,73 @@
     "url": "https://www.instagram.com/reel/DfpuU73BY-o/",
     "grid_views_raw": "3,919",
     "grid_views_issue": null,
-    "status": "pending"
+    "status": "failed",
+    "last_attempt_at": "2026-11-28T12:20:00.829Z",
+    "last_error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: rahhsharma; observed shortcode: . Marked failed; continuing without retry.",
+    "android_import": {
+      "imported_at": "2026-11-28T12:25:10.588Z",
+      "captured_at": "2026-11-28T12:20:00.829Z",
+      "phone_status": "failed",
+      "source": "Documents/dedgram/reels.json"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DfpuU73BY-o",
+        "url": "https://www.instagram.com/reel/DfpuU73BY-o/",
+        "url_error": null,
+        "url_observation": null,
+        "identity_source": "queue_requested_url_unverified",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "duck.1197157",
+        "captured_at": "1795868400829",
+        "likes": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: rahhsharma; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "comments": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: rahhsharma; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: rahhsharma; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "shares": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: rahhsharma; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: rahhsharma; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "saves": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: rahhsharma; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: rahhsharma; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "caption": {
+          "value": "",
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: rahhsharma; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "queue_issue",
+        "likes_availability": "unknown"
+      }
+    },
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
+    }
   },
   {
     "kind": "reel",
@@ -95,7 +301,73 @@
     "url": "https://www.instagram.com/reel/DfpuTHwB3O8/",
     "grid_views_raw": "5,943",
     "grid_views_issue": null,
-    "status": "pending"
+    "status": "failed",
+    "last_attempt_at": "2026-11-28T12:20:49.035Z",
+    "last_error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: shollykns; observed shortcode: . Marked failed; continuing without retry.",
+    "android_import": {
+      "imported_at": "2026-11-28T12:25:10.588Z",
+      "captured_at": "2026-11-28T12:20:49.035Z",
+      "phone_status": "failed",
+      "source": "Documents/dedgram/reels.json"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DfpuTHwB3O8",
+        "url": "https://www.instagram.com/reel/DfpuTHwB3O8/",
+        "url_error": null,
+        "url_observation": null,
+        "identity_source": "queue_requested_url_unverified",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "duck.1197157",
+        "captured_at": "1795868449035",
+        "likes": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: shollykns; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "comments": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: shollykns; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: shollykns; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "shares": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: shollykns; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: shollykns; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "saves": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: shollykns; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: shollykns; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "caption": {
+          "value": "",
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: shollykns; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "queue_issue",
+        "likes_availability": "unknown"
+      }
+    },
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
+    }
   },
   {
     "kind": "reel",
@@ -103,7 +375,73 @@
     "url": "https://www.instagram.com/reel/DfpuQ4ohUzo/",
     "grid_views_raw": "10K",
     "grid_views_issue": null,
-    "status": "pending"
+    "status": "failed",
+    "last_attempt_at": "2026-11-28T12:21:37.408Z",
+    "last_error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: mohdsuhelkohli; observed shortcode: . Marked failed; continuing without retry.",
+    "android_import": {
+      "imported_at": "2026-11-28T12:25:10.588Z",
+      "captured_at": "2026-11-28T12:21:37.408Z",
+      "phone_status": "failed",
+      "source": "Documents/dedgram/reels.json"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DfpuQ4ohUzo",
+        "url": "https://www.instagram.com/reel/DfpuQ4ohUzo/",
+        "url_error": null,
+        "url_observation": null,
+        "identity_source": "queue_requested_url_unverified",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "duck.1197157",
+        "captured_at": "1795868497408",
+        "likes": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: mohdsuhelkohli; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "comments": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: mohdsuhelkohli; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: mohdsuhelkohli; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "shares": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: mohdsuhelkohli; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: mohdsuhelkohli; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "saves": {
+          "value": null,
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: mohdsuhelkohli; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: mohdsuhelkohli; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "caption": {
+          "value": "",
+          "error": "Reel load/identity was not verified within 45 seconds. Expected account: duck.1197157; observed account: mohdsuhelkohli; observed shortcode: . Marked failed; continuing without retry."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "queue_issue",
+        "likes_availability": "unknown"
+      }
+    },
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
+    }
   },
   {
     "kind": "reel",
@@ -111,7 +449,15 @@
     "url": "https://www.instagram.com/reel/DfpuOOSB7LR/",
     "grid_views_raw": "6,444",
     "grid_views_issue": null,
-    "status": "pending"
+    "status": "pending",
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
+    }
   },
   {
     "kind": "reel",
@@ -119,7 +465,15 @@
     "url": "https://www.instagram.com/reel/DfpuMnohf2R/",
     "grid_views_raw": "3,930",
     "grid_views_issue": null,
-    "status": "pending"
+    "status": "pending",
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
+    }
   },
   {
     "kind": "reel",
@@ -127,7 +481,15 @@
     "url": "https://www.instagram.com/reel/DfpuLHuBj4M/",
     "grid_views_raw": "3,988",
     "grid_views_issue": null,
-    "status": "pending"
+    "status": "pending",
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
+    }
   },
   {
     "kind": "reel",
@@ -135,7 +497,15 @@
     "url": "https://www.instagram.com/reel/DfpuJn2hVgo/",
     "grid_views_raw": "1,179",
     "grid_views_issue": null,
-    "status": "pending"
+    "status": "pending",
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
+    }
   },
   {
     "kind": "reel",
@@ -143,7 +513,15 @@
     "url": "https://www.instagram.com/reel/DfpuHebByfQ/",
     "grid_views_raw": "5,828",
     "grid_views_issue": null,
-    "status": "pending"
+    "status": "pending",
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
+    }
   },
   {
     "kind": "reel",
@@ -151,6 +529,14 @@
     "url": "https://www.instagram.com/reel/DfpuFluBCpR/",
     "grid_views_raw": "2,409",
     "grid_views_issue": null,
-    "status": "pending"
+    "status": "pending",
+    "excluded_from_collection": true,
+    "excluded_from_analysis": false,
+    "retained_metrics_in_analysis": true,
+    "collection_exclusion": {
+      "source": "user_manual_profile_check",
+      "observed_at": "2026-11-28T12:25:10.588Z",
+      "reason": "Profile unavailable; retain saved metrics and stop further collection."
+    }
   }
 ]

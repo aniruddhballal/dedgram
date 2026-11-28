@@ -1,7 +1,7 @@
 {
   "started_at": "2026-11-13T02:53:00.560Z",
-  "updated_at": "2026-11-28T12:08:33.418Z",
-  "status": "partial",
+  "updated_at": "2026-11-28T12:25:10.588Z",
+  "status": "excluded",
   "phase": "done",
   "scope": [
     "reel_grid"
@@ -9,16 +9,47 @@
   "current_url": null,
   "error": null,
   "progress": {
-    "task": "android_import",
-    "label": "Import Android reel captures",
-    "completed": 1,
-    "total": 1,
-    "detail": "Phone captures imported; unresolved saved reels remain",
-    "updated_at": "2026-11-28T12:08:33.418Z"
+    "task": "profile_availability",
+    "label": "Collection stopped",
+    "completed": 12,
+    "total": 12,
+    "percent": 100,
+    "remaining": 0,
+    "current_item": null,
+    "updated_at": "2026-11-28T12:25:10.588Z",
+    "detail": "Unavailable profile; saved observations retained for historical analysis."
   },
   "android_import": {
     "imported_at": "2026-11-28T12:08:33.418Z",
     "source_batch": "data/imports/android/2026-11-28T12-08-33-418Z",
     "updated_reels": 1
+  },
+  "account_status": "deleted",
+  "account_status_observed_at": "2026-11-28T12:25:10.588Z",
+  "excluded_from_analysis": false,
+  "excluded_from_collection": true,
+  "retained_metrics_in_analysis": true,
+  "collection_stopped_at": "2026-11-28T12:25:10.588Z",
+  "resolution_note": "User reports that the profile page says Sorry, this page is not available and its reel links are unavailable, and concludes the account was deleted. Deletion versus a username change is not independently confirmed. Stop future collection and retries; retain the 12 saved reel URLs, grid observations and profile metrics for historical analysis. Missing values remain unknown, not zero.",
+  "exclusion": {
+    "reason": "unavailable_deleted_or_renamed",
+    "source": "user_manual_profile_check",
+    "recorded_at": "2026-11-28T12:25:10.588Z",
+    "deleted_confirmed": false,
+    "username_change_confirmed": false,
+    "user_assessment": "deleted",
+    "saved_reel_urls": 12,
+    "network_verification_performed": false,
+    "checked_urls": [
+      "https://www.instagram.com/duck.1197157/"
+    ],
+    "scope": "future_collection_only"
+  },
+  "deletion_assessment": {
+    "status": "suspected_deleted",
+    "source": "user_manual_profile_check",
+    "recorded_at": "2026-11-28T12:25:10.588Z",
+    "user_conclusion": "deleted",
+    "profile_message": "Sorry, this page isn't available. The link you followed may be broken, or the page may have been removed."
   }
 }
