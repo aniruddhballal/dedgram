@@ -2,6 +2,10 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.0 - Profile-centered pipeline (in development)
+
+Reworks the app around one searchable profile workspace and independently durable profile documents. Profile details can lead directly to account reel analysis; reel counts and imported reel URLs are optional. Selected URL failures can be retried while preserving earlier captures. The interface uses a dark neutral palette and pinned Lucide outline icons. The profile and reel accessibility extractors, temporary capture session limits, and payment-app safeguards remain in place. This version is still under device validation; the checked-in optimized APK is not yet the 3.1.0 release.
+
 ## 2.7.0 - One curved Quick Ball handle for all capture actions
 
 Replaced the three independent floating controls with one slim, curved edge handle. The crescent's hollow side faces its docked edge. Tap it to reveal a mirrored fan of Profile, Reel and Analyze actions, using new native outline icons and readable label backings. Outside taps and Close dismiss the menu without activating Instagram beneath it. A selection removes the menu before invoking its existing capture flow. Dragging docks to the nearest edge and persists edge/relative height; a narrowly scoped gesture exclusion prevents Android Back from intercepting a handle drag. Saved-profile highlighting, temporary-session restrictions, profile-avatar overlay hiding, queue and complete-analysis progress/Stop controls are preserved. Busy actions are disabled and pending selections are canceled on teardown. No general overlay permission or scraping/data-schema change is introduced. Version code is 20700; optimized preview assembly refreshes `app/dedgram.apk`.
