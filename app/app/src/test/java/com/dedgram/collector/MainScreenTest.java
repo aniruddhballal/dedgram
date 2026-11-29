@@ -1,6 +1,6 @@
 package com.dedgram.collector;
 
-import android.app.AlertDialog;
+import android.app.Dialog;
 import android.content.ComponentName;
 import android.content.Intent;
 import android.provider.Settings;
@@ -17,7 +17,7 @@ import org.robolectric.RobolectricTestRunner;
 import org.robolectric.android.controller.ActivityController;
 import org.robolectric.annotation.Config;
 import org.robolectric.annotation.LooperMode;
-import org.robolectric.shadows.ShadowAlertDialog;
+import org.robolectric.shadows.ShadowDialog;
 import org.robolectric.util.ReflectionHelpers;
 import static org.junit.Assert.*;
 import static org.robolectric.Shadows.shadowOf;
@@ -36,7 +36,7 @@ public class MainScreenTest {
         assertNull(text(root,"CAPTURE SETUP"));assertNull(text(root,"Storage and privacy"));
         View info=description(root,"App information");assertNotNull(info);info.performClick();
         assertSame(text(root,"BOT SCRAPER").getParent(),info.getParent());
-        AlertDialog dialog=ShadowAlertDialog.getLatestAlertDialog();assertTrue(dialog.isShowing());
+        Dialog dialog=ShadowDialog.getLatestDialog();assertTrue(dialog.isShowing());
         assertNotNull(text(dialog.getWindow().getDecorView(),"Storage and privacy"));
         assertNotNull(text(dialog.getWindow().getDecorView(),"Pending reel queue"));
         assertNotNull(text(dialog.getWindow().getDecorView(),"Capture session"));
