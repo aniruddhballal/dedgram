@@ -58,7 +58,7 @@ public final class ProfileBatchRunner {
             String name=usernames.get(index);
             Profile current=null;
             for(Profile profile:ProfileStore.read(context))if(profile.normalizedUsername.equals(name)){current=profile;break;}
-            if(current==null||current.details.optBoolean("excluded_from_collection")||"complete".equals(current.details.optString("capture_status"))){index++;continue;}
+            if(current==null||current.details.optBoolean("excluded_from_collection")){index++;continue;}
             capturing=false;stable="";stableReads=0;openedAt=SystemClock.elapsedRealtime();
             host.progress((index+1)+" / "+usernames.size()+" · Opening @"+name);
             host.open(name);handler.postDelayed(this::poll,800);return;

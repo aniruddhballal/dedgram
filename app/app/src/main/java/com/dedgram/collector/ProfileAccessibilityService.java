@@ -55,6 +55,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
     private PendingQueueRunner pendingQueue;
     private ProfileBatchRunner profileBatch;
     private GridCountBatchRunner gridCountBatch;
+    private DirectAnalysisBatchRunner directAnalysisBatch;
     private CaptureProgressView queueBubble;
     private boolean screenReceiverRegistered;
     private final BroadcastReceiver screenReceiver = new BroadcastReceiver() {
@@ -132,6 +133,19 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                     public void stopSession(){stopCaptureSession();}
                 });
                 if(gridCountBatch!=null)gridCountBatch.start();
+                else {
+                    directAnalysisBatch=DirectAnalysisBatchRunner.consume(this,new DirectAnalysisBatchRunner.Host(){
+                        public AccessibilityNodeInfo root(){return currentInstagramRoot();}
+                        public void open(String username){
+                            Intent intent=new Intent(Intent.ACTION_VIEW,android.net.Uri.parse("https://www.instagram.com/"+username+"/"));
+                            intent.setPackage(INSTAGRAM_PACKAGE);intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);startActivity(intent);
+                        }
+                        public void analyze(){startCompleteAnalysis();}
+                        public void progress(String message){showProfileStatus(message,false);}
+                        public void stopSession(){stopCaptureSession();}
+                    });
+                    if(directAnalysisBatch!=null)directAnalysisBatch.start();
+                }
             }
         }
     }
@@ -224,6 +238,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         if(reelClipboard!=null)reelClipboard.close();
         if(profileBatch!=null)profileBatch.stop();
         if(gridCountBatch!=null)gridCountBatch.stop();
+        if(directAnalysisBatch!=null)directAnalysisBatch.stop();
         if (profileCapture != null) profileCapture.cancel();
         removeProfileStatus();
         if (pendingQueue != null) pendingQueue.stop("Paused; start the queue again to resume null-status entries");
@@ -266,7 +281,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                 && !session.expire(SystemClock.elapsedRealtime())){
             if(root!=null)root.recycle();return null; // Do not traverse our temporary clipboard-focus overlay.
         }
-        if ((packageName == null || "null".equals(packageName)) && ((pendingQueue != null && pendingQueue.isNavigating()) || (profileBatch!=null && profileBatch.isNavigating()) || (gridCountBatch!=null&&gridCountBatch.isNavigating()))
+        if ((packageName == null || "null".equals(packageName)) && ((pendingQueue != null && pendingQueue.isNavigating()) || (profileBatch!=null && profileBatch.isNavigating()) || (gridCountBatch!=null&&gridCountBatch.isNavigating()) || (directAnalysisBatch!=null&&directAnalysisBatch.isNavigating()))
                 && !session.expire(SystemClock.elapsedRealtime())) {
             if(root != null)root.recycle();
             return null; // No traversal or action while Instagram replaces its window.
@@ -283,7 +298,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
     private boolean captureBusy() {
         return reelCaptureInProgress || (profileCapture!=null && profileCapture.isRunning())
                 || (completeAnalysis!=null && completeAnalysis.isRunning())
-                || (pendingQueue!=null && pendingQueue.isRunning()) || (profileBatch!=null && profileBatch.isRunning()) || (gridCountBatch!=null&&gridCountBatch.isRunning());
+                || (pendingQueue!=null && pendingQueue.isRunning()) || (profileBatch!=null && profileBatch.isRunning()) || (gridCountBatch!=null&&gridCountBatch.isRunning()) || (directAnalysisBatch!=null&&directAnalysisBatch.isRunning());
     }
     private void showBubble() {
         if(quickBall==null && windowManager!=null){
@@ -336,6 +351,15 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                 removeAnalysisProgress();
                 if(reelCaptureInProgress && !clearingSession){stopCaptureSession();return;}
                 showProfileStatus(message,!complete);
+                if(directAnalysisBatch!=null&&directAnalysisBatch.isRunning()){
+                    AccessibilityNodeInfo active=currentInstagramRoot();
+                    boolean limited=message!=null&&message.toLowerCase(java.util.Locale.ROOT).contains("rate_limited");
+                    if(active!=null){
+                        limited=limited||"rate_limited".equals(ReelAccessibilityExtractor.snapshot(active).queueIssue());
+                        active.recycle();
+                    }
+                    directAnalysisBatch.finished(message,limited);
+                }
             }
         });completeAnalysis.start();
     }

@@ -37,4 +37,9 @@ public class ProfileWorkflowStateTest {
         assertEquals(ProfileWorkflowState.Stage.COMPLETE,ProfileWorkflowState.of(fromLaptop,null).stage);
         assertEquals(ProfileWorkflowState.Stage.REEL_DETAILS,ProfileWorkflowState.of(fromLaptop,queue("collected",null)).stage);
     }
+    @Test public void unknownCountDoesNotBlockDirectReelWork()throws Exception{
+        Profile captured=profile("{\"capture_status\":\"complete\",\"complete_analysis\":{\"status\":\"partial\",\"scan_complete\":false}}");
+        assertEquals(ProfileWorkflowState.Stage.REEL_DETAILS,ProfileWorkflowState.of(captured,queue("collected",null)).stage);
+        assertEquals(-1,ProfileWorkflowState.of(captured,queue("collected",null)).reelCount);
+    }
 }

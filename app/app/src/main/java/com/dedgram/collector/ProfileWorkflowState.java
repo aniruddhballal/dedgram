@@ -59,8 +59,8 @@ public final class ProfileWorkflowState {
         boolean profileDone="complete".equals(details.optString("capture_status"))||desktop!=null&&!desktop.isNull("fetched_at")||workflow!=null&&workflow.optBoolean("profile_complete");
         if(excluded)stage=Stage.EXCLUDED;
         else if(!profileDone)stage=Stage.PROFILE;
-        else if(count<0)stage=Stage.GRID_COUNT;
-        else if(count>0&&urls<count)stage=Stage.REEL_URLS;
+        else if(count<0&&analysis==null&&urls==0)stage=Stage.GRID_COUNT;
+        else if(count>0&&urls<count&&analysis==null)stage=Stage.REEL_URLS;
         else if(pending+partial+failed+review>0)stage=Stage.REEL_DETAILS;
         else if(count==0||urls>=count&&good+deleted>=count)stage=Stage.COMPLETE;
         else stage=Stage.REEL_DETAILS;
@@ -68,8 +68,8 @@ public final class ProfileWorkflowState {
     }
     public String summary(){
         String stageLabel;
-        switch(stage){case PROFILE:stageLabel="Profile pending";break;case GRID_COUNT:stageLabel="Grid count pending";break;
-            case REEL_URLS:stageLabel="URLs pending";break;case REEL_DETAILS:stageLabel="Reel details pending";break;
+        switch(stage){case PROFILE:stageLabel="Profile details pending";break;case GRID_COUNT:stageLabel="Ready for reel analysis";break;
+            case REEL_URLS:stageLabel="Ready for reel analysis";break;case REEL_DETAILS:stageLabel="Reel details pending";break;
             case COMPLETE:stageLabel="Complete";break;default:stageLabel="Excluded";}
         return stageLabel+(reelCount>=0?" · "+reelCount+" reels":"")+(failed+partial+review>0?" · "+(failed+partial+review)+" need attention":"");
     }
