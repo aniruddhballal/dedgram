@@ -11,7 +11,10 @@ public final class PendingReelStore {
         read(c,u);c.getContentResolver().takePersistableUriPermission(u,Intent.FLAG_GRANT_READ_URI_PERMISSION|Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
         c.getSharedPreferences(PREFS,0).edit().putString("uri",u.toString()).commit();
     }
-    public static PendingReels read(Context c)throws Exception {Uri u=uri(c);if(u==null)throw new IOException("Choose pending_reels.json first");return read(c,u);}
+    public static PendingReels read(Context c)throws Exception {
+        if(ProfileDocuments.enabled(c)){ProfileDocuments.bootstrap(c);return ProfileDocuments.queue(c);}
+        Uri u=uri(c);if(u==null)throw new IOException("Choose pending_reels.json first");return read(c,u);
+    }
     static PendingReels read(Context c,Uri u)throws Exception{
         try(InputStream in=c.getContentResolver().openInputStream(u);ByteArrayOutputStream out=new ByteArrayOutputStream()){
             if(in==null)throw new IOException("Queue cannot be read");byte[] b=new byte[8192];int n;
@@ -19,6 +22,7 @@ public final class PendingReelStore {
             return new PendingReels(new String(out.toByteArray(),StandardCharsets.UTF_8));}
     }
     public static synchronized void result(Context c,String url,String status,String detail,String capturedAt)throws Exception{
+        if(ProfileDocuments.enabled(c)){ProfileDocuments.bootstrap(c);ProfileDocuments.queueResult(c,url,status,detail,capturedAt);return;}
         PendingReels q=read(c);
         try(FileOutputStream backup=c.openFileOutput("pending-reels-last-good.json",0)){backup.write(q.document.toString(2).getBytes(StandardCharsets.UTF_8));backup.getFD().sync();}
         q.result(url,status,detail,capturedAt);
@@ -27,6 +31,7 @@ public final class PendingReelStore {
         PendingReels verified=read(c);if(verified.done()!=q.done())throw new IOException("Queue write verification failed");
     }
     public static synchronized int mergeDiscovered(Context c,JSONArray incoming)throws Exception{
+        if(ProfileDocuments.enabled(c)){ProfileDocuments.bootstrap(c);return ProfileDocuments.mergeQueue(c,incoming);}
         PendingReels queue=read(c);
         int original=queue.reels.length();
         int added=queue.mergeDiscovered(incoming);
@@ -45,6 +50,14 @@ public final class PendingReelStore {
         return added;
     }
     public static synchronized void selectProfiles(Context c,java.util.List<String> owners)throws Exception{
+        if(ProfileDocuments.enabled(c)){
+            ProfileDocuments.bootstrap(c);
+            PendingReels queue=ProfileDocuments.queue(c);queue.selectProfiles(owners);
+            android.content.SharedPreferences.Editor edit=c.getSharedPreferences("profile_queue_selection",0).edit();
+            if(owners==null)edit.remove("owners");else edit.putString("owners",queue.document.getJSONArray("active_profiles").toString());
+            if(!edit.commit())throw new IOException("Selected profiles could not be saved");
+            return;
+        }
         PendingReels queue=read(c);
         String previous=queue.document.toString(2)+"\n";
         queue.selectProfiles(owners);
@@ -58,6 +71,11 @@ public final class PendingReelStore {
         PendingReels check=read(c);
         JSONArray selected=check.document.optJSONArray("active_profiles");
         if(owners==null ? selected!=null : selected==null||selected.length()!=owners.size())throw new IOException("Selected profiles could not be verified");
+    }
+    public static synchronized int retrySelected(Context c,java.util.List<String> owners)throws Exception{
+        if(!ProfileDocuments.enabled(c))throw new IOException("Connect Documents/dedgram before retrying");
+        ProfileDocuments.bootstrap(c);
+        return ProfileDocuments.retrySelected(c,owners);
     }
     public static void progress(Context c,String text){c.getSharedPreferences(PREFS,0).edit().putString("progress",text).apply();}
     public static String progress(Context c){return c.getSharedPreferences(PREFS,0).getString("progress","Ready");}

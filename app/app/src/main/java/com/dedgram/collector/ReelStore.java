@@ -29,12 +29,15 @@ public final class ReelStore {
     private ReelStore() {}
 
     public static String storageLocation() {
-        return RELATIVE_PATH + "/" + FILE_NAME;
+        return RELATIVE_PATH + "/profile-<username>.json";
     }
 
     public static List<Reel> read(Context context) {
         synchronized (LOCK) {
             readFailed=false;
+            if(ProfileDocuments.enabled(context))try{
+                ProfileDocuments.bootstrap(context);return ProfileDocuments.captures(context);
+            }catch(Exception error){readFailed=true;return new ArrayList<>();}
             Uri uri;
             try { uri = SharedReelDocuments.folder(context) == null ? findFile(context.getContentResolver()) : SharedReelDocuments.file(context,"reels.json",false); }
             catch(Exception e){readFailed=true;return new ArrayList<>();}
@@ -59,6 +62,9 @@ public final class ReelStore {
 
     public static boolean addOrReplace(Context context, Reel reel) {
         synchronized (LOCK) {
+            if(ProfileDocuments.enabled(context))try{
+                ProfileDocuments.bootstrap(context);return ProfileDocuments.saveCapture(context,reel);
+            }catch(Exception error){return false;}
             List<Reel> reels = read(context);
             if(readFailed)return false;
             String identity = identity(reel);

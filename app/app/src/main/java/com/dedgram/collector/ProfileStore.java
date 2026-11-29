@@ -41,7 +41,7 @@ public final class ProfileStore {
     private ProfileStore() {}
 
     public static String storageLocation() {
-        return RELATIVE_PATH + "/" + FILE_NAME;
+        return RELATIVE_PATH + "/profile-<username>.json";
     }
 
     public static String normalizeUsername(String value) {
@@ -129,7 +129,13 @@ public final class ProfileStore {
                 Profile p = profiles.get(i);
                 if (!p.normalizedUsername.equals(oldKey)) continue;
                 if (p.details.has("capture_status") || p.details.has("complete_analysis")) return false;
-                profiles.set(i, new Profile(newKey, newKey, p.firstSeenAt, p.details));
+                Profile renamed=new Profile(newKey, newKey, p.firstSeenAt, p.details);
+                if(ProfileDocuments.enabled(context))try{
+                    ProfileDocuments.bootstrap(context);
+                    ProfileDocuments.renameProfile(context,p,renamed);
+                    return true;
+                }catch(Exception error){return false;}
+                profiles.set(i, renamed);
                 return write(context, profiles);
             }
             return false;
@@ -191,6 +197,9 @@ public final class ProfileStore {
     public static List<Profile> read(Context context) {
         synchronized (LOCK) {
             readFailed = false;
+            if(ProfileDocuments.enabled(context))try{
+                ProfileDocuments.bootstrap(context);return ProfileDocuments.profiles(context);
+            }catch(Exception error){readFailed=true;return new ArrayList<>();}
             Uri uri;
             try { uri = document(context, false); }
             catch (Exception error) { readFailed = true; return new ArrayList<>(); }
@@ -243,6 +252,9 @@ public final class ProfileStore {
     }
 
     private static boolean write(Context context, List<Profile> profiles) {
+        if(ProfileDocuments.enabled(context))try{
+            ProfileDocuments.bootstrap(context);ProfileDocuments.saveProfiles(context,profiles);return true;
+        }catch(Exception error){return false;}
         ContentResolver resolver = context.getContentResolver();
         Uri uri;
         try { uri = document(context, false); }
@@ -316,7 +328,11 @@ public final class ProfileStore {
                         lastGood.remove("last_successful_capture");
                         merged.put("last_successful_capture", lastGood);
                     }
-                    if (!captured.captureFailed()) merged.remove("last_successful_capture");
+                    if (!captured.captureFailed()) {
+                        merged.remove("last_successful_capture");
+                        merged.remove("batch_issue");
+                        merged.remove("batch_issue_at");
+                    }
                     java.util.Iterator<String> keys = captured.details.keys();
                     while (keys.hasNext()) { String key=keys.next(); merged.put(key, captured.details.get(key)); }
                     profiles.set(i, new Profile(captured.username, captured.normalizedUsername, old.firstSeenAt, merged));
@@ -340,7 +356,10 @@ public final class ProfileStore {
                 for(int i=0;i<profiles.size();i++){
                     Profile profile=profiles.get(i);if(!profile.normalizedUsername.equals(normalizeUsername(username)))continue;
                     JSONObject details=new JSONObject(profile.details.toString());details.put("complete_analysis",new JSONObject(state.toString()));
-                    details.put("reels_count",state.isNull("total_reels")?JSONObject.NULL:state.getInt("total_reels"));
+                    if("finished".equals(state.optString("phase"))){details.remove("batch_issue");details.remove("batch_issue_at");}
+                    // An interrupted traversal cannot revoke a previously observed count.
+                    if(state.has("total_reels")&&!state.isNull("total_reels"))
+                        details.put("reels_count",state.getInt("total_reels"));
                     profiles.set(i,new Profile(profile.username,profile.normalizedUsername,profile.firstSeenAt,details));
                     return write(context,profiles);
                 }
