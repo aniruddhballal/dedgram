@@ -39,7 +39,7 @@ export function mergeAndroidCapture(previous, capture, queueEntry, importedAt) {
   }
   if (!['collected', 'partial'].includes(queueEntry.status)) throw new Error('Unverified capture cannot replace a collector item');
   if (!capture.caption_expanded || capture.caption?.error || !capture.caption?.value || capture.navigation_error
-      || !capture.account || !['queue_deep_link_and_account_check', 'manual_copy_link_and_account_confirmation'].includes(capture.identity_source)) {
+      || !capture.account || !['queue_deep_link_and_account_check', 'manual_copy_link_and_account_confirmation', 'instagram_copy_link_verified_reel'].includes(capture.identity_source)) {
     throw new Error(`Capture identity/caption was not verified: ${capture.shortcode}`);
   }
   if (queueEntry.expected_account?.toLowerCase() !== capture.account.toLowerCase()) throw new Error('Capture account mismatch');
