@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "source_batch": "data/imports/android/2026-11-29T10-20-12-312Z",
+  "changes": [
+    {
+      "shortcode": "DgUE83IBAWD",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "4 hours ago"
+    },
+    {
+      "shortcode": "DgTjSlQTngL",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "9 hours ago"
+    },
+    {
+      "shortcode": "DgRoI2bNfo5",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "1 day ago"
+    },
+    {
+      "shortcode": "DgRm6MhtDJE",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "1 day ago"
+    },
+    {
+      "shortcode": "DgRM8hbuIxu",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "1 day ago"
+    },
+    {
+      "shortcode": "DgRMg5UPTT0",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "1 day ago"
+    },
+    {
+      "shortcode": "DgPkZvAhCKJ",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "2 days ago"
+    },
+    {
+      "shortcode": "DgOuS6HhpGa",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "2 days ago"
+    },
+    {
+      "shortcode": "DgMlDUjJThT",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "3 days ago"
+    },
+    {
+      "shortcode": "DgK93BlPlfW",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "4 days ago"
+    },
+    {
+      "shortcode": "Df90FrszneY",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "20 November"
+    },
+    {
+      "shortcode": "Df6TCI7BW8K",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "19 November"
+    },
+    {
+      "shortcode": "Df4piahP9Cy",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "18 November"
+    },
+    {
+      "shortcode": "DftTdQZhptr",
+      "before_status": "pending",
+      "after_status": "metrics_unavailable",
+      "observed_account": "kanika_s.0711",
+      "phone_date_label": "14 November"
+    },
+    {
+      "shortcode": "DeQkeKOzLhA",
+      "before_status": "complete",
+      "after_status": "complete",
+      "observed_account": "kanika_s.0711",
+      "canonical_date": "2026-10-08",
+      "phone_date_label": "9 October"
+    },
+    {
+      "shortcode": "Dd_9a_UTGdZ",
+      "before_status": "complete",
+      "after_status": "complete",
+      "observed_account": "kanika_s.0711",
+      "canonical_date": "2026-10-02",
+      "phone_date_label": "2 October"
+    }
+  ],
+  "before_snapshot": "data\\kanika_s.0711\\history\\2026-11-29T10-20-12-312Z-before-android-reel-import-516f6a7a-5c5e-4172-98cc-e9bf07448eb2",
+  "after_snapshot": "data\\kanika_s.0711\\history\\2026-11-29T10-20-12-312Z-after-android-reel-import-fc51f126-fa54-4497-a242-a636e3b0448c"
+}

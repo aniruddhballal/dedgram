@@ -1,6 +1,6 @@
 {
   "started_at": "2026-11-14T05:09:36.686Z",
-  "updated_at": "2026-11-14T05:09:44.161Z",
+  "updated_at": "2026-11-29T10:20:12.312Z",
   "status": "complete",
   "phase": "done",
   "scope": [
@@ -9,12 +9,17 @@
   "current_url": null,
   "error": null,
   "progress": {
-    "task": "item_details",
-    "label": "Detail resolution",
-    "completed": 1,
-    "total": 1,
-    "percent": 100,
-    "detail": "resolved_unavailable_reel ; parent available; 0 unresolved reels remain."
+    "task": "android_import",
+    "label": "Import Android reel captures",
+    "completed": 16,
+    "total": 16,
+    "detail": "All saved reels complete or resolved",
+    "updated_at": "2026-11-29T10:20:12.312Z"
   },
-  "browser_left_open": true
+  "browser_left_open": true,
+  "android_import": {
+    "imported_at": "2026-11-29T10:20:12.312Z",
+    "source_batch": "data/imports/android/2026-11-29T10-20-12-312Z",
+    "updated_reels": 16
+  }
 }

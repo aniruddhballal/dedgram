@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source_batch": "data/imports/android/2026-11-29T10-20-12-312Z",
+  "changes": [
+    {
+      "shortcode": "DfCCtM3ypuy",
+      "before_status": "metrics_unavailable",
+      "after_status": "metrics_unavailable",
+      "observed_account": "damon.maxx",
+      "canonical_date": "2026-10-28",
+      "phone_date_label": "28 October"
+    }
+  ],
+  "before_snapshot": "data\\damon.maxx\\history\\2026-11-29T10-20-12-312Z-before-android-reel-import-a6c31fcf-b2e9-4ac8-a771-c4c3a30047cb",
+  "after_snapshot": "data\\damon.maxx\\history\\2026-11-29T10-20-12-312Z-after-android-reel-import-f5c51dc5-1387-4e84-ad7e-4fed27e723fe"
+}
