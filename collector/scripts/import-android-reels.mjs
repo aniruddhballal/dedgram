@@ -1,4 +1,4 @@
-import { readFile, readdir, mkdir, writeFile } from 'node:fs/promises';
+import { readFile, readdir, mkdir, writeFile, copyFile } from 'node:fs/promises';
 import { resolve, join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -9,9 +9,32 @@ import { writeReport } from '../src/report.mjs';
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const sourceArg=process.argv.find(arg=>arg.startsWith('--source='));
-if(!sourceArg)throw new Error('Use --source=FOLDER containing reels.json and pending_reels.json; add --apply to save');
+if(!sourceArg)throw new Error('Use --source=Documents/dedgram; add --apply to save');
 const source=resolve(sourceArg.slice('--source='.length));
-const [resultText, queueText]=await Promise.all(['reels.json','pending_reels.json'].map(name=>readFile(join(source,name),'utf8')));
+const phoneFiles=await readdir(source);
+const profileFiles=phoneFiles.filter(name=>/^profile-[a-z0-9._]+\.json$/.test(name));
+let resultText,queueText;
+if(profileFiles.length){
+  const captures=[], entries=[], seen=new Set();
+  for(const name of profileFiles){
+    const document=JSON.parse(await readFile(join(source,name),'utf8'));
+    const owner=document.profile?.normalized_username??document.profile?.username;
+    if(name!==`profile-${owner}.json`||!Array.isArray(document.reels))throw new Error(`Invalid profile document ${name}`);
+    for(const entry of document.reels){
+      const code=entry.url?.match(/^https:\/\/www\.instagram\.com\/reel\/([A-Za-z0-9_-]+)\/$/)?.[1];
+      if(!code||seen.has(code))throw new Error(`Invalid or duplicate reel URL in ${name}`);
+      seen.add(code);
+      if(entry.expected_account&&entry.expected_account!==owner)throw new Error(`Reel owner mismatch in ${name}`);
+      const {capture,...checkpoint}=entry;
+      entries.push({...checkpoint,expected_account:owner});
+      if(capture)captures.push(capture);
+    }
+  }
+  resultText=JSON.stringify({version:1,reels:captures});
+  queueText=JSON.stringify({version:1,reels:entries});
+}else{
+  [resultText,queueText]=await Promise.all(['reels.json','pending_reels.json'].map(name=>readFile(join(source,name),'utf8')));
+}
 const captures=JSON.parse(resultText), queue=JSON.parse(queueText);
 if(!Array.isArray(captures.reels)||!Array.isArray(queue.reels))throw new Error('Invalid phone documents');
 const groups=new Map(), index=new Map();
@@ -49,6 +72,10 @@ if(process.argv.includes('--apply')&&changes.length) {
   await mkdir(batch,{recursive:true});
   await writeFile(join(batch,'reels.json'),resultText,'utf8');
   await writeFile(join(batch,'pending_reels.json'),queueText,'utf8');
+  if(profileFiles.length){
+    await mkdir(join(batch,'profile-documents'));
+    for(const name of profileFiles)await copyFile(join(source,name),join(batch,'profile-documents',name));
+  }
   const manifest={schema_version:1,imported_at:importedAt,source:'ADB Documents/dedgram',
     sha256:{reels:createHash('sha256').update(resultText).digest('hex'),queue:createHash('sha256').update(queueText).digest('hex')},changes,ignored,profiles:[]};
   for(const data of groups.values()) {
