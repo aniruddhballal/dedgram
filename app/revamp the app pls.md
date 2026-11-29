@@ -18,3 +18,5 @@ and then once a profile exists, instead of habing to search for it by typing its
 and i could run reel details level without reel url level if i dont mind the order in which the profiles are selected, righht?
 and it keeps saving all the fields that i need, including timestamps and without re-writing older entries, in case by mistake i revisit a profile or a url - it can append the newer numbers about it, but not clear out the older ones, or rewrite them?
 and then i have a feature to just extract all of the profiles from here, whatever is the VERY INITIAL set of inputs i need to even run this whole pipeline - the list of profiles, which profile is in which stage, etc; and then once i have all of this saved/pipeline run, then i can just ask you to copy it from my phone into here - right?
+
+when you eventually release this it should be 3.1.0 and the whole ui could be completely different, i was thinking of a more modern and sleek ui - thats mostly dark themed, instead of this - you could explore - i like b&w theme yes with minimal colours but try making the app very sleek and minimal and very easy to understand and navigate (without using verbose).
