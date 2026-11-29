@@ -1,0 +1,25 @@
+{
+  "username": "ig_tarraaa",
+  "url": "https://www.instagram.com/ig_tarraaa/",
+  "status": "Excluded",
+  "ignored": true,
+  "added_at": "2026-11-29T10:26:40.373Z",
+  "last_fetched_at": "2026-11-29T10:35:52.453Z",
+  "saved_data_available": false,
+  "account_status": "deleted_or_username_changed",
+  "account_status_observed_at": "2026-11-29T10:35:52.453Z",
+  "excluded_from_collection": true,
+  "excluded_from_analysis": true,
+  "resolution_note": "Permanently excluded after Instagram reported this profile unavailable. Account deletion and username change cannot be distinguished from the available evidence. Preserve this failed collection record and do not retry or analyze it.",
+  "exclusion": {
+    "permanent": true,
+    "reason": "unavailable_deleted_or_renamed",
+    "source": "user_instruction",
+    "recorded_at": "2026-11-29T10:45:00.000Z",
+    "first_unavailable_at": "2026-11-29T10:35:52.453Z",
+    "previous_error": "Instagram reports this page is unavailable.",
+    "deleted_confirmed": false,
+    "username_change_confirmed": false,
+    "saved_reel_urls": 0
+  }
+}

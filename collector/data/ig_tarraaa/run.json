@@ -21,5 +21,9 @@
     "detail": "Blocked: Instagram reports this page is unavailable.",
     "updated_at": "2026-11-29T10:35:52.453Z"
   },
-  "browser_left_open": false
+  "browser_left_open": false,
+  "excluded_from_collection": true,
+  "excluded_from_analysis": true,
+  "account_status": "deleted_or_username_changed",
+  "resolution_note": "Permanently excluded after Instagram reported this profile unavailable. Account deletion and username change cannot be distinguished from the available evidence. Preserve this failed collection record and do not retry or analyze it."
 }
