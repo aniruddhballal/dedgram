@@ -55,7 +55,6 @@ public final class MainActivity extends Activity {
     private final Runnable statusUpdate = new Runnable() {
         @Override public void run() {
             refreshCaptureStatus();
-            if (android.os.SystemClock.elapsedRealtime() - pendingRefresh > 2000) refreshPendingQueue();
             statusHandler.postDelayed(this, 500L);
         }
     };
@@ -676,7 +675,9 @@ public final class MainActivity extends Activity {
             CheckBox select=new CheckBox(this);select.setChecked(selectedProfiles.contains(profile.normalizedUsername));
             select.setContentDescription("Select @"+profile.username);
             select.setOnCheckedChangeListener((button,checked)->{if(checked)selectedProfiles.add(profile.normalizedUsername);else selectedProfiles.remove(profile.normalizedUsername);persistSelection();selectedCount.setText(selectedProfiles.size()+" SELECTED");});
-            line.addView(select,margin(0,22,0,0));
+            LinearLayout.LayoutParams checkParams=new LinearLayout.LayoutParams(-2,-2);
+            checkParams.topMargin=UiStyles.dp(this,22);
+            line.addView(select,checkParams);
             line.addView(buildProfileRow(profile),new LinearLayout.LayoutParams(0,-2,1));
             profileList.addView(line);
         }

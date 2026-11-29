@@ -137,10 +137,13 @@ final class ProfileDocuments {
     }
     private static JSONObject loadOne(Context context,Uri tree,String name)throws Exception{
         Uri source=child(context,tree,name,false);
+        Uri backup=child(context,tree,name+".bak",false);
+        return loadOne(context,source,backup);
+    }
+    private static JSONObject loadOne(Context context,Uri source,Uri backup)throws Exception{
         if(source==null)return null;
         try{return new JSONObject(new String(bytes(context,source),StandardCharsets.UTF_8));}
         catch(Exception damaged){
-            Uri backup=child(context,tree,name+".bak",false);
             if(backup==null)throw damaged;
             return new JSONObject(new String(bytes(context,backup),StandardCharsets.UTF_8));
         }
@@ -152,17 +155,20 @@ final class ProfileDocuments {
             if(cache!=null&&tree.equals(loadedFolder))return cache;
             LinkedHashMap<String,JSONObject> found=new LinkedHashMap<>();
             Uri children=DocumentsContract.buildChildDocumentsUriUsingTree(tree,DocumentsContract.getTreeDocumentId(tree));
+            Map<String,Uri> files=new LinkedHashMap<>();
             List<String> names=new ArrayList<>();
-            try(Cursor cursor=context.getContentResolver().query(children,new String[]{DocumentsContract.Document.COLUMN_DISPLAY_NAME},null,null,null)){
+            try(Cursor cursor=context.getContentResolver().query(children,new String[]{DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+                    DocumentsContract.Document.COLUMN_DISPLAY_NAME},null,null,null)){
                 if(cursor==null)throw new java.io.IOException("Profile folder is not readable");
                 while(cursor.moveToNext()){
-                    String name=cursor.getString(0);
+                    String name=cursor.getString(1);
+                    files.put(name,DocumentsContract.buildDocumentUriUsingTree(tree,cursor.getString(0)));
                     if(name.startsWith(PREFIX)&&name.endsWith(".json")&&ProfileStore.normalizeUsername(name.substring(PREFIX.length(),name.length()-5)).equals(name.substring(PREFIX.length(),name.length()-5)))names.add(name);
                 }
             }
             names.sort(String::compareTo);
             for(String name:names){
-                JSONObject document=loadOne(context,tree,name);
+                JSONObject document=loadOne(context,files.get(name),files.get(name+".bak"));
                 JSONObject profile=document==null?null:document.optJSONObject("profile");
                 if(profile==null)throw new java.io.IOException("Invalid profile document: "+name);
                 String username=ProfileStore.normalizeUsername(profile.optString("username"));
