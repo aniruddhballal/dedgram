@@ -202,6 +202,16 @@ const profileLevelProfiles = [
   'dina4988542',
   'maxfuiii',
   'wwwss.14',
+  'ollypookiee',
+  'zyrx_7x',
+  'pho_enix0x',
+  'zyrx_9x',
+  'mmk746072',
+  'quail.92158343',
+  'thenewmemepages',
+  'lussi.aee_',
+  'squirrel.3882663',
+  'itx_.flex.53',
 ];
 const retainedMetricProfiles = ['jellyfish.m3mes', 'prxctm0l', 'coopyyz', 'extreme_laugh_07', 'dank.meemz420', 'bollyxedit.7', 'funny.exe07'];
 const retainedMetricSet = new Set(retainedMetricProfiles);

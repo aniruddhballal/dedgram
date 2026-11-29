@@ -1,6 +1,6 @@
 {
   "started_at": "2026-11-14T04:31:01.346Z",
-  "updated_at": "2026-11-14T04:31:09.644Z",
+  "updated_at": "2026-11-29T10:20:12.312Z",
   "status": "complete",
   "phase": "done",
   "scope": [
@@ -9,16 +9,12 @@
   "current_url": null,
   "error": null,
   "progress": {
-    "task": "item_details",
-    "label": "Reel details",
-    "action": "Opening reel pages and extracting dates, captions, views, likes and comments",
-    "completed": 1,
-    "total": 1,
-    "percent": 100,
-    "remaining": 0,
-    "current_item": null,
-    "detail": "Stage complete",
-    "updated_at": "2026-11-14T04:31:09.644Z"
+    "task": "android_import",
+    "label": "Import Android reel captures",
+    "completed": 16,
+    "total": 16,
+    "detail": "All saved reels complete or resolved",
+    "updated_at": "2026-11-29T10:20:12.312Z"
   },
   "deletion_check": {
     "operation": "automated reel availability check",
@@ -39,5 +35,10 @@
     "newly_complete_reels": 0,
     "network_requests": 0
   },
-  "browser_left_open": true
+  "browser_left_open": true,
+  "android_import": {
+    "imported_at": "2026-11-29T10:20:12.312Z",
+    "source_batch": "data/imports/android/2026-11-29T10-20-12-312Z",
+    "updated_reels": 16
+  }
 }
