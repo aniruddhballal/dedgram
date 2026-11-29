@@ -154,8 +154,9 @@ async function collect() {
   let profileStageComplete = skipProfile;
   try {
     const needsReelGrid = discoveryKinds.includes('reel') && (refresh || gridCount(discovery.reel) === null);
-    if (headless && needsReelGrid) log('Opening a visible browser so a rate-limited reel grid can remain available for manual inspection.');
-    const launched = await launch(root, { headless: headless && !needsReelGrid });
+    const strictHeadless = process.env.DEDGRAM_STRICT_HEADLESS === '1';
+    if (headless && needsReelGrid && !strictHeadless) log('Opening a visible browser so a rate-limited reel grid can remain available for manual inspection.');
+    const launched = await launch(root, { headless: headless && (!needsReelGrid || strictHeadless) });
     context = launched.context;
     const page = launched.page;
     if (!skipProfile && !reelGridOnly) {

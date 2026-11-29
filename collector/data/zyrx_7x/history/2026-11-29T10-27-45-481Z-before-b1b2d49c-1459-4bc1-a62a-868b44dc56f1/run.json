@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-11-29T10:27:30.080Z",
+  "updated_at": "2026-11-29T10:27:45.249Z",
+  "status": "running",
+  "phase": "reel discovery",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "current_url": null,
+  "error": null,
+  "progress": {
+    "task": "reel_grid",
+    "label": "Reel URL discovery",
+    "action": "Finding every reel URL in the profile grid",
+    "completed": 39,
+    "total": null,
+    "percent": null,
+    "remaining": null,
+    "current_item": null,
+    "detail": "39 reel URLs found so far",
+    "updated_at": "2026-11-29T10:27:45.249Z"
+  }
+}
