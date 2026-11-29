@@ -55,10 +55,14 @@ public final class PendingReels {
     }
     public int done(){int n=0;for(int i=0;i<reels.length();i++)if(!reels.optJSONObject(i).isNull("status"))n++;return n;}
     public JSONObject next(){
+        return next(Collections.emptySet());
+    }
+    JSONObject next(Set<String> skippedOwners){
         JSONArray selected=document.optJSONArray("active_profiles");
         if(selected!=null){
             for(int ownerIndex=0;ownerIndex<selected.length();ownerIndex++){
                 String owner=ProfileStore.normalizeUsername(selected.optString(ownerIndex));
+                if(skippedOwners.contains(owner))continue;
                 for(int i=0;i<reels.length();i++){
                     JSONObject entry=reels.optJSONObject(i);
                     if(entry!=null && entry.isNull("status") && owner.equals(ProfileStore.normalizeUsername(entry.optString("expected_account",entry.optString("username","")))))return entry;
@@ -66,7 +70,12 @@ public final class PendingReels {
             }
             return null;
         }
-        for(int i=0;i<reels.length();i++){JSONObject e=reels.optJSONObject(i);if(e.isNull("status"))return e;}return null;
+        for(int i=0;i<reels.length();i++){
+            JSONObject e=reels.optJSONObject(i);
+            String owner=ProfileStore.normalizeUsername(e.optString("expected_account",e.optString("username","")));
+            if(e.isNull("status")&&!skippedOwners.contains(owner))return e;
+        }
+        return null;
     }
     public void selectProfiles(List<String> owners)throws JSONException{
         if(owners==null){document.remove("active_profiles");return;}

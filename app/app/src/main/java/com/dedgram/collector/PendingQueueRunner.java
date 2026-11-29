@@ -4,11 +4,13 @@ import android.content.Context;import android.os.*;import android.view.accessibi
 /** One URL, one capture, durable result, then the next URL. Never retries a block. */
 public final class PendingQueueRunner {
     public interface Host {AccessibilityNodeInfo root();void open(String url);void capture();void stopService();void progress(String text);boolean save(Reel reel);default void cancelCapture(){}}
-    interface Storage {PendingReels read() throws Exception;void result(String url,String status,String detail,String capturedAt)throws Exception;void progress(String text);}
+    interface Storage {PendingReels read() throws Exception;void result(String url,String status,String detail,String capturedAt)throws Exception;void progress(String text);
+        default JSONObject next(PendingReels queue){return queue.next();}}
     private final Storage storage;private final Host host;private final Handler handler=new Handler(Looper.getMainLooper());
     private boolean running,capturing;private JSONObject entry;private String url,baseline="",stable="",observedAccount="",observedCode="";private int reads;private long openedAt,confirmationAt;
     public PendingQueueRunner(final Context c,Host h){this(h,new Storage(){
         public PendingReels read()throws Exception{return PendingReelStore.read(c);}
+        public JSONObject next(PendingReels queue){return PendingReelStore.nextRunnable(c,queue);}
         public void result(String u,String s,String d,String at)throws Exception{PendingReelStore.result(c,u,s,d,at);}
         public void progress(String text){PendingReelStore.progress(c,text);}
     });}
@@ -20,7 +22,7 @@ public final class PendingQueueRunner {
     private void progress(String state){try{PendingReels q=storage.read();state=q.done()+" / "+q.reels.length()+" attempted - "+state;}catch(Exception ignored){}storage.progress(state);host.progress(state);}
     private static String signature(ReelAccessibilityExtractor.Snapshot s){return s.account()+"|"+s.caption()+"|"+s.metric("like")+"|"+s.metric("comment")+"|"+s.metric("repost")+"|"+s.metric("share")+"|"+s.metric("save");}
     private void next(){if(!running)return;try{
-        PendingReels queue=storage.read();entry=queue.next();
+        PendingReels queue=storage.read();entry=storage.next(queue);
         if(entry==null){stop("Queue finished");return;}
         url=PendingReels.canonicalUrl(entry.getString("url"));
         openedAt=SystemClock.elapsedRealtime();

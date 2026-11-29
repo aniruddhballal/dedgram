@@ -1,5 +1,6 @@
-import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { resolve, join } from 'node:path';
+import { itemAnalysisHandled } from '../src/model.mjs';
 
 const output=process.argv.find(arg=>arg.startsWith('--output='))?.slice(9);
 if(!output)throw new Error('Usage: node export-android-catalog.mjs --output=FILE');
@@ -18,17 +19,24 @@ for(const entry of catalog.profiles){
   try{discovery=JSON.parse(await readFile(join(data,name,'discovery.json'),'utf8'));}catch{discovery=null;}
   try{items=JSON.parse(await readFile(join(data,name,'items.json'),'utf8'));}catch{items=[];}
   try{run=JSON.parse(await readFile(join(data,name,'run.json'),'utf8'));}catch{run=null;}
-  const found=Array.isArray(items)?items.filter(item=>item?.kind==='reel'&&item?.url):[];
-  const statuses=Object.fromEntries(['complete','partial','failed','deleted','resolved','needs_review','pending'].map(status=>[status,found.filter(item=>item.status===status).length]));
+  const inventory=new Map((discovery?.reel?.items??[]).filter(item=>item?.url)
+    .map(item=>[item.url,{...item,status:'pending'}]));
+  for(const item of items)if(item?.kind==='reel'&&item.url)inventory.set(item.url,item);
+  const statuses={complete:0,partial:0,failed:0,deleted:0,needs_review:0,pending:0};
+  for(const item of inventory.values()){
+    if(itemAnalysisHandled(item))statuses[item.status==='archived'?'deleted':'complete']++;
+    else if(['failed','needs_review','pending'].includes(item.status))statuses[item.status]++;
+    else statuses.partial++;
+  }
   const workflow={
     profile_complete:Boolean(profile?.fetched_at),
     grid_complete:discovery?.reel?.complete===true,
     reel_count:discovery?.reel?.complete===true?discovery.reel.items?.length??null:null,
-    urls_found:found.length,
+    urls_found:inventory.size,
     collected:statuses.complete,
     partial:statuses.partial,
     failed:statuses.failed,
-    deleted:statuses.deleted+statuses.resolved,
+    deleted:statuses.deleted,
     review:statuses.needs_review,
     pending:statuses.pending,
     run_status:run?.status??null,

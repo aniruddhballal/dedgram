@@ -279,7 +279,7 @@ public final class MainActivity extends Activity {
 
     private void refreshPendingQueue() {
         pendingRefresh=android.os.SystemClock.elapsedRealtime();if(pendingCount==null)return;
-        try { PendingReels q=PendingReelStore.read(this);pendingCount.setText((q.reels.length()-q.done())+" pending / "+q.reels.length()+" total"+(q.document.optJSONArray("active_profiles")==null?"":" · selected profiles only"));pendingStart.setEnabled(q.next()!=null);pendingProgress.setText(PendingReelStore.progress(this));reelModeContainer.setVisibility(q.reels.length()==0?View.GONE:View.VISIBLE); }
+        try { PendingReels q=PendingReelStore.read(this);pendingCount.setText((q.reels.length()-q.done())+" pending / "+q.reels.length()+" total"+(q.document.optJSONArray("active_profiles")==null?"":" · selected profiles only"));pendingStart.setEnabled(PendingReelStore.nextRunnable(this,q)!=null);pendingProgress.setText(PendingReelStore.progress(this));reelModeContainer.setVisibility(q.reels.length()==0?View.GONE:View.VISIBLE); }
         catch(Exception e){pendingCount.setText(SharedReelDocuments.folder(this)==null?"No queue":"Queue unavailable");pendingStart.setEnabled(false);pendingProgress.setText(SharedReelDocuments.folder(this)==null?"":e.getMessage());}
         pendingProgress.setVisibility(TextUtils.isEmpty(pendingProgress.getText())?View.GONE:View.VISIBLE);
     }
@@ -454,7 +454,7 @@ public final class MainActivity extends Activity {
         }
     }
     private void startPendingQueue() {
-        try {if(SharedReelDocuments.folder(this)==null){startAfterFolder=true;choosePendingQueue();return;}if(PendingReelStore.read(this).next()==null)return;
+        try {if(SharedReelDocuments.folder(this)==null){startAfterFolder=true;choosePendingQueue();return;}if(PendingReelStore.nextRunnable(this,PendingReelStore.read(this))==null)return;
             ProfileAccessibilityService.stopCapture();
             ProfileAccessibilityService.prepareCaptureSession(this);PendingReelStore.arm(this);
             PendingReelStore.progress(this,"Waiting for accessibility permission; Instagram will open the first pending URL automatically");
@@ -694,7 +694,7 @@ public final class MainActivity extends Activity {
             ProfileWorkflowState state=ProfileWorkflowState.of(profile,catalogQueue);
             if(stageFilter!=null&&state.stage!=stageFilter)continue;
             if(analysisReadyFilter&&(state.stage==ProfileWorkflowState.Stage.PROFILE||state.stage==ProfileWorkflowState.Stage.COMPLETE||state.stage==ProfileWorkflowState.Stage.EXCLUDED))continue;
-            if(countNeededFilter&&(state.reelCount>=0||state.stage==ProfileWorkflowState.Stage.PROFILE||state.stage==ProfileWorkflowState.Stage.EXCLUDED))continue;
+            if(countNeededFilter&&(state.reelCount>=0||state.stage==ProfileWorkflowState.Stage.PROFILE||!state.canRunInBatch()))continue;
             if(issueFilter!=null&&state.issue!=issueFilter)continue;
             String searchable=("@"+profile.username+" "+profile.normalizedUsername+" instagram.com/"+profile.normalizedUsername+"/").toLowerCase(Locale.ROOT);
             if(query.isEmpty()||searchable.contains(query))result.add(profile);
@@ -725,7 +725,7 @@ public final class MainActivity extends Activity {
         int ready=0,counts=0;
         for(Profile profile:loadedProfiles){ProfileWorkflowState state=ProfileWorkflowState.of(profile,catalogQueue);
             if(state.stage!=ProfileWorkflowState.Stage.PROFILE&&state.stage!=ProfileWorkflowState.Stage.COMPLETE&&state.stage!=ProfileWorkflowState.Stage.EXCLUDED)ready++;
-            if(state.reelCount<0&&state.stage!=ProfileWorkflowState.Stage.PROFILE&&state.stage!=ProfileWorkflowState.Stage.EXCLUDED)counts++;
+            if(state.reelCount<0&&state.stage!=ProfileWorkflowState.Stage.PROFILE&&state.canRunInBatch())counts++;
         }
         labels.add("Work · Ready for account reel analysis ("+ready+")");
         actions.add(()->{stageFilter=null;analysisReadyFilter=true;countNeededFilter=false;});
@@ -752,7 +752,7 @@ public final class MainActivity extends Activity {
     private void startSelectedReels(){
         if(selectedProfiles.isEmpty()){android.widget.Toast.makeText(this,"Select profiles first",android.widget.Toast.LENGTH_LONG).show();return;}
         List<Profile> sorted=new ArrayList<>();
-        for(Profile profile:loadedProfiles)if(selectedProfiles.contains(profile.normalizedUsername)&&!profile.details.optBoolean("excluded_from_collection"))sorted.add(profile);
+        for(Profile profile:loadedProfiles)if(isSelectedForBatch(profile))sorted.add(profile);
         sorted.sort((a,b)->{int ca=savedReelCount(a),cb=savedReelCount(b);return ca==cb?a.normalizedUsername.compareTo(b.normalizedUsername):Integer.compare(ca,cb);});
         List<String> owners=new ArrayList<>();for(Profile profile:sorted)owners.add(profile.normalizedUsername);
         try{
@@ -762,7 +762,7 @@ public final class MainActivity extends Activity {
     }
     private void startSelectedProfiles(){
         List<String> owners=new ArrayList<>();
-        for(Profile profile:loadedProfiles)if(selectedProfiles.contains(profile.normalizedUsername)&&!profile.details.optBoolean("excluded_from_collection"))owners.add(profile.normalizedUsername);
+        for(Profile profile:loadedProfiles)if(isSelectedForBatch(profile))owners.add(profile.normalizedUsername);
         if(owners.isEmpty()){android.widget.Toast.makeText(this,"Select active profiles first",android.widget.Toast.LENGTH_LONG).show();return;}
         ProfileAccessibilityService.stopCapture();
         ProfileAccessibilityService.prepareCaptureSession(this);
@@ -771,8 +771,7 @@ public final class MainActivity extends Activity {
     }
     private void startSelectedAnalysis(){
         List<Profile> selected=new ArrayList<>();
-        for(Profile profile:loadedProfiles)if(selectedProfiles.contains(profile.normalizedUsername)
-                &&!profile.details.optBoolean("excluded_from_collection"))selected.add(profile);
+        for(Profile profile:loadedProfiles)if(isSelectedForBatch(profile))selected.add(profile);
         if(selected.isEmpty()){android.widget.Toast.makeText(this,"Select active profiles first",android.widget.Toast.LENGTH_LONG).show();return;}
         // Known counts are useful for scheduling, never a prerequisite for capture.
         selected.sort((a,b)->{
@@ -786,11 +785,15 @@ public final class MainActivity extends Activity {
     }
     private void startSelectedCounts(){
         List<String> owners=new ArrayList<>();
-        for(Profile profile:loadedProfiles)if(selectedProfiles.contains(profile.normalizedUsername)&&ProfileWorkflowState.of(profile,catalogQueue).stage!=ProfileWorkflowState.Stage.EXCLUDED&&
+        for(Profile profile:loadedProfiles)if(isSelectedForBatch(profile)&&
                 ("complete".equals(profile.details.optString("capture_status"))||profile.details.optJSONObject("desktop_profile")!=null))owners.add(profile.normalizedUsername);
         if(owners.isEmpty()){android.widget.Toast.makeText(this,"Select profiles with saved profile details first",android.widget.Toast.LENGTH_LONG).show();return;}
         ProfileAccessibilityService.stopCapture();ProfileAccessibilityService.prepareCaptureSession(this);GridCountBatchRunner.arm(this,owners);
         startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
+    }
+    private boolean isSelectedForBatch(Profile profile) {
+        return selectedProfiles.contains(profile.normalizedUsername)
+                && ProfileWorkflowState.of(profile,catalogQueue).canRunInBatch();
     }
     private int savedReelCount(Profile profile){
         JSONObject analysis=profile.details.optJSONObject("complete_analysis");

@@ -364,11 +364,14 @@ final class ProfileDocuments {
     }
     static int retrySelected(Context context,List<String> owners)throws Exception{
         synchronized(LOCK){
+            PendingReels currentQueue=queue(context);
             int reset=0;
             for(String input:owners){
                 String owner=ProfileStore.normalizeUsername(input);
                 JSONObject old=records(context).get(owner);
                 if(old==null)continue;
+                Profile profile=Profile.fromJson(old.getJSONObject("profile"));
+                if(!ProfileWorkflowState.of(profile,currentQueue).canRunInBatch())continue;
                 JSONObject updated=new JSONObject(old.toString());
                 JSONArray entries=updated.getJSONArray("reels");boolean changed=false;
                 for(int i=0;i<entries.length();i++){

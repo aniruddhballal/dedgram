@@ -21,6 +21,13 @@ public final class PendingReelStore {
             while((n=in.read(b))!=-1){out.write(b,0,n);if(out.size()>4*1024*1024)throw new IOException("Queue exceeds 4 MB");}
             return new PendingReels(new String(out.toByteArray(),StandardCharsets.UTF_8));}
     }
+    static JSONObject nextRunnable(Context context, PendingReels queue) {
+        java.util.Set<String> skipped = new java.util.HashSet<>();
+        for (Profile profile : ProfileStore.read(context)) {
+            if (!ProfileWorkflowState.of(profile, queue).canRunInBatch()) skipped.add(profile.normalizedUsername);
+        }
+        return queue.next(skipped);
+    }
     public static synchronized void result(Context c,String url,String status,String detail,String capturedAt)throws Exception{
         if(ProfileDocuments.enabled(c)){ProfileDocuments.bootstrap(c);ProfileDocuments.queueResult(c,url,status,detail,capturedAt);return;}
         PendingReels q=read(c);

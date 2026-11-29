@@ -32,14 +32,21 @@ public class ProfileWorkflowStateTest {
         assertEquals(ProfileWorkflowState.Stage.EXCLUDED,ProfileWorkflowState.of(excluded,null).stage);
         assertEquals(ProfileWorkflowState.Issue.ACCOUNT_UNAVAILABLE,ProfileWorkflowState.of(excluded,null).issue);
     }
-    @Test public void desktopWorkflowFillsGapsWithoutOverridingPhoneQueue()throws Exception{
+    @Test public void importedCompletionSkipsEvenWithPendingPhoneUrls()throws Exception{
         Profile fromLaptop=profile("{\"desktop_workflow\":{\"profile_complete\":true,\"grid_complete\":true,\"reel_count\":2,\"urls_found\":2,\"collected\":2}}");
         assertEquals(ProfileWorkflowState.Stage.COMPLETE,ProfileWorkflowState.of(fromLaptop,null).stage);
-        assertEquals(ProfileWorkflowState.Stage.REEL_DETAILS,ProfileWorkflowState.of(fromLaptop,queue("collected",null)).stage);
+        assertFalse(ProfileWorkflowState.of(fromLaptop,queue("collected",null)).canRunInBatch());
+    }
+    @Test public void terminalAccountStatusSkipsButAFailedAttemptCanRetry()throws Exception{
+        Profile removed=profile("{\"desktop_workflow\":{\"account_status\":\"deleted_or_username_changed\"}}");
+        assertFalse(ProfileWorkflowState.of(removed,queue((String)null)).canRunInBatch());
+        Profile blocked=profile("{\"capture_status\":\"failed\",\"batch_issue\":\"Instagram login required\"}");
+        assertTrue(ProfileWorkflowState.of(blocked,null).canRunInBatch());
     }
     @Test public void unknownCountDoesNotBlockDirectReelWork()throws Exception{
         Profile captured=profile("{\"capture_status\":\"complete\",\"complete_analysis\":{\"status\":\"partial\",\"scan_complete\":false}}");
         assertEquals(ProfileWorkflowState.Stage.REEL_DETAILS,ProfileWorkflowState.of(captured,queue("collected",null)).stage);
         assertEquals(-1,ProfileWorkflowState.of(captured,queue("collected",null)).reelCount);
+        assertTrue(ProfileWorkflowState.of(captured,null).canRunInBatch());
     }
 }

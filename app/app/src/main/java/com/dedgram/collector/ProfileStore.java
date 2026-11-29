@@ -215,6 +215,20 @@ public final class ProfileStore {
         }
     }
 
+    static boolean canRunInBatch(Context context, String username) {
+        for (Profile profile : read(context)) {
+            if (!profile.normalizedUsername.equals(username)) continue;
+            try {
+                PendingReels queue = ProfileDocuments.enabled(context) || PendingReelStore.uri(context) != null
+                        ? PendingReelStore.read(context) : null;
+                return ProfileWorkflowState.of(profile, queue).canRunInBatch();
+            } catch (Exception error) {
+                return false;
+            }
+        }
+        return false;
+    }
+
     public static boolean addIfAbsent(Context context, String username) {
         return add(context, username) == SaveResult.ADDED;
     }

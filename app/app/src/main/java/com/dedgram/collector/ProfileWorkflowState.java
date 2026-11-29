@@ -14,13 +14,35 @@ public final class ProfileWorkflowState {
     private ProfileWorkflowState(Stage stage,Issue issue,int reelCount,int urlsFound,int collected,int partial,int failed,int deleted,int review,int pending){
         this.stage=stage;this.issue=issue;this.reelCount=reelCount;this.urlsFound=urlsFound;this.collected=collected;this.partial=partial;this.failed=failed;this.deleted=deleted;this.review=review;this.pending=pending;
     }
+    public boolean canRunInBatch() {
+        return stage != Stage.COMPLETE && stage != Stage.EXCLUDED;
+    }
+
+    private static boolean excluded(JSONObject details) {
+        if (details == null) return false;
+        String account = details.optString("account_status");
+        return details.optBoolean("excluded_from_collection") || details.optBoolean("excluded_from_analysis")
+                || "deleted".equals(account) || "renamed".equals(account) || "unavailable".equals(account)
+                || "deleted_or_username_changed".equals(account);
+    }
+
+    private static boolean desktopComplete(JSONObject workflow) {
+        if (workflow == null || !workflow.optBoolean("profile_complete") || !workflow.optBoolean("grid_complete")) return false;
+        int count = workflow.optInt("reel_count", -1);
+        int urls = workflow.optInt("urls_found", 0);
+        int handled = workflow.optInt("collected", 0) + workflow.optInt("deleted", 0);
+        return count >= 0 && urls >= count && handled >= urls
+                && workflow.optInt("pending") + workflow.optInt("partial") + workflow.optInt("failed") + workflow.optInt("review") == 0;
+    }
+
     public static ProfileWorkflowState of(Profile profile,PendingReels queue){
         JSONObject details=profile.details;
         JSONObject desktop=details.optJSONObject("desktop_profile");
         JSONObject workflow=details.optJSONObject("desktop_workflow");
         String account=details.optString("account_status",desktop==null?workflow==null?"":workflow.optString("account_status",""):desktop.optString("account_status",""));
-        boolean excluded=details.optBoolean("excluded_from_collection")||(workflow!=null&&workflow.optBoolean("excluded_from_collection"));
-        boolean unavailable="deleted".equals(account)||"renamed".equals(account)||"unavailable".equals(account);
+        boolean excluded=excluded(details)||excluded(desktop)||excluded(workflow);
+        boolean unavailable="deleted".equals(account)||"renamed".equals(account)||"unavailable".equals(account)
+                ||"deleted_or_username_changed".equals(account);
         int count=-1;
         if(details.has("reels_count")&&!details.isNull("reels_count"))count=details.optInt("reels_count",-1);
         else if(workflow!=null&&workflow.optBoolean("grid_complete"))count=workflow.optInt("reel_count",-1);
@@ -58,19 +80,20 @@ public final class ProfileWorkflowState {
         Stage stage;
         boolean profileDone="complete".equals(details.optString("capture_status"))||desktop!=null&&!desktop.isNull("fetched_at")||workflow!=null&&workflow.optBoolean("profile_complete");
         if(excluded)stage=Stage.EXCLUDED;
+        else if(desktopComplete(workflow))stage=Stage.COMPLETE;
         else if(!profileDone)stage=Stage.PROFILE;
         else if(count<0&&analysis==null&&urls==0)stage=Stage.GRID_COUNT;
         else if(count>0&&urls<count&&analysis==null)stage=Stage.REEL_URLS;
         else if(pending+partial+failed+review>0)stage=Stage.REEL_DETAILS;
-        else if(count==0||urls>=count&&good+deleted>=count)stage=Stage.COMPLETE;
+        else if(count==0||count>0&&urls>=count&&good+deleted>=count)stage=Stage.COMPLETE;
         else stage=Stage.REEL_DETAILS;
-        return new ProfileWorkflowState(stage,issue,count,urls,good,partial,failed,deleted,review,pending);
+        return new ProfileWorkflowState(stage,stage==Stage.COMPLETE?Issue.NONE:issue,count,urls,good,partial,failed,deleted,review,pending);
     }
     public String summary(){
         String stageLabel;
         switch(stage){case PROFILE:stageLabel="Profile details pending";break;case GRID_COUNT:stageLabel="Ready for reel analysis";break;
             case REEL_URLS:stageLabel="Ready for reel analysis";break;case REEL_DETAILS:stageLabel="Reel details pending";break;
             case COMPLETE:stageLabel="Complete";break;default:stageLabel="Excluded";}
-        return stageLabel+(reelCount>=0?" · "+reelCount+" reels":"")+(failed+partial+review>0?" · "+(failed+partial+review)+" need attention":"");
+        return stageLabel+(reelCount>=0?" · "+reelCount+" reels":"")+(canRunInBatch()&&failed+partial+review>0?" · "+(failed+partial+review)+" need attention":"");
     }
 }

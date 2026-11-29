@@ -34,9 +34,8 @@ public final class GridCountBatchRunner {
     private void next(){
         if(!running)return;
         while(index<names.size()){
-            String name=names.get(index);Profile profile=null;
-            for(Profile candidate:ProfileStore.read(context))if(candidate.normalizedUsername.equals(name)){profile=candidate;break;}
-            if(profile==null||profile.details.optBoolean("excluded_from_collection")){index++;continue;}
+            String name=names.get(index);
+            if(!ProfileStore.canRunInBatch(context,name)){index++;continue;}
             scrolls=0;total=-1;endReads=0;prior="";gridVerified=false;openedAt=SystemClock.elapsedRealtime();
             host.progress((index+1)+" / "+names.size()+" · Counting @"+name);
             host.open(name);handler.postDelayed(this::poll,1000);return;

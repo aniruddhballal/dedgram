@@ -59,9 +59,8 @@ public final class DirectAnalysisBatchRunner {
     private void next(){
         if(!running)return;
         while(index<names.size()){
-            String name=names.get(index);Profile profile=null;
-            for(Profile entry:ProfileStore.read(context))if(name.equals(entry.normalizedUsername)){profile=entry;break;}
-            if(profile==null||profile.details.optBoolean("excluded_from_collection")){index++;continue;}
+            String name=names.get(index);
+            if(!ProfileStore.canRunInBatch(context,name)){index++;continue;}
             analyzing=false;stable="";stableReads=0;openedAt=SystemClock.elapsedRealtime();
             host.progress((index+1)+" / "+names.size()+" · Opening @"+name);
             host.open(name);handler.postDelayed(this::poll,800);return;
