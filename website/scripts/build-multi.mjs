@@ -200,6 +200,8 @@ const profileLevelProfiles = [
   'gifted.camille_692',
   'emilily_ss',
   'dina4988542',
+  'maxfuiii',
+  'wwwss.14',
 ];
 const retainedMetricProfiles = ['jellyfish.m3mes', 'prxctm0l', 'coopyyz', 'extreme_laugh_07', 'dank.meemz420', 'bollyxedit.7', 'funny.exe07'];
 const retainedMetricSet = new Set(retainedMetricProfiles);
