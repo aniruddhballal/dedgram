@@ -134,8 +134,15 @@ if (timelineData) {
     const points = filtered.map((item, index) => ({ ...item, x: 60 + index / Math.max(filtered.length - 1, 1) * 840, y: 220 - item.count / max * 170 }));
     line.setAttribute('d', points.map((point, index) => `${index ? 'L' : 'M'}${point.x.toFixed(1)},${point.y.toFixed(1)}`).join(' '));
     pointsLayer.innerHTML = points.map((point) => `<circle class="timeline-point" cx="${point.x.toFixed(1)}" cy="${point.y.toFixed(1)}" r="${point.count ? 4 : 2}" tabindex="0" data-day="${point.day}" data-count="${point.count}"></circle>`).join('');
-    const labels = points.filter((_, index) => index === 0 || index === points.length - 1 || index === Math.floor((points.length - 1) / 2));
-    labelsLayer.innerHTML = labels.map((point) => `<text class="timeline-x-label" x="${point.x.toFixed(1)}" y="258">${point.day}</text>`).join('');
+    const labelDate = (day) => new Intl.DateTimeFormat('en-IN', { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${day}T00:00:00Z`));
+    const tickPoints = points.filter((point, index) => {
+      if (index === 0 || index === points.length - 1) return true;
+      const day = Number(point.day.slice(8, 10)), month = Number(point.day.slice(5, 7));
+      if (range === '30') return day === 1 || day % 7 === 0;
+      if (range === '90' || range === '180') return day <= 2;
+      return day <= 2 && [1, 4, 7, 10].includes(month);
+    });
+    labelsLayer.innerHTML = tickPoints.map((point) => `<text class="timeline-x-label" x="${point.x.toFixed(1)}" y="258">${labelDate(point.day)}</text>`).join('');
     gridLayer.innerHTML = [0, .5, 1].map((ratio) => `<line class="timeline-grid-line" x1="60" y1="${220 - ratio * 170}" x2="900" y2="${220 - ratio * 170}"></line><text class="timeline-y-label" x="45" y="${225 - ratio * 170}">${format(Math.round(max * ratio))}</text>`).join('');
     chart.querySelectorAll('.timeline-point').forEach((point) => {
       const show = () => { const unit = mode === 'profiles' ? 'profile' : mode === 'average' ? 'reels / profile' : 'reel'; tooltip.textContent = `${labelDate(point.dataset.day)} · ${format(Number(point.dataset.count))} ${unit}${mode === 'average' || Number(point.dataset.count) === 1 ? '' : 's'}${mode === 'reels' ? ' posted' : ''}`; };
