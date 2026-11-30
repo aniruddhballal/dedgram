@@ -315,16 +315,20 @@ for (const reel of completeReels) {
   const day = typeof reel.date === 'string' && /^\d{4}-\d{2}-\d{2}/.test(reel.date) ? reel.date.slice(0, 10) : null;
   if (day) reelDateCounts.set(day, (reelDateCounts.get(day) || 0) + 1);
 }
-const reelTimelineRows = [...reelDateCounts].sort(([a], [b]) => a.localeCompare(b));
-const timelineMax = Math.max(...reelTimelineRows.map(([, count]) => count), 1);
+const datedTimelineDays = [...reelDateCounts.keys()].sort();
+const reelTimelineRows = [];
+if (datedTimelineDays.length) {
+  const start = new Date(`${datedTimelineDays[0]}T00:00:00Z`), end = new Date(`${datedTimelineDays.at(-1)}T00:00:00Z`);
+  for (const cursor = new Date(start); cursor <= end; cursor.setUTCDate(cursor.getUTCDate() + 1)) {
+    const day = cursor.toISOString().slice(0, 10);
+    reelTimelineRows.push([day, reelDateCounts.get(day) || 0]);
+  }
+}
 const timelinePoints = reelTimelineRows.map(([day, count], index) => {
   const x = 60 + (index / Math.max(reelTimelineRows.length - 1, 1)) * 840;
-  const y = 220 - (count / timelineMax) * 170;
-  return { day, count, x, y };
+  return { day, count, x };
 });
-const timelinePath = timelinePoints.map((point, index) => `${index ? 'L' : 'M'}${point.x.toFixed(1)},${point.y.toFixed(1)}`).join(' ');
-const timelineLabels = timelinePoints.filter((_, index) => index === 0 || index === timelinePoints.length - 1 || index === Math.floor((timelinePoints.length - 1) / 2));
-const reelTimelineChart = `<section class="timeline-section"><div class="section-head"><div><span class="overline">PUBLICATION TIMELINE</span><h2>Reels posted over time</h2><p>Daily count of completed reel records with a saved publication date.</p></div><strong class="timeline-total">${fmt(completeReels.filter((reel) => typeof reel.date === 'string' && /^\d{4}-\d{2}-\d{2}/.test(reel.date)).length)} dated reels</strong></div>${timelinePoints.length ? `<div class="timeline-chart"><svg viewBox="0 0 960 260" role="img" aria-label="Number of reels posted per day"><line class="timeline-axis" x1="60" y1="220" x2="900" y2="220"></line><line class="timeline-axis" x1="60" y1="50" x2="60" y2="220"></line><text class="timeline-y-label" x="45" y="55">${fmt(timelineMax)}</text><text class="timeline-y-label" x="45" y="225">0</text><path class="timeline-line" d="${timelinePath}"></path>${timelinePoints.map((point) => `<circle class="timeline-point" cx="${point.x.toFixed(1)}" cy="${point.y.toFixed(1)}" r="3"><title>${esc(point.day)}: ${fmt(point.count)} reels</title></circle>`).join('')}${timelineLabels.map((point) => `<text class="timeline-x-label" x="${point.x.toFixed(1)}" y="245">${esc(point.day)}</text>`).join('')}</svg></div>` : '<p class="muted">No saved publication dates are available yet.</p>'}</section>`;
+const reelTimelineChart = `<section class="timeline-section"><div class="section-head"><div><span class="overline">PUBLICATION TIMELINE</span><h2>Reels posted over time</h2><p>Daily count of completed reel records with a saved publication date.</p></div><strong class="timeline-total">${fmt(completeReels.filter((reel) => typeof reel.date === 'string' && /^\d{4}-\d{2}-\d{2}/.test(reel.date)).length)} dated reels</strong></div>${timelinePoints.length ? `<div class="timeline-controls" role="group" aria-label="Timeline range">${[['30','1M'],['90','3M'],['180','6M'],['365','1Y'],['all','All']].map(([value, label], index) => `<button type="button" data-timeline-range="${value}" aria-pressed="${index === 4}">${label}</button>`).join('')}</div><div class="timeline-chart" id="reel-timeline-chart"><svg viewBox="0 0 960 300" role="img" aria-label="Number of reels posted per day"><g id="timeline-grid"></g><path id="timeline-line" class="timeline-line"></path><g id="timeline-points"></g><g id="timeline-labels"></g></svg><div id="timeline-tooltip" class="timeline-tooltip" role="status" aria-live="polite"></div></div><script type="application/json" id="reel-timeline-data">${esc(JSON.stringify(reelTimelineRows))}</script>` : '<p class="muted">No saved publication dates are available yet.</p>'}</section>`;
 const reviewReels = publishedReelRows.filter((item) => !isCompleteReel(item) && !isResolvedReel(item));
 const totalMetric = (rows, key) => rows.reduce((sum, row) => sum + (numberMetric(row[key]) || 0), 0);
 const measuredMetric = (rows, key) => rows.filter((row) => numberMetric(row[key]) !== null);
