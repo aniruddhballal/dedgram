@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.7 - Find offscreen Copy link in the Instagram Share sheet
+
+Reel URL capture now searches the Share sheet's horizontal action row in both directions for the labeled Copy link control. The action order is not assumed. The URL still requires a fresh clipboard observation and matching reel before and after copying. Version code is 30107.
+
+Unit tests and optimized preview build pass. `app/dedgram.apk` is the 3.1.7 preview APK (SHA-256 `c2c5e9b716f8216061989c927759928da7dc55380391d02050fb530c65a604f8`). Its signing certificate differs from the installed 3.1.6 app, so it cannot upgrade that installation in place. The original signing keystore is required for a data-preserving phone upgrade.
+
 ## 3.1.6 - Resume saved reel blocks with entry and exit checks
 
 After matching one saved complete reel URL, account analysis skips the remaining consecutive complete captures in saved order without copying intermediate URLs. It verifies the block’s exit URL before accepting skipped coverage, then collects new or incomplete reels normally. A mismatched, unreadable or missing exit saves a visible Resume verification failed issue and advances the batch to its next account. Checkpoints distinguish individually verified URLs from positions inferred between matching endpoints. Canceling mid-skip does not confirm the skipped middle. Version code is 30106.
