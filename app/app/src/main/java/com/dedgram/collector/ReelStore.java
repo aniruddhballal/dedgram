@@ -60,6 +60,22 @@ public final class ReelStore {
         }
     }
 
+    /** Loads one account once at analysis start, avoiding a catalog read for every skipped reel. */
+    static List<Reel> readForProfile(Context context, String username) throws Exception {
+        synchronized (LOCK) {
+            String owner = ProfileStore.normalizeUsername(username);
+            if (ProfileDocuments.enabled(context)) {
+                ProfileDocuments.bootstrap(context);
+                return ProfileDocuments.captures(context, owner);
+            }
+            List<Reel> all = read(context);
+            if (readFailed) throw new IOException("Saved reel data could not be read");
+            List<Reel> result = new ArrayList<>();
+            for (Reel reel : all) if (owner.equals(ProfileStore.normalizeUsername(reel.account))) result.add(reel);
+            return result;
+        }
+    }
+
     public static boolean addOrReplace(Context context, Reel reel) {
         synchronized (LOCK) {
             if(ProfileDocuments.enabled(context))try{

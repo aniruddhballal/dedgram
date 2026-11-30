@@ -10,9 +10,11 @@ public final class CompleteAnalysisRunner {
         boolean checkpoint(String username,org.json.JSONObject state);
         void progress(String text);void finished(String message,boolean complete);
         default boolean back(){return false;}
+        default void reused(){}
     }
     private final Handler handler;private final Host host;
     private CompleteAnalysisRun run;
+    private AnalysisResumeState resume;
     private boolean running,capturing;
     private String phase="",stable="",lastSignature="",lastContentIdentity="";
     private int attempts,logicalPosition,activePosition=-1,lastCount=-1,eventCount=-1,eventIndex=-1,terminalChecks,duplicates,captureGeneration,rewinds,recoveredPanels;
@@ -21,7 +23,22 @@ public final class CompleteAnalysisRunner {
     public boolean isRunning(){return running;}
     public boolean isCapturing(){return running&&capturing;}
     public boolean awaitingProfile(){return running&&phase.equals("profile");}
-    public void start(){if(running)return;running=true;phase="profile";host.progress("Capturing profile");host.profile();}
+    public void start(){start(null);}
+    void start(AnalysisResumeState resume){
+        if(running)return;
+        this.resume=resume;running=true;phase="profile";
+        if(resume!=null && resume.hasCompleteProfile()){
+            AccessibilityNodeInfo root=host.root();
+            boolean verified=root!=null && ProfileAccessibilityExtractor.snapshot(root).isHeader(resume.username);
+            if(root!=null)root.recycle();
+            if(!verified){stop("Saved profile does not match the visible account header.");return;}
+            run=new CompleteAnalysisRun(resume.username,true);
+            run.savedCodes.addAll(resume.savedCodes);
+            host.progress("@"+resume.username+" · Reusing saved profile; "+resume.savedCodes.size()+" saved reels to check");
+            openGrid();return;
+        }
+        host.progress("Capturing profile");host.profile();
+    }
     public void cancel(String reason){if(running)stop(reason);}
     public void observeScroll(int count,int from,int to){
         if(!running || capturing || phase.equals("profile") || phase.equals("grid"))return;
@@ -32,8 +49,13 @@ public final class CompleteAnalysisRunner {
     public void profileFinished(ProfileCaptureRecord profile,boolean saved){
         if(!awaitingProfile())return;
         if(profile==null || !saved){stop("Profile capture could not be saved.");return;}
+        if(resume!=null && !resume.username.equals(profile.username)){stop("Captured profile does not match the selected account.");return;}
         run=new CompleteAnalysisRun(profile.username,!profile.hasFailures());
+        if(resume!=null)run.savedCodes.addAll(resume.savedCodes);
         if(!profile.json.isNull("navigation_error")){stop("Profile navigation failed; reels were not opened.");return;}
+        openGrid();
+    }
+    private void openGrid(){
         phase="grid";run.phase="reel_grid";if(!checkpoint())return;
         AccessibilityNodeInfo root=host.root();
         boolean opened=root!=null && ProfileAccessibilityExtractor.snapshot(root).isHeader(run.username) && CompleteAnalysisExtractor.openReels(root);
@@ -89,18 +111,34 @@ public final class CompleteAnalysisRunner {
         lastCount=view.count>0?view.count:eventCount;
         if(activePosition!=logicalPosition){root.recycle();stop("Viewer position skipped or repeated; total remains unverified.");return;}
         lastSignature=view.signature;lastContentIdentity=view.contentIdentity;root.recycle();capturing=true;phase="capture";run.phase="reel_capture";
-        int generation=++captureGeneration;progress("Capturing reel "+(run.codes.size()+1));host.reel();
+        int generation=++captureGeneration;progress((resume!=null && !resume.savedCodes.isEmpty()?"Checking saved URL for reel ":"Capturing reel ")+(logicalPosition+1));host.reel();
         handler.postDelayed(()->{if(running && capturing && generation==captureGeneration)stop("Reel capture timed out; partial progress is saved.");},90_000L);
     }
-    public void reelFinished(Reel reel,boolean saved){
+    /** Called only after Share/Copy link has verified return to the same live reel. */
+    public boolean reuseSavedReel(String verifiedUrl,String owner){
+        if(!isCapturing() || resume==null)return false;
+        Reel saved=resume.reusable(verifiedUrl,owner);
+        if(saved==null)return false;
+        host.reused();
+        reelFinished(saved,true,true);
+        return true;
+    }
+    public void capturingFreshReel(){
+        if(isCapturing())progress("Capturing new or incomplete reel "+(logicalPosition+1));
+    }
+    public void reelFinished(Reel reel,boolean saved){reelFinished(reel,saved,false);}
+    private void reelFinished(Reel reel,boolean saved,boolean reused){
         if(!isCapturing())return;capturing=false;
         if(!saved){stop("Reel save failed; capture stopped before advancing.");return;}
         try{
             if(!run.accept(reel,activePosition)){if(++duplicates>1){stop("Repeated reels encountered without a verified end.");return;}}
-            else duplicates=0;
+            else {
+                duplicates=0;
+                if(reused)run.reusedCount++;else run.freshCaptureCount++;
+            }
         }catch(Exception invalid){stop(invalid.getMessage());return;}
         if(reel.navigationError!=null){stop("Reel navigation failed; captured data is saved.");return;}
-        run.phase="advancing";if(!checkpoint())return;progress("Reel saved");reset();terminalChecks=0;lastTerminalAt=0;later(this::advance);
+        run.phase="advancing";if(!checkpoint())return;progress(reused?"Already saved · skipping caption and metrics":"New capture saved");reset();terminalChecks=0;lastTerminalAt=0;later(this::advance);
     }
     private void advance(){
         AccessibilityNodeInfo root=host.root();
@@ -142,12 +180,16 @@ public final class CompleteAnalysisRunner {
     private void finishScan(int count,String evidence){
         run.total=count;run.phase="finished";run.status=run.profileComplete&&run.fieldErrors==0?"complete":"partial";run.note=evidence;
         if(!checkpoint())return;running=false;capturing=false;
-        host.finished(count+" reels captured"+(run.status.equals("complete")?" · complete":" · some fields need attention"),run.status.equals("complete"));
+        host.finished(count+" reels verified · "+run.reusedCount+" reused · "+run.freshCaptureCount+" captured"+(run.status.equals("complete")?" · complete":" · some fields need attention"),run.status.equals("complete"));
     }
-    private void progress(String action){host.progress("@"+run.username+" · "+run.codes.size()+" reels captured"+(run.fieldErrors>0?" · "+run.fieldErrors+" with errors":"")+"\n"+action);}
+    private void progress(String action){
+        host.progress("@"+run.username+" · "+run.savedCodes.size()+" saved\n"
+                +run.reusedCount+" reused · "+run.freshCaptureCount+" captured · "+run.codes.size()+" checked\n"+action
+                +(run.fieldErrors>0?" · "+run.fieldErrors+" with errors":""));
+    }
     private void stop(String reason){
         if(!running)return;running=false;capturing=false;
         if(run!=null){run.status="partial";run.phase="stopped";run.note=reason;run.total=null;host.checkpoint(run.username,run.json());}
-        host.finished((run==null?"Analysis stopped":run.codes.size()+" reels captured · partial")+"\n"+reason,false);
+        host.finished((run==null?"Analysis stopped":run.savedCodes.size()+" saved · "+run.reusedCount+" reused · partial")+"\n"+reason,false);
     }
 }

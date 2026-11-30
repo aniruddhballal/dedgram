@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.5 - Reuse saved captures when resuming account analysis
+
+Account analysis reuses a successful saved profile after verifying the account header and checks saved reel captures by account and verified canonical URL. Matching complete captures skip caption/date/metrics work and capture rewrites; new or incomplete records receive a full capture. Resume loads the account’s saved captures once and preserves their original observation times. Progress and checkpoints distinguish saved, reused, fresh captures and current verified coverage. Reordered or newly pinned reels are checked individually; no position-based blind skipping is used, and old checkpoint counts cannot establish a current total. Version code is 30105.
+
+Validation: 174 unit tests pass, including 100 saved / 120 current reels, reordered or newly pinned reels, interrupted resumes, incomplete captures, unchanged original observations and unverified totals. Optimized preview build and lint pass (zero errors, 38 warnings). `app/dedgram.apk` reports 3.1.5 / 30105 and verifies with the same signing key as 3.1.4. APK SHA-256: `7e6183edf463f402704d7ed209deb21eae0a48f4f65e35aa5c8778d532e45096`.
+
 ## 3.1.4 - Start all capture actions inside dedgram
 
 Removes Quick Ball, its floating action menu, position handling, saved-profile highlighting and haptic feedback. Profile details and account analysis start from the workspace Run menu. Each expanded profile now offers Add reels to paste validated reel URLs into its queue, then Run reel URLs starts collection. Automatic runs retain progress and Stop controls. Updated app guidance and accessibility description; removed the unused vibration permission. Version code is 30104.

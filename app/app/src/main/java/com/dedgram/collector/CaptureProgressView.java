@@ -28,7 +28,7 @@ final class CaptureProgressView extends LinearLayout {
         stop=text("\u25a0",14,0xFFE7EBF0);stop.setGravity(Gravity.CENTER);stop.setContentDescription("Stop "+title.toLowerCase(java.util.Locale.ROOT));
         stop.setBackground(new android.graphics.drawable.RippleDrawable(android.content.res.ColorStateList.valueOf(0x33FFFFFF),null,null));
         stop.setOnClickListener(v->onStop.run());header.addView(stop,new LayoutParams(dp(44),dp(44)));addView(header);
-        detail=text("Preparing",12,0xFFBBC3CE);detail.setMaxLines(2);detail.setEllipsize(TextUtils.TruncateAt.END);
+        detail=text("Preparing",12,0xFFBBC3CE);detail.setMaxLines(4);detail.setEllipsize(TextUtils.TruncateAt.END);
         LayoutParams caption=new LayoutParams(-1,-2);caption.rightMargin=dp(8);addView(detail,caption);
         progress=new ProgressBar(context,null,android.R.attr.progressBarStyleHorizontal);progress.setMax(1000);
         progress.setProgressTintList(android.content.res.ColorStateList.valueOf(0xFFE3E9F1));

@@ -65,6 +65,17 @@ public class ProfileDetailsViewTest {
         View complete=ProfileDetailsView.create(RuntimeEnvironment.getApplication(),record.finish());
         assertNotNull(find(complete,"Total reels · 11"));assertNull(find(complete,"Reels captured · 7 (partial count)"));
     }
+    @Test public void resumeDistinguishesSavedHistoryFromCurrentVerifiedCoverage()throws Exception {
+        ProfileCaptureRecord record=new ProfileCaptureRecord("owner");
+        record.json.put("complete_analysis",new JSONObject().put("status","partial")
+                .put("captured_count",10).put("saved_count",100).put("reused_count",10)
+                .put("fresh_capture_count",0).put("total_reels",JSONObject.NULL));
+        View content=ProfileDetailsView.create(RuntimeEnvironment.getApplication(),record.finish());
+        assertNotNull(find(content,"Verified this run · 10 (total unconfirmed)"));
+        assertNotNull(find(content,"Saved reel records · 100"));
+        assertNotNull(find(content,"This run · 10 reused · 0 captured"));
+        assertNull(find(content,"Total reels · 100"));
+    }
     private TextView find(View view,String text){
         if(view instanceof TextView && ((TextView)view).getText().toString().equals(text))return (TextView)view;
         if(view instanceof ViewGroup){ViewGroup group=(ViewGroup)view;for(int i=0;i<group.getChildCount();i++){TextView found=find(group.getChildAt(i),text);if(found!=null)return found;}}

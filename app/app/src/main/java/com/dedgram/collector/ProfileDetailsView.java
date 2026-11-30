@@ -61,7 +61,15 @@ public final class ProfileDetailsView {
         if(analysis!=null){
             String state=analysis.optString("status","partial");
             text(context,content,"Complete analysis · "+(state.equals("complete")?"Complete":state.equals("running")?"Scan unfinished":"Partial"),12,state.equals("complete")?0xFF166534:ERROR,true);
-            text(context,content,analysis.isNull("total_reels")?"Reels captured · "+analysis.optInt("captured_count")+" (partial count)":"Total reels · "+analysis.optInt("total_reels"),12,Color.BLACK,true);
+            String inventory;
+            if(!analysis.isNull("total_reels"))inventory="Total reels · "+analysis.optInt("total_reels");
+            else if(analysis.has("saved_count"))inventory="Verified this run · "+analysis.optInt("captured_count")+" (total unconfirmed)";
+            else inventory="Reels captured · "+analysis.optInt("captured_count")+" (partial count)";
+            text(context,content,inventory,12,Color.BLACK,true);
+            if(analysis.has("saved_count")) {
+                text(context,content,"Saved reel records · "+analysis.optInt("saved_count"),12,Color.BLACK,true);
+                text(context,content,"This run · "+analysis.optInt("reused_count")+" reused · "+analysis.optInt("fresh_capture_count")+" captured",12,MUTED,false);
+            }
             int errors=analysis.optInt("reels_with_errors");if(errors>0)text(context,content,"Reels with field errors · "+errors,12,ERROR,true);
             if(state.equals("partial") && !string(analysis,"detail").isEmpty())text(context,content,string(analysis,"detail"),12,ERROR,false);
             if(analysis.has("updated_at_epoch_ms"))text(context,content,"Analysis updated · "+dateTime(string(analysis,"updated_at_epoch_ms")),11,MUTED,false);

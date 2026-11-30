@@ -289,11 +289,20 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         if(reelCaptureInProgress || (profileCapture!=null && profileCapture.isRunning()) || (pendingQueue!=null && pendingQueue.isRunning()) || (completeAnalysis!=null && completeAnalysis.isRunning())){
             showProfileStatus("Capture is already running",false);return;
         }
+        String username=directAnalysisBatch==null?"":directAnalysisBatch.currentUsername();
+        if(username.isEmpty()){showProfileStatus("Select an account analysis run in dedgram first",true);return;}
+        final AnalysisResumeState resume;
+        try { resume=AnalysisResumeState.load(getApplicationContext(),username); }
+        catch(Exception failure){
+            showMessage("Could not load saved analysis: "+failure.getMessage());
+            stopCaptureSession();return;
+        }
         removeProfileStatus();
         completeAnalysis=new CompleteAnalysisRunner(mainHandler,new CompleteAnalysisRunner.Host(){
             public AccessibilityNodeInfo root(){return currentInstagramRoot();}
             public void profile(){captureCurrentProfile();}
             public void reel(){reelCaptureInProgress=true;captureCurrentReel(0);}
+            public void reused(){reelCaptureInProgress=false;}
             public boolean back(){return performGlobalAction(GLOBAL_ACTION_BACK);}
             public boolean checkpoint(String username,org.json.JSONObject state){return ProfileStore.saveAnalysis(getApplicationContext(),username,state);}
             public void progress(String text){updateAnalysisProgress(text);}
@@ -311,7 +320,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                     directAnalysisBatch.finished(message,limited);
                 }
             }
-        });completeAnalysis.start();
+        });completeAnalysis.start(resume);
     }
     private void updateAnalysisProgress(String message){
         if(windowManager==null)return;
@@ -482,6 +491,10 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                     }catch(Exception invalid){reel.url="";reel.shortcode="";reel.urlError="Copied reel URL was invalid.";}
                 }
                 if(!returned){reel.navigationError=error;reel.captureStage="url_failed";saveReel(reel);return;}
+                if(reel.urlError==null && completeAnalysis!=null
+                        && completeAnalysis.reuseSavedReel(reel.url,reel.account))return;
+                if(completeAnalysis!=null && completeAnalysis.isCapturing())
+                    completeAnalysis.capturingFreshReel();
                 beginReelDetails(reel);
             }
         },fingerprint);

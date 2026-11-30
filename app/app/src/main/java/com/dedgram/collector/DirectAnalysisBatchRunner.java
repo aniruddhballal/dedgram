@@ -53,6 +53,7 @@ public final class DirectAnalysisBatchRunner {
         }catch(Exception ignored){return null;}
     }
     public boolean isRunning(){return running;}
+    String currentUsername(){return running && analyzing && index<names.size()?names.get(index):"";}
     public boolean isNavigating(){return running&&!analyzing&&SystemClock.elapsedRealtime()-openedAt<8000;}
     public void start(){running=true;handler.post(this::next);}
     public void stop(){running=false;handler.removeCallbacksAndMessages(null);}

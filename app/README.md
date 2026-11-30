@@ -8,6 +8,14 @@ The app has one profile-centered workspace. Connect the exact `Documents/dedgram
 
 Each account has a profile-details JSON under `Documents/dedgram/profiles/` and a reel-data JSON under `Documents/dedgram/reels/`. The app verifies writes and does not retain older copies. See [pipeline storage design](PIPELINE_STORAGE_DESIGN.md). The sections below document earlier 3.0.0 and 2.x behavior where they mention separate tabs or shared files.
 
+## Resume interrupted account analysis
+
+Select an unfinished account and choose **Run → Analyze selected accounts** again. The app reuses a successful saved profile after verifying the visible account header. It loads that account’s actual saved reel captures once, then scans the current account list from the beginning. Each reel’s URL is verified with the existing Share → Copy link flow before a complete matching capture can be reused. Saved reels skip caption expansion, date/metrics collection, and capture rewrites. New reels and partial or failed captures receive a full capture. Original saved observation times are preserved; reused metrics are not refreshed.
+
+Matching by URL works even when reels are newly pinned, reordered or removed. A position jump with only two boundary checks could miss new content within the skipped range, so resume still pages through saved reels and checks their identities. This saves full capture work rather than promising an instant jump to reel N. Missing capture files, unverified URLs and records belonging to other accounts are never skipped based on checkpoint counts alone.
+
+Progress shows saved records, reused records, full captures and checked positions separately. A new checkpoint includes `saved_count`, `reused_count` and `fresh_capture_count`; `captured_count`, `captured_shortcodes` and `visited_positions` describe verified coverage in the current scan. A prior saved-record count does not establish a current total: the app still requires full position coverage and repeated stable end evidence. Another interruption keeps the saved captures reusable on the next run. **Run profile details** remains available when you want fresh profile data.
+
 ## Current features
 
 - The header identifies dedgram as **BOT SCRAPER** and shows total saved profiles and reels beneath the version number, independently of the selected catalog or search filter.
@@ -67,7 +75,7 @@ Version 2.6.1 confines About-page scrolling to its visible content container. In
 
 Choose **Analyze selected accounts** from dedgram’s Run menu. The run opens the profile, captures its details, opens that account's Reels tab, returns a previously scrolled grid toward its beginning, opens the first reel, then repeatedly invokes the existing full reel capture and pages forward using Instagram's accessibility actions. Displayed ordering is retained, including pinned items. No production coordinate gestures are used.
 
-The progress panel shows the account and unique reels saved; tap it to stop the capture session. Profile, individual-reel, pending-queue and complete-analysis workflows are serialized. A changed owner, ad interruption, access gate, save failure, unknown navigation state or unsupported next action stops the analysis with partial progress. Previous valid reel records remain saved and are updated by canonical shortcode on a later run. A later run starts at the first reel; this is not a resume-from-last-position queue.
+The progress panel shows the account, saved records and reused/fresh capture counts; its dedicated Stop button ends the capture session. Profile, individual-reel, pending-queue and complete-analysis workflows are serialized. A changed owner, ad interruption, access gate, save failure, unknown navigation state or unsupported next action stops the analysis with partial progress. Previous valid reel records remain saved and are updated by canonical shortcode on a later run. A later run starts at the first reel and reuses successful saved captures by verified URL, as described above.
 
 Each accepted reel is saved durably before incrementing the count. `profiles.json` stores `complete_analysis` checkpoints with `captured_count`, unique `captured_shortcodes`, `visited_positions`, field-error count, status, phase and timestamps. For example, stopping while reel 8 is being processed after seven successful saves retains seven records and a partial count of seven. The current unfinished reel is not counted. Closing Instagram, locking the phone, Stop and the existing 30-minute session deadline all preserve partial state.
 

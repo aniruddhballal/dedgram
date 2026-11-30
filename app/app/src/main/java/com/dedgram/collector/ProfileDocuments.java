@@ -485,6 +485,20 @@ final class ProfileDocuments {
             return result;
         }
     }
+    static List<Reel> captures(Context context, String username) throws Exception {
+        synchronized (LOCK) {
+            List<Reel> result = new ArrayList<>();
+            JSONObject document = records(context).get(ProfileStore.normalizeUsername(username));
+            if (document == null) return result;
+            JSONArray entries = document.optJSONArray("reels");
+            if (entries != null) for (int i = 0; i < entries.length(); i++) {
+                JSONObject saved = entries.getJSONObject(i).optJSONObject("capture");
+                if (saved != null) result.add(Reel.fromJson(saved));
+            }
+            return result;
+        }
+    }
+
     private static void saveUnlinked(Context context,Reel capture)throws Exception{
         String owner=ProfileStore.normalizeUsername(capture.account);
         JSONObject current=records(context).get(owner);
