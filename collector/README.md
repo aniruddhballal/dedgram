@@ -1,5 +1,18 @@
 # Instagram collector and local workspace
 
+## Import the current phone data layout
+
+Copy `Documents/dedgram` from the phone, then preview and apply the import from the repository root:
+
+```sh
+node collector/scripts/import-android-data.mjs --source=/path/to/dedgram
+node collector/scripts/import-android-data.mjs --source=/path/to/dedgram --apply
+```
+
+This supports the current `profiles/profile-*.json` and `reels/reels-*.json` folders. It validates every account, reel URL and capture checkpoint before writing. New profiles and reel URLs do not require an existing desktop inventory. It updates the shared catalog/index, database profile/reel mirrors, collector records, CSV/HTML reports and database import metadata. Original files, hashes and an import manifest are archived under `collector/data/imports/android/`; before/after snapshots preserve affected collector records.
+
+Newer observations replace older ones without discarding valid existing fields or historical reel URLs. Unknown account totals remain unknown; a saved count or stale running checkpoint cannot establish scan completion. Native partial fields remain partial even when the collector's core metrics are present. Reimporting the same snapshot is a no-op. The import is local and does not scrape Instagram, modify the phone, or publish the website.
+
 ## Import saved Android reel captures
 
 Copy `Documents/dedgram/reels.json` and `pending_reels.json` from the phone into a local folder, then preview the offline merge from the repository root:
