@@ -4,10 +4,17 @@ import { fileURLToPath } from 'node:url';
 import { normalizeReelDate } from '../lib/reel-date.mjs';
 import { savedReelRows } from '../lib/saved-observations.mjs';
 import { summarizeProfileTable } from '../lib/profile-totals.mjs';
+import { geoNaturalEarth1, geoPath } from 'd3-geo';
+import { feature } from 'topojson-client';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const source = join(root, 'snapshot');
 const output = join(root, 'dist');
+const worldTopology = JSON.parse(await readFile(resolve(root, 'node_modules/world-atlas/countries-110m.json'), 'utf8'));
+const worldFeatures = feature(worldTopology, worldTopology.objects.countries).features;
+const worldProjection = geoNaturalEarth1().fitSize([960, 380], { type: 'FeatureCollection', features: worldFeatures });
+const worldPath = geoPath(worldProjection);
+const worldMapPaths = worldFeatures.map((country) => `<path class="world-country" d="${worldPath(country)}"></path>`).join('');
 const fullProfiles = [
   'pexe.bh',
   'pigeon.flac',
@@ -331,7 +338,20 @@ const countValues = (values) => Object.entries(values.reduce((counts, value) => 
   if (value) counts[value] = (counts[value] || 0) + 1;
   return counts;
 }, {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+const knownCountry = (value) => typeof value === 'string' && Boolean(value.trim())
+  && !/^(?:not shared|not shown|not available|unavailable|unknown|n\/?a|none|[-–—])$/i.test(value.trim());
 const countryRows = countValues(publishedSnapshotProfiles.map((username) => snapshotData.get(username).profile.account_based_in));
+const countryCentroids = { India:[77,22], 'United States':[-100,38], Canada:[-106,57], Mexico:[-102,23], Brazil:[-52,-10], Argentina:[-64,-34], Colombia:[-74,4], Peru:[-76,-10], Russia:[90,60], China:[104,35], Japan:[138,36], Uzbekistan:[64,41], Pakistan:[69,30], Bangladesh:[90,24], Indonesia:[117,-2], Australia:[134,-25], 'United Kingdom':[-3,55], France:[2,46], Germany:[10,51], Spain:[-4,40], Italy:[12,42], Turkey:[35,39], Egypt:[30,27], Nigeria:[8,9], 'South Africa':[24,-30], Kenya:[37,0], Ukraine:[32,49] };
+const countryMetricMap = new Map();
+for (const { profile, observations } of profileTableData) {
+  const country = profile.account_based_in;
+  if (!knownCountry(country)) continue;
+  const row = countryMetricMap.get(country) || { name: country, profiles: 0, comments: 0, likes: 0, views: 0 };
+  row.profiles += 1;
+  for (const field of ['comments', 'likes', 'views']) row[field] += totalMetric(observations, field);
+  countryMetricMap.set(country, row);
+}
+const countryMetricRows = [...countryMetricMap.values()].sort((a, b) => b.profiles - a.profiles || a.name.localeCompare(b.name));
 const hashtagRows = countValues(completeReels.flatMap((item) => item.hashtags || []));
 const topReels = [...publishedReelRows].filter((item) => numberMetric(item.views) !== null)
   .sort((a, b) => numberMetric(b.views) - numberMetric(a.views)).slice(0, 10);
@@ -414,6 +434,15 @@ const publicCatalogHtml = catalogHtmlForOutput
   .replaceAll('href="./profiles/', 'href="./');
 
 const overviewBars = (rows, total) => rows.length ? rows.slice(0, 8).map(([name, count]) => `<div class="bar-row"><div><span>${esc(name)}</span><strong>${fmt(count)}</strong></div><div class="bar-track"><span style="width:${Math.max(5, Math.round(count / Math.max(total, 1) * 100))}%"></span></div></div>`).join('') : '<p class="muted">No completed data yet.</p>';
+const metricLabels = { profiles: 'Profiles', comments: 'Average comments / profile', likes: 'Average likes / profile', views: 'Average views / profile', comments_total: 'Total comments', likes_total: 'Total likes', views_total: 'Total views / plays' };
+const countryValue = (row, metric) => metric === 'profiles' ? row.profiles : metric.endsWith('_total') ? row[metric.replace('_total', '')] : row[metric] / Math.max(row.profiles, 1);
+const countryMapMarks = countryMetricRows.map((row) => {
+  const point = countryCentroids[row.name]; if (!point) return '';
+  const x = 480 + point[0] * 2.05, y = 188 - point[1] * 1.65;
+  return `<g class="country-mark" data-country="${esc(row.name)}" tabindex="0" role="img" aria-label="${esc(row.name)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" data-profiles="${row.profiles}" data-comments="${countryValue(row, 'comments')}" data-likes="${countryValue(row, 'likes')}" data-views="${countryValue(row, 'views')}" data-comments_total="${countryValue(row, 'comments_total')}" data-likes_total="${countryValue(row, 'likes_total')}" data-views_total="${countryValue(row, 'views_total')}"></circle><text x="${x.toFixed(1)}" y="${(y - 11).toFixed(1)}">${esc(row.name)}</text></g>`;
+}).join('');
+const countryRankingRows = countryMetricRows.map((row, index) => `<div class="country-rank"${index >= 7 ? ' hidden' : ''} data-profiles="${row.profiles}" data-comments="${countryValue(row, 'comments')}" data-likes="${countryValue(row, 'likes')}" data-views="${countryValue(row, 'views')}" data-comments_total="${countryValue(row, 'comments_total')}" data-likes_total="${countryValue(row, 'likes_total')}" data-views_total="${countryValue(row, 'views_total')}"><div><span>${esc(row.name)}</span><strong class="country-rank-value"><span class="country-rank-number">${fmt(row.profiles)}</span> <small>(${fmt(row.profiles)} ${row.profiles === 1 ? 'profile' : 'profiles'})</small></strong></div><div class="bar-track"><span></span></div></div>`).join('');
+const countryExplorer = `<section class="country-explorer"><div class="country-map-panel"><div class="section-head"><div><span class="overline">PROFILE ORIGINS</span><h2>Where the profiles come from</h2></div></div><div class="world-map"><svg id="country-map" viewBox="0 0 960 380" role="img" aria-label="World map showing profile origins"><g id="country-map-layer">${worldMapPaths}${countryMapMarks}</g></svg><label class="metric-select map-metric" for="country-metric">SIZE BY<select id="country-metric">${Object.entries(metricLabels).map(([value, label]) => `<option value="${value}">${label}</option>`).join('')}</select></label><div class="map-toolbar" aria-label="Map controls"><button type="button" data-map-zoom="out" aria-label="Zoom out">−</button><button type="button" data-map-zoom="reset" aria-label="Reset map zoom">Reset</button><button type="button" data-map-zoom="in" aria-label="Zoom in">+</button></div></div><p class="panel-foot">Circle area uses the selected metric. Scroll or drag to zoom and pan. Locations without a stated origin are excluded.</p></div><div class="country-ranking"><span class="overline">PROFILE COMPARISON</span><h2 id="country-ranking-title">Profiles</h2>${countryRankingRows}</div></section>`;
 const overviewAccountRows = profileTableData.map(({ username, profile, discovery, items, observations }) => {
   const reels = discovery.reel.items || [];
   const details = items.filter((item) => item.kind === 'reel');
@@ -503,7 +532,8 @@ const overviewHtml = shell({ title: 'How dead is the internet? One reel at a tim
   <section class="stat-strip overview-stat-strip availability-stat-strip" aria-label="Overall collection statistics"><div><span>AVAILABLE PROFILES</span><strong>${fmt(overview.publicRecords - overview.excludedRecords - retainedMetricProfiles.length)}/${fmt(overview.publicRecords)}</strong><small>Identified profiles available on Instagram</small></div><div><span>REELS DISCOVERED</span><strong>${fmt(overview.reelUrls)}</strong></div><div><span>REELS ANALYZED</span><strong>${fmt(overview.reelDetails)}</strong><small>Full reel information captured</small></div><div><span>REELS PENDING</span><strong>${fmt(overview.reelPending)}</strong><small>URLs saved; reel-detail collection not completed</small></div><div><span>PARTIALLY ANALYZED</span><strong>${fmt(overview.reelPartial)}</strong><small>Some details collected; required information missing</small></div><div><span>REELS FAILED</span><strong>${fmt(overview.reelFailed)}</strong><small>Collection attempts failed</small></div><div><span>ACCESS / CAPTURE REVIEW</span><strong>${fmt(overview.reelAccessReview)}</strong><small>Access confirmation or uncertain extraction needs review</small></div><div><span>REELS RESOLVED</span><strong>${fmt(overview.reelResolved)}</strong><small>Unavailable reels or metrics; no further collection</small></div><div><span>REELS EXCLUDED</span><strong>${fmt(overview.reelExcluded)}</strong><small>Saved URLs from profiles excluded from analysis</small></div></section>
   <section class="metric-note"><span class="overline">ACTUAL STORED NUMBERS</span><h2>Saved profile and reel totals</h2><p>These totals cover the profiles in the performance table below. Hover over a compact total for the full stored number. Counts retain the precision captured from Instagram.</p></section>
   ${collectedMetricsHtml}
-  <section class="overview-grid"><div class="overview-panel"><span class="overline">PROFILE MAP</span><h2>Accounts by country</h2>${overviewBars(countryRows, overview.profileRecords)}</div><div class="overview-panel"><span class="overline">REEL LANGUAGE</span><h2>Frequent hashtags</h2>${overviewBars(hashtagRows, completeReels.length)}<p class="panel-foot">From completed reel captions.</p></div></section>
+  ${countryExplorer}
+  <section class="overview-grid"><div class="overview-panel"><span class="overline">REEL LANGUAGE</span><h2>Frequent hashtags</h2>${overviewBars(hashtagRows, completeReels.length)}<p class="panel-foot">From completed reel captions.</p></div></section>
   <section class="overview-table"><div class="section-head"><div><span class="overline">ANALYZED PROFILES</span><h2>Profile performance</h2><p>This table contains saved profile information and reel analysis. The post figure is the profile’s total post count; individual posts are not analyzed.</p></div></div><div class="table-wrap"><table><thead><tr><th>PROFILE</th><th>COUNTRY</th><th>JOINED INSTAGRAM</th><th>POSTS</th><th>REELS FOUND</th><th>REELS ANALYZED</th><th>TOTAL REEL LIKES</th><th>TOTAL REEL COMMENTS</th><th>TOTAL REEL VIEWS</th><th>FOLLOWERS</th></tr></thead><tbody>${overviewAccountRows}</tbody>${overviewAccountTotals}</table></div></section>
   <section class="status-panels" aria-label="Profiles excluded from analysis"><div class="status-intro"><span class="overline">PROFILES NO LONGER AVAILABLE FOR ANALYSIS</span><p>These profiles were available during the initial scan. They were later found unavailable under the original username, age-restricted, or incorrectly identified, so they are kept as status records and excluded from the analysis totals below.</p></div><div class="status-panel-grid"><section class="status-panel"><span class="overline">DELETED OR RENAMED PROFILES</span><h3>Original username unavailable</h3><p>Collected first, then found unavailable under the original username. The account may have been deleted or the username may have changed.</p><div class="table-wrap"><table><thead><tr><th>USERNAME</th><th>COLLECTED ON</th><th>FLAGGED AS UNAVAILABLE</th></tr></thead><tbody>${overviewDeletedRows}</tbody></table></div></section><section class="status-panel"><span class="overline">AGE-RESTRICTED PROFILES</span><h3>Later became age-restricted</h3><p>Collected first, then found behind Instagram’s age restriction.</p><div class="table-wrap"><table><thead><tr><th>USERNAME</th><th>AGE REQUIREMENT</th><th>COLLECTED ON</th><th>FLAGGED AS AGE-RESTRICTED</th></tr></thead><tbody>${overviewAgeRestrictedRows}</tbody></table></div></section><section class="status-panel status-panel-full"><span class="overline">FALSE IDENTIFICATION</span><h3>Removed from the analysis set</h3><p>This capture did not provide enough evidence that the username represented a real Instagram profile.</p><div class="table-wrap"><table><thead><tr><th>USERNAME</th><th>COLLECTED ON</th><th>FLAGGED AS FALSE IDENTIFICATION</th><th>REASON</th></tr></thead><tbody>${overviewFalseIdentificationRows}</tbody></table></div></section></div></section>
   <section class="overview-table"><div class="section-head"><div><span class="overline">TOP REELS</span><h2>Most viewed reels</h2><p>Based on view counts captured from Instagram.</p></div></div><div class="table-wrap"><table><thead><tr><th>REEL</th><th>PROFILE</th><th>POSTED ON</th><th>VIEWS</th><th>LIKES</th><th>COMMENTS</th></tr></thead><tbody>${overviewReelRows || '<tr><td colspan="6">No reel information is available yet.</td></tr>'}</tbody></table></div></section>

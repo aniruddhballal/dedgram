@@ -63,6 +63,29 @@ main { max-width: 1360px; margin: auto; padding: 0 32px; }
 .metric-note p { margin: 0; color: var(--muted); font-size: 12px; }
 .compact-total { cursor: help; text-decoration: underline dotted; text-underline-offset: 3px; }
 .overview-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin: 68px 0 90px; }
+.country-explorer { display: grid; grid-template-columns: 1.55fr .85fr; gap: 40px; margin: 68px 0 90px; }
+.country-map-panel, .country-ranking { min-width: 0; border-top: 2px solid #000; padding-top: 16px; }
+.country-map-panel .section-head { margin-bottom: 18px; }
+.metric-select { display: grid; gap: 6px; font-size: 10px; font-weight: 800; letter-spacing: .1em; }
+.metric-select select { min-width: 190px; padding: 10px 28px 10px 10px; border: 1px solid #000; border-radius: 0; background: #fff; font: inherit; letter-spacing: 0; }
+.world-map { position: relative; width: 100%; background: #f4f4f0; border: 1px solid #000; }
+.world-map svg { cursor: grab; touch-action: none; }
+.world-map svg:active { cursor: grabbing; }
+.map-toolbar { position: absolute; bottom: 10px; right: 10px; z-index: 2; display: flex; gap: 5px; }
+.map-metric { position: absolute; bottom: 10px; left: 10px; z-index: 2; padding: 7px 8px; background: #fff; border: 1px solid #000; }
+.map-toolbar button { min-width: 34px; min-height: 30px; padding: 5px 9px; border: 1px solid #000; background: #fff; font: inherit; cursor: pointer; }
+.map-toolbar button:hover, .map-toolbar button:focus-visible { background: #000; color: #fff; }
+.world-map svg { display: block; width: 100%; height: auto; }
+.world-country { fill: #d8d8d2; stroke: #fff; stroke-width: .7; vector-effect: non-scaling-stroke; }
+.country-mark circle { fill: #111; fill-opacity: .82; stroke: #fff; stroke-width: 1.5; transition: r .2s ease; }
+.country-mark text { font-size: 9px; text-anchor: middle; pointer-events: none; fill: #111; }
+.country-mark:focus { outline: none; }
+.country-mark:focus circle { stroke: #d9f57a; stroke-width: 4; }
+.country-ranking h2 { margin: 12px 0 28px; font-size: 30px; font-weight: 740; letter-spacing: -.04em; }
+.country-rank { margin: 0 0 17px; }
+.country-rank > div:first-child { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; margin-bottom: 7px; }
+.country-rank strong { font-weight: 750; }
+.country-rank strong small { color: var(--muted); font-size: 10px; font-weight: 400; }
 .profile-status-breakdown { margin: 68px 0 90px; border-top: 2px solid #000; padding-top: 16px; }
 .profile-status-breakdown .section-head { margin-bottom: 24px; }
 .profile-status-bar { display: flex; height: 22px; margin: 28px 0 24px; border: 1px solid #000; background: #eee; }
@@ -249,6 +272,7 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
   .secondary-stats > div { flex-basis: 50%; }
   .availability-stat-strip > div { flex-basis: 50%; }
   .overview-grid { grid-template-columns: 1fr; gap: 45px; }
+  .country-explorer { grid-template-columns: 1fr; gap: 45px; }
   .profile-status-legend { grid-template-columns: 1fr 1fr; gap: 18px 12px; }
   .status-panel-grid { grid-template-columns: 1fr; gap: 45px; }
   .status-panel-full { grid-column: auto; }

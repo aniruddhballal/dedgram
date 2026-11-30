@@ -55,3 +55,55 @@ if (reelGrid) {
   for (const image of reelGrid.querySelectorAll('img')) image.addEventListener('error', () => { image.hidden = true; });
   update();
 }
+
+const countryMetric = document.querySelector('#country-metric');
+if (countryMetric) {
+  const marks = [...document.querySelectorAll('.country-mark circle')];
+  const rows = [...document.querySelectorAll('.country-rank')];
+  const title = document.querySelector('#country-ranking-title');
+  const labels = { profiles: 'Profiles', comments: 'Average comments / profile', likes: 'Average likes / profile', views: 'Average views / profile', comments_total: 'Total comments', likes_total: 'Total likes', views_total: 'Total views / plays' };
+  const format = (value) => new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 2 }).format(value);
+  const update = () => {
+    const metric = countryMetric.value;
+    const values = [...marks, ...rows].map((node) => Number(node.dataset[metric] || 0));
+    const max = Math.max(...values, 1);
+    for (const mark of marks) {
+      const value = Number(mark.dataset[metric] || 0);
+      mark.setAttribute('r', String(5 + Math.sqrt(value / max) * 27));
+      mark.parentElement.setAttribute('aria-label', `${mark.parentElement.dataset.country}: ${format(value)} ${labels[metric]}`);
+    }
+    const ordered = [...rows].sort((a, b) => Number(b.dataset[metric]) - Number(a.dataset[metric]));
+    for (const [index, row] of ordered.entries()) {
+      const value = Number(row.dataset[metric] || 0);
+      row.hidden = index >= 7;
+      row.querySelector('.country-rank-number').textContent = format(value);
+      row.querySelector('.country-rank-value small').textContent = `(${format(Number(row.dataset.profiles))} ${Number(row.dataset.profiles) === 1 ? 'profile' : 'profiles'})`;
+      row.querySelector('.bar-track span').style.width = `${Math.max(5, value / max * 100)}%`;
+      row.parentElement.appendChild(row);
+    }
+    title.textContent = labels[metric];
+  };
+  countryMetric.addEventListener('change', update);
+  update();
+}
+
+const countryMap = document.querySelector('#country-map');
+const countryMapLayer = document.querySelector('#country-map-layer');
+if (countryMap && countryMapLayer) {
+  let scale = 1, offsetX = 0, offsetY = 0, dragging = false, startX = 0, startY = 0;
+  const renderMap = () => countryMapLayer.setAttribute('transform', `translate(${offsetX} ${offsetY}) scale(${scale})`);
+  const zoom = (factor, centerX = 480, centerY = 190) => {
+    const next = Math.min(5, Math.max(1, scale * factor));
+    offsetX = centerX - (centerX - offsetX) * next / scale;
+    offsetY = centerY - (centerY - offsetY) * next / scale;
+    scale = next; renderMap();
+  };
+  document.querySelector('[data-map-zoom="in"]')?.addEventListener('click', () => zoom(1.35));
+  document.querySelector('[data-map-zoom="out"]')?.addEventListener('click', () => zoom(1 / 1.35));
+  document.querySelector('[data-map-zoom="reset"]')?.addEventListener('click', () => { scale = 1; offsetX = 0; offsetY = 0; renderMap(); });
+  countryMap.addEventListener('wheel', (event) => { event.preventDefault(); const point = new DOMPoint(event.offsetX * 960 / countryMap.clientWidth, event.offsetY * 380 / countryMap.clientHeight); zoom(event.deltaY < 0 ? 1.15 : 1 / 1.15, point.x, point.y); }, { passive: false });
+  countryMap.addEventListener('pointerdown', (event) => { dragging = true; startX = event.clientX; startY = event.clientY; countryMap.setPointerCapture(event.pointerId); });
+  countryMap.addEventListener('pointermove', (event) => { if (!dragging) return; offsetX += (event.clientX - startX) * 960 / countryMap.clientWidth; offsetY += (event.clientY - startY) * 380 / countryMap.clientHeight; startX = event.clientX; startY = event.clientY; renderMap(); });
+  countryMap.addEventListener('pointerup', () => { dragging = false; });
+  countryMap.addEventListener('pointercancel', () => { dragging = false; });
+}
