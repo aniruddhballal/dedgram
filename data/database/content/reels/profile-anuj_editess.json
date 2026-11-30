@@ -1,0 +1,2447 @@
+{
+  "records": [
+    {
+      "url": "https://www.instagram.com/reel/DgWTUNFod0T/",
+      "shortcode": "DgWTUNFod0T",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:28:06.209Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "4 hours ago",
+        "observed_at": "2026-11-30T06:28:12.476Z",
+        "observed_at_epoch_ms": 1796020092476,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWTUNFod0T",
+          "url": "https://www.instagram.com/reel/DgWTUNFod0T/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020087967,
+            "verified_at_epoch_ms": 1796020090687,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020086225,
+              "confirmed_at": 1796020093256,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "anuj_editess",
+          "captured_at": "1796020086209",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 1,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 5380,
+            "error": null
+          },
+          "shares": {
+            "value": 8,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 46,
+            "error": null
+          },
+          "date_posted": {
+            "value": "4 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "4 hours ago",
+            "observed_at": "2026-11-30T06:28:12.476Z",
+            "observed_at_epoch_ms": 1796020092476,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n4 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 1,
+      "views_count": 5380,
+      "shares_count": 8,
+      "saves_count": 46
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgWTMrzojPp/",
+      "shortcode": "DgWTMrzojPp",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:28:26.014Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "4 hours ago",
+        "observed_at": "2026-11-30T06:28:31.625Z",
+        "observed_at_epoch_ms": 1796020111625,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWTMrzojPp",
+          "url": "https://www.instagram.com/reel/DgWTMrzojPp/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020107585,
+            "verified_at_epoch_ms": 1796020109630,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020106030,
+              "confirmed_at": 1796020112353,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            },
+            "shares": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020106030,
+              "confirmed_at": 1796020112353,
+              "control_evidence": "visible_share_control_without_count_before_save",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "anuj_editess",
+          "captured_at": "1796020106014",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 25,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 23315,
+            "error": null
+          },
+          "shares": {
+            "value": null,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 46,
+            "error": null
+          },
+          "date_posted": {
+            "value": "4 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "4 hours ago",
+            "observed_at": "2026-11-30T06:28:31.625Z",
+            "observed_at_epoch_ms": 1796020111625,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n4 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 25,
+      "views_count": 23315,
+      "saves_count": 46
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgWTEqgIpop/",
+      "shortcode": "DgWTEqgIpop",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:28:47.047Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "4 hours ago",
+        "observed_at": "2026-11-30T06:28:54.530Z",
+        "observed_at_epoch_ms": 1796020134530,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWTEqgIpop",
+          "url": "https://www.instagram.com/reel/DgWTEqgIpop/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020129276,
+            "verified_at_epoch_ms": 1796020132172,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020127075,
+              "confirmed_at": 1796020135589,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "anuj_editess",
+          "captured_at": "1796020127047",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 5,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 15129,
+            "error": null
+          },
+          "shares": {
+            "value": 13,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 43,
+            "error": null
+          },
+          "date_posted": {
+            "value": "4 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "4 hours ago",
+            "observed_at": "2026-11-30T06:28:54.530Z",
+            "observed_at_epoch_ms": 1796020134530,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n4 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 5,
+      "views_count": 15129,
+      "shares_count": 13,
+      "saves_count": 43
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgWS9xdoDXo/",
+      "shortcode": "DgWS9xdoDXo",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:29:09.015Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "4 hours ago",
+        "observed_at": "2026-11-30T06:29:16.076Z",
+        "observed_at_epoch_ms": 1796020156076,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWS9xdoDXo",
+          "url": "https://www.instagram.com/reel/DgWS9xdoDXo/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020151307,
+            "verified_at_epoch_ms": 1796020154409,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "comments": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020149025,
+              "confirmed_at": 1796020156840,
+              "control_evidence": "visible_comment_control_without_count_before_repost",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            },
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020149025,
+              "confirmed_at": 1796020156840,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            },
+            "shares": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020149025,
+              "confirmed_at": 1796020156840,
+              "control_evidence": "visible_share_control_without_count_before_save",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "anuj_editess",
+          "captured_at": "1796020149015",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": null,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 2423,
+            "error": null
+          },
+          "shares": {
+            "value": null,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 5,
+            "error": null
+          },
+          "date_posted": {
+            "value": "4 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "4 hours ago",
+            "observed_at": "2026-11-30T06:29:16.076Z",
+            "observed_at_epoch_ms": 1796020156076,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n4 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 2423,
+      "saves_count": 5
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgWS51UoXxA/",
+      "shortcode": "DgWS51UoXxA",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:29:31.735Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "4 hours ago",
+        "observed_at": "2026-11-30T06:29:37.540Z",
+        "observed_at_epoch_ms": 1796020177540,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWS51UoXxA",
+          "url": "https://www.instagram.com/reel/DgWS51UoXxA/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020173687,
+            "verified_at_epoch_ms": 1796020175889,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020171753,
+              "confirmed_at": 1796020178138,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "anuj_editess",
+          "captured_at": "1796020171735",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 1,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 29195,
+            "error": null
+          },
+          "shares": {
+            "value": 23,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 84,
+            "error": null
+          },
+          "date_posted": {
+            "value": "4 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "4 hours ago",
+            "observed_at": "2026-11-30T06:29:37.540Z",
+            "observed_at_epoch_ms": 1796020177540,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n4 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 1,
+      "views_count": 29195,
+      "shares_count": 23,
+      "saves_count": 84
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgWSzAMIa3R/",
+      "shortcode": "DgWSzAMIa3R",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:29:50.935Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "4 hours ago",
+        "observed_at": "2026-11-30T06:29:58.387Z",
+        "observed_at_epoch_ms": 1796020198387,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWSzAMIa3R",
+          "url": "https://www.instagram.com/reel/DgWSzAMIa3R/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020192750,
+            "verified_at_epoch_ms": 1796020196383,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020190950,
+              "confirmed_at": 1796020199275,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "anuj_editess",
+          "captured_at": "1796020190935",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 13,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 52352,
+            "error": null
+          },
+          "shares": {
+            "value": 86,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 82,
+            "error": null
+          },
+          "date_posted": {
+            "value": "4 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "4 hours ago",
+            "observed_at": "2026-11-30T06:29:58.387Z",
+            "observed_at_epoch_ms": 1796020198387,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n4 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 13,
+      "views_count": 52352,
+      "shares_count": 86,
+      "saves_count": 82
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgWSrXlotAn/",
+      "shortcode": "DgWSrXlotAn",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:30:12.098Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "4 hours ago",
+        "observed_at": "2026-11-30T06:30:17.782Z",
+        "observed_at_epoch_ms": 1796020217782,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWSrXlotAn",
+          "url": "https://www.instagram.com/reel/DgWSrXlotAn/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020213812,
+            "verified_at_epoch_ms": 1796020215999,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020212112,
+              "confirmed_at": 1796020218479,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "anuj_editess",
+          "captured_at": "1796020212098",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 25,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 73673,
+            "error": null
+          },
+          "shares": {
+            "value": 34,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 236,
+            "error": null
+          },
+          "date_posted": {
+            "value": "4 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "4 hours ago",
+            "observed_at": "2026-11-30T06:30:17.782Z",
+            "observed_at_epoch_ms": 1796020217782,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n4 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 25,
+      "views_count": 73673,
+      "shares_count": 34,
+      "saves_count": 236
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgWSip_J4ym/",
+      "shortcode": "DgWSip_J4ym",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:30:32.304Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "4 hours ago",
+        "observed_at": "2026-11-30T06:30:38.064Z",
+        "observed_at_epoch_ms": 1796020238065,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWSip_J4ym",
+          "url": "https://www.instagram.com/reel/DgWSip_J4ym/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020234156,
+            "verified_at_epoch_ms": 1796020236190,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020232317,
+              "confirmed_at": 1796020238789,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "anuj_editess",
+          "captured_at": "1796020232304",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 11,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 22176,
+            "error": null
+          },
+          "shares": {
+            "value": 81,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 115,
+            "error": null
+          },
+          "date_posted": {
+            "value": "4 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "4 hours ago",
+            "observed_at": "2026-11-30T06:30:38.064Z",
+            "observed_at_epoch_ms": 1796020238065,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n4 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 11,
+      "views_count": 22176,
+      "shares_count": 81,
+      "saves_count": 115
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgWSZWhIupQ/",
+      "shortcode": "DgWSZWhIupQ",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:30:51.309Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "4 hours ago",
+        "observed_at": "2026-11-30T06:30:56.750Z",
+        "observed_at_epoch_ms": 1796020256750,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWSZWhIupQ",
+          "url": "https://www.instagram.com/reel/DgWSZWhIupQ/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020252930,
+            "verified_at_epoch_ms": 1796020255165,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020251322,
+              "confirmed_at": 1796020257494,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "anuj_editess",
+          "captured_at": "1796020251309",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 2,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 30044,
+            "error": null
+          },
+          "shares": {
+            "value": 36,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 54,
+            "error": null
+          },
+          "date_posted": {
+            "value": "4 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "4 hours ago",
+            "observed_at": "2026-11-30T06:30:56.750Z",
+            "observed_at_epoch_ms": 1796020256750,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n4 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 2,
+      "views_count": 30044,
+      "shares_count": 36,
+      "saves_count": 54
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgWR7BCoeOf/",
+      "shortcode": "DgWR7BCoeOf",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:31:10.884Z",
+      "fetch_status": "Incomplete",
+      "status": "partial",
+      "android_capture_complete": false,
+      "publication_observation": {
+        "raw_text": "5 hours ago",
+        "observed_at": "2026-11-30T06:31:16.891Z",
+        "observed_at_epoch_ms": 1796020276891,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWR7BCoeOf",
+          "url": "https://www.instagram.com/reel/DgWR7BCoeOf/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020272928,
+            "verified_at_epoch_ms": 1796020275459,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020270884",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 14,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 19095,
+            "error": null
+          },
+          "shares": {
+            "value": 72,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": "Could not read the repost count from the reel UI."
+          },
+          "saves": {
+            "value": 63,
+            "error": null
+          },
+          "date_posted": {
+            "value": "5 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "5 hours ago",
+            "observed_at": "2026-11-30T06:31:16.891Z",
+            "observed_at_epoch_ms": 1796020276891,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n5 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [
+        {
+          "field": "reposts",
+          "message": "Could not read the repost count from the reel UI."
+        }
+      ],
+      "comments_count": 14,
+      "views_count": 19095,
+      "shares_count": 72,
+      "saves_count": 63
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgWRuPmJoQG/",
+      "shortcode": "DgWRuPmJoQG",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:31:31.180Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "5 hours ago",
+        "observed_at": "2026-11-30T06:31:36.631Z",
+        "observed_at_epoch_ms": 1796020296631,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWRuPmJoQG",
+          "url": "https://www.instagram.com/reel/DgWRuPmJoQG/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020292735,
+            "verified_at_epoch_ms": 1796020295147,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020291180",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 1,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 2506,
+            "error": null
+          },
+          "shares": {
+            "value": 2,
+            "error": null
+          },
+          "reposts": {
+            "value": 7,
+            "error": null
+          },
+          "saves": {
+            "value": 8,
+            "error": null
+          },
+          "date_posted": {
+            "value": "5 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "5 hours ago",
+            "observed_at": "2026-11-30T06:31:36.631Z",
+            "observed_at_epoch_ms": 1796020296631,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n5 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 1,
+      "views_count": 2506,
+      "reposts_count": 7,
+      "shares_count": 2,
+      "saves_count": 8
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgWRgfgIHEq/",
+      "shortcode": "DgWRgfgIHEq",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:31:50.269Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "5 hours ago",
+        "observed_at": "2026-11-30T06:31:56.407Z",
+        "observed_at_epoch_ms": 1796020316408,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgWRgfgIHEq",
+          "url": "https://www.instagram.com/reel/DgWRgfgIHEq/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020312098,
+            "verified_at_epoch_ms": 1796020314375,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020310269",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 4,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 51523,
+            "error": null
+          },
+          "shares": {
+            "value": 141,
+            "error": null
+          },
+          "reposts": {
+            "value": 84,
+            "error": null
+          },
+          "saves": {
+            "value": 94,
+            "error": null
+          },
+          "date_posted": {
+            "value": "5 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "5 hours ago",
+            "observed_at": "2026-11-30T06:31:56.407Z",
+            "observed_at_epoch_ms": 1796020316408,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n5 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 4,
+      "views_count": 51523,
+      "reposts_count": 84,
+      "shares_count": 141,
+      "saves_count": 94
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgVAQIBMCaB/",
+      "shortcode": "DgVAQIBMCaB",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:32:09.732Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "16 hours ago",
+        "observed_at": "2026-11-30T06:32:15.352Z",
+        "observed_at_epoch_ms": 1796020335353,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgVAQIBMCaB",
+          "url": "https://www.instagram.com/reel/DgVAQIBMCaB/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020331536,
+            "verified_at_epoch_ms": 1796020333738,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020329732",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 4,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 16537,
+            "error": null
+          },
+          "shares": {
+            "value": 10,
+            "error": null
+          },
+          "reposts": {
+            "value": 31,
+            "error": null
+          },
+          "saves": {
+            "value": 37,
+            "error": null
+          },
+          "date_posted": {
+            "value": "16 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "16 hours ago",
+            "observed_at": "2026-11-30T06:32:15.352Z",
+            "observed_at_epoch_ms": 1796020335353,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n16 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 4,
+      "views_count": 16537,
+      "reposts_count": 31,
+      "shares_count": 10,
+      "saves_count": 37
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgVABVVMPBV/",
+      "shortcode": "DgVABVVMPBV",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:32:29.244Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "16 hours ago",
+        "observed_at": "2026-11-30T06:32:35.514Z",
+        "observed_at_epoch_ms": 1796020355515,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgVABVVMPBV",
+          "url": "https://www.instagram.com/reel/DgVABVVMPBV/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020351901,
+            "verified_at_epoch_ms": 1796020354295,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020349244",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 1,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 14428,
+            "error": null
+          },
+          "shares": {
+            "value": 1,
+            "error": null
+          },
+          "reposts": {
+            "value": 17,
+            "error": null
+          },
+          "saves": {
+            "value": 33,
+            "error": null
+          },
+          "date_posted": {
+            "value": "16 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "16 hours ago",
+            "observed_at": "2026-11-30T06:32:35.514Z",
+            "observed_at_epoch_ms": 1796020355515,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n16 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 1,
+      "views_count": 14428,
+      "reposts_count": 17,
+      "shares_count": 1,
+      "saves_count": 33
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgU_565My0B/",
+      "shortcode": "DgU_565My0B",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:32:48.576Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "17 hours ago",
+        "observed_at": "2026-11-30T06:32:55.247Z",
+        "observed_at_epoch_ms": 1796020375248,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgU_565My0B",
+          "url": "https://www.instagram.com/reel/DgU_565My0B/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020370522,
+            "verified_at_epoch_ms": 1796020373347,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020368576",
+          "likes": {
+            "value": 51070,
+            "error": null
+          },
+          "comments": {
+            "value": 271,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 731698,
+            "error": null
+          },
+          "shares": {
+            "value": 3559,
+            "error": null
+          },
+          "reposts": {
+            "value": 2792,
+            "error": null
+          },
+          "saves": {
+            "value": 5128,
+            "error": null
+          },
+          "date_posted": {
+            "value": "17 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "17 hours ago",
+            "observed_at": "2026-11-30T06:32:55.247Z",
+            "observed_at_epoch_ms": 1796020375248,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n17 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "likes_count": 51070,
+      "comments_count": 271,
+      "views_count": 731698,
+      "reposts_count": 2792,
+      "shares_count": 3559,
+      "saves_count": 5128
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgU_3FZsENv/",
+      "shortcode": "DgU_3FZsENv",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:33:09.842Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "17 hours ago",
+        "observed_at": "2026-11-30T06:33:15.181Z",
+        "observed_at_epoch_ms": 1796020395182,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgU_3FZsENv",
+          "url": "https://www.instagram.com/reel/DgU_3FZsENv/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020391345,
+            "verified_at_epoch_ms": 1796020393639,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020389842",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 2,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 4055,
+            "error": null
+          },
+          "shares": {
+            "value": 3,
+            "error": null
+          },
+          "reposts": {
+            "value": 4,
+            "error": null
+          },
+          "saves": {
+            "value": 4,
+            "error": null
+          },
+          "date_posted": {
+            "value": "17 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "17 hours ago",
+            "observed_at": "2026-11-30T06:33:15.181Z",
+            "observed_at_epoch_ms": 1796020395182,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n17 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 2,
+      "views_count": 4055,
+      "reposts_count": 4,
+      "shares_count": 3,
+      "saves_count": 4
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgU_xyBsEw2/",
+      "shortcode": "DgU_xyBsEw2",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:33:28.385Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "17 hours ago",
+        "observed_at": "2026-11-30T06:33:34.045Z",
+        "observed_at_epoch_ms": 1796020414046,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgU_xyBsEw2",
+          "url": "https://www.instagram.com/reel/DgU_xyBsEw2/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020410143,
+            "verified_at_epoch_ms": 1796020412607,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020408385",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 1,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 4097,
+            "error": null
+          },
+          "shares": {
+            "value": 10,
+            "error": null
+          },
+          "reposts": {
+            "value": 6,
+            "error": null
+          },
+          "saves": {
+            "value": 9,
+            "error": null
+          },
+          "date_posted": {
+            "value": "17 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "17 hours ago",
+            "observed_at": "2026-11-30T06:33:34.045Z",
+            "observed_at_epoch_ms": 1796020414046,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n17 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 1,
+      "views_count": 4097,
+      "reposts_count": 6,
+      "shares_count": 10,
+      "saves_count": 9
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgU_rD3sD90/",
+      "shortcode": "DgU_rD3sD90",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:33:46.965Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "17 hours ago",
+        "observed_at": "2026-11-30T06:33:52.941Z",
+        "observed_at_epoch_ms": 1796020432941,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgU_rD3sD90",
+          "url": "https://www.instagram.com/reel/DgU_rD3sD90/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020428537,
+            "verified_at_epoch_ms": 1796020431720,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020426965",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 1,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 6034,
+            "error": null
+          },
+          "shares": {
+            "value": 10,
+            "error": null
+          },
+          "reposts": {
+            "value": 20,
+            "error": null
+          },
+          "saves": {
+            "value": 40,
+            "error": null
+          },
+          "date_posted": {
+            "value": "17 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "17 hours ago",
+            "observed_at": "2026-11-30T06:33:52.941Z",
+            "observed_at_epoch_ms": 1796020432941,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n17 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 1,
+      "views_count": 6034,
+      "reposts_count": 20,
+      "shares_count": 10,
+      "saves_count": 40
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgU_klQM0Ys/",
+      "shortcode": "DgU_klQM0Ys",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:34:07.431Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "17 hours ago",
+        "observed_at": "2026-11-30T06:34:13.165Z",
+        "observed_at_epoch_ms": 1796020453165,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgU_klQM0Ys",
+          "url": "https://www.instagram.com/reel/DgU_klQM0Ys/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020449325,
+            "verified_at_epoch_ms": 1796020451914,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "comments": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1796020447459,
+              "confirmed_at": 1796020453812,
+              "control_evidence": "visible_comment_control_without_count_before_repost",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "anuj_editess",
+          "captured_at": "1796020447431",
+          "likes": {
+            "value": 2635,
+            "error": null
+          },
+          "comments": {
+            "value": null,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 83981,
+            "error": null
+          },
+          "shares": {
+            "value": 82,
+            "error": null
+          },
+          "reposts": {
+            "value": 36,
+            "error": null
+          },
+          "saves": {
+            "value": 79,
+            "error": null
+          },
+          "date_posted": {
+            "value": "17 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "17 hours ago",
+            "observed_at": "2026-11-30T06:34:13.165Z",
+            "observed_at_epoch_ms": 1796020453165,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n17 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "likes_count": 2635,
+      "views_count": 83981,
+      "reposts_count": 36,
+      "shares_count": 82,
+      "saves_count": 79
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgU_b2ysjdz/",
+      "shortcode": "DgU_b2ysjdz",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:34:27.327Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "17 hours ago",
+        "observed_at": "2026-11-30T06:34:33.442Z",
+        "observed_at_epoch_ms": 1796020473442,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgU_b2ysjdz",
+          "url": "https://www.instagram.com/reel/DgU_b2ysjdz/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020469249,
+            "verified_at_epoch_ms": 1796020471945,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020467327",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 3,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 31387,
+            "error": null
+          },
+          "shares": {
+            "value": 90,
+            "error": null
+          },
+          "reposts": {
+            "value": 51,
+            "error": null
+          },
+          "saves": {
+            "value": 98,
+            "error": null
+          },
+          "date_posted": {
+            "value": "17 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "17 hours ago",
+            "observed_at": "2026-11-30T06:34:33.442Z",
+            "observed_at_epoch_ms": 1796020473442,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n17 hours ago",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 3,
+      "views_count": 31387,
+      "reposts_count": 51,
+      "shares_count": 90,
+      "saves_count": 98
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgUtndnSAkv/",
+      "shortcode": "DgUtndnSAkv",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:34:46.474Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "19 hours ago",
+        "observed_at": "2026-11-30T06:34:53.652Z",
+        "observed_at_epoch_ms": 1796020493652,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgUtndnSAkv",
+          "url": "https://www.instagram.com/reel/DgUtndnSAkv/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020488242,
+            "verified_at_epoch_ms": 1796020492203,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020486474",
+          "likes": {
+            "value": 46246,
+            "error": null
+          },
+          "comments": {
+            "value": 131,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 414719,
+            "error": null
+          },
+          "shares": {
+            "value": 1353,
+            "error": null
+          },
+          "reposts": {
+            "value": 567,
+            "error": null
+          },
+          "saves": {
+            "value": 2319,
+            "error": null
+          },
+          "date_posted": {
+            "value": "19 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "19 hours ago",
+            "observed_at": "2026-11-30T06:34:53.652Z",
+            "observed_at_epoch_ms": 1796020493652,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n19 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "likes_count": 46246,
+      "comments_count": 131,
+      "views_count": 414719,
+      "reposts_count": 567,
+      "shares_count": 1353,
+      "saves_count": 2319
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgUtZ0Cy5Ur/",
+      "shortcode": "DgUtZ0Cy5Ur",
+      "kind": "reel",
+      "account": "anuj_editess",
+      "caption": "#トムとジェリーが繰り広げる",
+      "last_fetched_at": "2026-11-30T06:35:08.617Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "19 hours ago",
+        "observed_at": "2026-11-30T06:35:16.677Z",
+        "observed_at_epoch_ms": 1796020516677,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgUtZ0Cy5Ur",
+          "url": "https://www.instagram.com/reel/DgUtZ0Cy5Ur/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796020510295,
+            "verified_at_epoch_ms": 1796020515423,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "anuj_editess",
+          "captured_at": "1796020508617",
+          "likes": {
+            "value": 23091,
+            "error": null
+          },
+          "comments": {
+            "value": 76,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 277222,
+            "error": null
+          },
+          "shares": {
+            "value": 995,
+            "error": null
+          },
+          "reposts": {
+            "value": 261,
+            "error": null
+          },
+          "saves": {
+            "value": 790,
+            "error": null
+          },
+          "date_posted": {
+            "value": "19 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#トムとジェリーが繰り広げる",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "19 hours ago",
+            "observed_at": "2026-11-30T06:35:16.677Z",
+            "observed_at_epoch_ms": 1796020516677,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by anuj_editess\n#トムとジェリーが繰り広げる\n19 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "likes_count": 23091,
+      "comments_count": 76,
+      "views_count": 277222,
+      "reposts_count": 261,
+      "shares_count": 995,
+      "saves_count": 790
+    }
+  ]
+}

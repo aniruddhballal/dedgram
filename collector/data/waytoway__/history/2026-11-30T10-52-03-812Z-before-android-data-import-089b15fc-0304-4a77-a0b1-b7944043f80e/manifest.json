@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "waytoway__",
+  "phase": "before-android-data-import",
+  "snapshot_at": "2026-11-30T10:52:03.812Z",
+  "run_status": "excluded",
+  "run_updated_at": "2026-11-05T16:53:36.000Z",
+  "profile_fetched_at": "2026-10-23T16:18:54.831Z",
+  "item_count": 39,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 39,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-10-23T16:19:09.217Z"
+    }
+  }
+}

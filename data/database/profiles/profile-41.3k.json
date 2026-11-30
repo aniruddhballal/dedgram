@@ -3,9 +3,9 @@
   "username": "41.3k",
   "bio": "Not shown",
   "country": "Not shown",
-  "date_joined": "Not shown",
-  "posts_count": "Not shown",
-  "status": "False identification",
+  "date_joined": "August 2015",
+  "posts_count": "0",
+  "status": "Collected",
   "false_identification": {
     "identified_at": "2026-10-28T10:53:22.131Z",
     "reason": "Manual review: @41.3k was marked as a false profile report and should not be treated as a confirmed account in the collection.",
@@ -15,7 +15,20 @@
   "last_error": "Manual review marked this profile report as a false identification.",
   "added_at": "2026-10-28T10:53:22.131Z",
   "last_fetched_at": "2026-10-28T09:00:39.126Z",
-  "profile_text": "",
-  "about_text": "",
-  "catalog_first_seen_at": "2026-10-28T09:00:39.126Z"
+  "profile_text": "41.3k\n0 posts\n5 followers\n0 following\nFollow",
+  "about_text": "About this account\n41.3k\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nAugust 2015\nClose",
+  "catalog_first_seen_at": "2026-10-28T09:00:39.126Z",
+  "followers_count": {
+    "value": 5,
+    "raw": "5",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "profile_picture_url": "https://instagram.fblr1-6.fna.fbcdn.net/v/t51.89012-19/573323465_1219825463302212_7278921664109726296_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy5DMyJ9&_nc_ohc=o_d969tGlSkQ7kNvwERFszP&_nc_oc=AdqkfB-FLxndovYGpCu2bunbpXLkG6lToTYWy4UIkA8UFSDipKwVtDlrgblh1-jD9Oy1okx-KxSuwf18yIthu6W0&_nc_zt=24&_nc_ht=instagram.fblr1-6.fna&_nc_gid=FeAWCTubyLDub-sG7MyiGQ&_nc_ss=7f6a8&oh=00_AQTDCZ-tfDPr3t9HzidfYaY3doxnYghzC83H_fhxrtbOgg&oe=6AE770E2"
 }

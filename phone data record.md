@@ -19,3 +19,5 @@ New profiles compared with the repo’s 233 known profiles. Phone totals: **239 
 Full data = successful reel capture; partial = fields still missing. Scan finished = verified end of the account’s reels; it does not guarantee every reel has complete fields. Saved counts are not assumed account totals.
 
 Existing profiles since the 29 November export: **1** newer profile capture (`tha_memes_.11x`); **0** new or updated reel captures.
+
+Repository import completed **30 November 2026, 16:22 IST**: 239 indexed profiles and all 268 phone reel captures stored; 6 new profiles / 219 new captures. Original snapshot and checksums: [import manifest](collector/data/imports/android/2026-11-30T10-52-03-812Z-split/manifest.json). Existing 49 captures synchronized; source timestamps and partial/unfinished states retained.

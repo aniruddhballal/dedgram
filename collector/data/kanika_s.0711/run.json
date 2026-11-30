@@ -1,7 +1,7 @@
 {
   "started_at": "2026-11-14T05:09:36.686Z",
-  "updated_at": "2026-11-29T10:20:12.312Z",
-  "status": "complete",
+  "updated_at": "2026-11-30T10:52:03.812Z",
+  "status": "partial",
   "phase": "done",
   "scope": [
     "reel"
@@ -10,16 +10,73 @@
   "error": null,
   "progress": {
     "task": "android_import",
-    "label": "Import Android reel captures",
+    "label": "Imported saved phone observations",
     "completed": 16,
-    "total": 16,
-    "detail": "All saved reels complete or resolved",
-    "updated_at": "2026-11-29T10:20:12.312Z"
+    "total": null,
+    "detail": "Saved observations imported; account scan remains unfinished",
+    "updated_at": "2026-11-30T10:52:03.812Z"
   },
   "browser_left_open": true,
   "android_import": {
-    "imported_at": "2026-11-29T10:20:12.312Z",
-    "source_batch": "data/imports/android/2026-11-29T10-20-12-312Z",
-    "updated_reels": 16
+    "imported_at": "2026-11-30T10:52:03.812Z",
+    "source": "Documents/dedgram",
+    "new_captures": 0,
+    "updated_captures": 16
+  },
+  "android_analysis": {
+    "status": "running",
+    "phase": "advancing",
+    "username": "kanika_s.0711",
+    "started_at_epoch_ms": 1795946041421,
+    "updated_at_epoch_ms": 1795946295407,
+    "captured_count": 15,
+    "reels_with_errors": 1,
+    "profile_complete": true,
+    "scan_complete": false,
+    "total_reels": null,
+    "detail": "",
+    "captured_shortcodes": [
+      "DgUE83IBAWD",
+      "DgTjSlQTngL",
+      "DgRoI2bNfo5",
+      "DgRm6MhtDJE",
+      "DgRM8hbuIxu",
+      "DgRMg5UPTT0",
+      "DgPkZvAhCKJ",
+      "DgOuS6HhpGa",
+      "DgMlDUjJThT",
+      "DgK93BlPlfW",
+      "Df90FrszneY",
+      "Df6TCI7BW8K",
+      "Df4piahP9Cy",
+      "DftTdQZhptr",
+      "DeQkeKOzLhA"
+    ],
+    "visited_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "android_summary": {
+    "saved_reels": 16,
+    "full_data": 15,
+    "partial": 1,
+    "scan_complete": false,
+    "total_reels": null,
+    "native_status": "running",
+    "native_checkpoint_count": 15
   }
 }

@@ -1,0 +1,125 @@
+{
+  "records": [
+    {
+      "url": "https://www.instagram.com/reel/DfCCtM3ypuy/",
+      "shortcode": "DfCCtM3ypuy",
+      "kind": "reel",
+      "account": "damon.maxx",
+      "caption": "\"有村架純が自分自身と向き合い、得た気づき。俳優業を通して「自分とは何なんだろう」と向き合ってきた彼女が、自分自身を知ることの大切さや、最新作『さとこはいつも』について語る。\".",
+      "last_fetched_at": "2026-11-29T09:52:37.851Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "28 October",
+        "observed_at": "2026-11-29T09:52:42.924Z",
+        "observed_at_epoch_ms": 1795945962925,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "description": "「\"有村架純が自分自身と向き合い、得た気づき。俳優業を通して「自分とは何なんだろう」と向き合ってきた彼女が、自分自身を知ることの大切さや、最新作『さとこはいつも』について語る。\".」 - 2026年10月28日、damon.maxx",
+        "article_text": "Android reel capture by damon.maxx\n\"有村架純が自分自身と向き合い、得た気づき。俳優業を通して「自分とは何なんだろう」と向き合ってきた彼女が、自分自身を知ることの大切さや、最新作『さとこはいつも』について語る。\".\n28 October",
+        "aria_text": "damon.maxx reels\ndamon.maxx reels\nLocation\nLocation\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nraahavy_ reels\nraahavy_ reels\nAudio image\nExplicit\nAudio image\nExplicit\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {},
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        },
+        "android_capture": {
+          "shortcode": "DfCCtM3ypuy",
+          "url": "https://www.instagram.com/reel/DfCCtM3ypuy/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1795945959546,
+            "verified_at_epoch_ms": 1795945961661,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "shares": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1795945957867,
+              "confirmed_at": 1795945963670,
+              "control_evidence": "visible_share_control_without_count_before_save",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "damon.maxx",
+          "captured_at": "1795945957851",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 4,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 24288,
+            "error": null
+          },
+          "shares": {
+            "value": null,
+            "error": null
+          },
+          "reposts": {
+            "value": 2,
+            "error": null
+          },
+          "saves": {
+            "value": 3,
+            "error": null
+          },
+          "date_posted": {
+            "value": "28 October",
+            "error": null
+          },
+          "caption": {
+            "value": "\"有村架純が自分自身と向き合い、得た気づき。俳優業を通して「自分とは何なんだろう」と向き合ってきた彼女が、自分自身を知ることの大切さや、最新作『さとこはいつも』について語る。\".",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "28 October",
+            "observed_at": "2026-11-29T09:52:42.924Z",
+            "observed_at_epoch_ms": 1795945962925,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        }
+      },
+      "fetch_errors": [],
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "comments_count": 4,
+      "views_count": 24288,
+      "reposts_count": 2,
+      "saves_count": 3
+    }
+  ]
+}

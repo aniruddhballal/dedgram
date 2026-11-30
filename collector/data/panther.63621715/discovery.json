@@ -1,0 +1,89 @@
+{
+  "reel": {
+    "items": [
+      {
+        "kind": "reel",
+        "shortcode": "DgVBIcJsRxp",
+        "url": "https://www.instagram.com/reel/DgVBIcJsRxp/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgU7-I6scy5",
+        "url": "https://www.instagram.com/reel/DgU7-I6scy5/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgU6I3uM37r",
+        "url": "https://www.instagram.com/reel/DgU6I3uM37r/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgU3Sp1MSok",
+        "url": "https://www.instagram.com/reel/DgU3Sp1MSok/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgUxz4Os4eS",
+        "url": "https://www.instagram.com/reel/DgUxz4Os4eS/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgUulIDMgvU",
+        "url": "https://www.instagram.com/reel/DgUulIDMgvU/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgUoN29s1sr",
+        "url": "https://www.instagram.com/reel/DgUoN29s1sr/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgUmgkjM8lo",
+        "url": "https://www.instagram.com/reel/DgUmgkjM8lo/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgUiorXsqR-",
+        "url": "https://www.instagram.com/reel/DgUiorXsqR-/"
+      }
+    ],
+    "complete": false,
+    "error": "Reel URL was not verified; traversal stopped.",
+    "attempted_at": "2026-11-30T07:58:40.946Z",
+    "android_analysis": {
+      "status": "partial",
+      "phase": "stopped",
+      "username": "panther.63621715",
+      "started_at_epoch_ms": 1796025336825,
+      "updated_at_epoch_ms": 1796025520946,
+      "captured_count": 9,
+      "reels_with_errors": 0,
+      "profile_complete": true,
+      "scan_complete": false,
+      "total_reels": null,
+      "detail": "Reel URL was not verified; traversal stopped.",
+      "captured_shortcodes": [
+        "DgVBIcJsRxp",
+        "DgU7-I6scy5",
+        "DgU6I3uM37r",
+        "DgU3Sp1MSok",
+        "DgUxz4Os4eS",
+        "DgUulIDMgvU",
+        "DgUoN29s1sr",
+        "DgUmgkjM8lo",
+        "DgUiorXsqR-"
+      ],
+      "visited_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "panther.63621715",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-11-30T10:52:03.812Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-11-30T10:52:03.812Z",
+  "profile_fetched_at": "2026-11-30T07:55:31.509Z",
+  "item_count": 9,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 9,
+      "complete": false,
+      "error": "Reel URL was not verified; traversal stopped.",
+      "attempted_at": "2026-11-30T07:58:40.946Z"
+    }
+  }
+}

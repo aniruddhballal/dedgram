@@ -31,9 +31,23 @@
     }
   ],
   "display_name": "🗽",
-  "followers_count": 26017,
-  "following_count": 0,
+  "followers_count": {
+    "value": 26017,
+    "raw": "26,017",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
   "category": "Reel creator",
   "profile_picture_url": "https://instagram.fblr1-6.fna.fbcdn.net/v/t51.82787-19/868542969_18127291573832332_1849094661224586180_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=T4YVFf4gVeIQ7kNvwEhwKG-&_nc_oc=AdoEeSy1-3hgpzFAZcYyngrN8d7tcmmJucAGrEJaTY-BGCPBv03vn82jVg4ox1IrOA9Dzfuo-pyJ8QbwU3pkgTf3&_nc_zt=24&_nc_ht=instagram.fblr1-6.fna&_nc_gid=q0gR29jmMVtDR4GA5r7L0g&_nc_ss=7f6a8&oh=00_AQTCdiWolWc6JsZSDKIfg9sL6AQQ1usjANKN68PWgEfIJg&oe=6AE7801E",
-  "former_usernames_count": 14
+  "former_usernames_count": {
+    "value": 14,
+    "raw": "14",
+    "approximate": false
+  }
 }

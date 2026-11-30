@@ -267,12 +267,13 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:58:03.574Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -481,12 +482,13 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:58:21.985Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -566,10 +568,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:54:07.895Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -657,7 +659,8 @@
     ],
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -737,10 +740,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:54:24.434Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -828,7 +831,8 @@
     ],
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -908,10 +912,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:54:41.614Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -999,7 +1003,8 @@
     ],
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -1101,10 +1106,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:54:58.895Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -1235,7 +1240,8 @@
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata.",
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -1313,10 +1319,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:55:15.027Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -1394,7 +1400,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -1472,10 +1479,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:55:31.718Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -1553,7 +1560,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -1655,10 +1663,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:55:49.250Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -1789,7 +1797,8 @@
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata.",
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -1891,10 +1900,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:56:05.023Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -2025,7 +2034,8 @@
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata.",
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -2123,10 +2133,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:56:21.103Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -2247,13 +2257,14 @@
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata.",
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
     "shortcode": "DgK93BlPlfW",
     "url": "https://www.instagram.com/reel/DgK93BlPlfW/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -2275,9 +2286,9 @@
     "caption": "✨\n#25november #26november #explore #trending #fyp",
     "fetched_at": "2026-11-29T09:56:37.734Z",
     "last_attempt_at": "2026-11-29T09:56:37.734Z",
-    "last_error": null,
+    "last_error": "Phone capture has unresolved field errors.",
     "access_review": null,
-    "extraction_review": null,
+    "extraction_review": "Phone capture is partial; inspect raw.android_capture for field errors.",
     "analysis_resolution": {
       "status": "resolved",
       "source": "explicit_visibility_evidence",
@@ -2285,7 +2296,8 @@
       "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
         "likes",
-        "comments"
+        "comments",
+        "reshares"
       ]
     },
     "hashtags": [
@@ -2335,10 +2347,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:56:37.734Z",
       "phone_status": "partial",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -2444,12 +2456,15 @@
     },
     "missing": [
       "likes",
-      "comments"
+      "comments",
+      "reshares"
     ],
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata.",
-      "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+      "comments": "No readable comment count was found on the content page or in its metadata.",
+      "reshares": "Could not read the repost count from the reel UI."
+    },
+    "android_capture_complete": false
   },
   {
     "kind": "reel",
@@ -2551,10 +2566,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:56:54.313Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -2685,7 +2700,8 @@
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata.",
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -2779,10 +2795,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:57:10.442Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -2893,7 +2909,8 @@
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata.",
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -2991,10 +3008,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:57:27.316Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -3115,7 +3132,8 @@
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata.",
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -3204,10 +3222,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:57:44.453Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-kanika_s.0711.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -3306,6 +3324,7 @@
     ],
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   }
 ]

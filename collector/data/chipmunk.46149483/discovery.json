@@ -154,6 +154,53 @@
     ],
     "complete": true,
     "error": "",
-    "attempted_at": "2026-11-13T02:53:20.320Z"
+    "attempted_at": "2026-11-29T10:03:18.869Z",
+    "android_analysis": {
+      "status": "running",
+      "phase": "advancing",
+      "username": "chipmunk.46149483",
+      "started_at_epoch_ms": 1795946331656,
+      "updated_at_epoch_ms": 1795946598869,
+      "captured_count": 15,
+      "reels_with_errors": 1,
+      "profile_complete": true,
+      "scan_complete": false,
+      "total_reels": null,
+      "detail": "",
+      "captured_shortcodes": [
+        "Dfq4dR2PhiL",
+        "Dfq4Xuqvzl1",
+        "Dfq4PZ_hYTZ",
+        "Dfq4NHSAlQG",
+        "Dfq4G95uMvN",
+        "Dfq4CJeNmus",
+        "Dfq3_aAhRRJ",
+        "Dfq38oUBvGB",
+        "Dfq35vZB6-g",
+        "Dfq34OINfeT",
+        "Dfq3zJ-AmfS",
+        "Dfp4XF3zJ4L",
+        "Dfp4MoHzlOV",
+        "Dfp4KcyzIF6",
+        "Dfp4GdUTbUq"
+      ],
+      "visited_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
   }
 }

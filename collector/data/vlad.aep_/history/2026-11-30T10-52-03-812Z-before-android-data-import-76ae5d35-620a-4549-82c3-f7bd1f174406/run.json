@@ -1,0 +1,19 @@
+{
+  "started_at": "2026-10-24T08:38:05.089Z",
+  "updated_at": "2026-10-24T08:38:09.914Z",
+  "status": "blocked",
+  "phase": "profile",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "current_url": null,
+  "account_status": "deleted",
+  "account_status_observed_at": "2026-10-24T08:38:09.914Z",
+  "deletion_date_range": {
+    "after_classified_at": "2026-10-18T07:59:56.971Z",
+    "before_first_unavailable_at": "2026-10-24T08:38:09.914Z",
+    "exact_timestamp_known": false
+  },
+  "error": "Instagram reports this page is unavailable."
+}

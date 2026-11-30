@@ -2,7 +2,7 @@
   "username": "jellyfish.m3mes",
   "url": "https://www.instagram.com/jellyfish.m3mes/",
   "status": "Deleted or username changed",
-  "ignored": false,
+  "ignored": true,
   "added_at": "1793086491303",
   "catalog_first_seen_at": "1793086491303",
   "last_fetched_at": "2026-10-28T09:05:22.256Z",
@@ -32,5 +32,21 @@
   },
   "excluded_from_collection": true,
   "retained_metrics_in_analysis": true,
-  "collection_stopped_at": "2026-11-14T03:19:04.985Z"
+  "collection_stopped_at": "2026-11-14T03:19:04.985Z",
+  "display_name": "mem3s",
+  "followers_count": {
+    "value": 840,
+    "raw": "840",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "profile_picture_url": "https://instagram.fblr1-6.fna.fbcdn.net/v/t51.82787-19/858088393_18149109052526106_4241798520634334768_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MzYuQzMifQ%3D%3D&_nc_ohc=KoSFBXn7oeYQ7kNvwFU3GWv&_nc_oc=Adq8BTKFI8eC5UK2AyBemXj-CC66SjPlcDWw8yJO0GTw05OEmugsjjKwWVjd1V35XJ1S9Iesk5Q0DOEIfNs1ehGS&_nc_zt=24&_nc_ht=instagram.fblr1-6.fna&_nc_gid=DQ3_FFVoQq-hxGyOdAbwcg&_nc_ss=7f6a8&oh=00_AQTOFsNJ0aqegloIQeVgthMoLyg_uzODV0LDpnOF8B0wGg&oe=6AE79DE3",
+  "profile_text": "jellyfish.m3mes\nmem3s\n28 posts\n840 followers\n0 following\n公式Instagramでは、ドタバタ追いかけっこのすべてをお届 け!\nCartoon Networkでは「まいにちトムとジェリー』を放送中。 さらに『映画トムとジェリー」はデジタル配備中&ブルーレイ・ DVDも好評発売中です!\nFollow",
+  "about_text": "About this account\njellyfish.m3mes\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2026\nAccount based in\nIndia\nClose"
 }

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "k4tbx.r9",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-11-30T10:52:03.812Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-11-30T10:52:03.812Z",
+  "profile_fetched_at": "2026-11-30T07:49:54.247Z",
+  "item_count": 99,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 99,
+      "complete": false,
+      "error": "Phone scan did not verify the end of the reel list.",
+      "attempted_at": "2026-11-30T07:49:59.542Z"
+    }
+  }
+}

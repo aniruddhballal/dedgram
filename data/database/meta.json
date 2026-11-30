@@ -1,5 +1,23 @@
 {
   "format": "dedgram-bot-account-info",
   "version": 1,
-  "generated_at": "2026-10-23T07:45:04.869Z"
+  "generated_at": "2026-10-23T07:45:04.869Z",
+  "updated_at": "2026-11-30T10:52:03.812Z",
+  "last_phone_import": {
+    "imported_at": "2026-11-30T10:52:03.812Z",
+    "manifest": "collector/data/imports/android/2026-11-30T10-52-03-812Z-split/manifest.json",
+    "phone_profiles": 239,
+    "phone_captures": 268,
+    "full_data": 262,
+    "partial": 6,
+    "new_profiles": [
+      "anuj_editess",
+      "edit.100xs",
+      "k4tbx.r9",
+      "new.top100k",
+      "panther.63621715",
+      "sukuna.avi"
+    ],
+    "new_reel_captures": 219
+  }
 }

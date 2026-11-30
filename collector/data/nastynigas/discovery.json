@@ -324,6 +324,53 @@
     ],
     "complete": true,
     "error": "",
-    "attempted_at": "2026-10-23T16:22:28.246Z"
+    "attempted_at": "2026-11-29T09:34:20.096Z",
+    "android_analysis": {
+      "status": "running",
+      "phase": "advancing",
+      "username": "nastynigas",
+      "started_at_epoch_ms": 1795944615338,
+      "updated_at_epoch_ms": 1795944860096,
+      "captured_count": 15,
+      "reels_with_errors": 1,
+      "profile_complete": true,
+      "scan_complete": false,
+      "total_reels": null,
+      "detail": "",
+      "captured_shortcodes": [
+        "DfQQwA0omgA",
+        "DfQPfQFolJK",
+        "DfQOt1ro_7W",
+        "DfP5CLxhN1r",
+        "DfP4GL2B1NH",
+        "DfP3PAPhRFz",
+        "De7_fzboFO-",
+        "De5WuqaI5Zb",
+        "De5PqF6zyvi",
+        "De5NWC_ocYR",
+        "De42-VDI1hr",
+        "De40HYaIXDI",
+        "De4ikuLIxnu",
+        "De2v-KgoJkP",
+        "De2huz7IJn0"
+      ],
+      "visited_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
   }
 }
