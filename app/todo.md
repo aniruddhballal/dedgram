@@ -10,6 +10,3 @@ the load more profiles button isnt good ui - it kinda covers the list of the pro
 
 
 the on letter type search is also quite laggy to display or load the results
-
-i just opened the dedgram app and selected 2 profiles - wordsdontdoanything and panther.63621715
-well, the thing is panther already had accumulated 100ish reels and then, it opened the first reel itself and something failed so it just skipped the capture of that entire profile and went to the next one which was the wordsdontdoanything profile and then it failed in the very first reel there too. since wordsdontdoanything was a new profile that was just added, it collected the profile level details properly but none of the reels were collected properly.
