@@ -86,6 +86,17 @@ main { max-width: 1360px; margin: auto; padding: 0 32px; }
 .country-rank > div:first-child { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; margin-bottom: 7px; }
 .country-rank strong { font-weight: 750; }
 .country-rank strong small { color: var(--muted); font-size: 10px; font-weight: 400; }
+.timeline-section { margin: 68px 0 90px; border-top: 2px solid #000; padding-top: 16px; }
+.timeline-section .section-head { align-items: end; }
+.timeline-section h2 { margin: 12px 0 8px; font-size: 30px; font-weight: 740; letter-spacing: -.04em; }
+.timeline-total { font-size: 12px; font-weight: 650; }
+.timeline-chart { margin-top: 28px; width: 100%; overflow: hidden; background: #f4f4f0; border: 1px solid #000; }
+.timeline-chart svg { display: block; width: 100%; height: auto; }
+.timeline-axis { stroke: #000; stroke-width: 1; }
+.timeline-line { fill: none; stroke: #111; stroke-width: 2.5; }
+.timeline-point { fill: #111; stroke: #fff; stroke-width: 1.5; }
+.timeline-x-label, .timeline-y-label { fill: #555; font-size: 10px; }
+.timeline-x-label { text-anchor: middle; }
 .profile-status-breakdown { margin: 68px 0 90px; border-top: 2px solid #000; padding-top: 16px; }
 .profile-status-breakdown .section-head { margin-bottom: 24px; }
 .profile-status-bar { display: flex; height: 22px; margin: 28px 0 24px; border: 1px solid #000; background: #eee; }
