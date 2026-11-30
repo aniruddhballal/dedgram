@@ -80,6 +80,8 @@ main { max-width: 1360px; margin: auto; padding: 0 32px; }
 .map-toolbar button:hover, .map-toolbar button:focus-visible { background: #000; color: #fff; }
 .world-map svg { display: block; width: 100%; height: auto; }
 .world-country { fill: #d8d8d2; stroke: #fff; stroke-width: .7; vector-effect: non-scaling-stroke; }
+.map-country { cursor: pointer; transition: fill .2s ease; }
+.country-mark { display: none; }
 .country-mark circle { fill: #111; fill-opacity: .82; stroke: #fff; stroke-width: 1.5; transition: r .2s ease; }
 .country-mark text { display: none; }
 .country-mark:focus { outline: none; }

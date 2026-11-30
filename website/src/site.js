@@ -104,11 +104,21 @@ if (countryMap && countryMapLayer) {
   mapTooltip.className = 'map-tooltip'; mapTooltip.hidden = true; mapFrame.append(mapTooltip);
   const metricLabels = { profiles: 'profiles', comments: 'avg comments/profile', likes: 'avg likes/profile', views: 'avg views/profile', comments_total: 'total comments', likes_total: 'total likes', views_total: 'total views/plays' };
   const metricControl = document.querySelector('#country-metric');
+  const mapCountries = [...countryMapLayer.querySelectorAll('.map-country')];
+  const shadeMap = () => {
+    const metric = metricControl?.value || 'profiles';
+    const max = Math.max(...mapCountries.map((country) => Number(country.dataset[metric] || 0)), 1);
+    mapCountries.forEach((country) => {
+      const value = Number(country.dataset[metric] || 0);
+      country.style.fill = value ? `rgba(17, 17, 17, ${0.16 + Math.sqrt(value / max) * 0.72})` : '';
+    });
+  };
   const showMapTooltip = (mark, event) => {
     const circle = mark.querySelector('circle');
     const metric = metricControl?.value || 'profiles';
-    const value = Number(circle.dataset[metric] || 0);
-    const profiles = Number(circle.dataset.profiles || 0);
+    const source = circle || mark;
+    const value = Number(source.dataset[metric] || 0);
+    const profiles = Number(source.dataset.profiles || 0);
     mapTooltip.textContent = `${mark.dataset.country}: ${new Intl.NumberFormat('en-IN', { notation: 'compact', maximumFractionDigits: 2 }).format(value)} ${metricLabels[metric]} · ${profiles} profile${profiles === 1 ? '' : 's'}`;
     const rect = mapFrame.getBoundingClientRect();
     const point = event?.clientX ? { x: event.clientX - rect.left, y: event.clientY - rect.top } : { x: rect.width / 2, y: rect.height / 2 };
@@ -117,13 +127,14 @@ if (countryMap && countryMapLayer) {
     mapTooltip.hidden = false;
   };
   const hideMapTooltip = () => { mapTooltip.hidden = true; };
-  countryMapLayer.querySelectorAll('.country-mark').forEach((mark) => {
+  countryMapLayer.querySelectorAll('.map-country, .country-mark').forEach((mark) => {
     mark.addEventListener('mouseenter', (event) => showMapTooltip(mark, event));
     mark.addEventListener('mousemove', (event) => showMapTooltip(mark, event));
     mark.addEventListener('focus', () => showMapTooltip(mark));
     mark.addEventListener('click', (event) => showMapTooltip(mark, event));
   });
-  metricControl?.addEventListener('change', hideMapTooltip);
+  metricControl?.addEventListener('change', () => { hideMapTooltip(); shadeMap(); });
+  shadeMap();
   const renderMap = () => countryMapLayer.setAttribute('transform', `translate(${offsetX} ${offsetY}) scale(${scale})`);
   const zoom = (factor, centerX = 480, centerY = 190) => {
     const next = Math.min(5, Math.max(1, scale * factor));
