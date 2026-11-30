@@ -123,6 +123,53 @@
     ],
     "complete": true,
     "error": "",
-    "attempted_at": "2026-10-28T09:47:47.337Z"
+    "attempted_at": "2026-11-29T09:58:15.407Z",
+    "android_analysis": {
+      "status": "running",
+      "phase": "advancing",
+      "username": "kanika_s.0711",
+      "started_at_epoch_ms": 1795946041421,
+      "updated_at_epoch_ms": 1795946295407,
+      "captured_count": 15,
+      "reels_with_errors": 1,
+      "profile_complete": true,
+      "scan_complete": false,
+      "total_reels": null,
+      "detail": "",
+      "captured_shortcodes": [
+        "DgUE83IBAWD",
+        "DgTjSlQTngL",
+        "DgRoI2bNfo5",
+        "DgRm6MhtDJE",
+        "DgRM8hbuIxu",
+        "DgRMg5UPTT0",
+        "DgPkZvAhCKJ",
+        "DgOuS6HhpGa",
+        "DgMlDUjJThT",
+        "DgK93BlPlfW",
+        "Df90FrszneY",
+        "Df6TCI7BW8K",
+        "Df4piahP9Cy",
+        "DftTdQZhptr",
+        "DeQkeKOzLhA"
+      ],
+      "visited_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
   }
 }

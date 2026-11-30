@@ -111,5 +111,6 @@
     "after_classified_at": "2026-10-23T16:18:19.689Z",
     "before_first_unavailable_at": "2026-11-05T17:07:31.293Z",
     "exact_timestamp_known": false
-  }
+  },
+  "excluded_from_collection": true
 }

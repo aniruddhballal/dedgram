@@ -75,10 +75,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:02:14.454Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -156,7 +156,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -247,10 +248,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:02:32.714Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -343,7 +344,8 @@
     ],
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -434,10 +436,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:02:50.332Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -530,7 +532,8 @@
     ],
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -608,10 +611,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:03:07.310Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -689,7 +692,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -780,10 +784,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:03:25.770Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -876,7 +880,8 @@
     ],
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -2051,10 +2056,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:58:59.914Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -2132,7 +2137,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -2221,10 +2227,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:59:17.610Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -2317,7 +2323,8 @@
     ],
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -2406,10 +2413,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:59:35.340Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -2502,7 +2509,8 @@
     ],
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -2578,10 +2586,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T09:59:53.536Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -2659,7 +2667,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -2735,10 +2744,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:00:11.679Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -2816,7 +2825,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -2892,10 +2902,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:00:29.680Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -2973,7 +2983,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -3066,10 +3077,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:00:48.186Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -3172,7 +3183,8 @@
     ],
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -3261,10 +3273,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:01:05.991Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -3357,7 +3369,8 @@
     ],
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -3442,10 +3455,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:01:22.095Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -3544,13 +3557,14 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
     "shortcode": "Dfq34OINfeT",
     "url": "https://www.instagram.com/reel/Dfq34OINfeT/",
-    "status": "complete",
+    "status": "partial",
     "likes": {
       "value": 241,
       "raw": "241",
@@ -3590,9 +3604,9 @@
     "caption": "MZINE エンジン見逃し配 中 YUHA 秘の秘秘特技 は神秘的 水滴の音が出せる...!? 番組本編は TVer Emzine_ex プロフィール欄のURLを タップするだけ less ③魔王軍との全面戦争を繰り 広げる! 「勇者伝説公式 Instagramです! TVアニメ 『聖剣のレガリア』放送中! 『劇場版特別編』デ ジタル配信中/ブルーレイ&DVD発売中",
     "fetched_at": "2026-11-29T10:01:40.062Z",
     "last_attempt_at": "2026-11-29T10:01:40.062Z",
-    "last_error": null,
+    "last_error": "Phone capture has unresolved field errors.",
     "access_review": null,
-    "extraction_review": null,
+    "extraction_review": "Phone capture is partial; inspect raw.android_capture for field errors.",
     "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
@@ -3614,10 +3628,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:01:40.062Z",
       "phone_status": "partial",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -3694,8 +3708,13 @@
         "caption_expanded": true
       }
     },
-    "missing": [],
-    "missing_reasons": {}
+    "missing": [
+      "reshares"
+    ],
+    "missing_reasons": {
+      "reshares": "Could not read the repost count from the reel UI."
+    },
+    "android_capture_complete": false
   },
   {
     "kind": "reel",
@@ -3784,10 +3803,10 @@
       }
     },
     "android_import": {
-      "imported_at": "2026-11-29T10:20:12.312Z",
+      "imported_at": "2026-11-30T10:52:03.812Z",
       "captured_at": "2026-11-29T10:01:57.695Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-chipmunk.46149483.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -3880,6 +3899,7 @@
     ],
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
-    }
+    },
+    "android_capture_complete": true
   }
 ]

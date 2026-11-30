@@ -74,7 +74,13 @@ const fullProfiles = [
   '0ggyyyy__07',
   'positive.mpire',
   'kabir.chaudhary69',
-  'relatable.fun1'
+  'relatable.fun1',
+  'anuj_editess',
+  'edit.100xs',
+  'k4tbx.r9',
+  'new.top100k',
+  'panther.63621715',
+  'sukuna.avi',
 ];
 const profileLevelProfiles = [
   'coldex7.ae',
@@ -238,6 +244,8 @@ const profileLevelProfiles = [
   'squirrel.3882663',
   'itx_.flex.53',
   'usa.077k',
+  'tha_memes_.11x',
+  'wordsdontdoanything',
 ];
 const retainedMetricProfiles = ['jellyfish.m3mes', 'prxctm0l', 'coopyyz', 'extreme_laugh_07', 'dank.meemz420', 'bollyxedit.7', 'funny.exe07'];
 const excludedProfiles = ['hnvx.07', 'prime_senchui', 'vlad.aep_', 'nxx._.nmercy', 'dexea.100k', 'igpostinggang', 'rzk.mp4', 'renyajichu', 'hammergag', 'caodogsfofo', 'back', '41.3k', 'short_vibesz', 'oooiway', 'zuxxie.pov', 'extreme.laugh8', 'iron_block2', 'memes.fatafat', 'waytoway__', 'luffytheegear5', 'chir.eze', 'dinosaur.24252627', 'ig_tarraaa'];
