@@ -6,7 +6,7 @@ dedgram is a native Android companion for collecting Instagram profile details a
 
 The current 3.1.0 source has one profile-centered workspace. Connect the exact `Documents/dedgram` folder, import a profile catalog or discovered reel URLs, or add profiles in the app. Filter profiles by collection state or issue, select the matching results, and run profile details, an optional reel-count scan, direct account reel analysis, or an imported-URL reel queue. The direct account scan can follow profile capture without a reel count or imported URLs; known counts only determine batch order. A failed or partial URL result can be selected for retry without deleting its previous capture. An Instagram rate limit ends the active batch without retry.
 
-Each profile is saved independently as `Documents/dedgram/profile-<username>.json` with its header evidence, count, URLs, reel captures, and checkpoints. A `.bak` sibling preserves the last valid version before each write. The old shared JSON files are migration inputs and remain untouched. See [pipeline storage design](PIPELINE_STORAGE_DESIGN.md). The sections below document earlier 3.0.0 and 2.x behavior where they mention separate tabs or shared files; device validation and the final optimized 3.1.0 artifact are still pending.
+Each account has a profile-details JSON under `Documents/dedgram/profiles/` and a reel-data JSON under `Documents/dedgram/reels/`. The app verifies writes and does not retain older copies. See [pipeline storage design](PIPELINE_STORAGE_DESIGN.md). The sections below document earlier 3.0.0 and 2.x behavior where they mention separate tabs or shared files.
 
 ## Current features
 

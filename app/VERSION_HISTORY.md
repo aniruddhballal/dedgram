@@ -2,6 +2,10 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.2 - Typed storage folders and responsive startup
+
+Separates per-account profile details and reel data into `profiles/` and `reels/`, with a migration marker under `system/`. Existing combined records are split and verified before their root copies are removed. Older backup and migration copies can be cleared after verification; ongoing saves do not create backup JSON files. The home screen reads saved data off the UI thread, shows profiles before reel totals finish loading, and renders large profile lists in groups.
+
 ## 3.1.1 - Skip completed and excluded profiles in batches
 
 Profile details, reel counts, account analysis, and queued reel captures skip completed and excluded profiles while keeping their records visible.

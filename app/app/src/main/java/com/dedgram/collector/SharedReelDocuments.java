@@ -21,6 +21,16 @@ public final class SharedReelDocuments {
    if(cursor==null)throw new IOException("Folder is not readable");
    while(cursor.moveToNext())if(name.equals(cursor.getString(1)))return DocumentsContract.buildDocumentUriUsingTree(tree,cursor.getString(0));
   }
+  Uri imports=DocumentsContract.buildChildDocumentsUriUsingTree(tree,id);
+  try(Cursor cursor=c.getContentResolver().query(imports,new String[]{DocumentsContract.Document.COLUMN_DOCUMENT_ID,DocumentsContract.Document.COLUMN_DISPLAY_NAME},null,null,null)){
+   if(cursor!=null)while(cursor.moveToNext())if("legacy-imports".equals(cursor.getString(1))){
+    Uri legacy=DocumentsContract.buildChildDocumentsUriUsingTree(tree,cursor.getString(0));
+    Uri legacyChildren=DocumentsContract.buildChildDocumentsUriUsingTree(tree,DocumentsContract.getDocumentId(legacy));
+    try(Cursor files=c.getContentResolver().query(legacyChildren,new String[]{DocumentsContract.Document.COLUMN_DOCUMENT_ID,DocumentsContract.Document.COLUMN_DISPLAY_NAME},null,null,null)){
+     if(files!=null)while(files.moveToNext())if(name.equals(files.getString(1)))return DocumentsContract.buildDocumentUriUsingTree(tree,files.getString(0));
+    }
+   }
+  }
   if(!create)return null;
   Uri created=DocumentsContract.createDocument(c.getContentResolver(),DocumentsContract.buildDocumentUriUsingTree(tree,id),"application/json",name);
   if(created==null)throw new IOException("Could not create "+name);

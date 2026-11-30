@@ -29,7 +29,7 @@ public final class ReelStore {
     private ReelStore() {}
 
     public static String storageLocation() {
-        return RELATIVE_PATH + "/profile-<username>.json";
+        return RELATIVE_PATH + "/reels/reels-<username>.json";
     }
 
     public static List<Reel> read(Context context) {

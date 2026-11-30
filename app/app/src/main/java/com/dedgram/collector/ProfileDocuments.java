@@ -20,20 +20,31 @@ import java.util.Map;
 final class ProfileDocuments {
     private static final Object LOCK=new Object();
     private static final String PREFIX="profile-";
+    private static final String PROFILES_DIR="profiles";
+    private static final String REELS_DIR="reels";
+    private static final String BACKUPS_DIR="backups";
+    private static final String SYSTEM_DIR="system";
+    private static final String UNATTRIBUTED_DIR="unattributed";
     private static Uri loadedFolder;
     private static LinkedHashMap<String,JSONObject> cache;
+    private static List<Profile> profileCache;
+    private static boolean legacyArchived;
     private ProfileDocuments(){}
     static boolean enabled(Context context){return SharedReelDocuments.folder(context)!=null;}
-    static void reset(){synchronized(LOCK){loadedFolder=null;cache=null;}}
+    static void reset(){synchronized(LOCK){loadedFolder=null;cache=null;profileCache=null;legacyArchived=false;}}
     static void bootstrap(Context context)throws Exception{
         synchronized(LOCK){
             Uri tree=SharedReelDocuments.folder(context);
             if(tree==null)throw new java.io.IOException("Choose Documents/dedgram first");
-            Uri markerFile=child(context,tree,"pipeline-ready.json",false);
+            Uri markerFile=categoryFile(context,tree,SYSTEM_DIR,"pipeline-ready.json",false);
+            if(markerFile==null)markerFile=child(context,tree,"pipeline-ready.json",false);
             if(markerFile!=null)try{
                 JSONObject marker=new JSONObject(new String(bytes(context,markerFile),StandardCharsets.UTF_8));
                 if(marker.optInt("version")==3&&marker.optInt("profile_count",-1)>=0
-                        &&records(context).size()>=marker.getInt("profile_count"))return;
+                        &&profileDocumentCount(context,tree)>=marker.getInt("profile_count")){
+                    clearLegacyInputs(context,tree);
+                    return;
+                }
             }catch(Exception incompleteMarker){
                 // A process can die after creating the marker but before writing it.
             }
@@ -104,27 +115,97 @@ final class ProfileDocuments {
             }
             JSONObject marker=new JSONObject().put("version",3).put("migrated_at",System.currentTimeMillis())
                     .put("profile_count",records(context).size());
-            Uri ready=child(context,tree,"pipeline-ready.json",true);
+            Uri ready=categoryFile(context,tree,SYSTEM_DIR,"pipeline-ready.json",true);
             try(OutputStream out=context.getContentResolver().openOutputStream(ready,"rwt")){
                 if(out==null)throw new java.io.IOException("Cannot confirm storage migration");
                 out.write((marker.toString()+"\n").getBytes(StandardCharsets.UTF_8));out.flush();
             }
             new JSONObject(new String(bytes(context,ready),StandardCharsets.UTF_8));
+            clearLegacyInputs(context,tree);
         }
     }
 
     private static Uri child(Context context,Uri tree,String name,boolean create)throws Exception{
+        return childIn(context,tree,DocumentsContract.getTreeDocumentId(tree),name,create,"application/json");
+    }
+    private static Uri childIn(Context context,Uri tree,String parentId,String name,boolean create,String mime)throws Exception{
         ContentResolver resolver=context.getContentResolver();
-        String root=DocumentsContract.getTreeDocumentId(tree);
-        Uri children=DocumentsContract.buildChildDocumentsUriUsingTree(tree,root);
+        Uri children=DocumentsContract.buildChildDocumentsUriUsingTree(tree,parentId);
         try(Cursor cursor=resolver.query(children,new String[]{DocumentsContract.Document.COLUMN_DOCUMENT_ID,DocumentsContract.Document.COLUMN_DISPLAY_NAME},null,null,null)){
             if(cursor==null)throw new java.io.IOException("Profile folder is not readable");
             while(cursor.moveToNext())if(name.equals(cursor.getString(1)))
                 return DocumentsContract.buildDocumentUriUsingTree(tree,cursor.getString(0));
         }
         if(!create)return null;
-        Uri created=DocumentsContract.createDocument(resolver,DocumentsContract.buildDocumentUriUsingTree(tree,root),"application/json",name);
+        Uri created=DocumentsContract.createDocument(resolver,DocumentsContract.buildDocumentUriUsingTree(tree,parentId),mime,name);
         if(created==null)throw new java.io.IOException("Could not create "+name);
+        return created;
+    }
+    private static Uri directory(Context context,Uri tree,String name)throws Exception{
+        return directory(context,tree,name,true);
+    }
+    private static Uri directory(Context context,Uri tree,String name,boolean create)throws Exception{
+        return childIn(context,tree,DocumentsContract.getTreeDocumentId(tree),name,create,DocumentsContract.Document.MIME_TYPE_DIR);
+    }
+    private static Uri categoryFile(Context context,Uri tree,String category,String name,boolean create)throws Exception{
+        Uri folder=directory(context,tree,category);
+        return childIn(context,tree,DocumentsContract.getDocumentId(folder),name,create,"application/json");
+    }
+    private static Uri profileFile(Context context,Uri tree,String name,boolean create)throws Exception{
+        Uri folder=directory(context,tree,PROFILES_DIR);
+        return childIn(context,tree,DocumentsContract.getDocumentId(folder),name,create,"application/json");
+    }
+    private static Uri backupFile(Context context,Uri tree,String name,boolean create)throws Exception{
+        Uri folder=directory(context,tree,BACKUPS_DIR,create);
+        if(folder==null)return null;
+        Uri profiles=childIn(context,tree,DocumentsContract.getDocumentId(folder),PROFILES_DIR,create,DocumentsContract.Document.MIME_TYPE_DIR);
+        if(profiles==null)return null;
+        return childIn(context,tree,DocumentsContract.getDocumentId(profiles),name,create,"application/json");
+    }
+    private static Uri reelFile(Context context,Uri tree,String name,boolean create)throws Exception{
+        Uri folder=directory(context,tree,REELS_DIR);
+        return childIn(context,tree,DocumentsContract.getDocumentId(folder),name,create,"application/json");
+    }
+    private static Uri reelBackupFile(Context context,Uri tree,String name,boolean create)throws Exception{
+        Uri folder=directory(context,tree,BACKUPS_DIR,create);
+        if(folder==null)return null;
+        Uri reels=childIn(context,tree,DocumentsContract.getDocumentId(folder),REELS_DIR,create,DocumentsContract.Document.MIME_TYPE_DIR);
+        if(reels==null)return null;
+        return childIn(context,tree,DocumentsContract.getDocumentId(reels),name,create,"application/json");
+    }
+    private static Map<String,Uri> listFiles(Context context,Uri tree,Uri folder)throws Exception{
+        Map<String,Uri> found=new LinkedHashMap<>();
+        String parentId=tree.equals(folder)?DocumentsContract.getTreeDocumentId(tree):DocumentsContract.getDocumentId(folder);
+        Uri children=DocumentsContract.buildChildDocumentsUriUsingTree(tree,parentId);
+        try(Cursor cursor=context.getContentResolver().query(children,new String[]{DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+                DocumentsContract.Document.COLUMN_DISPLAY_NAME},null,null,null)){
+            if(cursor==null)throw new java.io.IOException("Folder is not readable: "+folder);
+            while(cursor.moveToNext())found.put(cursor.getString(1),DocumentsContract.buildDocumentUriUsingTree(tree,cursor.getString(0)));
+        }
+        return found;
+    }
+    private static int profileDocumentCount(Context context,Uri tree)throws Exception{
+        int count=0;
+        for(String name:listFiles(context,tree,directory(context,tree,PROFILES_DIR)).keySet())
+            if(isProfileName(name))count++;
+        return count;
+    }
+    private static boolean isProfileName(String name){
+        if(!name.startsWith(PREFIX)||!name.endsWith(".json")||name.endsWith(".bak.json"))return false;
+        String username=name.substring(PREFIX.length(),name.length()-5);
+        return username.equals(ProfileStore.normalizeUsername(username));
+    }
+    private static Uri getOrCreate(Context context,Uri tree,Uri folder,Map<String,Uri> files,String name)throws Exception{
+        Uri found=files.get(name);
+        if(found!=null)return found;
+        Uri created=DocumentsContract.createDocument(context.getContentResolver(),folder,"application/json",name);
+        if(created==null)throw new java.io.IOException("Could not create "+name);
+        try(Cursor cursor=context.getContentResolver().query(created,
+                new String[]{DocumentsContract.Document.COLUMN_DISPLAY_NAME},null,null,null)){
+            if(cursor==null||!cursor.moveToFirst()||!name.equals(cursor.getString(0)))
+                throw new java.io.IOException("Provider did not create the exact requested filename: "+name);
+        }
+        files.put(name,created);
         return created;
     }
     private static byte[] bytes(Context context,Uri uri)throws Exception{
@@ -136,9 +217,29 @@ final class ProfileDocuments {
         }
     }
     private static JSONObject loadOne(Context context,Uri tree,String name)throws Exception{
-        Uri source=child(context,tree,name,false);
-        Uri backup=child(context,tree,name+".bak",false);
+        Uri source=profileFile(context,tree,name,false);
+        Uri backup=backupFile(context,tree,name,false);
         return loadOne(context,source,backup);
+    }
+    static JSONObject profilePart(JSONObject combined)throws Exception{
+        JSONObject part=new JSONObject(combined.toString());
+        part.remove("reels");part.remove("unlinked_captures");
+        part.put("version",4);
+        return part;
+    }
+    static JSONObject reelPart(JSONObject combined)throws Exception{
+        JSONObject part=new JSONObject().put("version",4).put("reels",combined.optJSONArray("reels")==null?new JSONArray():
+                new JSONArray(combined.getJSONArray("reels").toString()));
+        if(combined.optJSONArray("unlinked_captures")!=null)
+            part.put("unlinked_captures",new JSONArray(combined.getJSONArray("unlinked_captures").toString()));
+        return part;
+    }
+    static JSONObject combine(JSONObject profile,JSONObject reels)throws Exception{
+        JSONObject result=new JSONObject(profile.toString());
+        result.put("reels",new JSONArray(reels.getJSONArray("reels").toString()));
+        if(reels.optJSONArray("unlinked_captures")!=null)
+            result.put("unlinked_captures",new JSONArray(reels.getJSONArray("unlinked_captures").toString()));
+        return result;
     }
     private static JSONObject loadOne(Context context,Uri source,Uri backup)throws Exception{
         if(source==null)return null;
@@ -153,30 +254,129 @@ final class ProfileDocuments {
             Uri tree=SharedReelDocuments.folder(context);
             if(tree==null)throw new java.io.IOException("Choose Documents/dedgram first");
             if(cache!=null&&tree.equals(loadedFolder))return cache;
+            migrateLayout(context,tree);
             LinkedHashMap<String,JSONObject> found=new LinkedHashMap<>();
-            Uri children=DocumentsContract.buildChildDocumentsUriUsingTree(tree,DocumentsContract.getTreeDocumentId(tree));
-            Map<String,Uri> files=new LinkedHashMap<>();
+            Uri folder=directory(context,tree,PROFILES_DIR);
+            Map<String,Uri> files=listFiles(context,tree,folder);
+            Uri reelsFolder=directory(context,tree,REELS_DIR);
+            Map<String,Uri> reelFiles=listFiles(context,tree,reelsFolder);
+            Uri backupsFolder=directory(context,tree,BACKUPS_DIR,false);
+            Uri profileBackupFolder=backupsFolder==null?null:childIn(context,tree,
+                    DocumentsContract.getDocumentId(backupsFolder),PROFILES_DIR,false,DocumentsContract.Document.MIME_TYPE_DIR);
+            Uri reelBackupFolder=backupsFolder==null?null:childIn(context,tree,
+                    DocumentsContract.getDocumentId(backupsFolder),REELS_DIR,false,DocumentsContract.Document.MIME_TYPE_DIR);
+            Map<String,Uri> profileBackups=profileBackupFolder==null?java.util.Collections.emptyMap():listFiles(context,tree,profileBackupFolder);
+            Map<String,Uri> reelBackups=reelBackupFolder==null?java.util.Collections.emptyMap():listFiles(context,tree,reelBackupFolder);
             List<String> names=new ArrayList<>();
-            try(Cursor cursor=context.getContentResolver().query(children,new String[]{DocumentsContract.Document.COLUMN_DOCUMENT_ID,
-                    DocumentsContract.Document.COLUMN_DISPLAY_NAME},null,null,null)){
-                if(cursor==null)throw new java.io.IOException("Profile folder is not readable");
-                while(cursor.moveToNext()){
-                    String name=cursor.getString(1);
-                    files.put(name,DocumentsContract.buildDocumentUriUsingTree(tree,cursor.getString(0)));
-                    if(name.startsWith(PREFIX)&&name.endsWith(".json")&&ProfileStore.normalizeUsername(name.substring(PREFIX.length(),name.length()-5)).equals(name.substring(PREFIX.length(),name.length()-5)))names.add(name);
-                }
-            }
+            for(String name:files.keySet())if(isProfileName(name))names.add(name);
             names.sort(String::compareTo);
             for(String name:names){
-                JSONObject document=loadOne(context,files.get(name),files.get(name+".bak"));
-                JSONObject profile=document==null?null:document.optJSONObject("profile");
-                if(profile==null)throw new java.io.IOException("Invalid profile document: "+name);
-                String username=ProfileStore.normalizeUsername(profile.optString("username"));
+                JSONObject profile=loadOne(context,files.get(name),profileBackups.get(name));
+                String reelName=name.replaceFirst("^profile-","reels-");
+                Uri reelSource=reelFiles.get(reelName);
+                if(reelSource==null)throw new java.io.IOException("Missing reel document for "+name);
+                JSONObject reels=loadOne(context,reelSource,reelBackups.get(reelName));
+                JSONObject document=combine(profile,reels);
+                JSONObject identity=document==null?null:document.optJSONObject("profile");
+                if(identity==null)throw new java.io.IOException("Invalid profile document: "+name);
+                String username=ProfileStore.normalizeUsername(identity.optString("username"));
                 if(username.isEmpty()||!name.equals(PREFIX+username+".json"))throw new java.io.IOException("Profile identity disagrees with filename: "+name);
                 found.put(username,document);
             }
             cache=found;loadedFolder=tree;return cache;
         }
+    }
+    private static void migrateLayout(Context context,Uri tree)throws Exception{
+        ContentResolver resolver=context.getContentResolver();
+        Map<String,Uri> rootFiles=listFiles(context,tree,tree);
+        boolean pending=false;
+        for(String name:rootFiles.keySet())if(name.startsWith(PREFIX)||name.equals("pipeline-ready.json")
+                ||name.equals("unattributed-reels.json")){pending=true;break;}
+        if(!pending)return;
+        Uri profilesFolder=directory(context,tree,PROFILES_DIR),reelsFolder=directory(context,tree,REELS_DIR);
+        Uri backupsFolder=directory(context,tree,BACKUPS_DIR);
+        Uri profileBackupsFolder=childIn(context,tree,DocumentsContract.getDocumentId(backupsFolder),
+                PROFILES_DIR,true,DocumentsContract.Document.MIME_TYPE_DIR);
+        Uri reelBackupsFolder=childIn(context,tree,DocumentsContract.getDocumentId(backupsFolder),
+                REELS_DIR,true,DocumentsContract.Document.MIME_TYPE_DIR);
+        Map<String,Uri> profileFiles=listFiles(context,tree,profilesFolder);
+        Map<String,Uri> reelFiles=listFiles(context,tree,reelsFolder);
+        Map<String,Uri> profileBackups=listFiles(context,tree,profileBackupsFolder);
+        Map<String,Uri> reelBackups=listFiles(context,tree,reelBackupsFolder);
+        java.util.Set<String> consumed=new java.util.HashSet<>();
+        for(Map.Entry<String,Uri> entry:rootFiles.entrySet()){
+            String name=entry.getKey();
+            if(!name.startsWith(PREFIX)||!name.endsWith(".json")||name.endsWith(".bak.json"))continue;
+            String key=name.substring(PREFIX.length(),name.length()-5);
+            if(!key.equals(ProfileStore.normalizeUsername(key)))continue;
+            JSONObject saved=new JSONObject(new String(bytes(context,entry.getValue()),StandardCharsets.UTF_8));
+            if(!key.equals(ProfileStore.normalizeUsername(saved.getJSONObject("profile").getString("username"))))
+                throw new java.io.IOException("Profile identity disagrees with filename: "+name);
+            String reelName=name.replaceFirst("^profile-","reels-");
+            writeExact(context,getOrCreate(context,tree,profilesFolder,profileFiles,name),profilePart(saved));
+            writeExact(context,getOrCreate(context,tree,reelsFolder,reelFiles,reelName),reelPart(saved));
+            Uri oldBackup=rootFiles.get(name+".bak");
+            if(oldBackup==null)oldBackup=rootFiles.get(name+".bak.json");
+            if(oldBackup!=null){
+                JSONObject previous=new JSONObject(new String(bytes(context,oldBackup),StandardCharsets.UTF_8));
+                writeExact(context,getOrCreate(context,tree,profileBackupsFolder,profileBackups,name),profilePart(previous));
+                writeExact(context,getOrCreate(context,tree,reelBackupsFolder,reelBackups,reelName),reelPart(previous));
+                if(!DocumentsContract.deleteDocument(resolver,oldBackup))throw new java.io.IOException("Could not remove migrated backup for "+name);
+            }
+            if(!DocumentsContract.deleteDocument(resolver,entry.getValue()))throw new java.io.IOException("Could not remove migrated profile: "+name);
+            consumed.add(name);
+            if(oldBackup!=null)consumed.add(name+(rootFiles.get(name+".bak")!=null?".bak":".bak.json"));
+        }
+        Uri historicalFolder=childIn(context,tree,DocumentsContract.getDocumentId(backupsFolder),
+                "legacy",true,DocumentsContract.Document.MIME_TYPE_DIR);
+        Map<String,Uri> historicalFiles=listFiles(context,tree,historicalFolder);
+        for(Map.Entry<String,Uri> entry:rootFiles.entrySet()){
+            String name=entry.getKey();
+            if(!name.startsWith(PREFIX)||consumed.contains(name))continue;
+            byte[] original=bytes(context,entry.getValue());
+            new JSONObject(new String(original,StandardCharsets.UTF_8));
+            String archiveName=name+".archive.json";
+            Uri archived=getOrCreate(context,tree,historicalFolder,historicalFiles,archiveName);
+            try(OutputStream out=resolver.openOutputStream(archived,"rwt")){
+                if(out==null)throw new java.io.IOException("Cannot archive "+name);
+                out.write(original);out.flush();
+            }
+            if(!java.util.Arrays.equals(original,bytes(context,archived)))
+                throw new java.io.IOException("Historical backup verification failed: "+name);
+            if(!DocumentsContract.deleteDocument(resolver,entry.getValue()))
+                throw new java.io.IOException("Could not remove archived backup: "+name);
+        }
+        migrateOtherFile(context,tree,rootFiles,"pipeline-ready.json",SYSTEM_DIR,"pipeline-ready.json");
+        migrateOtherFile(context,tree,rootFiles,"unattributed-reels.json",UNATTRIBUTED_DIR,"reels.json");
+    }
+    private static void migrateOtherFile(Context context,Uri tree,Map<String,Uri> rootFiles,
+                                         String oldName,String category,String newName)throws Exception{
+        Uri old=rootFiles.get(oldName);
+        if(old==null)return;
+        JSONObject data=new JSONObject(new String(bytes(context,old),StandardCharsets.UTF_8));
+        writeExact(context,categoryFile(context,tree,category,newName,true),data);
+        if(!DocumentsContract.deleteDocument(context.getContentResolver(),old))
+            throw new java.io.IOException("Could not remove migrated "+oldName);
+    }
+    private static void clearLegacyInputs(Context context,Uri tree)throws Exception{
+        if(legacyArchived)return;
+        for(String name:new String[]{"profiles.json","pending_reels.json","reels.json"}){
+            Uri old=child(context,tree,name,false);
+            if(old==null)continue;
+            new JSONObject(new String(bytes(context,old),StandardCharsets.UTF_8));
+            if(!DocumentsContract.deleteDocument(context.getContentResolver(),old))
+                throw new java.io.IOException("Could not remove migrated input "+name);
+        }
+        legacyArchived=true;
+    }
+    private static void writeExact(Context context,Uri target,JSONObject document)throws Exception{
+        byte[] next=(document.toString(2)+"\n").getBytes(StandardCharsets.UTF_8);
+        try(OutputStream out=context.getContentResolver().openOutputStream(target,"rwt")){
+            if(out==null)throw new java.io.IOException("Cannot write "+target);
+            out.write(next);out.flush();
+        }
+        JSONObject verified=new JSONObject(new String(bytes(context,target),StandardCharsets.UTF_8));
+        if(!verified.toString().equals(document.toString()))throw new java.io.IOException("Document verification failed: "+target);
     }
     private static JSONObject blank(Profile profile)throws Exception{
         return new JSONObject().put("version",3).put("profile",profile.toJson()).put("reels",new JSONArray());
@@ -185,33 +385,49 @@ final class ProfileDocuments {
         synchronized(LOCK){
             String key=ProfileStore.normalizeUsername(username);
             if(key.isEmpty())throw new java.io.IOException("Invalid profile identity");
-            Uri tree=SharedReelDocuments.folder(context);String name=PREFIX+key+".json";
-            Uri target=child(context,tree,name,false);
-            ContentResolver resolver=context.getContentResolver();
-            if(target!=null){
-                byte[] previous=bytes(context,target);
-                new JSONObject(new String(previous,StandardCharsets.UTF_8));
-                Uri backup=child(context,tree,name+".bak",true);
-                try(OutputStream out=resolver.openOutputStream(backup,"rwt")){
-                    if(out==null)throw new java.io.IOException("Cannot back up "+name);
-                    out.write(previous);out.flush();
-                }
-                new JSONObject(new String(bytes(context,backup),StandardCharsets.UTF_8));
-            }else target=child(context,tree,name,true);
-            byte[] next=(document.toString(2)+"\n").getBytes(StandardCharsets.UTF_8);
-            try(OutputStream out=resolver.openOutputStream(target,"rwt")){
-                if(out==null)throw new java.io.IOException("Cannot save "+name);
-                out.write(next);out.flush();
-            }
-            JSONObject verified=new JSONObject(new String(bytes(context,target),StandardCharsets.UTF_8));
-            if(!verified.toString().equals(document.toString()))throw new java.io.IOException("Profile write verification failed: "+name);
-            records(context).put(key,verified);
+            Uri tree=SharedReelDocuments.folder(context);
+            String profileName=PREFIX+key+".json",reelName="reels-"+key+".json";
+            JSONObject profile=profilePart(document),reels=reelPart(document);
+            savePart(context,profileFile(context,tree,profileName,false),
+                    profileFile(context,tree,profileName,true),profile);
+            savePart(context,reelFile(context,tree,reelName,false),
+                    reelFile(context,tree,reelName,true),reels);
+            records(context).put(key,combine(profile,reels));
+            profileCache=null;
         }
     }
+    private static void savePart(Context context,Uri old,Uri target,JSONObject next)throws Exception{
+        if(old!=null){
+            byte[] previous=bytes(context,old);
+            JSONObject parsed=new JSONObject(new String(previous,StandardCharsets.UTF_8));
+            if(parsed.toString().equals(next.toString()))return;
+        }
+        writeExact(context,target,next);
+    }
     static List<Profile> profiles(Context context)throws Exception{
-        synchronized(LOCK){List<Profile> result=new ArrayList<>();
-            for(JSONObject document:records(context).values())result.add(Profile.fromJson(document.getJSONObject("profile")));
-            return result;
+        synchronized(LOCK){
+            Uri tree=SharedReelDocuments.folder(context);
+            if(profileCache!=null&&tree.equals(loadedFolder))return new ArrayList<>(profileCache);
+            if(cache!=null&&tree.equals(loadedFolder)){
+                List<Profile> result=new ArrayList<>();
+                for(JSONObject document:cache.values())result.add(Profile.fromJson(document.getJSONObject("profile")));
+                profileCache=result;return new ArrayList<>(result);
+            }
+            Map<String,Uri> files=listFiles(context,tree,directory(context,tree,PROFILES_DIR));
+            Uri backups=directory(context,tree,BACKUPS_DIR,false);
+            Uri backupFolder=backups==null?null:childIn(context,tree,
+                    DocumentsContract.getDocumentId(backups),PROFILES_DIR,false,DocumentsContract.Document.MIME_TYPE_DIR);
+            Map<String,Uri> backupFiles=backupFolder==null?java.util.Collections.emptyMap():listFiles(context,tree,backupFolder);
+            List<Profile> result=new ArrayList<>();
+            for(Map.Entry<String,Uri> entry:files.entrySet()){
+                if(!isProfileName(entry.getKey()))continue;
+                JSONObject data=loadOne(context,entry.getValue(),backupFiles.get(entry.getKey()));
+                Profile profile=Profile.fromJson(data.getJSONObject("profile"));
+                if(!entry.getKey().equals(PREFIX+profile.normalizedUsername+".json"))
+                    throw new java.io.IOException("Profile identity disagrees with filename: "+entry.getKey());
+                result.add(profile);
+            }
+            profileCache=result;loadedFolder=tree;return new ArrayList<>(result);
         }
     }
     static void saveProfiles(Context context,List<Profile> profiles)throws Exception{
@@ -235,14 +451,19 @@ final class ProfileDocuments {
             JSONObject updated=new JSONObject(old.toString()).put("profile",renamed.toJson());
             write(context,newKey,updated);
             Uri tree=SharedReelDocuments.folder(context);
-            Uri target=child(context,tree,PREFIX+oldKey+".json",false);
+            Uri target=profileFile(context,tree,PREFIX+oldKey+".json",false);
             if(target==null||!DocumentsContract.deleteDocument(context.getContentResolver(),target)){
-                Uri rollback=child(context,tree,PREFIX+newKey+".json",false);
+                Uri rollback=profileFile(context,tree,PREFIX+newKey+".json",false);
                 if(rollback!=null&&DocumentsContract.deleteDocument(context.getContentResolver(),rollback))records(context).remove(newKey);
                 throw new java.io.IOException("Old profile document could not be removed during rename");
             }
-            Uri backup=child(context,tree,PREFIX+oldKey+".json.bak",false);
+            Uri backup=backupFile(context,tree,PREFIX+oldKey+".json",false);
             if(backup!=null)DocumentsContract.deleteDocument(context.getContentResolver(),backup);
+            Uri oldReels=reelFile(context,tree,"reels-"+oldKey+".json",false);
+            if(oldReels!=null&&!DocumentsContract.deleteDocument(context.getContentResolver(),oldReels))
+                throw new java.io.IOException("Old reel document could not be removed during rename");
+            Uri oldReelBackup=reelBackupFile(context,tree,"reels-"+oldKey+".json",false);
+            if(oldReelBackup!=null)DocumentsContract.deleteDocument(context.getContentResolver(),oldReelBackup);
             records(context).remove(oldKey);
         }
     }
@@ -257,7 +478,7 @@ final class ProfileDocuments {
                 JSONArray unlinked=document.optJSONArray("unlinked_captures");
                 if(unlinked!=null)for(int i=0;i<unlinked.length();i++)result.add(Reel.fromJson(unlinked.getJSONObject(i)));
             }
-            Uri extra=child(context,SharedReelDocuments.folder(context),"unattributed-reels.json",false);
+            Uri extra=categoryFile(context,SharedReelDocuments.folder(context),UNATTRIBUTED_DIR,"reels.json",false);
             if(extra!=null){JSONArray unlinked=new JSONObject(new String(bytes(context,extra),StandardCharsets.UTF_8)).getJSONArray("reels");
                 for(int i=0;i<unlinked.length();i++)result.add(Reel.fromJson(unlinked.getJSONObject(i)));
             }
@@ -274,7 +495,7 @@ final class ProfileDocuments {
             captures.put(capture.toJson());write(context,owner,document);return;
         }
         Uri tree=SharedReelDocuments.folder(context);
-        Uri target=child(context,tree,"unattributed-reels.json",true);
+        Uri target=categoryFile(context,tree,UNATTRIBUTED_DIR,"reels.json",true);
         JSONObject root;
         try{root=new JSONObject(new String(bytes(context,target),StandardCharsets.UTF_8));}
         catch(Exception empty){root=new JSONObject().put("version",3).put("reels",new JSONArray());}

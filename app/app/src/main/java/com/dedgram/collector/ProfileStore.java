@@ -37,11 +37,13 @@ public final class ProfileStore {
     private static final Pattern USERNAME_PATTERN = Pattern.compile("[a-z0-9](?:[a-z0-9._]{0,28}[a-z0-9_])?");
     private static final Object LOCK = new Object();
     private static boolean readFailed;
+    private static String lastReadError;
+    public static String lastReadError() { synchronized (LOCK) { return lastReadError; } }
 
     private ProfileStore() {}
 
     public static String storageLocation() {
-        return RELATIVE_PATH + "/profile-<username>.json";
+        return RELATIVE_PATH + "/profiles/profile-<username>.json";
     }
 
     public static String normalizeUsername(String value) {
@@ -197,9 +199,10 @@ public final class ProfileStore {
     public static List<Profile> read(Context context) {
         synchronized (LOCK) {
             readFailed = false;
+            lastReadError = null;
             if(ProfileDocuments.enabled(context))try{
                 ProfileDocuments.bootstrap(context);return ProfileDocuments.profiles(context);
-            }catch(Exception error){readFailed=true;return new ArrayList<>();}
+            }catch(Exception error){readFailed=true;lastReadError=error.getMessage();return new ArrayList<>();}
             Uri uri;
             try { uri = document(context, false); }
             catch (Exception error) { readFailed = true; return new ArrayList<>(); }

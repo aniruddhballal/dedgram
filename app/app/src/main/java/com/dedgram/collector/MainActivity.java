@@ -50,7 +50,7 @@ public final class MainActivity extends Activity {
     private LinearLayout savedReelsSection;
     private Switch captureToggle;
     private boolean updatingCaptureToggle;
-    private int savedReelCount;
+    private int savedReelCount = -1;
     private final Handler statusHandler = new Handler(Looper.getMainLooper());
     private final Runnable statusUpdate = new Runnable() {
         @Override public void run() {
@@ -70,6 +70,10 @@ public final class MainActivity extends Activity {
     private PendingReels catalogQueue;
     private TextView filterSummary;
     private TextView storageStatus;
+    private final java.util.concurrent.ExecutorService catalogExecutor = java.util.concurrent.Executors.newSingleThreadExecutor();
+    private int refreshGeneration;
+    private boolean screenVisible;
+    private int visibleProfileLimit = 80;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -86,6 +90,7 @@ public final class MainActivity extends Activity {
     @Override
     protected void onResume() {
         super.onResume();
+        screenVisible = true;
         if (profileList != null) refreshScreen();
         for(Profile profile:loadedProfiles){
             org.json.JSONObject analysis=profile.details.optJSONObject("complete_analysis");
@@ -96,6 +101,8 @@ public final class MainActivity extends Activity {
 
     @Override
     protected void onPause() {
+        screenVisible = false;
+        refreshGeneration++;
         statusHandler.removeCallbacksAndMessages(null);
         super.onPause();
     }
@@ -223,7 +230,12 @@ public final class MainActivity extends Activity {
     private View buildSavedReelsSection(){
         LinearLayout container=new LinearLayout(this);container.setOrientation(LinearLayout.VERTICAL);
         container.addView(UiStyles.button(this,"SAVED REEL RECORDS",v->{
-            savedReelsSection.setVisibility(savedReelsSection.getVisibility()==View.VISIBLE?View.GONE:View.VISIBLE);
+            boolean opening = savedReelsSection.getVisibility() != View.VISIBLE;
+            savedReelsSection.setVisibility(opening ? View.VISIBLE : View.GONE);
+            if (opening) catalogExecutor.execute(() -> {
+                List<Reel> reels = ReelStore.read(this);
+                runOnUiThread(() -> { if (!isDestroyed() && savedReelsSection.getVisibility() == View.VISIBLE) renderReels(reels); });
+            });
         },false),margin(0,18,0,0));
         savedReelsSection=new LinearLayout(this);savedReelsSection.setOrientation(LinearLayout.VERTICAL);
         savedReelsSection.setVisibility(View.GONE);
@@ -278,10 +290,36 @@ public final class MainActivity extends Activity {
     }
 
     private void refreshPendingQueue() {
-        pendingRefresh=android.os.SystemClock.elapsedRealtime();if(pendingCount==null)return;
-        try { PendingReels q=PendingReelStore.read(this);pendingCount.setText((q.reels.length()-q.done())+" pending / "+q.reels.length()+" total"+(q.document.optJSONArray("active_profiles")==null?"":" · selected profiles only"));pendingStart.setEnabled(PendingReelStore.nextRunnable(this,q)!=null);pendingProgress.setText(PendingReelStore.progress(this));reelModeContainer.setVisibility(q.reels.length()==0?View.GONE:View.VISIBLE); }
-        catch(Exception e){pendingCount.setText(SharedReelDocuments.folder(this)==null?"No queue":"Queue unavailable");pendingStart.setEnabled(false);pendingProgress.setText(SharedReelDocuments.folder(this)==null?"":e.getMessage());}
-        pendingProgress.setVisibility(TextUtils.isEmpty(pendingProgress.getText())?View.GONE:View.VISIBLE);
+        final long request = ++pendingRefresh;
+        catalogExecutor.execute(() -> {
+            PendingReels queue = null;
+            String error = null;
+            boolean runnable = false;
+            try {
+                queue = PendingReelStore.read(this);
+                runnable = PendingReelStore.nextRunnable(this, queue) != null;
+            } catch (Exception failure) { error = failure.getMessage(); }
+            final PendingReels result = queue;
+            final String problem = error;
+            final boolean canRun = runnable;
+            final String progress = PendingReelStore.progress(this);
+            final boolean connected = SharedReelDocuments.folder(this) != null;
+            runOnUiThread(() -> {
+                if (!screenVisible || request != pendingRefresh || isDestroyed() || pendingCount == null) return;
+                if (result != null) {
+                    pendingCount.setText((result.reels.length() - result.done()) + " pending / " + result.reels.length() + " total" +
+                            (result.document.optJSONArray("active_profiles") == null ? "" : " - selected profiles only"));
+                    pendingStart.setEnabled(canRun);
+                    pendingProgress.setText(progress);
+                    reelModeContainer.setVisibility(result.reels.length() == 0 ? View.GONE : View.VISIBLE);
+                } else {
+                    pendingCount.setText(connected ? "Queue unavailable" : "No queue");
+                    pendingStart.setEnabled(false);
+                    pendingProgress.setText(connected ? problem : "");
+                }
+                pendingProgress.setVisibility(TextUtils.isEmpty(pendingProgress.getText()) ? View.GONE : View.VISIBLE);
+            });
+        });
     }
     private void choosePendingQueue() {
         Intent intent=new Intent(Intent.ACTION_OPEN_DOCUMENT_TREE);
@@ -554,14 +592,36 @@ public final class MainActivity extends Activity {
     }
 
     private void refreshScreen() {
-        loadedProfiles = ProfileStore.read(this);
-        if(storageStatus!=null)storageStatus.setText(SharedReelDocuments.folder(this)==null?"Connect Documents/dedgram →":"Documents/dedgram connected  ·  Change folder");
-        try{catalogQueue=PendingReelStore.read(this);}catch(Exception ignored){catalogQueue=null;}
-        updateHeaderCount();
-        refreshCaptureStatus();
-        renderProfiles();
-        renderReels();
-        refreshPendingQueue();
+        final int generation = ++refreshGeneration;
+        if (storageStatus != null) storageStatus.setText("Loading saved data...");
+        if (headerCount != null && loadedProfiles.isEmpty()) headerCount.setText("LOADING SAVED DATA...");
+        if (profileCount != null && loadedProfiles.isEmpty()) profileCount.setText("LOADING...");
+        catalogExecutor.execute(() -> {
+            List<Profile> profiles = ProfileStore.read(this);
+            final String profileError = ProfileStore.lastReadError();
+            final boolean connected = SharedReelDocuments.folder(this) != null;
+            runOnUiThread(() -> {
+                if (!screenVisible || generation != refreshGeneration || isDestroyed()) return;
+                loadedProfiles = profiles;
+                if (storageStatus != null) storageStatus.setText(profileError != null ? "Profiles unavailable: " + profileError : connected ? "Documents/dedgram connected - Change folder" : "Connect Documents/dedgram");
+                updateHeaderCount();
+                refreshCaptureStatus();
+                renderProfiles();
+            });
+            List<Reel> reels = ReelStore.read(this);
+            PendingReels queue = null;
+            try { queue = PendingReelStore.read(this); } catch (Exception ignored) { }
+            final PendingReels loadedQueue = queue;
+            runOnUiThread(() -> {
+                if (!screenVisible || generation != refreshGeneration || isDestroyed()) return;
+                savedReelCount = reels.size();
+                catalogQueue = loadedQueue;
+                updateHeaderCount();
+                renderProfiles();
+                refreshPendingQueue();
+                if (savedReelsSection != null && savedReelsSection.getVisibility() == View.VISIBLE) renderReels(reels);
+            });
+        });
     }
 
     private void refreshCaptureStatus() {
@@ -574,7 +634,8 @@ public final class MainActivity extends Activity {
     }
 
     private void updateHeaderCount(){
-        if(headerCount!=null)headerCount.setText(loadedProfiles.size()+" PROFILES / "+savedReelCount+" REELS");
+        if(headerCount!=null)headerCount.setText(loadedProfiles.size()+" PROFILES / "+
+                (savedReelCount<0?"LOADING REELS...":savedReelCount+" REELS"));
     }
 
     private void showAppInformation(){
@@ -588,7 +649,7 @@ public final class MainActivity extends Activity {
         information(content,"Reels","Open an individual Instagram reel and open the quick menu and choose Reel. It opens Share then Copy link automatically, saves the clean reel URL without tracking parameters, returns to the same reel, expands the caption, preserves the displayed posting date and its observation time, and opens Likes and plays. Likes, comments, reposts, shares, saves and plays are recorded independently. Captions preserve their original Unicode text, including emojis and non-Latin scripts. Relative dates are kept as displayed rather than converted into invented publication times.\n\nAndroid requires focus to read the copied link, so a temporary Reading reel link overlay appears briefly. Only a fresh clipboard value produced after the Copy link action is accepted; stale clipboard text and tracking data are not saved. If the reel changes or its link cannot be verified, a URL error is saved. Expanded records show the saved URL and an Open reel action. Queue captures already know their canonical URL and keep their existing workflow.");
         information(content,"Reading saved results","Each profile and reel starts as a compact entry bar. Tap its bar to expand or collapse the full saved details. Entries work independently, and each choice is remembered across searches, tab changes and reopening the app. An exclamation mark keeps capture failures visible even when collapsed.\n\nNot shown means the verified Instagram UI did not expose the value; missing values are unknown, never zero. Failed fields show the actual extraction error. Rounded counts are labeled. Captured, finished and first-saved times use the phone's local timezone.\n\nShow saved header reveals the profile's original header text. A failed refresh can show the previous successful capture separately, so older values are not confused with the latest attempt. Capture and storage failures also appear in Instagram's status banner.");
         information(content,"Pending reel queue","Import reel URLs from your laptop into the selected profiles, then run the saved URL queue. Each result is saved in its profile document before the next URL opens. Failed or partial results can be selected for retry; previous capture data is kept. A rate limit stops the batch without retry.");
-        information(content,"Storage and privacy","Each profile, its reel URLs, capture results and checkpoints are in Documents/dedgram/profile-<username>.json. Every write has a verified .bak sibling. Older shared JSON files are migration inputs. The files remain visible after app uninstall. Profile capture saves the bio and a PNG crop of the visible avatar. The temporary full screenshot is discarded; the app does not collect other apps' text, screenshots or direct messages. Avatar capture requires Android 11 or newer. Catalog viewing needs no capture permission.");
+        information(content,"Storage and privacy","Profile details are stored in Documents/dedgram/profiles/ and account reel URLs, captures and checkpoints in Documents/dedgram/reels/. Storage metadata is in system/, and captures without an account are in unattributed/. Writes are verified; older copies are not kept. These files remain visible after app uninstall. Profile capture saves the bio and a PNG crop of the visible avatar. The temporary full screenshot is discarded; the app does not collect other apps' text, screenshots or direct messages. Avatar capture requires Android 11 or newer. Catalog viewing needs no capture permission.");
         android.app.Dialog dialog=new android.app.Dialog(this);
         LinearLayout sheet=new LinearLayout(this);sheet.setOrientation(LinearLayout.VERTICAL);
         sheet.setPadding(UiStyles.dp(this,20),UiStyles.dp(this,22),UiStyles.dp(this,20),UiStyles.dp(this,22));
@@ -635,6 +696,7 @@ public final class MainActivity extends Activity {
 
             @Override
             public void onTextChanged(CharSequence text, int start, int before, int count) {
+                visibleProfileLimit = 80;
                 renderProfiles();
             }
 
@@ -670,7 +732,7 @@ public final class MainActivity extends Activity {
             return;
         }
         if(selectedCount!=null)selectedCount.setText(selectedProfiles.size()+" SELECTED");
-        for (Profile profile : matches) {
+        for (Profile profile : matches.subList(0, Math.min(matches.size(), visibleProfileLimit))) {
             LinearLayout line=new LinearLayout(this);line.setOrientation(LinearLayout.HORIZONTAL);line.setGravity(Gravity.TOP);
             CheckBox select=new CheckBox(this);select.setChecked(selectedProfiles.contains(profile.normalizedUsername));
             select.setContentDescription("Select @"+profile.username);
@@ -680,6 +742,12 @@ public final class MainActivity extends Activity {
             line.addView(select,checkParams);
             line.addView(buildProfileRow(profile),new LinearLayout.LayoutParams(0,-2,1));
             profileList.addView(line);
+        }
+        if (matches.size() > visibleProfileLimit) {
+            profileList.addView(UiStyles.button(this, "SHOW MORE PROFILES (" + (matches.size() - visibleProfileLimit) + " LEFT)", v -> {
+                visibleProfileLimit += 80;
+                renderProfiles();
+            }, false));
         }
     }
     private void selectMatches(){
@@ -805,9 +873,15 @@ public final class MainActivity extends Activity {
     }
 
     private void renderReels() {
+        catalogExecutor.execute(() -> {
+            List<Reel> reels = ReelStore.read(this);
+            runOnUiThread(() -> { if (!isDestroyed()) renderReels(reels); });
+        });
+    }
+
+    private void renderReels(List<Reel> reels) {
         if (reelList == null) return;
         reelList.removeAllViews();
-        List<Reel> reels = ReelStore.read(this);
         savedReelCount=reels.size();
         updateHeaderCount();
         if (reelCount != null) reelCount.setText(reels.size() + (reels.size() == 1 ? " REEL" : " REELS"));
