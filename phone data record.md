@@ -21,3 +21,9 @@ Full data = successful reel capture; partial = fields still missing. Scan finish
 Existing profiles since the 29 November export: **1** newer profile capture (`tha_memes_.11x`); **0** new or updated reel captures.
 
 Repository import completed **30 November 2026, 16:22 IST**: 239 indexed profiles and all 268 phone reel captures stored; 6 new profiles / 219 new captures. Original snapshot and checksums: [import manifest](collector/data/imports/android/2026-11-30T10-52-03-812Z-split/manifest.json). Existing 49 captures synchronized; source timestamps and partial/unfinished states retained.
+
+## 30 November 2026, 21:01 IST
+
+Compared with the previous import, the phone has **1 new profile** (`wordsdontdoanything`) and **91 new saved reel captures** for `panther.63621715`. The latter now has 100 saved reels. `wordsdontdoanything` has a captured profile but no verified reel URL; its failed first-reel capture remains in the archived phone source and was not counted as a reel. Neither account has a verified finished scan.
+
+The repository now contains **240 profiles and 359 saved phone reels**. The validated import preserved prior records and archived the phone documents and checksums in the [import manifest](collector/data/imports/android/2026-11-30T15-31-52-113Z-split/manifest.json).

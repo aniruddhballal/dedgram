@@ -2,63 +2,52 @@
   "status": "partial",
   "phase": "done",
   "current_url": null,
-  "updated_at": "2026-11-30T10:52:03.812Z",
+  "updated_at": "2026-11-30T15:31:52.113Z",
   "android_import": {
-    "imported_at": "2026-11-30T10:52:03.812Z",
+    "imported_at": "2026-11-30T15:31:52.113Z",
     "source": "Documents/dedgram",
-    "new_captures": 9,
+    "new_captures": 91,
     "updated_captures": 0
   },
   "android_analysis": {
     "status": "partial",
     "phase": "stopped",
     "username": "panther.63621715",
-    "started_at_epoch_ms": 1796025336825,
-    "updated_at_epoch_ms": 1796025520946,
-    "captured_count": 9,
+    "started_at_epoch_ms": 1796051592447,
+    "updated_at_epoch_ms": 1796051610143,
+    "saved_count": 100,
+    "reused_count": 0,
+    "fresh_capture_count": 0,
+    "captured_count": 0,
     "reels_with_errors": 0,
     "profile_complete": true,
     "scan_complete": false,
     "total_reels": null,
-    "detail": "Reel URL was not verified; traversal stopped.",
-    "captured_shortcodes": [
-      "DgVBIcJsRxp",
-      "DgU7-I6scy5",
-      "DgU6I3uM37r",
-      "DgU3Sp1MSok",
-      "DgUxz4Os4eS",
-      "DgUulIDMgvU",
-      "DgUoN29s1sr",
-      "DgUmgkjM8lo",
-      "DgUiorXsqR-"
-    ],
-    "visited_positions": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-    ]
+    "detail": "Capture session ended; scan is partial.",
+    "captured_shortcodes": [],
+    "visited_positions": [],
+    "url_verified_positions": [],
+    "boundary_skipped_positions": [],
+    "resume_blocks": [],
+    "resume_error": null,
+    "pending_resume": null,
+    "coverage_verification": "per_reel_url"
   },
   "android_summary": {
-    "saved_reels": 9,
-    "full_data": 9,
-    "partial": 0,
+    "saved_reels": 100,
+    "full_data": 99,
+    "partial": 1,
     "scan_complete": false,
     "total_reels": null,
     "native_status": "partial",
-    "native_checkpoint_count": 9
+    "native_checkpoint_count": 0
   },
   "progress": {
     "task": "android_import",
     "label": "Imported saved phone observations",
-    "completed": 9,
+    "completed": 100,
     "total": null,
     "detail": "Saved observations imported; account scan remains unfinished",
-    "updated_at": "2026-11-30T10:52:03.812Z"
+    "updated_at": "2026-11-30T15:31:52.113Z"
   }
 }
