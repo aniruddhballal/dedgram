@@ -11,6 +11,8 @@ and another: number of accounts * total number of likes accumulated under each a
 and another: number of accounts * total number of views/plays accumulated under each account
 .
 in fact, dont keep this for later, implement these right away
+add zoom controls, limit profile count and also, ykw, forget accounts \* comments, just have comments summed up and each of the other metrics summed up for those geographies. actually, divide these metric with the number of accounts instead of multiplying by it. that gives reasonable thing to measure or view. let it be division and not multuplication.
+
 
 and another feature would be to show time based graph of when each reel was posted. need to total up number of reels posted, and show a graph that has date on x axis and number of reels posted on that day on the y axis.
 
