@@ -31,7 +31,7 @@ public final class ReelLinkCapture {
         AccessibilityNodeInfo root=host.root();
         if(root==null){if(++attempts<8)later(this::sheet);else finish(null,"Share sheet did not load.",false);return;}
         if(!ReelLink.hasCopy(root)){
-            if(++attempts<8){root.recycle();later(this::sheet);return;}
+            if(++attempts<14){ReelLink.scrollShareActions(root,attempts<7);root.recycle();later(this::sheet);return;}
             error="Copy link control was not exposed in the reel's Share sheet.";
             if(ReelLink.hasShareSheet(root))ReelLink.dismiss(root);
             root.recycle();attempts=0;later(this::returned);return;

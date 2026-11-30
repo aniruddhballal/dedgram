@@ -30,6 +30,7 @@ public class ReelLinkTest {
         AccessibilityNodeInfo n=AccessibilityNodeInfo.obtain();n.setPackageName(CaptureSession.INSTAGRAM_PACKAGE);
         n.setViewIdResourceName(element.getAttribute("resource-id"));n.setText(element.getAttribute("text"));n.setContentDescription(element.getAttribute("content-desc"));
         n.setVisibleToUser(true);n.setClickable(Boolean.parseBoolean(element.getAttribute("clickable")));
+        n.setScrollable(Boolean.parseBoolean(element.getAttribute("scrollable")));
         java.util.regex.Matcher bounds=java.util.regex.Pattern.compile("[0-9]+").matcher(element.getAttribute("bounds"));int[] b=new int[4];for(int i=0;i<4 && bounds.find();i++)b[i]=Integer.parseInt(bounds.group());n.setBoundsInScreen(new Rect(b[0],b[1],b[2],b[3]));
         String label=element.getAttribute("content-desc").isEmpty()?element.getAttribute("text"):element.getAttribute("content-desc");
         if(actions!=null)shadowOf(n).setOnPerformActionListener((action,args)->actions.apply(label,action));
@@ -56,6 +57,26 @@ public class ReelLinkTest {
     }
     @Test public void selectorDoesNotTreatOtherShareActionsAsCopy()throws Exception{
         AccessibilityNodeInfo root=fixture("share","Copy link","Send");assertFalse(ReelLink.hasCopy(root));assertFalse(ReelLink.copy(root));
+    }
+    @Test public void scrollsOnlyTheShareActionRowInEitherDirection(){
+        AccessibilityNodeInfo root=AccessibilityNodeInfo.obtain();
+        AccessibilityNodeInfo recipients=AccessibilityNodeInfo.obtain();
+        recipients.setViewIdResourceName("com.instagram.android:id/direct_private_share_recipients_recycler_view");
+        recipients.setVisibleToUser(true);recipients.setScrollable(true);
+        AccessibilityNodeInfo actionsRow=AccessibilityNodeInfo.obtain();
+        actionsRow.setViewIdResourceName("com.instagram.android:id/direct_external_reshare_row");
+        actionsRow.setVisibleToUser(true);actionsRow.setScrollable(true);
+        final int[] forwards={0},backwards={0};
+        shadowOf(recipients).setOnPerformActionListener((action,args)->{fail("Scrolled recipients");return false;});
+        shadowOf(actionsRow).setOnPerformActionListener((action,args)->{
+            if(action==AccessibilityNodeInfo.ACTION_SCROLL_FORWARD)forwards[0]++;
+            if(action==AccessibilityNodeInfo.ACTION_SCROLL_BACKWARD)backwards[0]++;
+            return true;
+        });
+        shadowOf(root).addChild(recipients);shadowOf(root).addChild(actionsRow);
+        assertTrue(ReelLink.scrollShareActions(root,true));
+        assertTrue(ReelLink.scrollShareActions(root,false));
+        assertEquals(1,forwards[0]);assertEquals(1,backwards[0]);
     }
     @Test public void skipsExplicitSponsoredReelsWithoutTreatingOrdinaryCaptionTextAsAnAd()throws Exception{
         assertFalse(ReelLink.isAd(fixture("reel","__none__","")));

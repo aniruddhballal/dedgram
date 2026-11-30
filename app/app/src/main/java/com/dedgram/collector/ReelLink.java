@@ -35,6 +35,17 @@ public final class ReelLink {
     }
     public static boolean hasCopy(AccessibilityNodeInfo root){return control(root,"button","Copy link",false) || control(root,"label","Copy link",false);}
     public static boolean copy(AccessibilityNodeInfo root){return control(root,"button","Copy link",true) || control(root,"label","Copy link",true);}
+    /** Instagram keeps Copy link in a horizontal action row that may start offscreen. */
+    public static boolean scrollShareActions(AccessibilityNodeInfo root,boolean forward){
+        if("com.instagram.android:id/direct_external_reshare_row".equals(root.getViewIdResourceName())
+                && root.isVisibleToUser() && root.isScrollable())
+            return root.performAction(forward?AccessibilityNodeInfo.ACTION_SCROLL_FORWARD:AccessibilityNodeInfo.ACTION_SCROLL_BACKWARD);
+        for(int i=0;i<root.getChildCount();i++){
+            AccessibilityNodeInfo child=root.getChild(i);
+            if(child!=null){boolean moved=scrollShareActions(child,forward);child.recycle();if(moved)return true;}
+        }
+        return false;
+    }
     public static boolean share(AccessibilityNodeInfo root){return control(root,"direct_share_button","Share",true);}
     public static boolean dismiss(AccessibilityNodeInfo root){return control(root,"background_dimmer","Dismiss",true);}
     public static boolean hasShareSheet(AccessibilityNodeInfo root){return control(root,"background_dimmer","Dismiss",false);}
