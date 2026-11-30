@@ -1,0 +1,127 @@
+{
+  "version": 4,
+  "profile": {
+    "desktop_profile": {
+      "username": "mmk746072",
+      "url": "https:\/\/www.instagram.com\/mmk746072\/",
+      "fetched_at": "2026-11-29T10:29:52.815Z",
+      "display_name": "Mk",
+      "bio": "「しまじろう」公式Instagramです！#みんなで楽しく遊んで学ぼう！",
+      "posts_count": {
+        "value": 37,
+        "raw": "37",
+        "approximate": false
+      },
+      "posts_count_observed_at": "2026-11-29T10:29:52.815Z",
+      "followers_count": {
+        "value": 11237,
+        "raw": "11,237",
+        "approximate": false,
+        "source": "header_title"
+      },
+      "following_count": {
+        "value": 8,
+        "raw": "8",
+        "approximate": false,
+        "source": "header_text"
+      },
+      "count_evidence": {
+        "followers": {
+          "header": {
+            "value": 11200,
+            "raw": "11.2K",
+            "approximate": true
+          },
+          "exact_title": {
+            "value": 11237,
+            "raw": "11,237",
+            "approximate": false
+          },
+          "metadata": {
+            "value": 0,
+            "raw": "0",
+            "approximate": false
+          }
+        },
+        "following": {
+          "header": {
+            "value": 8,
+            "raw": "8",
+            "approximate": false
+          },
+          "metadata": {
+            "value": 8,
+            "raw": "8",
+            "approximate": false
+          },
+          "conflict": false
+        },
+        "posts": {
+          "header": {
+            "value": 37,
+            "raw": "37",
+            "approximate": false
+          },
+          "metadata": {
+            "value": 37,
+            "raw": "37",
+            "approximate": false
+          }
+        }
+      },
+      "category": null,
+      "ai_generated_profile": false,
+      "profile_picture_url": "https:\/\/instagram.fblr1-7.fna.fbcdn.net\/v\/t51.82787-19\/936959696_17908033944391817_8950972595620214893_n.jpg?_nc_cat=1&ig_cache_key=GNDe2DeJkOERQ58-AG34MsQmPjh8bmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=gjoYg_uoe28Q7kNvwHSpQqU&_nc_oc=AdrI1iE_QOEwdrimZMnNHYa-kMLmnV238YpLiZuin3h_CeLUNcC-IX0m7Mtvt7ZrnAA_m_HEqa2CltC5lurx5NeW&_nc_zt=24&_nc_ht=instagram.fblr1-7.fna&_nc_gid=7h0MEpY-8AMzxhfZC-1Vzw&_nc_ss=7b7a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWcxVAEq7Tmb44zQPxTAipG6GvWY-AvadZ2kpgwRmdmxw&oe=6B11E74C",
+      "date_joined": "November 2026",
+      "account_based_in": null,
+      "former_usernames_count": null,
+      "raw": {
+        "header_text": "mmk746072\nMk\n37 posts\n11.2K followers\n8 following\n「しまじろう」公式Instagramです！#みんなで楽しく遊んで学ぼう！\nFollow\nMessage",
+        "about_text": "About this account\nmmk746072\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nClose",
+        "description": "0 Followers, 8 Following, 37 Posts - Mk (@mmk746072) on Instagram: \"「しまじろう」公式Instagramです！#みんなで楽しく遊んで学ぼう！\"",
+        "stat_evidence": {
+          "posts": {
+            "label": "",
+            "exact_title": ""
+          },
+          "followers": {
+            "label": "11.2K followers",
+            "exact_title": "11,237"
+          },
+          "following": {
+            "label": "8 following",
+            "exact_title": ""
+          }
+        }
+      },
+      "issues": [],
+      "current_username": "mmk746072",
+      "username_history": [
+        {
+          "username": "mmk746072",
+          "role": "current username",
+          "first_seen_at": "2026-11-29T10:29:52.808Z"
+        }
+      ],
+      "username_change_observed_at": null
+    },
+    "desktop_workflow": {
+      "profile_complete": true,
+      "grid_complete": true,
+      "reel_count": 37,
+      "urls_found": 37,
+      "collected": 0,
+      "partial": 0,
+      "failed": 0,
+      "deleted": 0,
+      "review": 0,
+      "pending": 37,
+      "run_status": "complete",
+      "account_status": null,
+      "excluded_from_collection": false
+    },
+    "username": "mmk746072",
+    "normalized_username": "mmk746072",
+    "first_seen_at": "2026-11-29T10:26:40.373Z"
+  }
+}

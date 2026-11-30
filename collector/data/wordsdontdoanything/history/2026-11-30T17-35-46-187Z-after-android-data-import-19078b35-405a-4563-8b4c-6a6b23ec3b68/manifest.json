@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "wordsdontdoanything",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-11-30T17:35:46.187Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-11-30T17:35:46.187Z",
+  "profile_fetched_at": "2026-11-30T14:45:47.580Z",
+  "item_count": 136,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 136,
+      "complete": true,
+      "error": "Reel URL was not verified; traversal stopped.",
+      "attempted_at": "2026-11-30T17:01:18.486Z"
+    }
+  }
+}
