@@ -17,5 +17,6 @@ app/local.properties
 
 # Local dashboard dependencies and build output
 web-dashboard/node_modules/
+website/node_modules/
 web-dashboard/dist/
 
