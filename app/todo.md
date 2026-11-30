@@ -1,8 +1,6 @@
 loading screen is seen way too often  - every time i switch or minimise the apps and reopen it loads again and again? 
 
-
 the load more profiles button isnt good ui - it kinda covers the list of the profiles
-
 
 the on letter type search is also quite laggy to display or load the results
 
