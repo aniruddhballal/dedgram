@@ -63,7 +63,10 @@ main { max-width: 1360px; margin: auto; padding: 0 32px; }
 .metric-note p { margin: 0; color: var(--muted); font-size: 12px; }
 .compact-total { cursor: help; text-decoration: underline dotted; text-underline-offset: 3px; }
 .overview-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin: 68px 0 90px; }
-.country-explorer { display: grid; grid-template-columns: 1.55fr .85fr; gap: 40px; margin: 68px 0 90px; }
+.country-explorer { display: block; margin: 68px 0 40px; }
+.country-explorer.map-only .country-map-panel { width: 100%; }
+.overview-grid .country-ranking { margin: 0; }
+.overview-grid .overview-reels-panel { grid-column: 1 / -1; }
 .country-map-panel, .country-ranking { min-width: 0; border-top: 2px solid #000; padding-top: 16px; }
 .country-map-panel .section-head { margin-bottom: 18px; }
 .metric-select { display: grid; gap: 6px; font-size: 10px; font-weight: 800; letter-spacing: .1em; }
@@ -300,7 +303,8 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
   .secondary-stats > div { flex-basis: 50%; }
   .availability-stat-strip > div { flex-basis: 50%; }
   .overview-grid { grid-template-columns: 1fr; gap: 45px; }
-  .country-explorer { grid-template-columns: 1fr; gap: 45px; }
+  .country-explorer { margin-bottom: 45px; }
+  .overview-grid .overview-reels-panel { grid-column: auto; }
   .profile-status-legend { grid-template-columns: 1fr 1fr; gap: 18px 12px; }
   .status-panel-grid { grid-template-columns: 1fr; gap: 45px; }
   .status-panel-full { grid-column: auto; }

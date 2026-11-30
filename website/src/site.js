@@ -89,6 +89,14 @@ if (countryMetric) {
 
 const countryMap = document.querySelector('#country-map');
 const countryMapLayer = document.querySelector('#country-map-layer');
+const countryExplorer = document.querySelector('.country-explorer');
+const countryRanking = document.querySelector('.country-ranking');
+const overviewGrid = document.querySelector('.overview-grid');
+if (countryExplorer && countryRanking && overviewGrid) {
+  overviewGrid.prepend(countryRanking);
+  countryExplorer.classList.add('map-only');
+  countryRanking.classList.add('overview-panel');
+}
 if (countryMap && countryMapLayer) {
   let scale = 1, offsetX = 0, offsetY = 0, dragging = false, startX = 0, startY = 0;
   const renderMap = () => countryMapLayer.setAttribute('transform', `translate(${offsetX} ${offsetY}) scale(${scale})`);
