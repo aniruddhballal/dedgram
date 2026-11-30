@@ -10,3 +10,7 @@ the load more profiles button isnt good ui - it kinda covers the list of the pro
 
 
 the on letter type search is also quite laggy to display or load the results
+
+i think in the dedgram website, we could build a new feature. this would be two visuals. one visual with the world map, and circles with radius that depend on number of profiles from those countries?
+
+and another feature would be to show time based graph of when each reel was posted. need to total up number of reels posted, and show a graph that has date on x axis and number of reels posted on that day on the y axis.
