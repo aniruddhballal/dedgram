@@ -1,0 +1,687 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgVBIcJsRxp\/",
+      "expected_account": "panther.63621715",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgVBIcJsRxp",
+        "url": "https:\/\/www.instagram.com\/reel\/DgVBIcJsRxp\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796025347268,
+          "verified_at_epoch_ms": 1796025349465,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "panther.63621715",
+        "captured_at": "1796025345480",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 155,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 753114,
+          "error": null
+        },
+        "shares": {
+          "value": 47053,
+          "error": null
+        },
+        "reposts": {
+          "value": 1083,
+          "error": null
+        },
+        "saves": {
+          "value": 2617,
+          "error": null
+        },
+        "date_posted": {
+          "value": "18 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "爆笑アニメ『指が止まる雪の街』待望の新エピソードがついに公開 ミニオンたちが雪の街で巻き起こす予測不能な大騒動 #TVアニメ #アニメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "18 hours ago",
+          "observed_at": "2026-11-30T07:55:50.850Z",
+          "observed_at_epoch_ms": 1796025350851,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1796025345480",
+      "updated_at": 1796025354807
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgU7-I6scy5\/",
+      "expected_account": "panther.63621715",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgU7-I6scy5",
+        "url": "https:\/\/www.instagram.com\/reel\/DgU7-I6scy5\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796025365821,
+          "verified_at_epoch_ms": 1796025368033,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "panther.63621715",
+        "captured_at": "1796025364039",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 3,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3993,
+          "error": null
+        },
+        "shares": {
+          "value": 1,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 8,
+          "error": null
+        },
+        "date_posted": {
+          "value": "18 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "爆笑アニメ『指が止まる雪の街』待望の新エピソードがついに公開 ミニオンたちが雪の街で巻き起こす予測不能な大騒動 #TVアニメ #アニメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "18 hours ago",
+          "observed_at": "2026-11-30T07:56:09.441Z",
+          "observed_at_epoch_ms": 1796025369441,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1796025364039",
+      "updated_at": 1796025374329
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgU6I3uM37r\/",
+      "expected_account": "panther.63621715",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgU6I3uM37r",
+        "url": "https:\/\/www.instagram.com\/reel\/DgU6I3uM37r\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796025385659,
+          "verified_at_epoch_ms": 1796025388052,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "panther.63621715",
+        "captured_at": "1796025383370",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 6,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 33081,
+          "error": null
+        },
+        "shares": {
+          "value": 1064,
+          "error": null
+        },
+        "reposts": {
+          "value": 44,
+          "error": null
+        },
+        "saves": {
+          "value": 132,
+          "error": null
+        },
+        "date_posted": {
+          "value": "19 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "爆笑アニメ『指が止まる雪の街』待望の新エピソードがついに公開 ミニオンたちが雪の街で巻き起こす予測不能な大騒動 #TVアニメ #アニメ\n🎮 play WallOut → link in bio",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "19 hours ago",
+          "observed_at": "2026-11-30T07:56:29.574Z",
+          "observed_at_epoch_ms": 1796025389574,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1796025383370",
+      "updated_at": 1796025393127
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgU3Sp1MSok\/",
+      "expected_account": "panther.63621715",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgU3Sp1MSok",
+        "url": "https:\/\/www.instagram.com\/reel\/DgU3Sp1MSok\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796025404182,
+          "verified_at_epoch_ms": 1796025405898,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "panther.63621715",
+        "captured_at": "1796025402399",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 371,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 453073,
+          "error": null
+        },
+        "shares": {
+          "value": 42696,
+          "error": null
+        },
+        "reposts": {
+          "value": 2886,
+          "error": null
+        },
+        "saves": {
+          "value": 4581,
+          "error": null
+        },
+        "date_posted": {
+          "value": "19 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "爆笑アニメ『指が止まる雪の街』待望の新エピソードがついに公開 ミニオンたちが雪の街で巻き起こす予測不能な大騒動 #TVアニメ #アニメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "19 hours ago",
+          "observed_at": "2026-11-30T07:56:47.488Z",
+          "observed_at_epoch_ms": 1796025407489,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1796025402399",
+      "updated_at": 1796025411424
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUxz4Os4eS\/",
+      "expected_account": "panther.63621715",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUxz4Os4eS",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUxz4Os4eS\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796025422444,
+          "verified_at_epoch_ms": 1796025424457,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "panther.63621715",
+        "captured_at": "1796025420609",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 3,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 6194,
+          "error": null
+        },
+        "shares": {
+          "value": 139,
+          "error": null
+        },
+        "reposts": {
+          "value": 15,
+          "error": null
+        },
+        "saves": {
+          "value": 45,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "爆笑アニメ『指が止まる雪の街』待望の新エピソードがついに公開 ミニオンたちが雪の街で巻き起こす予測不能な大騒動 #TVアニメ #アニメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 hours ago",
+          "observed_at": "2026-11-30T07:57:06.061Z",
+          "observed_at_epoch_ms": 1796025426061,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1796025420609",
+      "updated_at": 1796025430107
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUulIDMgvU\/",
+      "expected_account": "panther.63621715",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUulIDMgvU",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUulIDMgvU\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796025440845,
+          "verified_at_epoch_ms": 1796025443483,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "panther.63621715",
+        "captured_at": "1796025439356",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 6614,
+          "error": null
+        },
+        "shares": {
+          "value": 146,
+          "error": null
+        },
+        "reposts": {
+          "value": 9,
+          "error": null
+        },
+        "saves": {
+          "value": 15,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "爆笑アニメ『指が止まる雪の街』待望の新エピソードがついに公開 ミニオンたちが雪の街で巻き起こす予測不能な大騒動 #TVアニメ #アニメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 hours ago",
+          "observed_at": "2026-11-30T07:57:24.658Z",
+          "observed_at_epoch_ms": 1796025444659,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1796025439356",
+      "updated_at": 1796025448232
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUoN29s1sr\/",
+      "expected_account": "panther.63621715",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUoN29s1sr",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUoN29s1sr\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796025458812,
+          "verified_at_epoch_ms": 1796025461127,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796025457348,
+            "confirmed_at": 1796025463391,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "panther.63621715",
+        "captured_at": "1796025457335",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 18,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 22280,
+          "error": null
+        },
+        "shares": {
+          "value": 31,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 18,
+          "error": null
+        },
+        "date_posted": {
+          "value": "21 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "爆笑アニメ『指が止まる雪の街』待望の新エピソードがついに公開 ミニオンたちが雪の街で巻き起こす予測不能な大騒動 #TVアニメ #アニメ\n🎮 play WallOut → link in bio",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "21 hours ago",
+          "observed_at": "2026-11-30T07:57:42.713Z",
+          "observed_at_epoch_ms": 1796025462713,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1796025457335",
+      "updated_at": 1796025466010
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUmgkjM8lo\/",
+      "expected_account": "panther.63621715",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUmgkjM8lo",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUmgkjM8lo\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796025476813,
+          "verified_at_epoch_ms": 1796025479088,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "panther.63621715",
+        "captured_at": "1796025475206",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 68,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 128965,
+          "error": null
+        },
+        "shares": {
+          "value": 8276,
+          "error": null
+        },
+        "reposts": {
+          "value": 810,
+          "error": null
+        },
+        "saves": {
+          "value": 1207,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "爆笑アニメ『指が止まる雪の街』待望の新エピソードがついに公開 ミニオンたちが雪の街で巻き起こす予測不能な大騒動 #TVアニメ #アニメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 hours ago",
+          "observed_at": "2026-11-30T07:58:00.708Z",
+          "observed_at_epoch_ms": 1796025480709,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1796025475206",
+      "updated_at": 1796025484444
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUiorXsqR-\/",
+      "expected_account": "panther.63621715",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUiorXsqR-",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUiorXsqR-\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796025495564,
+          "verified_at_epoch_ms": 1796025497634,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "panther.63621715",
+        "captured_at": "1796025493597",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 28951,
+          "error": null
+        },
+        "shares": {
+          "value": 29,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 6,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "爆笑アニメ『指が止まる雪の街』待望の新エピソードがついに公開 ミニオンたちが雪の街で巻き起こす予測不能な大騒動 #TVアニメ #アニメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 hours ago",
+          "observed_at": "2026-11-30T07:58:19.220Z",
+          "observed_at_epoch_ms": 1796025499220,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1796025493597",
+      "updated_at": 1796025502708
+    }
+  ],
+  "unlinked_captures": [
+    {
+      "shortcode": "",
+      "url": "",
+      "url_error": "Reel identity changed during link capture; copied URL was discarded.",
+      "url_observation": null,
+      "identity_source": "accessibility",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "panther.63621715",
+      "captured_at": "1796025512371",
+      "likes": {
+        "value": null,
+        "error": "Could not read the likes count from the reel UI."
+      },
+      "comments": {
+        "value": 34,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": null,
+        "error": null
+      },
+      "shares": {
+        "value": 24339,
+        "error": null
+      },
+      "reposts": {
+        "value": null,
+        "error": "Could not read the repost count from the reel UI."
+      },
+      "saves": {
+        "value": 2301,
+        "error": null
+      },
+      "date_posted": {
+        "value": "",
+        "error": "Could not read the posted date from the reel UI."
+      },
+      "caption": {
+        "value": "爆笑アニメ『指が止まる雪の街』待望の …",
+        "error": "Caption is truncated. Expand it in Instagram before capturing."
+      },
+      "publication_observation": null,
+      "caption_expanded": false,
+      "navigation_error": "Reel identity changed during link capture; copied URL was discarded.",
+      "capture_stage": "url_failed",
+      "likes_availability": "unknown"
+    }
+  ]
+}
