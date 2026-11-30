@@ -99,6 +99,31 @@ if (countryExplorer && countryRanking && overviewGrid) {
 }
 if (countryMap && countryMapLayer) {
   let scale = 1, offsetX = 0, offsetY = 0, dragging = false, startX = 0, startY = 0;
+  const mapFrame = countryMap.closest('.world-map');
+  const mapTooltip = document.createElement('div');
+  mapTooltip.className = 'map-tooltip'; mapTooltip.hidden = true; mapFrame.append(mapTooltip);
+  const metricLabels = { profiles: 'profiles', comments: 'avg comments/profile', likes: 'avg likes/profile', views: 'avg views/profile', comments_total: 'total comments', likes_total: 'total likes', views_total: 'total views/plays' };
+  const metricControl = document.querySelector('#country-metric');
+  const showMapTooltip = (mark, event) => {
+    const circle = mark.querySelector('circle');
+    const metric = metricControl?.value || 'profiles';
+    const value = Number(circle.dataset[metric] || 0);
+    const profiles = Number(circle.dataset.profiles || 0);
+    mapTooltip.textContent = `${mark.dataset.country}: ${new Intl.NumberFormat('en-IN', { notation: 'compact', maximumFractionDigits: 2 }).format(value)} ${metricLabels[metric]} · ${profiles} profile${profiles === 1 ? '' : 's'}`;
+    const rect = mapFrame.getBoundingClientRect();
+    const point = event?.clientX ? { x: event.clientX - rect.left, y: event.clientY - rect.top } : { x: rect.width / 2, y: rect.height / 2 };
+    mapTooltip.style.left = `${Math.min(Math.max(point.x, 10), rect.width - 230)}px`;
+    mapTooltip.style.top = `${Math.max(point.y, 48)}px`;
+    mapTooltip.hidden = false;
+  };
+  const hideMapTooltip = () => { mapTooltip.hidden = true; };
+  countryMapLayer.querySelectorAll('.country-mark').forEach((mark) => {
+    mark.addEventListener('mouseenter', (event) => showMapTooltip(mark, event));
+    mark.addEventListener('mousemove', (event) => showMapTooltip(mark, event));
+    mark.addEventListener('focus', () => showMapTooltip(mark));
+    mark.addEventListener('click', (event) => showMapTooltip(mark, event));
+  });
+  metricControl?.addEventListener('change', hideMapTooltip);
   const renderMap = () => countryMapLayer.setAttribute('transform', `translate(${offsetX} ${offsetY}) scale(${scale})`);
   const zoom = (factor, centerX = 480, centerY = 190) => {
     const next = Math.min(5, Math.max(1, scale * factor));

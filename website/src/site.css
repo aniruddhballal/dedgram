@@ -81,9 +81,10 @@ main { max-width: 1360px; margin: auto; padding: 0 32px; }
 .world-map svg { display: block; width: 100%; height: auto; }
 .world-country { fill: #d8d8d2; stroke: #fff; stroke-width: .7; vector-effect: non-scaling-stroke; }
 .country-mark circle { fill: #111; fill-opacity: .82; stroke: #fff; stroke-width: 1.5; transition: r .2s ease; }
-.country-mark text { font-size: 9px; text-anchor: middle; pointer-events: none; fill: #111; }
+.country-mark text { display: none; }
 .country-mark:focus { outline: none; }
 .country-mark:focus circle { stroke: #d9f57a; stroke-width: 4; }
+.map-tooltip { position: absolute; z-index: 4; max-width: 220px; padding: 9px 11px; background: #111; color: #fff; font-size: 12px; line-height: 1.35; pointer-events: none; transform: translate(10px, -100%); }
 .country-ranking h2 { margin: 12px 0 28px; font-size: 30px; font-weight: 740; letter-spacing: -.04em; }
 .country-rank { margin: 0 0 17px; }
 .country-rank > div:first-child { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; margin-bottom: 7px; }
