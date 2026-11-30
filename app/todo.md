@@ -1,0 +1,4 @@
+loader on the dedgram app is ass - its supposed to show/ask the user not to tap or click or perform any action and the whole screen ideally should have a loader - that prevents all this, no actual ui should be visible or actionalble or clickable etc. so we need to fix that. when user clicks on something - for example add profile button - then it should also have its own loader or maybe the universal loader - whichever is better uiux so that the user doesnt misinterpret the nothing is happening ui and assume that the click wasnt registered or that some error happened or something. so yeah, audit and fix and add loaders for anything that takes time/needs confirmation of its happening.
+
+
+remove the whole quickball thing. its not needed. if i need to analyse a profile or a reel or just save a profile, i will always do that from within the dedgram app. i dont need this whole quickball thing. its shit ui too. so yeah.
