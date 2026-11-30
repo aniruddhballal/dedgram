@@ -1,10 +1,10 @@
 # dedgram Android
 
-dedgram is a native Android companion for collecting Instagram profile details and reel metrics. It places one compact Quick Ball edge handle over Instagram and reads the active Instagram accessibility tree during a temporary capture session.
+dedgram is a native Android companion for collecting Instagram profile details and reel metrics. Collection actions start inside dedgram and read the active Instagram accessibility tree during a temporary capture session. Automatic runs show progress and Stop controls over Instagram.
 
-## 3.1.0 workflow (in development)
+## Current workflow
 
-The current 3.1.0 source has one profile-centered workspace. Connect the exact `Documents/dedgram` folder, import a profile catalog or discovered reel URLs, or add profiles in the app. Filter profiles by collection state or issue, select the matching results, and run profile details, an optional reel-count scan, direct account reel analysis, or an imported-URL reel queue. The direct account scan can follow profile capture without a reel count or imported URLs; known counts only determine batch order. A failed or partial URL result can be selected for retry without deleting its previous capture. An Instagram rate limit ends the active batch without retry.
+The app has one profile-centered workspace. Connect the exact `Documents/dedgram` folder, import a profile catalog or discovered reel URLs, or add profiles in the app. Filter profiles by collection state or issue, select the matching results, and run profile details, an optional reel-count scan, direct account reel analysis, or an imported-URL reel queue. The direct account scan can follow profile capture without a reel count or imported URLs; known counts only determine batch order. A failed or partial URL result can be selected for retry without deleting its previous capture. An Instagram rate limit ends the active batch without retry.
 
 Each account has a profile-details JSON under `Documents/dedgram/profiles/` and a reel-data JSON under `Documents/dedgram/reels/`. The app verifies writes and does not retain older copies. See [pipeline storage design](PIPELINE_STORAGE_DESIGN.md). The sections below document earlier 3.0.0 and 2.x behavior where they mention separate tabs or shared files.
 
@@ -16,42 +16,34 @@ Each account has a profile-details JSON under `Documents/dedgram/profiles/` and 
 - The main screen contains a right-aligned **Capture session** switch, catalog tabs, collection actions and saved results. Tap the header's **ⓘ** icon once for all setup, collection, queue, availability, storage and privacy information.
 - Turning the session switch on opens Android Accessibility settings for a fresh start request. Its checked state follows actual accessibility enablement. Turning it off stops capture and disables access; if the service cannot be reached, Android settings opens for manual disablement.
 
-- The Quick Ball handle appears only while Instagram is the active app.
-- Tap the handle for a fan menu with new native outline Profile, Reel and Analyze icons. Outside taps and the close button dismiss it; action selection collapses it before capture starts.
-- Drag the handle to either edge. Its edge and relative height are remembered for later sessions; the handle excludes its own small touch area from Android edge-Back gestures.
-- A tap and a drag are distinguished, so repositioning the handle does not accidentally capture anything.
-- The handle and menu use accessibility overlays; general draw-over-other-apps permission is not requested.
 - Capture is a temporary session: start it from dedgram, enable access within two minutes, then open Instagram within 60 seconds of enabling access; leaving Instagram, locking the phone, pressing Stop, or reaching 30 minutes disables accessibility completely.
 - Queued captures are canceled when the session ends. The service never searches background Instagram windows or injects coordinate gestures/global Back actions.
 - Profile capture retries briefly when Instagram has not finished rendering the profile header.
 - Username extraction accepts profile-shaped accessibility labels, profile descriptions, and Instagram profile URLs.
 - Candidate validation rejects common UI labels and metric values such as `posts`, `followers`, and `1.2K followers` instead of treating them as usernames.
 - Usernames are normalized case-insensitively. Repeat profile captures update the existing record and preserve its original first-seen timestamp.
-- Successful profile saves show a toast and status banner; reel capture retains haptic feedback.
+- Runs show progress, saved results, and explicit capture or save errors.
 - Profile capture refreshes existing records without duplicating their usernames.
-- While an already-saved profile is open, the handle crescent and Profile glyph turn green; the check is debounced and event-driven.
-- Capture or save failures retain their toast/status messages and warning vibration.
+- Capture and save failures retain their toast/status messages.
 - The main app shows the actual Android accessibility enablement status and provides a complete Stop control in both catalog modes.
 - The saved-profile catalog displays the username and its derived Instagram profile URL.
 - Search matches usernames, `@username`, and Instagram profile URLs. It shows match counts and a no-match state.
 - The search field has keyboard-aware insets: results stay above the keyboard, the catalog remains scrollable while the keyboard is open, and the previous scroll position is restored when it closes.
 - The catalog has a fixed-height search field with spacing from the section heading and no decorative empty-state bar.
-- The app has separate profile and reel catalog tabs; the quick menu offers the collection actions independently.
+- Select profiles in the workspace and use Run for profile details, account analysis, reel counts or queued reel URLs.
 - The Profile action captures profile details, including About this account, independently of reel collection.
-- The Reel action captures the current individual reel. Analyze performs complete account analysis.
+- Expand a saved profile and choose Add reels to paste reel URLs, then select the profile and choose Run → Run reel URLs. Analyze selected accounts performs complete account analysis.
 - Reel capture reads likes, comments, reposts, shares, saves, posted date, and UTF-8 caption text from the active reel.
 - Reel capture uses Instagram's semantic likes-button action to open **Likes and plays** and reads the plays value there. If Instagram exposes no clickable control, it records an error instead of injecting a screen tap.
 - Reel fields are saved independently with a `value` and `error`, so an unreadable field is never silently omitted.
 
 ## Capture setup
 
-1. Install the APK and open dedgram. Catalog viewing needs no capture permissions.
-2. Tap **ⓘ** for setup information, then turn on the **Capture session** switch. This opens accessibility settings and authorizes one start; enable the service within two minutes.
-3. Enable **dedgram profile and reel capture**, then open Instagram within 60 seconds.
-4. Open an individual Instagram profile or reel. Leave the reel in its normal viewing state; the reel control expands its caption automatically.
-5. Tap the edge handle and choose **Profile** or **Reel**.
-   For the whole account, open its profile header and choose **Analyze**. Its progress panel is also Stop.
-6. When finished, leave Instagram or turn the **Capture session** switch off in dedgram. Verify the switch is off before using Google Pay or another payment app. Starting another session requires returning to dedgram, turning the switch on to open accessibility settings, and enabling the service again. Direct enablement in Settings without this fresh start request is rejected.
+1. Open dedgram and connect `Documents/dedgram`. Add profiles or import a profile catalog.
+2. Select profiles and open **Run**. Choose **Run profile details** or **Analyze selected accounts**. For individual reels, expand a profile, choose **Add reels**, paste its URLs, then select that profile and choose **Run reel URLs**.
+3. Enable **dedgram profile and reel capture** in the Android accessibility settings opened by the run, within two minutes. Instagram opens automatically for the selected task.
+4. Keep Instagram open while the run collects data. Its progress panel provides a dedicated **Stop** button.
+5. When finished, leave Instagram or stop capture from dedgram. The **Capture session** switch reflects Android's actual accessibility state. Return to dedgram to prepare another run.
 
 Google Pay can block payments when it detects unknown apps with active accessibility access. A [reported payment-blocking issue with the original screenshot](issues/2026-10-31-google-pay-payments-blocked/README.md) prompted this change; the [investigation](issues/2026-10-31-google-pay-payments-blocked/INVESTIGATION.md) records evidence and verification limits. Disabling capture reduces this exposure, but does not guarantee that a previously triggered block is cleared. Follow [Google Pay's guidance](https://support.google.com/pay/india/answer/17165523?hl=en) for an existing block.
 
@@ -65,19 +57,15 @@ The repository sample format for reel records is [`reel_capture.json`](reel_capt
 
 Reel collection reads the active reel, opens the caption through its accessible control, waits for a stable caption and publication footer, then dismisses that sheet through Instagram's own controls before opening **Likes and plays**. The capture stores the posting label verbatim (including relative ages and any displayed year), its UTC observation time, device timezone and locale; it does not invent an exact publication time. Metrics-sheet dismiss controls are preferred. The tested caption sheet requires one guarded Back action after its text and date match the capture; the reel identity is checked again before reading metrics. No coordinate gestures or background-window searches are used. Unknown selectors, unexposed metrics, and unsuccessful panel transitions remain explicit field errors. Owner-only likes are identified separately from extraction failures. A missing count is never assumed to be zero; an explicit empty comments message may establish zero comments.
 
-The service captures only when the active accessibility root belongs to Instagram. Profile capture saves the fields described below; reel capture saves captions, dates, and visible metrics. Saved-profile highlighting inspects Instagram's tree automatically on relevant events. Profile capture takes a screenshot after the tap to crop the visible avatar; the full screenshot exists only in memory and is discarded. It does not collect other apps' text, screenshots, or direct messages.
+The service captures only when the active accessibility root belongs to Instagram. Profile capture saves the fields described below; reel capture saves captions, dates, and visible metrics. Profile capture takes a screenshot during the selected run to crop the visible avatar; the full screenshot exists only in memory and is discarded. It does not collect other apps' text, screenshots, or direct messages.
 
 ## Catalog storage
-
-### Quick menu (2.7.0)
-
-The three floating controls are replaced by one slim curved edge handle. Tap it to open Profile, Reel and Analyze in a labeled fan menu with new native outline icons. Choosing an action collapses the menu before the existing capture flow starts. An outside tap or the close control dismisses the menu without activating Instagram underneath. Drag the handle to either edge; its edge and relative height persist. While collapsed, only the small handle intercepts touch. Busy actions are disabled; existing capture progress/Stop panels remain unchanged. The handle retains saved-profile highlighting and is hidden during avatar capture. No general overlay permission is added.
 
 ### Complete analysis (2.6.0)
 
 Version 2.6.1 confines About-page scrolling to its visible content container. Instagram's outer navigation pager is never used to inspect account fields; short About pages need no scroll. Invisible screens cannot supply profile selectors or receive capture actions. The copied-link focus window allows six seconds for Android/Instagram animations while still requiring a fresh clipboard timestamp.
 
-The purple checklist/play icon is the third floating control. From an open profile header, one tap runs the existing profile capture, opens that account's Reels tab, returns a previously scrolled grid toward its beginning, opens the first reel, then repeatedly invokes the existing full reel capture and pages forward using Instagram's accessibility actions. Displayed ordering is retained, including pinned items. No production coordinate gestures are used.
+Choose **Analyze selected accounts** from dedgram’s Run menu. The run opens the profile, captures its details, opens that account's Reels tab, returns a previously scrolled grid toward its beginning, opens the first reel, then repeatedly invokes the existing full reel capture and pages forward using Instagram's accessibility actions. Displayed ordering is retained, including pinned items. No production coordinate gestures are used.
 
 The progress panel shows the account and unique reels saved; tap it to stop the capture session. Profile, individual-reel, pending-queue and complete-analysis workflows are serialized. A changed owner, ad interruption, access gate, save failure, unknown navigation state or unsupported next action stops the analysis with partial progress. Previous valid reel records remain saved and are updated by canonical shortcode on a later run. A later run starts at the first reel; this is not a resume-from-last-position queue.
 
@@ -113,7 +101,7 @@ In 2.5.1, the profile catalog displays the captured avatar and each saved field 
 
 Open a profile at its header and tap the alien control once. Leave Instagram open until the status banner finishes; no other user taps are needed. The app verifies two stable header observations, expands a truncated bio, captures the avatar, opens Options then About this account, reads the stable account details, and returns using Instagram's Back control. If the Former usernames row has no readable count, it automatically opens that detail screen, verifies the matching account's count, then returns through About to the profile. Only a verified Options menu without About uses one guarded global Back. Reel URLs and reel details are outside this action.
 
-Saved fields are `posts_count`, `followers_count`, `following_count`, `profile_header_text`, `fetched_at`, `bio`, `display_name`, `category`, `account_based_in`, `date_joined`, `profile_picture`, and `former_usernames_count`. `about_text` preserves the account panel evidence. The avatar is a PNG crop encoded as base64 inside `profile_picture`, with dimensions and `source: visible_header_crop`; it is not an original-resolution download or a guessed URL. Avatar capture requires Android 11 or newer. The floating controls are hidden briefly so they cannot cover the avatar in the crop.
+Saved fields are `posts_count`, `followers_count`, `following_count`, `profile_header_text`, `fetched_at`, `bio`, `display_name`, `category`, `account_based_in`, `date_joined`, `profile_picture`, and `former_usernames_count`. `about_text` preserves the account panel evidence. The avatar is a PNG crop encoded as base64 inside `profile_picture`, with dimensions and `source: visible_header_crop`; it is not an original-resolution download or a guessed URL. Avatar capture requires Android 11 or newer. Profile-header identity and avatar bounds are checked before and after the screenshot.
 
 Each field has `field_availability.<field>` with `status`, `evidence`, `observed_at`, and `error`:
 
@@ -149,7 +137,7 @@ Optimized APKs are the default delivery format for Android apps in this reposito
 adb install -r app\build\outputs\apk\preview\app-preview.apk
 ```
 
-Reinstalling an APK can cause Android to reset the accessibility-service toggle. Upgrades remove the general overlay permission; the current app does not use a previous overlay grant. If the capture bubble disappears after reinstalling, check dedgram in Accessibility settings again.
+Reinstalling an APK can cause Android to reset the accessibility-service toggle. Upgrades remove the general overlay permission; the current app does not use a previous overlay grant. If a prepared run does not start after reinstalling, check dedgram in Accessibility settings again.
 
 ## Platform limitation
 
@@ -187,7 +175,7 @@ The Instagram queue overlay shows attempted progress and acts as **Stop**. Openi
 
 In 2.7.1, an unverified load timeout or changed reel/account is saved as failed and skipped without retry. Per-reel access warnings are saved for review and skipped when they cannot be dismissed. Visible throttling/429 and login/security checkpoints still stop the batch immediately, as do storage failures, explicit Stop and session boundaries. Unfinished capture callbacks are cancelled before advancing; unrelated on-screen metrics are not attributed to the requested URL. An empty or timed-out page is never marked deleted. The app reads visible Instagram UI and cannot inspect hidden HTTP responses in Instagram's network stack. Completed and failed queue entries are not retried automatically after a restart.
 
-The collection and analysis overlays use a compact charcoal progress panel with a dedicated Stop button. Only that button stops capture; tapping the status text does not. Quick Ball retains its dockable handle and curved action layout with neutral pill controls, consistent outline icons and subtle staggered opening animation.
+The collection and analysis overlays use a compact charcoal progress panel with a dedicated Stop button. Only that button stops capture; tapping the status text does not.
 
 Results and queue updates keep last-good private backups before replacing their documents. Invalid or unwritable documents stop the run rather than silently starting an empty collection. Computer edits while a run is active are discouraged; a removed active URL stops checkpointing rather than overwriting the changed queue.
 

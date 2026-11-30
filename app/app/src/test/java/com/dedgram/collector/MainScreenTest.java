@@ -94,6 +94,32 @@ public class MainScreenTest {
         header.measure(width,View.MeasureSpec.UNSPECIFIED);header.layout(0,0,header.getMeasuredWidth(),header.getMeasuredHeight());
         assertEquals(height,header.getMeasuredHeight());assertEquals(versionTop,header.getChildAt(1).getTop());
     }
+    @Test public void runMenuContainsAppDrivenProfileAnalysisAndReelActions() {
+        ReflectionHelpers.callInstanceMethod(activity,"showProfileActions");
+        View root = ShadowDialog.getLatestDialog().getWindow().getDecorView();
+        assertNotNull(text(root,"Run profile details"));
+        assertNotNull(text(root,"Analyze selected accounts"));
+        assertNotNull(text(root,"Run reel URLs"));
+    }
+    @Test public void profileDetailsProvideAddReelsAction() {
+        Profile profile = new Profile("owner", "owner", "1");
+        View details = ReflectionHelpers.callInstanceMethod(activity,"buildProfileDetails",
+                ReflectionHelpers.ClassParameter.from(Profile.class, profile));
+        assertNotNull(description(details,"Add reels profile"));
+    }
+    @Test public void pastedReelUrlsAreCanonicalAndBoundToSelectedProfile() throws Exception {
+        org.json.JSONArray records = MainActivity.reelUrlsForProfile("@Owner",
+                "https://www.instagram.com/reel/FIRST/?igsh=tracking\n https://instagram.com/reel/SECOND/");
+        assertEquals(2, records.length());
+        assertEquals("https://www.instagram.com/reel/FIRST/", records.getJSONObject(0).getString("url"));
+        assertEquals("owner", records.getJSONObject(0).getString("username"));
+        assertEquals("owner", records.getJSONObject(1).getString("username"));
+    }
+    @Test public void pastedReelUrlsRejectInvalidBatchBeforeItCanBeSaved() {
+        assertThrows(Exception.class, () -> MainActivity.reelUrlsForProfile("owner",
+                "https://instagram.com/reel/VALID/ https://example.com/reel/WRONG/"));
+        assertThrows(Exception.class, () -> MainActivity.reelUrlsForProfile("owner", "  "));
+    }
     private TextView text(View root,String label){
         if(root instanceof TextView && ((TextView)root).getText().toString().equals(label))return (TextView)root;
         if(root instanceof ViewGroup){ViewGroup group=(ViewGroup)root;for(int i=0;i<group.getChildCount();i++){TextView found=text(group.getChildAt(i),label);if(found!=null)return found;}}

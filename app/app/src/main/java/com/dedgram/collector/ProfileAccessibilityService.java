@@ -12,18 +12,13 @@ import android.os.Looper;
 import android.os.SystemClock;
 import android.os.PowerManager;
 import android.os.Build;
-import android.os.VibrationEffect;
-import android.os.Vibrator;
 import android.view.Gravity;
-import android.view.View;
 import android.view.WindowManager;
 import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import java.util.HashSet;
-import java.util.Set;
 import java.lang.ref.WeakReference;
 
 public final class ProfileAccessibilityService extends AccessibilityService {
@@ -36,10 +31,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
     private static final int MAX_CAPTURE_ATTEMPTS = 4;
     private static final int MAX_LIKES_SHEET_ATTEMPTS = 10;
     private static final long CAPTURE_RETRY_DELAY_MS = 350L;
-    private static final long PROFILE_STATE_DELAY_MS = 40L;
     private final Handler mainHandler = new Handler(Looper.getMainLooper());
-    private final Set<String> savedUsernames = new HashSet<>();
-    private final Runnable savedProfileStateUpdate = this::updateSavedProfileState;
     private final Runnable foregroundCheck = this::checkForeground;
     private CaptureSession session;
     private boolean reelCaptureInProgress;
@@ -47,7 +39,6 @@ public final class ProfileAccessibilityService extends AccessibilityService {
     private ReelClipboardReader reelClipboard;
     private ProfileCaptureRunner profileCapture;
     private CompleteAnalysisRunner completeAnalysis;
-    private TextView analysisBubble;
     private CaptureProgressView analysisProgress;
     private boolean clearingSession;
     private TextView profileStatus;
@@ -64,10 +55,6 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         }
     };
     private WindowManager windowManager;
-    private TextView bubble;
-    private TextView reelBubble;
-    private boolean bubbleAttached;
-    private String observedUsername = "";
 
     @Override
     protected void onServiceConnected() {
@@ -87,7 +74,6 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         }
         screenReceiverRegistered = true;
         windowManager = (WindowManager) getSystemService(WINDOW_SERVICE);
-        refreshSavedUsernames();
         mainHandler.post(foregroundCheck);
         if (PendingReelStore.consumeArm(this)) {
             pendingQueue = new PendingQueueRunner(this, new PendingQueueRunner.Host() {
@@ -97,7 +83,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                     intent.setPackage(INSTAGRAM_PACKAGE); intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
                     startActivity(intent);
                 }
-                public void capture() { reelCaptureInProgress = true; captureCurrentReel(reelBubble, 0); }
+                public void capture() { reelCaptureInProgress = true; captureCurrentReel(0); }
                 public void cancelCapture() {
                     if(reelLinkCapture!=null)reelLinkCapture.cancel();
                     if(reelClipboard!=null)reelClipboard.close();
@@ -117,7 +103,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                     Intent intent=new Intent(Intent.ACTION_VIEW,android.net.Uri.parse("https://www.instagram.com/"+username+"/"));
                     intent.setPackage(INSTAGRAM_PACKAGE);intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);startActivity(intent);
                 }
-                public void capture(){captureCurrentProfile(bubble,0);}
+                public void capture(){captureCurrentProfile();}
                 public void progress(String message){showProfileStatus(message,false);}
                 public void stopSession(){stopCaptureSession();}
             });
@@ -170,14 +156,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                     source.recycle();
                 }
             }
-            syncBubbleVisibility();
-            if (session.isStopped()) return;
-            if (event.getEventType() == AccessibilityEvent.TYPE_WINDOW_STATE_CHANGED) {
-                mainHandler.removeCallbacks(savedProfileStateUpdate);
-                mainHandler.post(savedProfileStateUpdate);
-            } else {
-                scheduleSavedProfileStateUpdate();
-            }
+            syncRunProgress();
         }
     }
 
@@ -250,15 +229,12 @@ public final class ProfileAccessibilityService extends AccessibilityService {
             unregisterReceiver(screenReceiver);
             screenReceiverRegistered = false;
         }
-        removeBubble();
-        removeReelBubble();
-        removeAnalysisBubble();
         if (activeService.get() == this) activeService.clear();
         } finally {clearingSession=false;}
     }
 
     private void checkForeground() {
-        syncBubbleVisibility();
+        syncRunProgress();
         if (session != null && !session.isStopped()) {
             mainHandler.postDelayed(foregroundCheck, FOREGROUND_CHECK_INTERVAL_MS);
         }
@@ -292,39 +268,14 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         return null;
     }
 
-    private QuickBallOverlay quickBall;
-    private boolean quickBallSaved;
-
-    private boolean captureBusy() {
-        return reelCaptureInProgress || (profileCapture!=null && profileCapture.isRunning())
-                || (completeAnalysis!=null && completeAnalysis.isRunning())
-                || (pendingQueue!=null && pendingQueue.isRunning()) || (profileBatch!=null && profileBatch.isRunning()) || (gridCountBatch!=null&&gridCountBatch.isRunning()) || (directAnalysisBatch!=null&&directAnalysisBatch.isRunning());
-    }
-    private void showBubble() {
-        if(quickBall==null && windowManager!=null){
-            quickBall=new QuickBallOverlay(this,windowManager,mainHandler,new QuickBallOverlay.Actions(){
-                public void profile(TextView source){captureCurrentProfile(source);}
-                public void reel(TextView source){captureCurrentReel(source);}
-                public void analysis(){startCompleteAnalysis();}
-            });
-            bubble=quickBall.profileButton;reelBubble=quickBall.reelButton;analysisBubble=quickBall.analysisButton;
-            bubbleAttached=true;scheduleSavedProfileStateUpdate();
-        }
-        if(quickBall!=null){quickBall.show();quickBall.state(quickBallSaved,captureBusy());}
-    }
-
-    private void syncBubbleVisibility() {
+    private void syncRunProgress() {
         AccessibilityNodeInfo root = currentInstagramRoot();
         boolean instagramActive = root != null;
         if (root != null) root.recycle();
         if(reelClipboard!=null && (reelClipboard.holdsFocus() || reelClipboard.restoringFocus()))return;
         if (instagramActive) {
-            showBubble();
             if (pendingQueue != null && pendingQueue.isRunning()) updateQueueBubble(PendingReelStore.progress(this));
         } else {
-            removeBubble();
-            removeReelBubble();
-            removeAnalysisBubble();
             removeQueueBubble();
         }
     }
@@ -333,7 +284,6 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         return WindowManager.LayoutParams.TYPE_ACCESSIBILITY_OVERLAY;
     }
 
-    private void removeAnalysisBubble(){analysisBubble=null;}
     private void startCompleteAnalysis(){
         if(session==null || session.isStopped())return;
         if(reelCaptureInProgress || (profileCapture!=null && profileCapture.isRunning()) || (pendingQueue!=null && pendingQueue.isRunning()) || (completeAnalysis!=null && completeAnalysis.isRunning())){
@@ -342,8 +292,8 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         removeProfileStatus();
         completeAnalysis=new CompleteAnalysisRunner(mainHandler,new CompleteAnalysisRunner.Host(){
             public AccessibilityNodeInfo root(){return currentInstagramRoot();}
-            public void profile(){captureCurrentProfile(analysisBubble,0);}
-            public void reel(){reelCaptureInProgress=true;captureCurrentReel(analysisBubble,0);}
+            public void profile(){captureCurrentProfile();}
+            public void reel(){reelCaptureInProgress=true;captureCurrentReel(0);}
             public boolean back(){return performGlobalAction(GLOBAL_ACTION_BACK);}
             public boolean checkpoint(String username,org.json.JSONObject state){return ProfileStore.saveAnalysis(getApplicationContext(),username,state);}
             public void progress(String text){updateAnalysisProgress(text);}
@@ -379,45 +329,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         analysisProgress=null;
     }
 
-    private void captureCurrentProfile(TextView source) {
-        if(completeAnalysis!=null && completeAnalysis.isRunning()){showProfileStatus("Complete analysis is running",false);return;}
-        captureCurrentProfile(source, 0);
-    }
-
-    private void scheduleSavedProfileStateUpdate() {
-        mainHandler.removeCallbacks(savedProfileStateUpdate);
-        mainHandler.postDelayed(savedProfileStateUpdate, PROFILE_STATE_DELAY_MS);
-    }
-
-    private void updateSavedProfileState() {
-        if (bubble == null || !bubbleAttached) return;
-        AccessibilityNodeInfo root = currentInstagramRoot();
-        if (root == null || !INSTAGRAM_PACKAGE.equals(String.valueOf(root.getPackageName()))) {
-            if (root != null) root.recycle();
-            observedUsername = "";
-            setBubbleAlreadySaved(false);
-            return;
-        }
-        String username = InstagramUsernameExtractor.extract(root);
-        root.recycle();
-        if (username.equals(observedUsername)) return;
-        observedUsername = username;
-        setBubbleAlreadySaved(!username.isEmpty() && savedUsernames.contains(username));
-    }
-
-    private void refreshSavedUsernames() {
-        savedUsernames.clear();
-        for (Profile profile : ProfileStore.read(getApplicationContext())) {
-            if (!profile.normalizedUsername.isEmpty()) savedUsernames.add(profile.normalizedUsername);
-        }
-    }
-
-    private void setBubbleAlreadySaved(boolean alreadySaved) {
-        quickBallSaved=alreadySaved;
-        if(quickBall!=null)quickBall.state(alreadySaved,captureBusy());
-    }
-
-    private void captureCurrentProfile(TextView source, int attempt) {
+    private void captureCurrentProfile() {
         if (session == null || session.isStopped()) return;
         if (reelCaptureInProgress || (pendingQueue != null && pendingQueue.isRunning())
                 || (profileCapture != null && profileCapture.isRunning())) {
@@ -431,25 +343,21 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                 captureProfilePicture(bounds, username, result);
             }
             public void finished(ProfileCaptureRecord record) {
-                restoreProfileCaptureControls();
                 if(profileBatch!=null && profileBatch.isRunning()){
                     profileBatch.finished(record);return;
                 }
                 boolean analysis=completeAnalysis!=null && completeAnalysis.awaitingProfile();
                 if(analysis){
                     boolean saved=record!=null && ProfileStore.saveCapture(getApplicationContext(),record.finish());
-                    if(saved){savedUsernames.add(record.username);setBubbleAlreadySaved(true);}
                     completeAnalysis.profileFinished(record,saved);return;
                 }
-                if (record == null) { showProfileStatus("Profile fetch failed: open a profile at its header first", true); showCaptureFailure(source, "Open an Instagram profile at its header first"); return; }
+                if (record == null) { showProfileStatus("Profile fetch failed: open a profile at its header first", true); showMessage("Open an Instagram profile at its header first"); return; }
                 Profile captured = record.finish();
                 boolean saved = ProfileStore.saveCapture(getApplicationContext(), captured);
-                if (!saved) { showProfileStatus("Could not save profile. Check document access and try again.", true); showCaptureFailure(source, "Could not save profile"); return; }
-                savedUsernames.add(record.username);
-                setBubbleAlreadySaved(true);
+                if (!saved) { showProfileStatus("Could not save profile. Check document access and try again.", true); showMessage("Could not save profile"); return; }
                 if (record.hasFailures()) {
-                    showProfileStatus("Profile fetch failed: " + record.failureSummary() + ". Open the quick menu and choose Profile to retry.", true);
-                    showCaptureFailure(source, "Profile fetch failed: " + record.failureSummary());
+                    showProfileStatus("Profile fetch failed: " + record.failureSummary() + ". Return to dedgram and run profile details again.", true);
+                    showMessage("Profile fetch failed: " + record.failureSummary());
                 } else {
                     showProfileStatus("Saved profile @" + record.username, false);
                     showMessage("Saved profile @" + record.username);
@@ -493,17 +401,15 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         boolean verified = root != null && ProfileAccessibilityExtractor.snapshot(root).isHeader(username);
         if (root != null) root.recycle();
         if (!verified) { result.accept(null,"Profile identity changed before avatar capture."); return; }
-        if(quickBall!=null)quickBall.hidden(true);
         mainHandler.postDelayed(() -> {
         if(session==null || session.isStopped())return;
         AccessibilityNodeInfo beforeScreenshot=currentInstagramRoot();
         ProfileAccessibilityExtractor.Snapshot beforeProfile=beforeScreenshot==null?null:ProfileAccessibilityExtractor.snapshot(beforeScreenshot);
         boolean stillProfile=beforeProfile!=null && beforeProfile.isHeader(username) && bounds.equals(beforeProfile.pictureBounds());
         if(beforeScreenshot!=null)beforeScreenshot.recycle();
-        if(!stillProfile){restoreProfileCaptureControls();result.accept(null,"Profile moved before avatar capture.");return;}
+        if(!stillProfile){result.accept(null,"Profile moved before avatar capture.");return;}
         takeScreenshot(android.view.Display.DEFAULT_DISPLAY, getMainExecutor(), new TakeScreenshotCallback() {
             @Override public void onSuccess(ScreenshotResult screenshot) {
-                restoreProfileCaptureControls();
                 android.hardware.HardwareBuffer buffer = screenshot.getHardwareBuffer();
                 android.graphics.Bitmap hardware = null, bitmap = null, avatar = null;
                 try {
@@ -528,35 +434,23 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                 } catch(Exception error){result.accept(null,"Visible profile picture capture failed: "+error.getMessage());}
                 finally {if(avatar!=null)avatar.recycle();if(bitmap!=null)bitmap.recycle();if(hardware!=null)hardware.recycle();buffer.close();}
             }
-            @Override public void onFailure(int errorCode) {restoreProfileCaptureControls();result.accept(null,"Visible avatar screenshot failed, Android code "+errorCode);}
+            @Override public void onFailure(int errorCode) {result.accept(null,"Visible avatar screenshot failed, Android code "+errorCode);}
         });
         },120L);
     }
 
-    private void restoreProfileCaptureControls() {
-        if(quickBall!=null)quickBall.hidden(false);
-    }
-
-    private void captureCurrentReel(TextView source) {
-        if(completeAnalysis!=null && completeAnalysis.isRunning()){showProfileStatus("Complete analysis is running",false);return;}
-        if (pendingQueue != null && pendingQueue.isRunning()) { showMessage("Queue is running; use its Stop control to pause"); return; }
-        if (reelCaptureInProgress || (profileCapture != null && profileCapture.isRunning()) || session == null || session.isStopped()) return;
-        reelCaptureInProgress = true;
-        captureCurrentReel(source, 0);
-    }
-
-    private void captureCurrentReel(TextView source, int attempt) {
+    private void captureCurrentReel(int attempt) {
         AccessibilityNodeInfo root = currentInstagramRoot();
         if (session == null || session.isStopped()) return;
         if (root == null || !INSTAGRAM_PACKAGE.equals(String.valueOf(root.getPackageName()))) {
             if (root != null) root.recycle();
-            retryOrFailReel(source, attempt, "Open an Instagram reel first");
+            retryOrFailReel(attempt, "Open an Instagram reel first");
             return;
         }
         ReelAccessibilityExtractor.Snapshot snapshot = ReelAccessibilityExtractor.snapshot(root);
         if (!snapshot.isLikelyReel()) {
             root.recycle();
-            retryOrFailReel(source, attempt, "Open an individual Instagram reel first");
+            retryOrFailReel(attempt, "Open an individual Instagram reel first");
             return;
         }
         if((pendingQueue==null || !pendingQueue.isCapturing()) && ReelLink.isAd(root)){
@@ -565,7 +459,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         Reel reel = buildReel(snapshot);
         ReelMetricAvailability.observe(reel, snapshot, true);
         if(pendingQueue!=null && pendingQueue.isCapturing()){
-            root.recycle();beginReelDetails(source,reel);return;
+            root.recycle();beginReelDetails(reel);return;
         }
         String fingerprint=ReelLink.fingerprint(root);root.recycle();
         reel.urlError="Reel URL has not been verified.";reel.shortcode="";
@@ -587,28 +481,28 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                                 .put("verification","matching_reel_before_and_after_copy").put("tracking_parameters_removed",true);
                     }catch(Exception invalid){reel.url="";reel.shortcode="";reel.urlError="Copied reel URL was invalid.";}
                 }
-                if(!returned){reel.navigationError=error;reel.captureStage="url_failed";saveReel(source,reel);return;}
-                beginReelDetails(source,reel);
+                if(!returned){reel.navigationError=error;reel.captureStage="url_failed";saveReel(reel);return;}
+                beginReelDetails(reel);
             }
         },fingerprint);
         reelLinkCapture.start();
     }
 
-    private void beginReelDetails(TextView source,Reel reel){
+    private void beginReelDetails(Reel reel){
         AccessibilityNodeInfo root=currentInstagramRoot();
         if(root==null)return;
         boolean expanded = ReelAccessibilityExtractor.clickCaption(root);
         root.recycle();
         reel.captureStage = "caption";
-        if (expanded) mainHandler.postDelayed(() -> readExpandedCaption(source, reel, 0, ""), 700L);
+        if (expanded) mainHandler.postDelayed(() -> readExpandedCaption(reel, 0, ""), 700L);
         else {
             reel.captionError = "Could not open the full caption using its accessible control.";
             reel.datePostedError = "Publication footer was not exposed.";
-            openReelMetrics(source, reel, 0);
+            openReelMetrics(reel, 0);
         }
     }
 
-    private void readExpandedCaption(TextView source, Reel reel, int attempt, String previous) {
+    private void readExpandedCaption(Reel reel, int attempt, String previous) {
         AccessibilityNodeInfo root = currentInstagramRoot();
         if (root == null || session == null || session.isStopped()) { if (root != null) root.recycle(); return; }
         ReelAccessibilityExtractor.Snapshot snapshot = ReelAccessibilityExtractor.snapshot(root);
@@ -633,20 +527,20 @@ public final class ProfileAccessibilityService extends AccessibilityService {
             if (reel.comments == null && snapshot.noCommentsYet()) { reel.comments = 0L; reel.commentsError = null; }
             root.recycle();
             closeCapturedSheet(reel, true);
-            mainHandler.postDelayed(() -> openReelMetrics(source, reel, 0), 500L);
+            mainHandler.postDelayed(() -> openReelMetrics(reel, 0), 500L);
             return;
         }
         if (attempt < 12) {
             if (attempt > 3 && date.isEmpty()) ReelAccessibilityExtractor.scrollCaption(root);
             root.recycle();
-            mainHandler.postDelayed(() -> readExpandedCaption(source, reel, attempt + 1, observed), CAPTURE_RETRY_DELAY_MS);
+            mainHandler.postDelayed(() -> readExpandedCaption(reel, attempt + 1, observed), CAPTURE_RETRY_DELAY_MS);
             return;
         }
         reel.captionError = "Expanded caption could not be verified as complete.";
         reel.datePostedError = "Publication footer could not be read reliably.";
         boolean sheet = snapshot.hasCaptionSheet(); root.recycle();
         if (sheet) closeCapturedSheet(reel, true);
-        mainHandler.postDelayed(() -> openReelMetrics(source, reel, 0), 500L);
+        mainHandler.postDelayed(() -> openReelMetrics(reel, 0), 500L);
     }
 
     private boolean closeCapturedSheet(Reel reel, boolean caption) {
@@ -674,37 +568,37 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         root.recycle(); return closed;
     }
 
-    private void openReelMetrics(TextView source, Reel reel, int attempt) {
+    private void openReelMetrics(Reel reel, int attempt) {
         AccessibilityNodeInfo root = currentInstagramRoot();
         if (root == null || session == null || session.isStopped()) { if (root != null) root.recycle(); return; }
         ReelAccessibilityExtractor.Snapshot snapshot = ReelAccessibilityExtractor.snapshot(root);
         if (!snapshot.isLikelyReel()) {
             root.recycle();
-            if (attempt < 4) mainHandler.postDelayed(() -> openReelMetrics(source, reel, attempt + 1), 350L);
-            else { reel.viewsOrPlaysError = "Could not return to the original reel after caption capture."; saveReel(source, reel); }
+            if (attempt < 4) mainHandler.postDelayed(() -> openReelMetrics(reel, attempt + 1), 350L);
+            else { reel.viewsOrPlaysError = "Could not return to the original reel after caption capture."; saveReel(reel); }
             return;
         }
         String account = snapshot.account();
         if (!reel.account.equals("Unknown") && !account.equals(reel.account)) {
-            root.recycle(); reel.viewsOrPlaysError = "Reel identity changed during capture; metrics were not read."; saveReel(source, reel); return;
+            root.recycle(); reel.viewsOrPlaysError = "Reel identity changed during capture; metrics were not read."; saveReel(reel); return;
         }
         reel.captureStage = "metrics";
         ReelMetricAvailability.observe(reel, snapshot, false);
         boolean opened = ReelAccessibilityExtractor.clickLikesCount(root); root.recycle();
-        if (!opened) { reel.viewsOrPlaysError = "Could not open Likes and plays from this reel."; saveReel(source, reel); return; }
-        mainHandler.postDelayed(() -> finishReelCapture(source, reel, 0), 700L);
+        if (!opened) { reel.viewsOrPlaysError = "Could not open Likes and plays from this reel."; saveReel(reel); return; }
+        mainHandler.postDelayed(() -> finishReelCapture(reel, 0), 700L);
     }
 
-    private void finishReelCapture(TextView source, Reel reel, int attempt) {
+    private void finishReelCapture(Reel reel, int attempt) {
         AccessibilityNodeInfo root = currentInstagramRoot();
         if (session == null || session.isStopped()) return;
         if (root == null || !INSTAGRAM_PACKAGE.equals(String.valueOf(root.getPackageName()))) {
             if (root != null) root.recycle();
             if (attempt < MAX_CAPTURE_ATTEMPTS) {
-                mainHandler.postDelayed(() -> finishReelCapture(source, reel, attempt + 1), CAPTURE_RETRY_DELAY_MS);
+                mainHandler.postDelayed(() -> finishReelCapture(reel, attempt + 1), CAPTURE_RETRY_DELAY_MS);
             } else {
                 reel.viewsOrPlaysError = "The Likes and plays panel was not available after opening it.";
-                saveReel(source, reel);
+                saveReel(reel);
             }
             return;
         }
@@ -712,17 +606,17 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         if (!snapshot.hasLikesAndPlaysSheet()) {
             root.recycle();
             if (attempt < MAX_CAPTURE_ATTEMPTS) {
-                mainHandler.postDelayed(() -> finishReelCapture(source, reel, attempt + 1), CAPTURE_RETRY_DELAY_MS);
+                mainHandler.postDelayed(() -> finishReelCapture(reel, attempt + 1), CAPTURE_RETRY_DELAY_MS);
             } else {
                 reel.viewsOrPlaysError = "The reel's Likes and plays panel did not finish loading.";
-                saveReel(source, reel);
+                saveReel(reel);
             }
             return;
         }
         Long plays = snapshot.playsFromSheet();
         if (plays == null && attempt < MAX_LIKES_SHEET_ATTEMPTS) {
             root.recycle();
-            mainHandler.postDelayed(() -> finishReelCapture(source, reel, attempt + 1), CAPTURE_RETRY_DELAY_MS);
+            mainHandler.postDelayed(() -> finishReelCapture(reel, attempt + 1), CAPTURE_RETRY_DELAY_MS);
             return;
         }
         if (plays == null) reel.viewsOrPlaysError = "The Likes and plays panel loaded, but its plays value was unreadable.";
@@ -736,7 +630,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         reel.captureStage = "finished";
         closeCapturedSheet(reel, false);
         ReelMetricAvailability.resolve(reel);
-        mainHandler.postDelayed(() -> saveReel(source, reel), 350L);
+        mainHandler.postDelayed(() -> saveReel(reel), 350L);
     }
 
     private Reel buildReel(ReelAccessibilityExtractor.Snapshot snapshot) {
@@ -765,9 +659,9 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         return reel;
     }
 
-    private void retryOrFailReel(TextView source, int attempt, String message) {
+    private void retryOrFailReel(int attempt, String message) {
         if (attempt < MAX_CAPTURE_ATTEMPTS) {
-            mainHandler.postDelayed(() -> captureCurrentReel(source, attempt + 1), CAPTURE_RETRY_DELAY_MS);
+            mainHandler.postDelayed(() -> captureCurrentReel(attempt + 1), CAPTURE_RETRY_DELAY_MS);
         } else {
             Reel reel = new Reel();
             reel.capturedAt = Long.toString(System.currentTimeMillis());
@@ -780,11 +674,11 @@ public final class ProfileAccessibilityService extends AccessibilityService {
             reel.datePostedError = message;
             reel.captionError = message;
             reel.urlError = message;
-            saveReel(source, reel);
+            saveReel(reel);
         }
     }
 
-    private void saveReel(TextView source, Reel reel) {
+    private void saveReel(Reel reel) {
         reelCaptureInProgress = false;
         if (session == null || session.isStopped()) return;
         if (pendingQueue != null && pendingQueue.isCapturing()) { pendingQueue.accept(reel); return; }
@@ -794,10 +688,8 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         if (ReelStore.addOrReplace(getApplicationContext(), reel)) {
             if (reel.hasErrors()) showMessage("Reel saved with field errors");
             else showMessage("Reel saved");
-            if (source == reelBubble) showReelSuccessFeedback();
         } else {
             showMessage("Could not save reel JSON");
-            showReelFailureFeedback();
         }
     }
 
@@ -821,63 +713,9 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         queueBubble = null;
     }
 
-    private void showReelSuccessFeedback() {
-        Vibrator vibrator = (Vibrator) getSystemService(VIBRATOR_SERVICE);
-        if (vibrator == null || !vibrator.hasVibrator()) return;
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) vibrator.vibrate(VibrationEffect.createOneShot(45L, 90));
-        else vibrator.vibrate(45L);
-    }
-
-    private void showReelFailureFeedback() {
-        Vibrator vibrator = (Vibrator) getSystemService(VIBRATOR_SERVICE);
-        if (vibrator == null || !vibrator.hasVibrator()) return;
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) vibrator.vibrate(VibrationEffect.createWaveform(
-                new long[]{0L, 45L, 45L, 45L}, new int[]{0, 100, 0, 100}, -1));
-        else vibrator.vibrate(new long[]{0L, 45L, 45L, 45L}, -1);
-    }
-
-    private void showCaptureFailure(TextView source, String message) {
-        showMessage(message);
-        showCaptureFailureFeedback(source);
-    }
-
-    private void showCaptureFailureFeedback(TextView source) {
-        if (source != bubble) return;
-        Vibrator vibrator = (Vibrator) getSystemService(VIBRATOR_SERVICE);
-        if (vibrator == null || !vibrator.hasVibrator()) return;
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            vibrator.vibrate(VibrationEffect.createWaveform(
-                    new long[]{0L, 45L, 45L, 45L},
-                    new int[]{0, 110, 0, 110},
-                    -1
-            ));
-        } else {
-            vibrator.vibrate(new long[]{0L, 45L, 45L, 45L}, -1);
-        }
-    }
-
-    private void showAlreadySavedFeedback(TextView source) {
-        if (source != bubble) return;
-        Vibrator vibrator = (Vibrator) getSystemService(VIBRATOR_SERVICE);
-        if (vibrator == null || !vibrator.hasVibrator()) return;
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            vibrator.vibrate(VibrationEffect.createOneShot(28L, 70));
-        } else {
-            vibrator.vibrate(28L);
-        }
-    }
-
     private void showMessage(String message) {
         Toast.makeText(getApplicationContext(), message, Toast.LENGTH_SHORT).show();
     }
-
-    private void removeBubble() {
-        mainHandler.removeCallbacks(savedProfileStateUpdate);
-        if(quickBall!=null)quickBall.dispose();quickBall=null;
-        bubble=null;reelBubble=null;analysisBubble=null;bubbleAttached=false;
-        observedUsername="";quickBallSaved=false;
-    }
-    private void removeReelBubble(){reelBubble=null;}
 
     private int dp(int value) {
         return Math.round(value * getResources().getDisplayMetrics().density);

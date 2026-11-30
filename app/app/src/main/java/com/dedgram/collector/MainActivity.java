@@ -354,7 +354,7 @@ public final class MainActivity extends Activity {
     }
     private void showProfileActions(){
         showChoiceSheet(selectedProfiles.size()+" selected profiles",
-                java.util.Arrays.asList("Run profile details","Count reel grids (optional)","Analyze selected accounts","Run imported reel URLs","Retry failed/partial URLs"),
+                java.util.Arrays.asList("Run profile details","Count reel grids (optional)","Analyze selected accounts","Run reel URLs","Retry failed/partial URLs"),
                 java.util.Arrays.asList(this::startSelectedProfiles,this::startSelectedCounts,this::startSelectedAnalysis,this::startSelectedReels,this::retrySelectedReels));
     }
     private void retrySelectedReels(){
@@ -554,6 +554,62 @@ public final class MainActivity extends Activity {
                     Math.min(UiStyles.dp(this,580),(int)(available*0.67f)));
         }
     }
+    static JSONArray reelUrlsForProfile(String username, String input) throws Exception {
+        String owner = ProfileStore.normalizeUsername(username);
+        if (owner.isEmpty()) throw new IllegalArgumentException("Choose a valid profile first");
+        if (input.trim().isEmpty()) throw new IllegalArgumentException("Paste at least one reel URL");
+        JSONArray records = new JSONArray();
+        for (String link : input.trim().split("\\s+")) {
+            records.put(new JSONObject().put("username", owner).put("url", PendingReels.canonicalUrl(link)));
+        }
+        return records;
+    }
+
+    private void showAddReelUrls(Profile profile) {
+        if (SharedReelDocuments.folder(this) == null) {
+            choosePendingQueue();
+            android.widget.Toast.makeText(this,"Connect the folder, then add reel URLs",android.widget.Toast.LENGTH_LONG).show();
+            return;
+        }
+        LinearLayout content = new LinearLayout(this);
+        content.setOrientation(LinearLayout.VERTICAL);
+        int padding = UiStyles.dp(this, 24);
+        content.setPadding(padding, padding, padding, padding);
+        content.addView(UiStyles.text(this,
+                "Paste reel links for @" + profile.username + ", one per line. Then select this profile and choose Run reel URLs from Run.",
+                14, UiStyles.MUTED, false));
+        EditText input = new EditText(this);
+        input.setHint("https://www.instagram.com/reel/…/");
+        input.setTextColor(UiStyles.INK);
+        input.setHintTextColor(UiStyles.MUTED);
+        input.setMinLines(3);
+        input.setMaxLines(7);
+        input.setGravity(Gravity.TOP | Gravity.START);
+        input.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE | InputType.TYPE_TEXT_VARIATION_URI);
+        content.addView(input, margin(0, 12, 0, 0));
+        android.app.AlertDialog dialog = new android.app.AlertDialog.Builder(this,
+                android.app.AlertDialog.THEME_DEVICE_DEFAULT_DARK)
+                .setTitle("Add reel URLs")
+                .setView(content)
+                .setNegativeButton("Cancel", null)
+                .setPositiveButton("Add URLs", null)
+                .create();
+        dialog.setOnShowListener(ignored -> dialog.getButton(android.app.AlertDialog.BUTTON_POSITIVE).setOnClickListener(v -> {
+            String links = input.getText().toString();
+            if (links.trim().isEmpty()) { input.setError("Paste at least one reel URL"); return; }
+            runLoading("Adding reel URLs…", () -> {
+                JSONArray records = reelUrlsForProfile(profile.normalizedUsername, links);
+                int added = PendingReelStore.mergeDiscovered(this, records);
+                return () -> {
+                    dialog.dismiss();
+                    android.widget.Toast.makeText(this, added + " new reel URLs added", android.widget.Toast.LENGTH_LONG).show();
+                    refreshScreen();
+                };
+            });
+        }));
+        dialog.show();
+    }
+
     private void showEditUsername(Profile profile){
         android.app.Dialog dialog=new android.app.Dialog(this);
         LinearLayout sheet=new LinearLayout(this);sheet.setOrientation(LinearLayout.VERTICAL);
@@ -743,11 +799,11 @@ public final class MainActivity extends Activity {
         ScrollView scroll=new ScrollView(this);
         LinearLayout content=new LinearLayout(this);content.setOrientation(LinearLayout.VERTICAL);
         int padding=UiStyles.dp(this,20);content.setPadding(padding,padding,padding,padding);scroll.addView(content);
-        information(content,"Capture session","Turn on the Capture session switch to open Android Accessibility settings. Enable dedgram there within 2 minutes, then open Instagram within 60 seconds. The switch reflects Android's actual accessibility state; opening settings alone does not turn capture on. Turn the switch off to stop capture and disable access. If Android cannot stop it directly, the switch opens settings so you can disable it there.\n\nCapture stops when you leave Instagram, lock the phone, press Stop in the queue overlay, or reach 30 minutes. Return to dedgram to start another session. Payment apps such as Google Pay may block payments while accessibility is enabled. Stop capture and verify the switch is off before making payments.");
-        information(content,"Quick menu","Tap the slim edge handle to open Profile, Reel and Analyze. Select an action and the menu closes before capture begins. Tap outside or the close button to dismiss it without capturing. Drag the handle to either edge to reposition it; the edge and height are remembered. Actions are unavailable while another capture is running. The saved-profile indicator is green. Progress panels and their Stop controls remain available during automatic runs.");
-        information(content,"Profiles","Open an Instagram profile at its header and open the quick menu and choose Profile. Keep Instagram open until capture finishes. The app expands the bio, captures counts and the visible profile picture, opens About this account and, if needed, Former usernames, then returns automatically. No further taps are needed. Reel URL discovery is not part of profile capture.\n\nUsernames are deduplicated. Another tap refreshes the existing record while preserving its first-saved time. Profiles already saved are highlighted while Instagram is open. Older username-only records can be upgraded with another capture.");
-        information(content,"Complete analysis","Open a profile at its header and open the quick menu and choose Analyze. It saves the profile details, opens that account's Reels tab, opens the first reel, captures its full details and clean link, and pages through that account's remaining reels automatically. Displayed order is used, including pinned reels.\n\nThe live panel shows how many unique reels have been saved; tap its Stop button. Each saved reel and the running count are checkpointed. Stopping during reel 8 after seven saves keeps those seven records and a partial count of seven. A reel still being captured is not counted.\n\nThe confirmed total is saved only after every viewer position is accounted for and a stable end is verified. A failed scroll, changed account, access gate, ad interruption or missing end evidence stops with a partial count. A verified total can coexist with field errors; those runs are labeled Partial rather than complete.\n\nLeaving Instagram, locking the phone or reaching the existing 30-minute session limit also stops the scan. Another run starts at the beginning and updates matching saved reel URLs without duplicating them. Profile capture, individual reel capture and the pending queue cannot run alongside Complete analysis.");
-        information(content,"Reels","Open an individual Instagram reel and open the quick menu and choose Reel. It opens Share then Copy link automatically, saves the clean reel URL without tracking parameters, returns to the same reel, expands the caption, preserves the displayed posting date and its observation time, and opens Likes and plays. Likes, comments, reposts, shares, saves and plays are recorded independently. Captions preserve their original Unicode text, including emojis and non-Latin scripts. Relative dates are kept as displayed rather than converted into invented publication times.\n\nAndroid requires focus to read the copied link, so a temporary Reading reel link overlay appears briefly. Only a fresh clipboard value produced after the Copy link action is accepted; stale clipboard text and tracking data are not saved. If the reel changes or its link cannot be verified, a URL error is saved. Expanded records show the saved URL and an Open reel action. Queue captures already know their canonical URL and keep their existing workflow.");
+        information(content,"Capture session","Choose a run from dedgram to prepare the selected profiles or reel URLs and open Android Accessibility settings. The Capture session switch also opens settings and lets you stop an active session. Enable dedgram there within 2 minutes, then return to Instagram within 60 seconds if it does not open automatically. The switch reflects Android's actual accessibility state; opening settings alone does not turn capture on. Turn the switch off to stop capture and disable access. If Android cannot stop it directly, the switch opens settings so you can disable it there.\n\nCapture stops when you leave Instagram, lock the phone, press Stop in the queue overlay, or reach 30 minutes. Return to dedgram to start another session. Payment apps such as Google Pay may block payments while accessibility is enabled. Stop capture and verify the switch is off before making payments.");
+
+        information(content,"Profiles","Add profiles or import a profile catalog, select the profiles in dedgram, then choose Run → Run profile details. Enable accessibility when prompted. The app opens each profile, expands the bio, captures counts and the visible profile picture, opens About this account and, if needed, Former usernames, and saves the result automatically. Keep Instagram open until the run finishes. Usernames are deduplicated and existing records keep their first-saved time.");
+        information(content,"Complete analysis","Select profiles in dedgram and choose Run → Analyze selected accounts. Enable accessibility when prompted. The app opens each account, saves its profile details, opens the Reels tab and captures reel details and clean links automatically. Keep Instagram open; use the progress panel’s Stop button to pause. Saved reels and checkpoints survive interruption. A confirmed total requires a verified end of the account’s reels. Another run currently starts at the beginning and updates matching saved URLs without duplicates. Leaving Instagram, locking the phone, an access gate, rate limit or the 30-minute session limit stops the run.");
+        information(content,"Reels","Expand a saved profile and choose Add reels to paste one or more reel URLs for that account. You can also import discovered reel URLs. Select the profile and choose Run → Run reel URLs, or use the reel queue’s Run button. Enable accessibility when prompted; the app opens the URLs and captures their caption, displayed posting date, likes, comments, reposts, shares, saves and plays automatically. Fields are recorded independently, and unavailable fields retain errors. Saved results include an Open reel action. Profile and reel capture actions are started inside dedgram; there is no floating action menu.");
         information(content,"Reading saved results","Each profile and reel starts as a compact entry bar. Tap its bar to expand or collapse the full saved details. Entries work independently, and each choice is remembered across searches, tab changes and reopening the app. An exclamation mark keeps capture failures visible even when collapsed.\n\nNot shown means the verified Instagram UI did not expose the value; missing values are unknown, never zero. Failed fields show the actual extraction error. Rounded counts are labeled. Captured, finished and first-saved times use the phone's local timezone.\n\nShow saved header reveals the profile's original header text. A failed refresh can show the previous successful capture separately, so older values are not confused with the latest attempt. Capture and storage failures also appear in Instagram's status banner.");
         information(content,"Pending reel queue","Import reel URLs from your laptop into the selected profiles, then run the saved URL queue. Each result is saved in its profile document before the next URL opens. Failed or partial results can be selected for retry; previous capture data is kept. A rate limit stops the batch without retry.");
         information(content,"Storage and privacy","Profile details are stored in Documents/dedgram/profiles/ and account reel URLs, captures and checkpoints in Documents/dedgram/reels/. Storage metadata is in system/, and captures without an account are in unattributed/. Writes are verified; older copies are not kept. These files remain visible after app uninstall. Profile capture saves the bio and a PNG crop of the visible avatar. The temporary full screenshot is discarded; the app does not collect other apps' text, screenshots or direct messages. Avatar capture requires Android 11 or newer. Catalog viewing needs no capture permission.");
@@ -1098,6 +1154,8 @@ public final class MainActivity extends Activity {
             });
         }),new LinearLayout.LayoutParams(0,UiStyles.dp(this,40),1));
         if(!profile.details.has("capture_status"))actions.addView(profileAction(R.drawable.lucide_pencil,"Rename",v->showEditUsername(profile)),
+                new LinearLayout.LayoutParams(0,UiStyles.dp(this,40),1));
+        actions.addView(profileAction(R.drawable.lucide_plus,"Add reels",v->showAddReelUrls(profile)),
                 new LinearLayout.LayoutParams(0,UiStyles.dp(this,40),1));
         row.addView(actions,margin(0,0,0,12));
         String captureStatus = profile.details.optString("capture_status", "username_only");

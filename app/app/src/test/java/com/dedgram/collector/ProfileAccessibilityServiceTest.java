@@ -69,6 +69,17 @@ public final class ProfileAccessibilityServiceTest {
         if (controller != null) controller.destroy();
     }
 
+    @Test public void instagramDoesNotCreateFloatingActionsOrReadProfileForHighlighting() {
+        CountingNodeShadow.treeReads = 0;
+        enterInstagram();
+        shadowOf(Looper.getMainLooper()).idleFor(Duration.ofMillis(750));
+        org.robolectric.shadows.ShadowWindowManagerImpl windows = Shadow.extract(
+                service.getSystemService(Context.WINDOW_SERVICE));
+        assertTrue(windows.getViews().isEmpty());
+        assertEquals(0, CountingNodeShadow.treeReads);
+        assertTrue(serviceShadow.getGlobalActionsPerformed().isEmpty());
+    }
+
     @Test public void queueNavigationAllowsOnlyBoundedUnknownWindowGap() throws Exception {
         enterInstagram();
         PendingQueueRunner.Host h=new PendingQueueRunner.Host(){

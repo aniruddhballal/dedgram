@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.4 - Start all capture actions inside dedgram
+
+Removes Quick Ball, its floating action menu, position handling, saved-profile highlighting and haptic feedback. Profile details and account analysis start from the workspace Run menu. Each expanded profile now offers Add reels to paste validated reel URLs into its queue, then Run reel URLs starts collection. Automatic runs retain progress and Stop controls. Updated app guidance and accessibility description; removed the unused vibration permission. Version code is 30104.
+
+Validation: 157 unit tests pass, including app action availability, pasted URL validation and confirmation that Instagram creates no floating action UI. Development build and lint pass.
+
 ## 3.1.3 - Blocking loading feedback
 
 Workspace loading, folder connection, imports, profile saves/renames/archive changes, saved reels, queue updates/retries and batch preparation now use an opaque full-screen loading surface with a prominent spinner, an action label and explicit instructions to wait without tapping or performing other actions. Storage work runs off the UI thread; the modal blocks interaction and Back until work and subsequent refreshes finish, and releases on failure. Version code is 30103. The optimized preview APK is saved at `app/dedgram.apk`. Validation: 157 unit tests pass; preview build and lint pass (zero errors, 38 warnings). APK metadata confirms 3.1.3 / 30103 and its signature verifies. This machine generated a new debug signing key, so this APK cannot update an installation signed with the earlier key. APK SHA-256: `b4277073f22334395db4205217eb2acd91a435bcfb5c23da388fd5795ab2e8f7`.
