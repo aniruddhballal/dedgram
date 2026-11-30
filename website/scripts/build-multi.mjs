@@ -324,12 +324,35 @@ if (datedTimelineDays.length) {
     reelTimelineRows.push([day, reelDateCounts.get(day) || 0]);
   }
 }
+const monthKey = (value) => {
+  if (typeof value !== 'string') return null;
+  const match = value.match(/^(\d{4})[-/](\d{1,2})/) || value.match(/^(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{4})/i);
+  if (!match) return null;
+  const numericYearFirst = /^\d{4}$/.test(match[1]);
+  const month = numericYearFirst ? Number(match[2]) : new Date(`${match[1]} 1, 2000`).getMonth() + 1;
+  const year = numericYearFirst ? Number(match[1]) : Number(match[2]);
+  return `${year}-${String(month).padStart(2, '0')}`;
+};
+const profileMonthCounts = new Map();
+for (const { profile } of profileTableData) {
+  const month = monthKey(profile.date_joined);
+  if (month) profileMonthCounts.set(month, (profileMonthCounts.get(month) || 0) + 1);
+}
+const reelMonthCounts = new Map();
+for (const [day, count] of reelDateCounts) {
+  const month = day.slice(0, 7);
+  reelMonthCounts.set(month, (reelMonthCounts.get(month) || 0) + count);
+}
+const monthKeys = [...new Set([...profileMonthCounts.keys(), ...reelMonthCounts.keys()])].sort();
+const monthlyProfiles = monthKeys.map((month) => [month, profileMonthCounts.get(month) || 0]);
+const monthlyReels = monthKeys.map((month) => [month, reelMonthCounts.get(month) || 0]);
+const monthlyAverage = monthKeys.map((month) => [month, profileMonthCounts.get(month) ? (reelMonthCounts.get(month) || 0) / profileMonthCounts.get(month) : 0]);
 const timelinePoints = reelTimelineRows.map(([day, count], index) => {
   const x = 60 + (index / Math.max(reelTimelineRows.length - 1, 1)) * 840;
   return { day, count, x };
 });
-const reelTimelineData = JSON.stringify(reelTimelineRows).replaceAll('<', '\\u003c');
-const reelTimelineChart = `<section class="timeline-section"><div class="section-head"><div><span class="overline">PUBLICATION TIMELINE</span><h2>Reels posted over time</h2><p>Daily count of completed reel records with a saved publication date.</p></div><strong class="timeline-total">${fmt(completeReels.filter((reel) => typeof reel.date === 'string' && /^\d{4}-\d{2}-\d{2}/.test(reel.date)).length)} dated reels</strong></div>${timelinePoints.length ? `<div class="timeline-controls" role="group" aria-label="Timeline range">${[['30','1M'],['90','3M'],['180','6M'],['365','1Y'],['all','All']].map(([value, label], index) => `<button type="button" data-timeline-range="${value}" aria-pressed="${index === 4}">${label}</button>`).join('')}</div><div class="timeline-chart" id="reel-timeline-chart"><svg viewBox="0 0 960 300" role="img" aria-label="Number of reels posted per day"><g id="timeline-grid"></g><path id="timeline-line" class="timeline-line"></path><g id="timeline-points"></g><g id="timeline-labels"></g></svg><div id="timeline-tooltip" class="timeline-tooltip" role="status" aria-live="polite"></div></div><script type="application/json" id="reel-timeline-data">${reelTimelineData}</script>` : '<p class="muted">No saved publication dates are available yet.</p>'}</section>`;
+const reelTimelineData = JSON.stringify({ reels: reelTimelineRows, profiles: monthlyProfiles, average: monthlyAverage, monthlyReels }).replaceAll('<', '\\u003c');
+const reelTimelineChart = `<section class="timeline-section"><div class="section-head"><div><span class="overline">TEMPORAL PATTERNS</span><h2>Activity over time</h2><p>Compare posting volume, profile creation, and reels per profile created in each period.</p></div><strong class="timeline-total">${fmt(completeReels.filter((reel) => typeof reel.date === 'string' && /^\d{4}-\d{2}-\d{2}/.test(reel.date)).length)} dated reels</strong></div>${timelinePoints.length ? `<div class="timeline-mode-controls" role="group" aria-label="Timeline measure"><button type="button" data-timeline-mode="reels" aria-pressed="true">Reels posted</button><button type="button" data-timeline-mode="profiles" aria-pressed="false">Profiles created</button><button type="button" data-timeline-mode="average" aria-pressed="false">Reels / profile</button></div><div class="timeline-controls" role="group" aria-label="Timeline range">${[['30','1M'],['90','3M'],['180','6M'],['365','1Y'],['all','All']].map(([value, label], index) => `<button type="button" data-timeline-range="${value}" aria-pressed="${index === 4}">${label}</button>`).join('')}</div><div class="timeline-chart" id="reel-timeline-chart"><svg viewBox="0 0 960 300" role="img" aria-label="Temporal activity chart"><g id="timeline-grid"></g><path id="timeline-line" class="timeline-line"></path><g id="timeline-points"></g><g id="timeline-labels"></g></svg><div id="timeline-tooltip" class="timeline-tooltip" role="status" aria-live="polite">Select or hover a point to inspect its value.</div></div><script type="application/json" id="reel-timeline-data">${reelTimelineData}</script>` : '<p class="muted">No saved temporal data is available yet.</p>'}</section>`;
 const reviewReels = publishedReelRows.filter((item) => !isCompleteReel(item) && !isResolvedReel(item));
 const totalMetric = (rows, key) => rows.reduce((sum, row) => sum + (numberMetric(row[key]) || 0), 0);
 const measuredMetric = (rows, key) => rows.filter((row) => numberMetric(row[key]) !== null);

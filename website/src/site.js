@@ -116,10 +116,18 @@ if (timelineData) {
   const labelsLayer = document.querySelector('#timeline-labels');
   const gridLayer = document.querySelector('#timeline-grid');
   const tooltip = document.querySelector('#timeline-tooltip');
-  const data = JSON.parse(timelineData.textContent).map(([day, count]) => ({ day, count }));
+  const modeControls = document.querySelector('.timeline-mode-controls');
+  const rangeControls = document.querySelector('.timeline-controls');
+  const totalLabel = document.querySelector('.timeline-total');
+  if (modeControls) chart.prepend(modeControls);
+  if (rangeControls) chart.prepend(rangeControls);
+  if (totalLabel) chart.prepend(totalLabel);
+  const datasets = JSON.parse(timelineData.textContent);
+  let mode = 'reels';
   const format = (value) => new Intl.NumberFormat('en-IN').format(value);
   const labelDate = (day) => new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${day}T00:00:00Z`));
   const render = (range) => {
+    const data = datasets[mode].map(([day, count]) => ({ day, count }));
     const end = data.at(-1).day;
     const filtered = range === 'all' ? data : data.filter((item) => item.day >= new Date(new Date(`${end}T00:00:00Z`).getTime() - Number(range) * 86400000).toISOString().slice(0, 10));
     const max = Math.max(...filtered.map((item) => item.count), 1);
@@ -130,13 +138,18 @@ if (timelineData) {
     labelsLayer.innerHTML = labels.map((point) => `<text class="timeline-x-label" x="${point.x.toFixed(1)}" y="258">${point.day}</text>`).join('');
     gridLayer.innerHTML = [0, .5, 1].map((ratio) => `<line class="timeline-grid-line" x1="60" y1="${220 - ratio * 170}" x2="900" y2="${220 - ratio * 170}"></line><text class="timeline-y-label" x="45" y="${225 - ratio * 170}">${format(Math.round(max * ratio))}</text>`).join('');
     chart.querySelectorAll('.timeline-point').forEach((point) => {
-      const show = () => { tooltip.textContent = `${labelDate(point.dataset.day)} · ${format(Number(point.dataset.count))} reel${Number(point.dataset.count) === 1 ? '' : 's'} posted`; };
-      point.addEventListener('mouseenter', show); point.addEventListener('focus', show);
+      const show = () => { const unit = mode === 'profiles' ? 'profile' : mode === 'average' ? 'reels / profile' : 'reel'; tooltip.textContent = `${labelDate(point.dataset.day)} · ${format(Number(point.dataset.count))} ${unit}${mode === 'average' || Number(point.dataset.count) === 1 ? '' : 's'}${mode === 'reels' ? ' posted' : ''}`; };
+      point.addEventListener('mouseenter', show); point.addEventListener('focus', show); point.addEventListener('click', show);
     });
   };
   document.querySelectorAll('[data-timeline-range]').forEach((button) => button.addEventListener('click', () => {
     document.querySelectorAll('[data-timeline-range]').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
     render(button.dataset.timelineRange);
+  }));
+  document.querySelectorAll('[data-timeline-mode]').forEach((button) => button.addEventListener('click', () => {
+    mode = button.dataset.timelineMode;
+    document.querySelectorAll('[data-timeline-mode]').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+    render(document.querySelector('[data-timeline-range][aria-pressed="true"]')?.dataset.timelineRange || 'all');
   }));
   render('all');
 }
