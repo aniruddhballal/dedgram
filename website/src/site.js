@@ -105,6 +105,31 @@ if (countryMap && countryMapLayer) {
   const metricLabels = { profiles: 'profiles', comments: 'avg comments/profile', likes: 'avg likes/profile', views: 'avg views/profile', comments_total: 'total comments', likes_total: 'total likes', views_total: 'total views/plays' };
   const metricControl = document.querySelector('#country-metric');
   const mapCountries = [...countryMapLayer.querySelectorAll('.map-country')];
+  const mapLabels = [...countryMapLayer.querySelectorAll('.map-country-label')];
+  const updateMapLabels = () => {
+    const metric = metricControl?.value || 'profiles';
+    const max = Math.max(...mapCountries.map((country) => Number(country.dataset[metric] || 0)), 1);
+    const candidates = mapLabels.filter((label) => {
+      const country = countryMapLayer.querySelector(`[data-country="${CSS.escape(label.dataset.labelFor)}"]`);
+      return country && Number(country.dataset[metric] || 0) > 0 && Number(label.dataset.area || 0) * scale >= 700;
+    }).sort((a, b) => Number(b.dataset.area || 0) - Number(a.dataset.area || 0));
+    const occupied = [];
+    mapLabels.forEach((label) => { label.style.display = 'none'; });
+    for (const label of candidates) {
+      const x = Number(label.getAttribute('x')) * scale + offsetX;
+      const y = Number(label.getAttribute('y')) * scale + offsetY;
+      const width = Math.max(28, label.textContent.length * 4.7) * Math.min(scale, 1.8);
+      const height = 12 * Math.min(scale, 1.8);
+      const box = { left: x - width / 2, right: x + width / 2, top: y - height / 2, bottom: y + height / 2 };
+      if (occupied.some((other) => box.left < other.right + 3 && box.right > other.left - 3 && box.top < other.bottom + 3 && box.bottom > other.top - 3)) continue;
+      const country = countryMapLayer.querySelector(`[data-country="${CSS.escape(label.dataset.labelFor)}"]`);
+      const value = Number(country.dataset[metric] || 0);
+      label.style.display = '';
+      label.style.fill = value / max > 0.38 ? '#fff' : '#111';
+      label.style.stroke = value / max > 0.38 ? 'rgba(0,0,0,.72)' : 'rgba(255,255,255,.78)';
+      occupied.push(box);
+    }
+  };
   const shadeMap = () => {
     const metric = metricControl?.value || 'profiles';
     const max = Math.max(...mapCountries.map((country) => Number(country.dataset[metric] || 0)), 1);
@@ -112,6 +137,7 @@ if (countryMap && countryMapLayer) {
       const value = Number(country.dataset[metric] || 0);
       country.style.fill = value ? `rgba(17, 17, 17, ${0.16 + Math.sqrt(value / max) * 0.72})` : '';
     });
+    updateMapLabels();
   };
   const showMapTooltip = (mark, event) => {
     const circle = mark.querySelector('circle');
@@ -133,9 +159,16 @@ if (countryMap && countryMapLayer) {
     mark.addEventListener('focus', () => showMapTooltip(mark));
     mark.addEventListener('click', (event) => showMapTooltip(mark, event));
   });
+  countryMapLayer.querySelectorAll('.map-country-label').forEach((label) => {
+    const country = countryMapLayer.querySelector(`[data-country="${CSS.escape(label.dataset.labelFor)}"]`);
+    if (country) {
+      label.addEventListener('mouseenter', (event) => showMapTooltip(country, event));
+      label.addEventListener('mousemove', (event) => showMapTooltip(country, event));
+    }
+  });
   metricControl?.addEventListener('change', () => { hideMapTooltip(); shadeMap(); });
   shadeMap();
-  const renderMap = () => countryMapLayer.setAttribute('transform', `translate(${offsetX} ${offsetY}) scale(${scale})`);
+  const renderMap = () => { countryMapLayer.setAttribute('transform', `translate(${offsetX} ${offsetY}) scale(${scale})`); updateMapLabels(); };
   const zoom = (factor, centerX = 480, centerY = 190) => {
     const next = Math.min(5, Math.max(1, scale * factor));
     offsetX = centerX - (centerX - offsetX) * next / scale;

@@ -81,6 +81,7 @@ main { max-width: 1360px; margin: auto; padding: 0 32px; }
 .world-map svg { display: block; width: 100%; height: auto; }
 .world-country { fill: #d8d8d2; stroke: #fff; stroke-width: .7; vector-effect: non-scaling-stroke; }
 .map-country { cursor: pointer; transition: fill .2s ease; }
+.map-country-label { pointer-events: none; text-anchor: middle; dominant-baseline: middle; font-size: 8px; font-weight: 700; paint-order: stroke; stroke-width: 2px; stroke-linejoin: round; transition: fill .2s ease; }
 .country-mark { display: none; }
 .country-mark circle { fill: #111; fill-opacity: .82; stroke: #fff; stroke-width: 1.5; transition: r .2s ease; }
 .country-mark text { display: none; }

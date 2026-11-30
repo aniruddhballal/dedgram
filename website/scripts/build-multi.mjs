@@ -395,13 +395,15 @@ for (const { profile, observations } of profileTableData) {
   countryMetricMap.set(country, row);
 }
 const countryMetricRows = [...countryMetricMap.values()].sort((a, b) => b.profiles - a.profiles || a.name.localeCompare(b.name));
+const countryAliases = { 'united states': 'united states of america' };
 const countryMetricByName = new Map(countryMetricRows.map((row) => [row.name.toLowerCase(), row]));
 const countryMetricValue = (row, metric) => metric === 'profiles' ? row.profiles : metric.endsWith('_total') ? row[metric.replace('_total', '')] : row[metric] / Math.max(row.profiles, 1);
 const worldMapCountryPaths = worldFeatures.map((country) => {
   const name = country.properties?.name || '';
-  const row = countryMetricByName.get(name.toLowerCase());
+  const row = countryMetricByName.get(name.toLowerCase()) || countryMetricByName.get(countryAliases[name.toLowerCase()]);
   const attrs = row ? `data-profiles="${row.profiles}" data-comments="${countryMetricValue(row, 'comments')}" data-likes="${countryMetricValue(row, 'likes')}" data-views="${countryMetricValue(row, 'views')}" data-comments_total="${countryMetricValue(row, 'comments_total')}" data-likes_total="${countryMetricValue(row, 'likes_total')}" data-views_total="${countryMetricValue(row, 'views_total')}"` : '';
-  return `<path class="world-country${row ? ' map-country' : ''}" data-country="${esc(name)}" ${attrs} d="${worldPath(country)}"></path>`;
+  const [x, y] = worldPath.centroid(country);
+  return `<path class="world-country${row ? ' map-country' : ''}" data-country="${esc(name)}" ${attrs} d="${worldPath(country)}"></path>${row ? `<text class="map-country-label" data-label-for="${esc(name)}" data-area="${worldPath.area(country).toFixed(1)}" x="${x.toFixed(1)}" y="${y.toFixed(1)}">${esc(row.name)}</text>` : ''}`;
 }).join('');
 const hashtagRows = countValues(completeReels.flatMap((item) => item.hashtags || []));
 const topReels = [...publishedReelRows].filter((item) => numberMetric(item.views) !== null)
