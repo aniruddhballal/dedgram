@@ -490,6 +490,8 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                                 .put("verification","matching_reel_before_and_after_copy").put("tracking_parameters_removed",true);
                     }catch(Exception invalid){reel.url="";reel.shortcode="";reel.urlError="Copied reel URL was invalid.";}
                 }
+                if((!returned || reel.urlError!=null) && completeAnalysis!=null
+                        && completeAnalysis.resumeBoundaryFailed(error==null?"Reel link could not be verified":error))return;
                 if(!returned){reel.navigationError=error;reel.captureStage="url_failed";saveReel(reel);return;}
                 if(reel.urlError==null && completeAnalysis!=null
                         && completeAnalysis.reuseSavedReel(reel.url,reel.account))return;

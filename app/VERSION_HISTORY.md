@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.6 - Resume saved reel blocks with entry and exit checks
+
+After matching one saved complete reel URL, account analysis skips the remaining consecutive complete captures in saved order without copying intermediate URLs. It verifies the block’s exit URL before accepting skipped coverage, then collects new or incomplete reels normally. A mismatched, unreadable or missing exit saves a visible Resume verification failed issue and advances the batch to its next account. Checkpoints distinguish individually verified URLs from positions inferred between matching endpoints. Canceling mid-skip does not confirm the skipped middle. Version code is 30106.
+
+Validation: 189 unit tests pass, including the new-top-reel plus ten-saved-reels example, a 100-reel saved block with only two boundary URL checks, wrong/unreadable exits, cancellation before exit, incomplete records, checkpoint failures and continuation to the next batch account. Optimized preview build and lint pass (zero errors, 38 warnings). `app/dedgram.apk` reports 3.1.6 / 30106 and verifies with the same signing key as 3.1.5. APK SHA-256: `daf210cab892106bafc88db2b6b350bf6c2d01e0b04357e13b6be7517bb03670`.
+
 ## 3.1.5 - Reuse saved captures when resuming account analysis
 
 Account analysis reuses a successful saved profile after verifying the account header and checks saved reel captures by account and verified canonical URL. Matching complete captures skip caption/date/metrics work and capture rewrites; new or incomplete records receive a full capture. Resume loads the account’s saved captures once and preserves their original observation times. Progress and checkpoints distinguish saved, reused, fresh captures and current verified coverage. Reordered or newly pinned reels are checked individually; no position-based blind skipping is used, and old checkpoint counts cannot establish a current total. Version code is 30105.

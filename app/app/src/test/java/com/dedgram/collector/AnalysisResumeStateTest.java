@@ -27,6 +27,22 @@ public class AnalysisResumeStateTest {
         reel.reposts = 4L; reel.shares = 5L; reel.saves = 6L;
         return reel;
     }
+    @Test public void checkpointOrderWinsOverCaptureStorageOrderAndKeepsMissingRecordHoles() throws Exception {
+        Profile profile=profile();
+        profile.details.put("complete_analysis",new JSONObject().put("captured_shortcodes",
+                new org.json.JSONArray().put("FIRST").put("MISSING").put("LAST")));
+        Reel first=reel("FIRST"),last=reel("LAST");
+        AnalysisResumeState resume=new AnalysisResumeState("owner",profile,Arrays.asList(last,first));
+        assertEquals(1,resume.blockFrom(first.url,"owner").size());
+        assertEquals(1,resume.blockFrom(last.url,"owner").size());
+    }
+    @Test public void legacyCaptureTimesRestoreTraversalOrderInsteadOfInventoryInsertionOrder(){
+        Reel first=reel("FIRST"),second=reel("SECOND"),third=reel("THIRD");
+        first.capturedAt="1000";second.capturedAt="2000";third.capturedAt="3000";
+        AnalysisResumeState resume=new AnalysisResumeState("owner",profile(),Arrays.asList(third,first,second));
+        java.util.List<Reel> block=resume.blockFrom(first.url,"owner");
+        assertEquals(Arrays.asList(first,second,third),block);
+    }
     @Test public void onlyExactVerifiedUrlAndOwnerCanReuseCompleteRecord() {
         Reel saved = reel("ONE");
         AnalysisResumeState resume = new AnalysisResumeState("owner", profile(), Arrays.asList(saved));

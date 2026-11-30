@@ -76,6 +76,17 @@ public class ProfileDetailsViewTest {
         assertNotNull(find(content,"This run · 10 reused · 0 captured"));
         assertNull(find(content,"Total reels · 100"));
     }
+    @Test public void resumeBoundariesAndMismatchAreVisibleInSavedProfileDetails()throws Exception{
+        ProfileCaptureRecord record=new ProfileCaptureRecord("owner");
+        record.json.put("complete_analysis",new JSONObject().put("status","partial").put("saved_count",100)
+                .put("captured_count",10).put("total_reels",JSONObject.NULL).put("coverage_verification","entry_exit_resume")
+                .put("boundary_skipped_positions",new org.json.JSONArray().put(2).put(3))
+                .put("resume_error",new JSONObject().put("kind","exit_url_mismatch")));
+        View content=ProfileDetailsView.create(RuntimeEnvironment.getApplication(),record.finish());
+        assertNotNull(find(content,"Covered this run · 10 (total unconfirmed)"));
+        assertNotNull(find(content,"Skipped between matching entry/exit URLs · 2"));
+        assertNotNull(find(content,"Resume verification failed — account scan stopped"));
+    }
     private TextView find(View view,String text){
         if(view instanceof TextView && ((TextView)view).getText().toString().equals(text))return (TextView)view;
         if(view instanceof ViewGroup){ViewGroup group=(ViewGroup)view;for(int i=0;i<group.getChildCount();i++){TextView found=find(group.getChildAt(i),text);if(found!=null)return found;}}

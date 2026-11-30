@@ -43,6 +43,13 @@ public class ProfileWorkflowStateTest {
         Profile blocked=profile("{\"capture_status\":\"failed\",\"batch_issue\":\"Instagram login required\"}");
         assertTrue(ProfileWorkflowState.of(blocked,null).canRunInBatch());
     }
+    @Test public void resumeMismatchStaysVisibleEvenIfDesktopPreviouslyMarkedProfileComplete()throws Exception{
+        Profile saved=profile("{\"capture_status\":\"complete\",\"desktop_workflow\":{\"profile_complete\":true,\"grid_complete\":true,\"reel_count\":2,\"urls_found\":2,\"collected\":2},\"complete_analysis\":{\"status\":\"partial\",\"resume_error\":{\"kind\":\"exit_url_mismatch\"}}}");
+        ProfileWorkflowState state=ProfileWorkflowState.of(saved,queue("collected","collected"));
+        assertEquals(ProfileWorkflowState.Stage.REEL_DETAILS,state.stage);
+        assertEquals(ProfileWorkflowState.Issue.RESUME_FAILED,state.issue);
+        assertTrue(state.summary().contains("Resume verification failed"));
+    }
     @Test public void unknownCountDoesNotBlockDirectReelWork()throws Exception{
         Profile captured=profile("{\"capture_status\":\"complete\",\"complete_analysis\":{\"status\":\"partial\",\"scan_complete\":false}}");
         assertEquals(ProfileWorkflowState.Stage.REEL_DETAILS,ProfileWorkflowState.of(captured,queue("collected",null)).stage);

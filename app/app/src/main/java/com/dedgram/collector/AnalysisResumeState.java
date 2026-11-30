@@ -6,15 +6,18 @@ import java.io.IOException;
 import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.ArrayList;
+import org.json.JSONArray;
 import java.util.Map;
 import java.util.Set;
 
-/** Saved observations are reused by verified account and URL, never by their old list position. */
+/** Ordered saved observations for entry/exit-verified resume blocks. */
 final class AnalysisResumeState {
     final String username;
     final Profile profile;
     final Set<String> savedCodes = new LinkedHashSet<>();
     private final Map<String, Reel> saved = new LinkedHashMap<>();
+    private final List<String> orderedUrls = new ArrayList<>();
 
     AnalysisResumeState(String username, Profile profile, List<Reel> reels) {
         this.username = ProfileStore.normalizeUsername(username);
@@ -29,6 +32,42 @@ final class AnalysisResumeState {
                 saved.put(reel.url, reel);
             } catch (Exception invalid) { /* Unverified legacy identities require a fresh capture. */ }
         }
+        // The last traversal order takes precedence over insertion order in imported inventories.
+        Set<String> ordered = new LinkedHashSet<>();
+        JSONObject checkpoint = profile == null ? null : profile.details.optJSONObject("complete_analysis");
+        JSONArray codes = checkpoint == null ? null : checkpoint.optJSONArray("captured_shortcodes");
+        if (codes != null) for (int i = 0; i < codes.length(); i++) {
+            String code = codes.optString(i);
+            if (code.matches("[A-Za-z0-9_-]+")) ordered.add("https://www.instagram.com/reel/" + code + "/");
+            else ordered.add("unverified-position-" + i); // A hole ends a reusable block.
+        }
+        // Older checkpoints may contain only a prefix (or no order). Native capture times
+        // preserve the capture sequence even when a desktop URL inventory was inserted backwards.
+        List<Reel> chronological = new ArrayList<>(reels);
+        chronological.sort((a, b) -> Long.compare(captureTime(a), captureTime(b)));
+        for (Reel reel : chronological) {
+            try { ordered.add(PendingReels.canonicalUrl(reel.url)); }
+            catch (Exception invalid) { ordered.add("unverified-record-" + ordered.size()); }
+        }
+        orderedUrls.addAll(ordered);
+    }
+
+    private static long captureTime(Reel reel) {
+        try { return Long.parseLong(reel.capturedAt); } catch (Exception invalid) { return 0; }
+    }
+
+    /** Includes the entry reel; never crosses a missing or incomplete saved capture. */
+    List<Reel> blockFrom(String entryUrl, String owner) {
+        List<Reel> result = new ArrayList<>();
+        if (!username.equals(ProfileStore.normalizeUsername(owner))) return result;
+        int start = orderedUrls.indexOf(entryUrl);
+        if (start < 0) return result;
+        for (int i = start; i < orderedUrls.size(); i++) {
+            Reel reel = reusable(orderedUrls.get(i), owner);
+            if (reel == null) break;
+            result.add(reel);
+        }
+        return result;
     }
 
     static AnalysisResumeState load(Context context, String username) throws Exception {

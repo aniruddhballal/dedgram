@@ -6,7 +6,7 @@ import org.json.JSONObject;
 /** A catalog projection. Unknown evidence is never treated as a completed stage. */
 public final class ProfileWorkflowState {
     public enum Stage { PROFILE, GRID_COUNT, REEL_URLS, REEL_DETAILS, COMPLETE, EXCLUDED }
-    public enum Issue { NONE, PROFILE_FAILED, GRID_FAILED, REEL_FAILED, MANUAL_REVIEW, ACCOUNT_UNAVAILABLE }
+    public enum Issue { NONE, PROFILE_FAILED, GRID_FAILED, REEL_FAILED, RESUME_FAILED, MANUAL_REVIEW, ACCOUNT_UNAVAILABLE }
     public final Stage stage;
     public final Issue issue;
     public final int reelCount, urlsFound, collected, partial, failed, deleted, review, pending;
@@ -71,8 +71,10 @@ public final class ProfileWorkflowState {
             deleted=workflow.optInt("deleted",0);review=workflow.optInt("review",0);
             pending=workflow.optInt("pending",Math.max(0,urls-good-partial-failed-deleted-review));
         }
+        boolean resumeFailed=analysis!=null && analysis.optJSONObject("resume_error")!=null;
         Issue issue=Issue.NONE;
         if(unavailable)issue=Issue.ACCOUNT_UNAVAILABLE;
+        else if(resumeFailed)issue=Issue.RESUME_FAILED;
         else if(review>0)issue=Issue.MANUAL_REVIEW;
         else if(failed+partial>0)issue=Issue.REEL_FAILED;
         else if(details.has("reels_count_issue")||details.optString("batch_issue").startsWith("Reel count:"))issue=Issue.GRID_FAILED;
@@ -80,6 +82,7 @@ public final class ProfileWorkflowState {
         Stage stage;
         boolean profileDone="complete".equals(details.optString("capture_status"))||desktop!=null&&!desktop.isNull("fetched_at")||workflow!=null&&workflow.optBoolean("profile_complete");
         if(excluded)stage=Stage.EXCLUDED;
+        else if(resumeFailed)stage=Stage.REEL_DETAILS;
         else if(desktopComplete(workflow))stage=Stage.COMPLETE;
         else if(!profileDone)stage=Stage.PROFILE;
         else if(count<0&&analysis==null&&urls==0)stage=Stage.GRID_COUNT;
@@ -94,6 +97,7 @@ public final class ProfileWorkflowState {
         switch(stage){case PROFILE:stageLabel="Profile details pending";break;case GRID_COUNT:stageLabel="Ready for reel analysis";break;
             case REEL_URLS:stageLabel="Ready for reel analysis";break;case REEL_DETAILS:stageLabel="Reel details pending";break;
             case COMPLETE:stageLabel="Complete";break;default:stageLabel="Excluded";}
+        if(issue==Issue.RESUME_FAILED && stage!=Stage.EXCLUDED)return "Resume verification failed · Review saved reel order";
         return stageLabel+(reelCount>=0?" · "+reelCount+" reels":"")+(canRunInBatch()&&failed+partial+review>0?" · "+(failed+partial+review)+" need attention":"");
     }
 }

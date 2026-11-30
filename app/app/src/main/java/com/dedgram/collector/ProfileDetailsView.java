@@ -63,13 +63,16 @@ public final class ProfileDetailsView {
             text(context,content,"Complete analysis · "+(state.equals("complete")?"Complete":state.equals("running")?"Scan unfinished":"Partial"),12,state.equals("complete")?0xFF166534:ERROR,true);
             String inventory;
             if(!analysis.isNull("total_reels"))inventory="Total reels · "+analysis.optInt("total_reels");
-            else if(analysis.has("saved_count"))inventory="Verified this run · "+analysis.optInt("captured_count")+" (total unconfirmed)";
+            else if(analysis.has("saved_count"))inventory=("entry_exit_resume".equals(analysis.optString("coverage_verification"))?"Covered this run · ":"Verified this run · ")+analysis.optInt("captured_count")+" (total unconfirmed)";
             else inventory="Reels captured · "+analysis.optInt("captured_count")+" (partial count)";
             text(context,content,inventory,12,Color.BLACK,true);
             if(analysis.has("saved_count")) {
                 text(context,content,"Saved reel records · "+analysis.optInt("saved_count"),12,Color.BLACK,true);
                 text(context,content,"This run · "+analysis.optInt("reused_count")+" reused · "+analysis.optInt("fresh_capture_count")+" captured",12,MUTED,false);
             }
+            org.json.JSONArray skipped=analysis.optJSONArray("boundary_skipped_positions");
+            if(skipped!=null && skipped.length()>0)text(context,content,"Skipped between matching entry/exit URLs · "+skipped.length(),12,MUTED,false);
+            if(analysis.optJSONObject("resume_error")!=null)text(context,content,"Resume verification failed — account scan stopped",12,ERROR,true);
             int errors=analysis.optInt("reels_with_errors");if(errors>0)text(context,content,"Reels with field errors · "+errors,12,ERROR,true);
             if(state.equals("partial") && !string(analysis,"detail").isEmpty())text(context,content,string(analysis,"detail"),12,ERROR,false);
             if(analysis.has("updated_at_epoch_ms"))text(context,content,"Analysis updated · "+dateTime(string(analysis,"updated_at_epoch_ms")),11,MUTED,false);
