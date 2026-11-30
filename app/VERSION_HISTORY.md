@@ -2,6 +2,10 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.3 - Blocking loading feedback
+
+Workspace loading, folder connection, imports, profile saves/renames/archive changes, saved reels, queue updates/retries and batch preparation now use an opaque full-screen loading surface with a prominent spinner, an action label and explicit instructions to wait without tapping or performing other actions. Storage work runs off the UI thread; the modal blocks interaction and Back until work and subsequent refreshes finish, and releases on failure. Version code is 30103. The optimized preview APK is saved at `app/dedgram.apk`. Validation: 157 unit tests pass; preview build and lint pass (zero errors, 38 warnings). APK metadata confirms 3.1.3 / 30103 and its signature verifies. This machine generated a new debug signing key, so this APK cannot update an installation signed with the earlier key. APK SHA-256: `b4277073f22334395db4205217eb2acd91a435bcfb5c23da388fd5795ab2e8f7`.
+
 ## 3.1.2 - Typed storage folders and responsive startup
 
 Separates per-account profile details and reel data into `profiles/` and `reels/`, with a migration marker under `system/`. Existing combined records are split and verified before their root copies are removed. Older backup and migration copies can be cleared after verification; ongoing saves do not create backup JSON files. The home screen reads saved data off the UI thread, shows profiles before reel totals finish loading, and renders large profile lists in groups.
