@@ -10,7 +10,8 @@ import { feature } from 'topojson-client';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const source = join(root, 'snapshot');
 const output = join(root, 'dist');
-const worldTopology = JSON.parse(await readFile(resolve(root, 'node_modules/world-atlas/countries-110m.json'), 'utf8'));
+// Use the high-resolution country geometry for accurate borders while zooming.
+const worldTopology = JSON.parse(await readFile(resolve(root, 'node_modules/world-atlas/countries-50m.json'), 'utf8'));
 const worldFeatures = feature(worldTopology, worldTopology.objects.countries).features;
 const worldProjection = geoNaturalEarth1().fitSize([960, 380], { type: 'FeatureCollection', features: worldFeatures });
 const worldPath = geoPath(worldProjection);
@@ -400,11 +401,12 @@ const countryMetricRows = [...countryMetricMap.values()].sort((a, b) => b.profil
 const countryAliases = { 'united states of america': 'united states' };
 const countryMetricByName = new Map(countryMetricRows.map((row) => [row.name.toLowerCase(), row]));
 const countryMetricValue = (row, metric) => metric === 'profiles' ? row.profiles : metric.endsWith('_total') ? row[metric.replace('_total', '')] : row[metric] / Math.max(row.profiles, 1);
+const countryLabelAnchors = { 'United States of America': [-100, 38] };
 const worldMapCountryPaths = worldFeatures.map((country) => {
   const name = country.properties?.name || '';
   const row = countryMetricByName.get(name.toLowerCase()) || countryMetricByName.get(countryAliases[name.toLowerCase()]);
   const attrs = row ? `data-profiles="${row.profiles}" data-comments="${countryMetricValue(row, 'comments')}" data-likes="${countryMetricValue(row, 'likes')}" data-views="${countryMetricValue(row, 'views')}" data-comments_total="${countryMetricValue(row, 'comments_total')}" data-likes_total="${countryMetricValue(row, 'likes_total')}" data-views_total="${countryMetricValue(row, 'views_total')}"` : '';
-  const [x, y] = worldPath.centroid(country);
+  const [x, y] = countryLabelAnchors[name] ? worldProjection(countryLabelAnchors[name]) : worldPath.centroid(country);
   return `<path class="world-country${row ? ' map-country' : ''}" data-country="${esc(name)}" ${attrs} d="${worldPath(country)}"></path>${row ? `<text class="map-country-label" data-label-for="${esc(name)}" data-area="${worldPath.area(country).toFixed(1)}" x="${x.toFixed(1)}" y="${y.toFixed(1)}">${esc(row.name)}</text>` : ''}`;
 }).join('');
 const hashtagRows = countValues(completeReels.flatMap((item) => item.hashtags || []));

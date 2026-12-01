@@ -128,9 +128,8 @@ if (countryMap && countryMapLayer) {
       // Keep labels readable while the map is zoomed. The label lives inside
       // the zoomed group, so counter-scale its text and outline in user units.
       label.style.fontSize = `${8 / scale}px`;
-      label.style.strokeWidth = `${2 / scale}px`;
       label.style.fill = value / max > 0.38 ? '#fff' : '#111';
-      label.style.stroke = value / max > 0.38 ? 'rgba(0,0,0,.72)' : 'rgba(255,255,255,.78)';
+      label.style.stroke = 'none';
       occupied.push(box);
     }
   };
@@ -176,7 +175,7 @@ if (countryMap && countryMapLayer) {
   shadeMap();
   const renderMap = () => { countryMapLayer.setAttribute('transform', `translate(${offsetX} ${offsetY}) scale(${scale})`); updateMapLabels(); };
   const zoom = (factor, centerX = 480, centerY = 190) => {
-    const next = Math.min(5, Math.max(1, scale * factor));
+    const next = Math.min(25, Math.max(1, scale * factor));
     offsetX = centerX - (centerX - offsetX) * next / scale;
     offsetY = centerY - (centerY - offsetY) * next / scale;
     scale = next; renderMap();
