@@ -17,6 +17,9 @@ const worldProjection = geoNaturalEarth1().fitSize([960, 380], { type: 'FeatureC
 const worldPath = geoPath(worldProjection);
 const worldMapPaths = worldFeatures.map((country) => `<path class="world-country" d="${worldPath(country)}"></path>`).join('');
 const fullProfiles = [
+  'mmk746072',
+  'oggy675908',
+  'lamjrftbl',
   'pexe.bh',
   'pigeon.flac',
   'reposted',
@@ -67,6 +70,8 @@ const fullProfiles = [
   'sukuna.avi',
 ];
 const profileLevelProfiles = [
+  'dexter.aep8',
+  'trevor.100k',
   'illmisguideyou',
   '1sntreal',
   '2xamca',
@@ -126,7 +131,6 @@ const profileLevelProfiles = [
   'nixk.xyz',
   'noglitch00',
   'nreanimnida',
-  'oggy675908',
   'onlyhi_story_',
   'padrinhos.exe',
   'pastwillhunt666',
@@ -220,7 +224,6 @@ const profileLevelProfiles = [
   'zyrx_7x',
   'pho_enix0x',
   'zyrx_9x',
-  'mmk746072',
   'quail.92158343',
   'thenewmemepages',
   'lussi.aee_',
@@ -732,7 +735,7 @@ for (const published of publishedProfiles) {
     profilePages.push({ published, html: await zeroAwareProfileLevelPage(published, profile, discovery, items, run, String(publishedProfiles.indexOf(published) + 1).padStart(3, '0')) });
     continue;
   }
-  const reels = items.filter((item) => item.kind === 'reel');
+  const reels = savedReelRows(discovery, items);
   if (reels.length !== discovery.reel.items.length) throw new Error(`Published reel records do not match the saved URL inventory for ${published}.`);
   const complete = reels.filter(isCompleteReel).length;
   const resolvedCount = reels.filter(isResolvedReel).length;

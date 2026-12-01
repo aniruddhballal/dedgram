@@ -34,6 +34,9 @@ const usernameAliases = {
 };
 const sourceUsername = (username) => Object.entries(usernameAliases).find(([, current]) => current === username)?.[0] || username;
 const fullProfiles = [
+  'mmk746072',
+  'oggy675908',
+  'lamjrftbl',
   'pexe.bh',
   'pigeon.flac',
   'reposted',
@@ -83,6 +86,8 @@ const fullProfiles = [
   'sukuna.avi',
 ];
 const profileLevelProfiles = [
+  'dexter.aep8',
+  'trevor.100k',
   'coldex7.ae',
   'illmisguideyou',
   '1sntreal',
@@ -143,7 +148,6 @@ const profileLevelProfiles = [
   'nixk.xyz',
   'noglitch00',
   'nreanimnida',
-  'oggy675908',
   'onlyhi_story_',
   'padrinhos.exe',
   'pastwillhunt666',
@@ -237,7 +241,6 @@ const profileLevelProfiles = [
   'zyrx_7x',
   'pho_enix0x',
   'zyrx_9x',
-  'mmk746072',
   'quail.92158343',
   'thenewmemepages',
   'lussi.aee_',
