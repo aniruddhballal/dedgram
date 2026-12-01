@@ -2,20 +2,19 @@
   "format": "dedgram-bot-account-info",
   "version": 1,
   "generated_at": "2026-10-23T07:45:04.869Z",
-  "updated_at": "2026-12-01T05:31:58.282Z",
+  "updated_at": "2026-12-01T16:11:04.090Z",
   "last_phone_import": {
-    "imported_at": "2026-12-01T05:31:58.282Z",
-    "manifest": "collector/data/imports/android/2026-12-01T05-31-58-282Z-split/manifest.json",
-    "phone_profiles": 244,
-    "phone_captures": 614,
-    "full_data": 596,
-    "partial": 18,
+    "imported_at": "2026-12-01T16:11:04.090Z",
+    "manifest": "collector/data/imports/android/2026-12-01T16-11-04-090Z-split/manifest.json",
+    "phone_profiles": 247,
+    "phone_captures": 632,
+    "full_data": 610,
+    "partial": 22,
     "new_profiles": [
-      "dexter.aep8",
-      "lamjrftbl",
-      "trevor.100k",
-      "xcuse.fc"
+      "mark_the_emperornumber1",
+      "one8.exee",
+      "pigi.la"
     ],
-    "new_reel_captures": 119
+    "new_reel_captures": 18
   }
 }

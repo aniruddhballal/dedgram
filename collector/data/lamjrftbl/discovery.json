@@ -115,34 +115,88 @@
         "kind": "reel",
         "shortcode": "DgTTetANzf1",
         "url": "https://www.instagram.com/reel/DgTTetANzf1/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgaIZO_tcv-",
+        "url": "https://www.instagram.com/reel/DgaIZO_tcv-/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgaIV19NlLB",
+        "url": "https://www.instagram.com/reel/DgaIV19NlLB/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgaIL8At2Vx",
+        "url": "https://www.instagram.com/reel/DgaIL8At2Vx/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgaB0KstvAh",
+        "url": "https://www.instagram.com/reel/DgaB0KstvAh/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgaBfaQtPPT",
+        "url": "https://www.instagram.com/reel/DgaBfaQtPPT/"
       }
     ],
     "complete": false,
-    "error": "Reel URL was not verified; traversal stopped.",
-    "attempted_at": "2026-12-01T05:17:44.612Z",
+    "error": "Reel URL was not verified; traversal stopped. A fresh copied reel link was not readable; stale clipboard content was ignored.",
+    "attempted_at": "2026-12-01T15:52:32.255Z",
     "android_analysis": {
       "status": "partial",
       "phase": "stopped",
       "username": "lamjrftbl",
-      "started_at_epoch_ms": 1796102247444,
-      "updated_at_epoch_ms": 1796102264612,
-      "saved_count": 23,
-      "reused_count": 0,
+      "started_at_epoch_ms": 1796140298606,
+      "updated_at_epoch_ms": 1796140352255,
+      "saved_count": 28,
+      "reused_count": 5,
       "fresh_capture_count": 0,
-      "captured_count": 0,
+      "captured_count": 5,
       "reels_with_errors": 0,
       "profile_complete": true,
       "scan_complete": false,
       "total_reels": null,
-      "detail": "Reel URL was not verified; traversal stopped.",
-      "captured_shortcodes": [],
-      "visited_positions": [],
-      "url_verified_positions": [],
-      "boundary_skipped_positions": [],
-      "resume_blocks": [],
+      "detail": "Reel URL was not verified; traversal stopped. A fresh copied reel link was not readable; stale clipboard content was ignored.",
+      "captured_shortcodes": [
+        "DgaIZO_tcv-",
+        "DgaIV19NlLB",
+        "DgaIL8At2Vx",
+        "DgaB0KstvAh",
+        "DgaBfaQtPPT"
+      ],
+      "visited_positions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "url_verified_positions": [
+        0,
+        4
+      ],
+      "boundary_skipped_positions": [
+        1,
+        2,
+        3
+      ],
+      "resume_blocks": [
+        {
+          "entry_url": "https://www.instagram.com/reel/DgaIZO_tcv-/",
+          "expected_exit_url": "https://www.instagram.com/reel/DgaBfaQtPPT/",
+          "entry_position": 0,
+          "exit_position": 4,
+          "saved_block_size": 5,
+          "verified_exit_url": "https://www.instagram.com/reel/DgaBfaQtPPT/",
+          "verified_at_epoch_ms": 1796140324388
+        }
+      ],
       "resume_error": null,
       "pending_resume": null,
-      "coverage_verification": "per_reel_url"
+      "coverage_verification": "entry_exit_resume"
     }
   }
 }

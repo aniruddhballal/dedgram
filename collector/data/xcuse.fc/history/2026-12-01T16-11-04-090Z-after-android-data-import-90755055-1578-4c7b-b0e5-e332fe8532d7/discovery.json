@@ -1,0 +1,52 @@
+{
+  "reel": {
+    "items": [
+      {
+        "kind": "reel",
+        "shortcode": "DgZMoNoh68Y",
+        "url": "https://www.instagram.com/reel/DgZMoNoh68Y/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgZL7hAyq2G",
+        "url": "https://www.instagram.com/reel/DgZL7hAyq2G/"
+      }
+    ],
+    "complete": false,
+    "error": "Capture session ended; scan is partial.",
+    "attempted_at": "2026-12-01T05:54:18.703Z",
+    "android_analysis": {
+      "status": "partial",
+      "phase": "stopped",
+      "username": "xcuse.fc",
+      "started_at_epoch_ms": 1796104413033,
+      "updated_at_epoch_ms": 1796104458703,
+      "saved_count": 2,
+      "reused_count": 0,
+      "fresh_capture_count": 2,
+      "captured_count": 2,
+      "reels_with_errors": 2,
+      "profile_complete": true,
+      "scan_complete": false,
+      "total_reels": null,
+      "detail": "Capture session ended; scan is partial.",
+      "captured_shortcodes": [
+        "DgZMoNoh68Y",
+        "DgZL7hAyq2G"
+      ],
+      "visited_positions": [
+        0,
+        1
+      ],
+      "url_verified_positions": [
+        0,
+        1
+      ],
+      "boundary_skipped_positions": [],
+      "resume_blocks": [],
+      "resume_error": null,
+      "pending_resume": null,
+      "coverage_verification": "per_reel_url"
+    }
+  }
+}

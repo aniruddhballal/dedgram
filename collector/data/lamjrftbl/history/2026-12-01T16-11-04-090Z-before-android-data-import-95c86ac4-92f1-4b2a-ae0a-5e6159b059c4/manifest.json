@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "lamjrftbl",
+  "phase": "before-android-data-import",
+  "snapshot_at": "2026-12-01T16:11:04.090Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-01T05:31:58.282Z",
+  "profile_fetched_at": "2026-12-01T03:17:18.073Z",
+  "item_count": 23,
+  "complete_item_count": 11,
+  "discovery": {
+    "reel": {
+      "count": 23,
+      "complete": false,
+      "error": "Reel URL was not verified; traversal stopped.",
+      "attempted_at": "2026-12-01T05:17:44.612Z"
+    }
+  }
+}

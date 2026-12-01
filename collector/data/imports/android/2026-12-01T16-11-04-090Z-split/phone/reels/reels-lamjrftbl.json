@@ -1,0 +1,2315 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgYjurUtzE5\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgYjurUtzE5",
+        "url": "https:\/\/www.instagram.com\/reel\/DgYjurUtzE5\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095054908,
+          "verified_at_epoch_ms": 1796095057050,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095053044",
+        "likes": {
+          "value": 58,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2571,
+          "error": null
+        },
+        "shares": {
+          "value": 3,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "4 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あなたが一番好きな『シーンは』？です。コメントで教えてね!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "4 hours ago",
+          "observed_at": "2026-12-01T03:17:38.548Z",
+          "observed_at_epoch_ms": 1796095058548,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095053044",
+      "updated_at": 1796095063946
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgYjqt7Ny3W\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgYjqt7Ny3W",
+        "url": "https:\/\/www.instagram.com\/reel\/DgYjqt7Ny3W\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095074917,
+          "verified_at_epoch_ms": 1796095076779,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796095073458,
+            "confirmed_at": 1796095078524,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796095073458,
+            "confirmed_at": 1796095078524,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796095073458,
+            "confirmed_at": 1796095078524,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796095073458,
+            "confirmed_at": 1796095078524,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "lamjrftbl",
+        "captured_at": "1796095073442",
+        "likes": {
+          "value": 10,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 495,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "4 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あけましておめでとうございます!演双\n今年も幸せっぱいの一年になりますように!科9",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "4 hours ago",
+          "observed_at": "2026-12-01T03:17:57.920Z",
+          "observed_at_epoch_ms": 1796095077921,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095073442",
+      "updated_at": 1796095081401
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgYjizVtJmw\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgYjizVtJmw",
+        "url": "https:\/\/www.instagram.com\/reel\/DgYjizVtJmw\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095092446,
+          "verified_at_epoch_ms": 1796095094445,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095090932",
+        "likes": {
+          "value": 1365,
+          "error": null
+        },
+        "comments": {
+          "value": 5,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 17763,
+          "error": null
+        },
+        "shares": {
+          "value": 179,
+          "error": null
+        },
+        "reposts": {
+          "value": 37,
+          "error": null
+        },
+        "saves": {
+          "value": 59,
+          "error": null
+        },
+        "date_posted": {
+          "value": "4 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あなたが一番好きな『シーンは』？です。コメントで教えてね!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "4 hours ago",
+          "observed_at": "2026-12-01T03:18:15.931Z",
+          "observed_at_epoch_ms": 1796095095931,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095090932",
+      "updated_at": 1796095099678
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgYjZ-3t9MH\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgYjZ-3t9MH",
+        "url": "https:\/\/www.instagram.com\/reel\/DgYjZ-3t9MH\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095110379,
+          "verified_at_epoch_ms": 1796095112268,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796095108894,
+            "confirmed_at": 1796095114103,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796095108894,
+            "confirmed_at": 1796095114103,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796095108894,
+            "confirmed_at": 1796095114103,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796095108894,
+            "confirmed_at": 1796095114103,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "lamjrftbl",
+        "captured_at": "1796095108878",
+        "likes": {
+          "value": 6,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 384,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "4 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あけましておめでとうございます！🎉🎊 今年も幸せいっぱいの一年になりますように！✨💖",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "4 hours ago",
+          "observed_at": "2026-12-01T03:18:33.447Z",
+          "observed_at_epoch_ms": 1796095113448,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095108878",
+      "updated_at": 1796095116934
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgYKWe0tbdH\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgYKWe0tbdH",
+        "url": "https:\/\/www.instagram.com\/reel\/DgYKWe0tbdH\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095127871,
+          "verified_at_epoch_ms": 1796095129595,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095126435",
+        "likes": {
+          "value": 55033,
+          "error": null
+        },
+        "comments": {
+          "value": 118,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 401564,
+          "error": null
+        },
+        "shares": {
+          "value": 2470,
+          "error": null
+        },
+        "reposts": {
+          "value": 2995,
+          "error": null
+        },
+        "saves": {
+          "value": 3271,
+          "error": null
+        },
+        "date_posted": {
+          "value": "8 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あなたが一番好きな『シーンは』？です。コメントで教えてね!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "8 hours ago",
+          "observed_at": "2026-12-01T03:18:51.163Z",
+          "observed_at_epoch_ms": 1796095131163,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095126435",
+      "updated_at": 1796095135325
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgXzBmXNhI4\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgXzBmXNhI4",
+        "url": "https:\/\/www.instagram.com\/reel\/DgXzBmXNhI4\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095146258,
+          "verified_at_epoch_ms": 1796095149123,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095144749",
+        "likes": {
+          "value": 12113,
+          "error": null
+        },
+        "comments": {
+          "value": 50,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 138286,
+          "error": null
+        },
+        "shares": {
+          "value": 1099,
+          "error": null
+        },
+        "reposts": {
+          "value": 659,
+          "error": null
+        },
+        "saves": {
+          "value": 496,
+          "error": null
+        },
+        "date_posted": {
+          "value": "11 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あなたが一番好きな『シーンは』？です。コメントで教えてね!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "11 hours ago",
+          "observed_at": "2026-12-01T03:19:10.356Z",
+          "observed_at_epoch_ms": 1796095150356,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095144749",
+      "updated_at": 1796095154975
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgXLsmvtfUK\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgXLsmvtfUK",
+        "url": "https:\/\/www.instagram.com\/reel\/DgXLsmvtfUK\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095168872,
+          "verified_at_epoch_ms": 1796095170743,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095167292",
+        "likes": {
+          "value": 6969,
+          "error": null
+        },
+        "comments": {
+          "value": 49,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 68670,
+          "error": null
+        },
+        "shares": {
+          "value": 639,
+          "error": null
+        },
+        "reposts": {
+          "value": 360,
+          "error": null
+        },
+        "saves": {
+          "value": 350,
+          "error": null
+        },
+        "date_posted": {
+          "value": "17 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あなたが一番好きな『シーンは』？です。コメントで教えてね!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "17 hours ago",
+          "observed_at": "2026-12-01T03:19:32.053Z",
+          "observed_at_epoch_ms": 1796095172053,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095167292",
+      "updated_at": 1796095177233
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgWm5RhtTdC\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgWm5RhtTdC",
+        "url": "https:\/\/www.instagram.com\/reel\/DgWm5RhtTdC\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095190595,
+          "verified_at_epoch_ms": 1796095192492,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095189025",
+        "likes": {
+          "value": 24547,
+          "error": null
+        },
+        "comments": {
+          "value": 160,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 270237,
+          "error": null
+        },
+        "shares": {
+          "value": 2734,
+          "error": null
+        },
+        "reposts": {
+          "value": 881,
+          "error": null
+        },
+        "saves": {
+          "value": 1862,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あけましておめでとうございます！🎉🎊\n今年も幸せいっぱいの一年になりますように！✨💖",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 hours ago",
+          "observed_at": "2026-12-01T03:19:53.775Z",
+          "observed_at_epoch_ms": 1796095193775,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095189025",
+      "updated_at": 1796095197396
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgWhXCmNGa6\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgWhXCmNGa6",
+        "url": "https:\/\/www.instagram.com\/reel\/DgWhXCmNGa6\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095210137,
+          "verified_at_epoch_ms": 1796095212785,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095208586",
+        "likes": {
+          "value": 67178,
+          "error": null
+        },
+        "comments": {
+          "value": 297,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 642241,
+          "error": null
+        },
+        "shares": {
+          "value": 9503,
+          "error": null
+        },
+        "reposts": {
+          "value": 7972,
+          "error": null
+        },
+        "saves": {
+          "value": 1987,
+          "error": null
+        },
+        "date_posted": {
+          "value": "23 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あけましておめでとうございます!演双\n今年も幸せっぱいの一年になりますように!科9",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "23 hours ago",
+          "observed_at": "2026-12-01T03:20:14.006Z",
+          "observed_at_epoch_ms": 1796095214007,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095208586",
+      "updated_at": 1796095219754
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgWgW8qNY2u\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgWgW8qNY2u",
+        "url": "https:\/\/www.instagram.com\/reel\/DgWgW8qNY2u\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095563953,
+          "verified_at_epoch_ms": 1796095565684,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796095562402,
+            "confirmed_at": 1796095567860,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "lamjrftbl",
+        "captured_at": "1796095562387",
+        "likes": {
+          "value": 32352,
+          "error": null
+        },
+        "comments": {
+          "value": 36,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 335482,
+          "error": null
+        },
+        "shares": {
+          "value": 2011,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1304,
+          "error": null
+        },
+        "date_posted": {
+          "value": "23 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あけましておめでとうございます！🎉🎊\n今年も幸せいっぱいの一年になりますように！✨💖",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "23 hours ago",
+          "observed_at": "2026-12-01T03:26:07.193Z",
+          "observed_at_epoch_ms": 1796095567193,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095562387",
+      "updated_at": 1796095572237
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgVtLM9N1Nd\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgVtLM9N1Nd",
+        "url": "https:\/\/www.instagram.com\/reel\/DgVtLM9N1Nd\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095585396,
+          "verified_at_epoch_ms": 1796095587295,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796095583802,
+            "confirmed_at": 1796095589278,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "lamjrftbl",
+        "captured_at": "1796095583790",
+        "likes": {
+          "value": 857846,
+          "error": null
+        },
+        "comments": {
+          "value": 14115,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 6067202,
+          "error": null
+        },
+        "shares": {
+          "value": 274682,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 44129,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あけましておめでとうございます！🎉🎊\n今年も幸せいっぱいの一年になりますように！✨💖",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-01T03:26:28.623Z",
+          "observed_at_epoch_ms": 1796095588623,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095583790",
+      "updated_at": 1796095592278
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgVsO7GNdgQ\/",
+      "expected_account": "lamjrftbl",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgVsO7GNdgQ",
+        "url": "https:\/\/www.instagram.com\/reel\/DgVsO7GNdgQ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796139253046,
+          "verified_at_epoch_ms": 1796139255195,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": {
+          "views_or_plays": {
+            "captured_at": "1796138196152",
+            "reason": "Latest capture did not expose a reliable replacement; previous valid observation retained"
+          }
+        },
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796139251073",
+        "likes": {
+          "value": 109599,
+          "error": null
+        },
+        "comments": {
+          "value": 1360,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2826244,
+          "error": "Could not return to the original reel after caption capture."
+        },
+        "shares": {
+          "value": 45517,
+          "error": null
+        },
+        "reposts": {
+          "value": 4186,
+          "error": null
+        },
+        "saves": {
+          "value": 4842,
+          "error": null
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Publication footer could not be read reliably."
+        },
+        "caption": {
+          "value": "Create a reel",
+          "error": "Expanded caption could not be verified as complete."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "caption",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796139251073",
+      "updated_at": 1796139265812
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgVqj5DNgSR\/",
+      "expected_account": "lamjrftbl",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgVqj5DNgSR",
+        "url": "https:\/\/www.instagram.com\/reel\/DgVqj5DNgSR\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095628427,
+          "verified_at_epoch_ms": 1796095630333,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095626923",
+        "likes": {
+          "value": 12483,
+          "error": null
+        },
+        "comments": {
+          "value": 178,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 194232,
+          "error": null
+        },
+        "shares": {
+          "value": 4188,
+          "error": null
+        },
+        "reposts": {
+          "value": 446,
+          "error": null
+        },
+        "saves": {
+          "value": 606,
+          "error": null
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Publication footer could not be read reliably."
+        },
+        "caption": {
+          "value": "Create a reel",
+          "error": "Expanded caption could not be verified as complete."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095626923",
+      "updated_at": 1796095640160
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgVp3CFNUbR\/",
+      "expected_account": "lamjrftbl",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgVp3CFNUbR",
+        "url": "https:\/\/www.instagram.com\/reel\/DgVp3CFNUbR\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095653986,
+          "verified_at_epoch_ms": 1796095655909,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095652454",
+        "likes": {
+          "value": 70561,
+          "error": null
+        },
+        "comments": {
+          "value": 1281,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 443571,
+          "error": null
+        },
+        "shares": {
+          "value": 37724,
+          "error": null
+        },
+        "reposts": {
+          "value": 6473,
+          "error": null
+        },
+        "saves": {
+          "value": 4680,
+          "error": null
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Publication footer could not be read reliably."
+        },
+        "caption": {
+          "value": "Create a reel",
+          "error": "Expanded caption could not be verified as complete."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095652454",
+      "updated_at": 1796095666398
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgVpunrtD9E\/",
+      "expected_account": "lamjrftbl",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgVpunrtD9E",
+        "url": "https:\/\/www.instagram.com\/reel\/DgVpunrtD9E\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095679706,
+          "verified_at_epoch_ms": 1796095681631,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095678125",
+        "likes": {
+          "value": 121094,
+          "error": null
+        },
+        "comments": {
+          "value": 1487,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1971751,
+          "error": null
+        },
+        "shares": {
+          "value": 41028,
+          "error": null
+        },
+        "reposts": {
+          "value": 4542,
+          "error": null
+        },
+        "saves": {
+          "value": 5528,
+          "error": null
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Publication footer could not be read reliably."
+        },
+        "caption": {
+          "value": "Create a reel",
+          "error": "Expanded caption could not be verified as complete."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095678125",
+      "updated_at": 1796095691131
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgVkw2bN63f\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgVkw2bN63f",
+        "url": "https:\/\/www.instagram.com\/reel\/DgVkw2bN63f\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095705373,
+          "verified_at_epoch_ms": 1796095707919,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095703727",
+        "likes": {
+          "value": 42322,
+          "error": null
+        },
+        "comments": {
+          "value": 93,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 567515,
+          "error": null
+        },
+        "shares": {
+          "value": 1776,
+          "error": null
+        },
+        "reposts": {
+          "value": 929,
+          "error": null
+        },
+        "saves": {
+          "value": 2010,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Mbappé speed 🚄 | #mbappe #france #football",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-01T03:28:29.382Z",
+          "observed_at_epoch_ms": 1796095709382,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095703727",
+      "updated_at": 1796095713217
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUNjGvNa-7\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUNjGvNa-7",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUNjGvNa-7\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095726066,
+          "verified_at_epoch_ms": 1796095727779,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095724644",
+        "likes": {
+          "value": 18001,
+          "error": null
+        },
+        "comments": {
+          "value": 9,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 170578,
+          "error": null
+        },
+        "shares": {
+          "value": 1059,
+          "error": null
+        },
+        "reposts": {
+          "value": 754,
+          "error": null
+        },
+        "saves": {
+          "value": 1101,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#neymar #brasil #football",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T03:28:49.239Z",
+          "observed_at_epoch_ms": 1796095729239,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095724644",
+      "updated_at": 1796095732918
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUKmrXNNaS\/",
+      "expected_account": "lamjrftbl",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgUKmrXNNaS",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUKmrXNNaS\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095745784,
+          "verified_at_epoch_ms": 1796095747645,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095744231",
+        "likes": {
+          "value": 63047,
+          "error": null
+        },
+        "comments": {
+          "value": 470,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 622812,
+          "error": null
+        },
+        "shares": {
+          "value": 8509,
+          "error": null
+        },
+        "reposts": {
+          "value": 3045,
+          "error": null
+        },
+        "saves": {
+          "value": 2743,
+          "error": null
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Publication footer was not exposed."
+        },
+        "caption": {
+          "value": "Kendrick Lamar · meet the grahams",
+          "error": "Could not open the full caption using its accessible control."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095744231",
+      "updated_at": 1796095750821
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTfpmTtbhb\/",
+      "expected_account": "lamjrftbl",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgTfpmTtbhb",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTfpmTtbhb\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095764281,
+          "verified_at_epoch_ms": 1796095766172,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095762766",
+        "likes": {
+          "value": 13813,
+          "error": null
+        },
+        "comments": {
+          "value": 69,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 130021,
+          "error": null
+        },
+        "shares": {
+          "value": 789,
+          "error": null
+        },
+        "reposts": {
+          "value": 528,
+          "error": null
+        },
+        "saves": {
+          "value": 605,
+          "error": null
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Publication footer could not be read reliably."
+        },
+        "caption": {
+          "value": "Create a reel",
+          "error": "Expanded caption could not be verified as complete."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095762766",
+      "updated_at": 1796095775741
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTflUPtPdB\/",
+      "expected_account": "lamjrftbl",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgTflUPtPdB",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTflUPtPdB\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095789759,
+          "verified_at_epoch_ms": 1796095791511,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095788238",
+        "likes": {
+          "value": 18099,
+          "error": null
+        },
+        "comments": {
+          "value": 106,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 157090,
+          "error": null
+        },
+        "shares": {
+          "value": 1562,
+          "error": null
+        },
+        "reposts": {
+          "value": 1153,
+          "error": null
+        },
+        "saves": {
+          "value": 1094,
+          "error": null
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Publication footer could not be read reliably."
+        },
+        "caption": {
+          "value": "Create a reel",
+          "error": "Expanded caption could not be verified as complete."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095788238",
+      "updated_at": 1796095801101
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTfi1dthdj\/",
+      "expected_account": "lamjrftbl",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgTfi1dthdj",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTfi1dthdj\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095814369,
+          "verified_at_epoch_ms": 1796095816251,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095812859",
+        "likes": {
+          "value": 110048,
+          "error": null
+        },
+        "comments": {
+          "value": 1562,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2960678,
+          "error": null
+        },
+        "shares": {
+          "value": 36880,
+          "error": null
+        },
+        "reposts": {
+          "value": 1894,
+          "error": null
+        },
+        "saves": {
+          "value": 3589,
+          "error": null
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Publication footer could not be read reliably."
+        },
+        "caption": {
+          "value": "Create a reel",
+          "error": "Expanded caption could not be verified as complete."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095812859",
+      "updated_at": 1796095825781
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTZFqvNwss\/",
+      "expected_account": "lamjrftbl",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgTZFqvNwss",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTZFqvNwss\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095838799,
+          "verified_at_epoch_ms": 1796095840512,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095837286",
+        "likes": {
+          "value": 60520,
+          "error": null
+        },
+        "comments": {
+          "value": 202,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 512983,
+          "error": null
+        },
+        "shares": {
+          "value": 9062,
+          "error": null
+        },
+        "reposts": {
+          "value": 4140,
+          "error": null
+        },
+        "saves": {
+          "value": 3502,
+          "error": null
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Publication footer could not be read reliably."
+        },
+        "caption": {
+          "value": "KAROL G, Judeline, rusowsky · BbY WOW",
+          "error": "Expanded caption could not be verified as complete."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095837286",
+      "updated_at": 1796095850360
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTTetANzf1\/",
+      "expected_account": "lamjrftbl",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgTTetANzf1",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTTetANzf1\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796095863661,
+          "verified_at_epoch_ms": 1796095865444,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796095862246",
+        "likes": {
+          "value": 79618,
+          "error": null
+        },
+        "comments": {
+          "value": 1181,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1731456,
+          "error": null
+        },
+        "shares": {
+          "value": 16497,
+          "error": null
+        },
+        "reposts": {
+          "value": 1143,
+          "error": null
+        },
+        "saves": {
+          "value": 2462,
+          "error": null
+        },
+        "date_posted": {
+          "value": "",
+          "error": "Publication footer was not exposed."
+        },
+        "caption": {
+          "value": "Kendrick Lamar · meet the grahams",
+          "error": "Could not open the full caption using its accessible control."
+        },
+        "publication_observation": null,
+        "caption_expanded": false,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796095862246",
+      "updated_at": 1796095868847
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgaIZO_tcv-\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgaIZO_tcv-",
+        "url": "https:\/\/www.instagram.com\/reel\/DgaIZO_tcv-\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796137343346,
+          "verified_at_epoch_ms": 1796137345840,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796137341328,
+            "confirmed_at": 1796137348776,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "lamjrftbl",
+        "captured_at": "1796137341307",
+        "likes": {
+          "value": 78,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2469,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 hour ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#SPRINKLES』🎨✨ キラキラ輝く世界に、まさかの出来事が続々登場!! 予想を裏切る展開と新たな発見に注目👀🔥 この先、一体何が待っているのか...!? 最後までお楽しみに!!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 hour ago",
+          "observed_at": "2026-12-01T15:02:27.833Z",
+          "observed_at_epoch_ms": 1796137347838,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796137341307",
+      "updated_at": 1796137356062
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgaIV19NlLB\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgaIV19NlLB",
+        "url": "https:\/\/www.instagram.com\/reel\/DgaIV19NlLB\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796137369703,
+          "verified_at_epoch_ms": 1796137372165,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796137367670,
+            "confirmed_at": 1796137374011,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796137367670,
+            "confirmed_at": 1796137374011,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "lamjrftbl",
+        "captured_at": "1796137367650",
+        "likes": {
+          "value": 91,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2201,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 hour ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#SPRINKLES』🎨✨ キラキラ輝く世界に、まさかの出来事が続々登場!! 予想を裏切る展開と新たな発見に注目👀🔥 この先、一体何が待っているのか...!? 最後までお楽しみに!!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 hour ago",
+          "observed_at": "2026-12-01T15:02:53.329Z",
+          "observed_at_epoch_ms": 1796137373330,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796137367650",
+      "updated_at": 1796137377116
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgaIL8At2Vx\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgaIL8At2Vx",
+        "url": "https:\/\/www.instagram.com\/reel\/DgaIL8At2Vx\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796137389006,
+          "verified_at_epoch_ms": 1796137391440,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796137387120,
+            "confirmed_at": 1796137393452,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796137387120,
+            "confirmed_at": 1796137393452,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "lamjrftbl",
+        "captured_at": "1796137387103",
+        "likes": {
+          "value": 43,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1906,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 hour ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#SPRINKLES』🎨✨ キラキラ輝く世界に、まさかの出来事が続々登場!! 予想を裏切る展開と新たな発見に注目👀🔥 この先、一体何が待っているのか...!? 最後までお楽しみに!!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 hour ago",
+          "observed_at": "2026-12-01T15:03:12.829Z",
+          "observed_at_epoch_ms": 1796137392829,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796137387103",
+      "updated_at": 1796137396462
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgaB0KstvAh\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgaB0KstvAh",
+        "url": "https:\/\/www.instagram.com\/reel\/DgaB0KstvAh\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796137409153,
+          "verified_at_epoch_ms": 1796137412023,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796137406567",
+        "likes": {
+          "value": 89,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1687,
+          "error": null
+        },
+        "shares": {
+          "value": 1,
+          "error": null
+        },
+        "reposts": {
+          "value": 6,
+          "error": null
+        },
+        "saves": {
+          "value": 7,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あなたが一番好きな『シーンは』？です。コメントで教えてね!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 hours ago",
+          "observed_at": "2026-12-01T15:03:33.651Z",
+          "observed_at_epoch_ms": 1796137413652,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796137406567",
+      "updated_at": 1796137417680
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgaBfaQtPPT\/",
+      "expected_account": "lamjrftbl",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgaBfaQtPPT",
+        "url": "https:\/\/www.instagram.com\/reel\/DgaBfaQtPPT\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796137430177,
+          "verified_at_epoch_ms": 1796137432480,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796137428238,
+            "confirmed_at": 1796137434957,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "lamjrftbl",
+        "captured_at": "1796137428184",
+        "likes": {
+          "value": 59,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2239,
+          "error": null
+        },
+        "shares": {
+          "value": 3,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あなたが一番好きな名『シーンは』？です)。メントで教えてね!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 hours ago",
+          "observed_at": "2026-12-01T15:03:54.157Z",
+          "observed_at_epoch_ms": 1796137434157,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796137428184",
+      "updated_at": 1796137439126
+    }
+  ],
+  "unlinked_captures": [
+    {
+      "shortcode": "",
+      "url": "",
+      "url_error": "Reel identity changed during link capture; copied URL was discarded.",
+      "url_observation": null,
+      "identity_source": "accessibility",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "lamjrftbl",
+      "captured_at": "1796095231818",
+      "likes": {
+        "value": 32352,
+        "error": null
+      },
+      "comments": {
+        "value": 36,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": null,
+        "error": null
+      },
+      "shares": {
+        "value": 2011,
+        "error": null
+      },
+      "reposts": {
+        "value": null,
+        "error": "Could not read the repost count from the reel UI."
+      },
+      "saves": {
+        "value": 1304,
+        "error": null
+      },
+      "date_posted": {
+        "value": "",
+        "error": "Could not read the posted date from the reel UI."
+      },
+      "caption": {
+        "value": "あけましておめでとうございます！🎉🎊 …",
+        "error": "Caption is truncated. Expand it in Instagram before capturing."
+      },
+      "publication_observation": null,
+      "caption_expanded": false,
+      "navigation_error": "Reel identity changed during link capture; copied URL was discarded.",
+      "capture_stage": "url_failed",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "",
+      "url": "",
+      "url_error": "The visible Copy link control could not be activated.",
+      "url_observation": null,
+      "identity_source": "accessibility",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "lamjrftbl",
+      "captured_at": "1796096332182",
+      "likes": {
+        "value": 60,
+        "error": null
+      },
+      "comments": {
+        "value": 1,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 2645,
+        "error": null
+      },
+      "shares": {
+        "value": 4,
+        "error": null
+      },
+      "reposts": {
+        "value": 3,
+        "error": null
+      },
+      "saves": {
+        "value": 3,
+        "error": null
+      },
+      "date_posted": {
+        "value": "4 hours ago",
+        "error": null
+      },
+      "caption": {
+        "value": "あなたが一番好きな『シーンは』？です。コメントで教えてね!",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "4 hours ago",
+        "observed_at": "2026-12-01T03:38:56.599Z",
+        "observed_at_epoch_ms": 1796096336599,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "",
+      "url": "",
+      "url_error": "The visible Copy link control could not be activated.",
+      "url_observation": null,
+      "identity_source": "accessibility",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "lamjrftbl",
+      "captured_at": "1796102254517",
+      "likes": {
+        "value": 74,
+        "error": null
+      },
+      "comments": {
+        "value": 1,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 3031,
+        "error": null
+      },
+      "shares": {
+        "value": 4,
+        "error": null
+      },
+      "reposts": {
+        "value": 3,
+        "error": null
+      },
+      "saves": {
+        "value": 4,
+        "error": null
+      },
+      "date_posted": {
+        "value": "6 hours ago",
+        "error": null
+      },
+      "caption": {
+        "value": "あなたが一番好きな『シーンは』？です。コメントで教えてね!",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "6 hours ago",
+        "observed_at": "2026-12-01T05:17:38.451Z",
+        "observed_at_epoch_ms": 1796102258451,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "",
+      "url": "",
+      "url_error": "The visible Copy link control could not be activated.",
+      "url_observation": null,
+      "identity_source": "accessibility",
+      "retained_observations": null,
+      "metric_availability": {
+        "shares": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1796139748795,
+          "confirmed_at": 1796139754807,
+          "control_evidence": "visible_share_control_without_count_before_save",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "lamjrftbl",
+      "captured_at": "1796139748774",
+      "likes": {
+        "value": 148,
+        "error": null
+      },
+      "comments": {
+        "value": 1,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 4023,
+        "error": null
+      },
+      "shares": {
+        "value": null,
+        "error": null
+      },
+      "reposts": {
+        "value": 12,
+        "error": null
+      },
+      "saves": {
+        "value": 5,
+        "error": null
+      },
+      "date_posted": {
+        "value": "2 hours ago",
+        "error": null
+      },
+      "caption": {
+        "value": "#SPRINKLES』🎨✨ キラキラ輝く世界に、まさかの出来事が続々登場!! 予想を裏切る展開と新たな発見に注目👀🔥 この先、一体何が待っているのか...!? 最後までお楽しみに!!",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "2 hours ago",
+        "observed_at": "2026-12-01T15:42:34.036Z",
+        "observed_at_epoch_ms": 1796139754036,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "",
+      "url": "",
+      "url_error": "A fresh copied reel link was not readable; stale clipboard content was ignored.",
+      "url_observation": null,
+      "identity_source": "accessibility",
+      "retained_observations": null,
+      "metric_availability": null,
+      "account": "lamjrftbl",
+      "captured_at": "1796140330658",
+      "likes": {
+        "value": 568,
+        "error": null
+      },
+      "comments": {
+        "value": 12,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": null,
+        "error": "The Likes and plays panel loaded, but its plays value was unreadable."
+      },
+      "shares": {
+        "value": 10,
+        "error": null
+      },
+      "reposts": {
+        "value": null,
+        "error": "Could not read the repost count from the reel UI."
+      },
+      "saves": {
+        "value": 21,
+        "error": null
+      },
+      "date_posted": {
+        "value": "4 hours ago",
+        "error": null
+      },
+      "caption": {
+        "value": "lamasia.ftbl said あなたが一番好きな『シーンは』？です。コメントで教えてね!",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "4 hours ago",
+        "observed_at": "2026-12-01T15:52:21.680Z",
+        "observed_at_epoch_ms": 1796140341681,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    }
+  ]
+}

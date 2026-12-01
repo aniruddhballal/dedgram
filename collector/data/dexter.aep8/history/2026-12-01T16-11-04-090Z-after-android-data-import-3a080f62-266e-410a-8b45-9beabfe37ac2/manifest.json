@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "dexter.aep8",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-01T16:11:04.090Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-01T16:11:04.090Z",
+  "profile_fetched_at": "2026-12-01T05:18:00.944Z",
+  "item_count": 9,
+  "complete_item_count": 3,
+  "discovery": {
+    "reel": {
+      "count": 9,
+      "complete": false,
+      "error": "Reel URL was not verified; traversal stopped. Reel identity changed during link capture; copied URL was discarded.",
+      "attempted_at": "2026-12-01T05:52:29.134Z"
+    }
+  }
+}

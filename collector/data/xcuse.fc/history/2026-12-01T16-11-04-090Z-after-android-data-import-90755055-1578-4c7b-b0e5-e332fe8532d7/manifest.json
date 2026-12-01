@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "xcuse.fc",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-01T16:11:04.090Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-01T16:11:04.090Z",
+  "profile_fetched_at": "2026-12-01T05:53:28.683Z",
+  "item_count": 2,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 2,
+      "complete": false,
+      "error": "Capture session ended; scan is partial.",
+      "attempted_at": "2026-12-01T05:54:18.703Z"
+    }
+  }
+}

@@ -1,1 +1,1606 @@
-[]
+[
+  {
+    "kind": "reel",
+    "shortcode": "DgYl4a9NkMi",
+    "url": "https://www.instagram.com/reel/DgYl4a9NkMi/",
+    "status": "complete",
+    "likes": {
+      "value": 107,
+      "raw": "107",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:49:26.080Z"
+    },
+    "comments": {
+      "value": 2,
+      "raw": "2",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:49:26.080Z"
+    },
+    "views": {
+      "value": 4779,
+      "raw": "4779",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:49:26.080Z"
+    },
+    "reshares": {
+      "value": 7,
+      "raw": "7",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:49:26.080Z"
+    },
+    "shares": {
+      "value": 96,
+      "raw": "96",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:49:26.080Z"
+    },
+    "saves": {
+      "value": 17,
+      "raw": "17",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:49:26.080Z"
+    },
+    "caption": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+    "fetched_at": "2026-12-01T05:49:26.080Z",
+    "last_attempt_at": "2026-12-01T05:49:26.080Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [
+      "#TVアニメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "dexter.aep8",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-01T05:49:26.080Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-01T05:49:31.481Z",
+      "observed_at_epoch_ms": 1796104171482,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-01T16:11:04.090Z",
+      "captured_at": "2026-12-01T05:49:26.080Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-dexter.aep8.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DgYl4a9NkMi",
+        "url": "https://www.instagram.com/reel/DgYl4a9NkMi/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796104167793,
+          "verified_at_epoch_ms": 1796104169911,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "dexter.aep8",
+        "captured_at": "1796104166080",
+        "likes": {
+          "value": 107,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 4779,
+          "error": null
+        },
+        "shares": {
+          "value": 96,
+          "error": null
+        },
+        "reposts": {
+          "value": 7,
+          "error": null
+        },
+        "saves": {
+          "value": 17,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-01T05:49:31.481Z",
+          "observed_at_epoch_ms": 1796104171482,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by dexter.aep8\n#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!\n6 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DgYl2pWN3LW",
+    "url": "https://www.instagram.com/reel/DgYl2pWN3LW/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 40,
+      "raw": "40",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:49:45.921Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 3495,
+      "raw": "3495",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:49:45.921Z"
+    },
+    "reshares": null,
+    "shares": {
+      "value": 10,
+      "raw": "10",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:49:45.921Z"
+    },
+    "saves": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:49:45.921Z"
+    },
+    "caption": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+    "fetched_at": "2026-12-01T05:49:45.921Z",
+    "last_attempt_at": "2026-12-01T05:49:45.921Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-01T05:49:45.921Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#TVアニメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "dexter.aep8",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-01T05:49:45.921Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-01T05:49:50.888Z",
+      "observed_at_epoch_ms": 1796104190888,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1796104185935,
+        "confirmed_at": 1796104191611,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "reposts": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1796104185935,
+        "confirmed_at": 1796104191611,
+        "control_evidence": "visible_repost_control_without_count_before_share",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-01T16:11:04.090Z",
+      "captured_at": "2026-12-01T05:49:45.921Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-dexter.aep8.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DgYl2pWN3LW",
+        "url": "https://www.instagram.com/reel/DgYl2pWN3LW/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796104187589,
+          "verified_at_epoch_ms": 1796104189737,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796104185935,
+            "confirmed_at": 1796104191611,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796104185935,
+            "confirmed_at": 1796104191611,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "dexter.aep8",
+        "captured_at": "1796104185921",
+        "likes": {
+          "value": 40,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3495,
+          "error": null
+        },
+        "shares": {
+          "value": 10,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-01T05:49:50.888Z",
+          "observed_at_epoch_ms": 1796104190888,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by dexter.aep8\n#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!\n6 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DgYl0ZCtLCk",
+    "url": "https://www.instagram.com/reel/DgYl0ZCtLCk/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 86,
+      "raw": "86",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:03.619Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 3095,
+      "raw": "3095",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:03.619Z"
+    },
+    "reshares": {
+      "value": 2,
+      "raw": "2",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:03.619Z"
+    },
+    "shares": {
+      "value": 19,
+      "raw": "19",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:03.619Z"
+    },
+    "saves": {
+      "value": 7,
+      "raw": "7",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:03.619Z"
+    },
+    "caption": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+    "fetched_at": "2026-12-01T05:50:03.619Z",
+    "last_attempt_at": "2026-12-01T05:50:03.619Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-01T05:50:03.619Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#TVアニメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "dexter.aep8",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-01T05:50:03.619Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-01T05:50:09.022Z",
+      "observed_at_epoch_ms": 1796104209023,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1796104203645,
+        "confirmed_at": 1796104209632,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-01T16:11:04.090Z",
+      "captured_at": "2026-12-01T05:50:03.619Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-dexter.aep8.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DgYl0ZCtLCk",
+        "url": "https://www.instagram.com/reel/DgYl0ZCtLCk/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796104205410,
+          "verified_at_epoch_ms": 1796104207801,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796104203645,
+            "confirmed_at": 1796104209632,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "dexter.aep8",
+        "captured_at": "1796104203619",
+        "likes": {
+          "value": 86,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3095,
+          "error": null
+        },
+        "shares": {
+          "value": 19,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 7,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-01T05:50:09.022Z",
+          "observed_at_epoch_ms": 1796104209023,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by dexter.aep8\n#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!\n6 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DgYlzPotZEh",
+    "url": "https://www.instagram.com/reel/DgYlzPotZEh/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 103,
+      "raw": "103",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:22.574Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 3677,
+      "raw": "3677",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:22.574Z"
+    },
+    "reshares": {
+      "value": 3,
+      "raw": "3",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:22.574Z"
+    },
+    "shares": {
+      "value": 12,
+      "raw": "12",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:22.574Z"
+    },
+    "saves": {
+      "value": 13,
+      "raw": "13",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:22.574Z"
+    },
+    "caption": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+    "fetched_at": "2026-12-01T05:50:22.574Z",
+    "last_attempt_at": "2026-12-01T05:50:22.574Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-01T05:50:22.574Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#TVアニメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "dexter.aep8",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-01T05:50:22.574Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-01T05:50:27.592Z",
+      "observed_at_epoch_ms": 1796104227593,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1796104222591,
+        "confirmed_at": 1796104228252,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-01T16:11:04.090Z",
+      "captured_at": "2026-12-01T05:50:22.574Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-dexter.aep8.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DgYlzPotZEh",
+        "url": "https://www.instagram.com/reel/DgYlzPotZEh/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796104224113,
+          "verified_at_epoch_ms": 1796104226238,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796104222591,
+            "confirmed_at": 1796104228252,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "dexter.aep8",
+        "captured_at": "1796104222574",
+        "likes": {
+          "value": 103,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3677,
+          "error": null
+        },
+        "shares": {
+          "value": 12,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 13,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-01T05:50:27.592Z",
+          "observed_at_epoch_ms": 1796104227593,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by dexter.aep8\n#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!\n6 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DgYlwzltp3c",
+    "url": "https://www.instagram.com/reel/DgYlwzltp3c/",
+    "status": "complete",
+    "likes": {
+      "value": 399,
+      "raw": "399",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:40.946Z"
+    },
+    "comments": {
+      "value": 4,
+      "raw": "4",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:40.946Z"
+    },
+    "views": {
+      "value": 8739,
+      "raw": "8739",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:40.946Z"
+    },
+    "reshares": {
+      "value": 17,
+      "raw": "17",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:40.946Z"
+    },
+    "shares": {
+      "value": 179,
+      "raw": "179",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:40.946Z"
+    },
+    "saves": {
+      "value": 69,
+      "raw": "69",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:40.946Z"
+    },
+    "caption": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+    "fetched_at": "2026-12-01T05:50:40.946Z",
+    "last_attempt_at": "2026-12-01T05:50:40.946Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [
+      "#TVアニメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "dexter.aep8",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-01T05:50:40.946Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-01T05:50:46.190Z",
+      "observed_at_epoch_ms": 1796104246190,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-01T16:11:04.090Z",
+      "captured_at": "2026-12-01T05:50:40.946Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-dexter.aep8.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DgYlwzltp3c",
+        "url": "https://www.instagram.com/reel/DgYlwzltp3c/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796104242599,
+          "verified_at_epoch_ms": 1796104244823,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "dexter.aep8",
+        "captured_at": "1796104240946",
+        "likes": {
+          "value": 399,
+          "error": null
+        },
+        "comments": {
+          "value": 4,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 8739,
+          "error": null
+        },
+        "shares": {
+          "value": 179,
+          "error": null
+        },
+        "reposts": {
+          "value": 17,
+          "error": null
+        },
+        "saves": {
+          "value": 69,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-01T05:50:46.190Z",
+          "observed_at_epoch_ms": 1796104246190,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by dexter.aep8\n#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!\n6 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DgYlvKNtz15",
+    "url": "https://www.instagram.com/reel/DgYlvKNtz15/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 32,
+      "raw": "32",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:59.451Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 2510,
+      "raw": "2510",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:59.451Z"
+    },
+    "reshares": {
+      "value": 3,
+      "raw": "3",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:59.451Z"
+    },
+    "shares": {
+      "value": 33,
+      "raw": "33",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:59.451Z"
+    },
+    "saves": {
+      "value": 6,
+      "raw": "6",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:50:59.451Z"
+    },
+    "caption": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+    "fetched_at": "2026-12-01T05:50:59.451Z",
+    "last_attempt_at": "2026-12-01T05:50:59.451Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-01T05:50:59.451Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#TVアニメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "dexter.aep8",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-01T05:50:59.451Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-01T05:51:04.982Z",
+      "observed_at_epoch_ms": 1796104264983,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1796104259464,
+        "confirmed_at": 1796104265692,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-01T16:11:04.090Z",
+      "captured_at": "2026-12-01T05:50:59.451Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-dexter.aep8.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DgYlvKNtz15",
+        "url": "https://www.instagram.com/reel/DgYlvKNtz15/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796104261050,
+          "verified_at_epoch_ms": 1796104263698,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796104259464,
+            "confirmed_at": 1796104265692,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "dexter.aep8",
+        "captured_at": "1796104259451",
+        "likes": {
+          "value": 32,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2510,
+          "error": null
+        },
+        "shares": {
+          "value": 33,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 6,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-01T05:51:04.982Z",
+          "observed_at_epoch_ms": 1796104264983,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by dexter.aep8\n#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!\n6 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DgYltnIN78W",
+    "url": "https://www.instagram.com/reel/DgYltnIN78W/",
+    "status": "complete",
+    "likes": {
+      "value": 35,
+      "raw": "35",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:18.610Z"
+    },
+    "comments": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:18.610Z"
+    },
+    "views": {
+      "value": 2573,
+      "raw": "2573",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:18.610Z"
+    },
+    "reshares": null,
+    "shares": {
+      "value": 3,
+      "raw": "3",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:18.610Z"
+    },
+    "saves": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:18.610Z"
+    },
+    "caption": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+    "fetched_at": "2026-12-01T05:51:18.610Z",
+    "last_attempt_at": "2026-12-01T05:51:18.610Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [
+      "#TVアニメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "dexter.aep8",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-01T05:51:18.610Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-01T05:51:23.989Z",
+      "observed_at_epoch_ms": 1796104283990,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "reposts": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1796104278638,
+        "confirmed_at": 1796104284692,
+        "control_evidence": "visible_repost_control_without_count_before_share",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-01T16:11:04.090Z",
+      "captured_at": "2026-12-01T05:51:18.610Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-dexter.aep8.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DgYltnIN78W",
+        "url": "https://www.instagram.com/reel/DgYltnIN78W/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796104280138,
+          "verified_at_epoch_ms": 1796104282790,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796104278638,
+            "confirmed_at": 1796104284692,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "dexter.aep8",
+        "captured_at": "1796104278610",
+        "likes": {
+          "value": 35,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2573,
+          "error": null
+        },
+        "shares": {
+          "value": 3,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-01T05:51:23.989Z",
+          "observed_at_epoch_ms": 1796104283990,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by dexter.aep8\n#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!\n6 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DgYlrM9NwWy",
+    "url": "https://www.instagram.com/reel/DgYlrM9NwWy/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 55,
+      "raw": "55",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:37.785Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 2268,
+      "raw": "2268",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:37.785Z"
+    },
+    "reshares": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:37.785Z"
+    },
+    "shares": {
+      "value": 10,
+      "raw": "10",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:37.785Z"
+    },
+    "saves": {
+      "value": 4,
+      "raw": "4",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:37.785Z"
+    },
+    "caption": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+    "fetched_at": "2026-12-01T05:51:37.785Z",
+    "last_attempt_at": "2026-12-01T05:51:37.785Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-01T05:51:37.785Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#TVアニメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "dexter.aep8",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-01T05:51:37.785Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-01T05:51:42.731Z",
+      "observed_at_epoch_ms": 1796104302731,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1796104297806,
+        "confirmed_at": 1796104303351,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-01T16:11:04.090Z",
+      "captured_at": "2026-12-01T05:51:37.785Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-dexter.aep8.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DgYlrM9NwWy",
+        "url": "https://www.instagram.com/reel/DgYlrM9NwWy/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796104299239,
+          "verified_at_epoch_ms": 1796104301366,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796104297806,
+            "confirmed_at": 1796104303351,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "dexter.aep8",
+        "captured_at": "1796104297785",
+        "likes": {
+          "value": 55,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2268,
+          "error": null
+        },
+        "shares": {
+          "value": 10,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-01T05:51:42.731Z",
+          "observed_at_epoch_ms": 1796104302731,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by dexter.aep8\n#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!\n6 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DgYlpxiNBjL",
+    "url": "https://www.instagram.com/reel/DgYlpxiNBjL/",
+    "status": "partial",
+    "likes": {
+      "value": 48,
+      "raw": "48",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:56.414Z"
+    },
+    "comments": null,
+    "views": null,
+    "reshares": {
+      "value": 2,
+      "raw": "2",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:56.414Z"
+    },
+    "shares": {
+      "value": 8,
+      "raw": "8",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:56.414Z"
+    },
+    "saves": {
+      "value": 4,
+      "raw": "4",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-01T05:51:56.414Z"
+    },
+    "caption": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+    "fetched_at": "2026-12-01T05:51:56.414Z",
+    "last_attempt_at": "2026-12-01T05:51:56.414Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
+    "hashtags": [
+      "#TVアニメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "dexter.aep8",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-01T05:51:56.414Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-01T05:52:03.638Z",
+      "observed_at_epoch_ms": 1796104323638,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-01T16:11:04.090Z",
+      "captured_at": "2026-12-01T05:51:56.414Z",
+      "phone_status": "partial",
+      "source": "Documents/dedgram/reels/reels-dexter.aep8.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DgYlpxiNBjL",
+        "url": "https://www.instagram.com/reel/DgYlpxiNBjL/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796104317915,
+          "verified_at_epoch_ms": 1796104322485,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "dexter.aep8",
+        "captured_at": "1796104316414",
+        "likes": {
+          "value": 48,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "The Likes and plays panel loaded, but its plays value was unreadable."
+        },
+        "shares": {
+          "value": 8,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-01T05:52:03.638Z",
+          "observed_at_epoch_ms": 1796104323638,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by dexter.aep8\n#TVアニメ\n『ボールマシン』放送中!\nこのストライカーの秘密の特技は、謎のロケットシュートを放つこと!\n本編はTVerで配信中!\nプロフィールのURLをクリック!\n6 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments",
+      "views"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata.",
+      "views": "No readable view count was found on the reel page or profile grid."
+    },
+    "android_capture_complete": false
+  }
+]

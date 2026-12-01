@@ -1,0 +1,235 @@
+{
+  "records": [
+    {
+      "url": "https://www.instagram.com/reel/DgZMoNoh68Y/",
+      "shortcode": "DgZMoNoh68Y",
+      "kind": "reel",
+      "account": "xcuse.fc",
+      "caption": "ついに結末! うずまきナルトの大冒険、最後はどうなる!?\nパート2も最後まで見てね!\n\n#ナルト\n\n#うずまきナルト\n\n#NARUTO\n\n#ナルト\n\n疾風伝\n\n#アニメ narutouzumakianime",
+      "last_fetched_at": "2026-12-01T05:53:40.290Z",
+      "fetch_status": "Incomplete",
+      "status": "partial",
+      "android_capture_complete": false,
+      "publication_observation": {
+        "raw_text": "43 minutes ago",
+        "observed_at": "2026-12-01T05:53:44.968Z",
+        "observed_at_epoch_ms": 1796104424968,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgZMoNoh68Y",
+          "url": "https://www.instagram.com/reel/DgZMoNoh68Y/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796104421793,
+            "verified_at_epoch_ms": 1796104423659,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "xcuse.fc",
+          "captured_at": "1796104420290",
+          "likes": {
+            "value": null,
+            "error": "Could not read the likes count from the reel UI."
+          },
+          "comments": {
+            "value": 2,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": null,
+            "error": "The reel's Likes and plays panel did not finish loading."
+          },
+          "shares": {
+            "value": null,
+            "error": "Could not read the shares count from the reel UI."
+          },
+          "reposts": {
+            "value": null,
+            "error": "Could not read the repost count from the reel UI."
+          },
+          "saves": {
+            "value": 8,
+            "error": null
+          },
+          "date_posted": {
+            "value": "43 minutes ago",
+            "error": null
+          },
+          "caption": {
+            "value": "ついに結末! うずまきナルトの大冒険、最後はどうなる!?\nパート2も最後まで見てね!\n\n#ナルト\n\n#うずまきナルト\n\n#NARUTO\n\n#ナルト\n\n疾風伝\n\n#アニメ narutouzumakianime",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "43 minutes ago",
+            "observed_at": "2026-12-01T05:53:44.968Z",
+            "observed_at_epoch_ms": 1796104424968,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "metrics",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by xcuse.fc\nついに結末! うずまきナルトの大冒険、最後はどうなる!?\nパート2も最後まで見てね!\n\n#ナルト\n\n#うずまきナルト\n\n#NARUTO\n\n#ナルト\n\n疾風伝\n\n#アニメ narutouzumakianime\n43 minutes ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [
+        {
+          "field": "likes",
+          "message": "Could not read the likes count from the reel UI."
+        },
+        {
+          "field": "views_or_plays",
+          "message": "The reel's Likes and plays panel did not finish loading."
+        },
+        {
+          "field": "shares",
+          "message": "Could not read the shares count from the reel UI."
+        },
+        {
+          "field": "reposts",
+          "message": "Could not read the repost count from the reel UI."
+        }
+      ],
+      "comments_count": 2,
+      "saves_count": 8
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgZL7hAyq2G/",
+      "shortcode": "DgZL7hAyq2G",
+      "kind": "reel",
+      "account": "xcuse.fc",
+      "caption": "ついに結末! うずまきナルトの大冒険、最後はどうなる!?\nパート2も最後まで見てね!\n\n#ナルト\n\n#うずまきナルト\n\n#NARUTO\n\n#ナルト\n\n疾風伝\n\n#アニメ narutouzumakianime",
+      "last_fetched_at": "2026-12-01T05:54:00.167Z",
+      "fetch_status": "Incomplete",
+      "status": "partial",
+      "android_capture_complete": false,
+      "publication_observation": {
+        "raw_text": "49 minutes ago",
+        "observed_at": "2026-12-01T05:54:04.980Z",
+        "observed_at_epoch_ms": 1796104444980,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgZL7hAyq2G",
+          "url": "https://www.instagram.com/reel/DgZL7hAyq2G/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796104441702,
+            "verified_at_epoch_ms": 1796104443738,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "xcuse.fc",
+          "captured_at": "1796104440167",
+          "likes": {
+            "value": null,
+            "error": "Could not read the likes count from the reel UI."
+          },
+          "comments": {
+            "value": null,
+            "error": "Could not read the comments count from the reel UI."
+          },
+          "views_or_plays": {
+            "value": null,
+            "error": "The Likes and plays panel loaded, but its plays value was unreadable."
+          },
+          "shares": {
+            "value": null,
+            "error": "Could not read the shares count from the reel UI."
+          },
+          "reposts": {
+            "value": 2,
+            "error": null
+          },
+          "saves": {
+            "value": null,
+            "error": "Could not read the saves count from the reel UI."
+          },
+          "date_posted": {
+            "value": "49 minutes ago",
+            "error": null
+          },
+          "caption": {
+            "value": "ついに結末! うずまきナルトの大冒険、最後はどうなる!?\nパート2も最後まで見てね!\n\n#ナルト\n\n#うずまきナルト\n\n#NARUTO\n\n#ナルト\n\n疾風伝\n\n#アニメ narutouzumakianime",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "49 minutes ago",
+            "observed_at": "2026-12-01T05:54:04.980Z",
+            "observed_at_epoch_ms": 1796104444980,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by xcuse.fc\nついに結末! うずまきナルトの大冒険、最後はどうなる!?\nパート2も最後まで見てね!\n\n#ナルト\n\n#うずまきナルト\n\n#NARUTO\n\n#ナルト\n\n疾風伝\n\n#アニメ narutouzumakianime\n49 minutes ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [
+        {
+          "field": "likes",
+          "message": "Could not read the likes count from the reel UI."
+        },
+        {
+          "field": "comments",
+          "message": "Could not read the comments count from the reel UI."
+        },
+        {
+          "field": "views_or_plays",
+          "message": "The Likes and plays panel loaded, but its plays value was unreadable."
+        },
+        {
+          "field": "shares",
+          "message": "Could not read the shares count from the reel UI."
+        },
+        {
+          "field": "saves",
+          "message": "Could not read the saves count from the reel UI."
+        }
+      ],
+      "reposts_count": 2
+    }
+  ]
+}

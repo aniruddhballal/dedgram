@@ -1,0 +1,83 @@
+{
+  "status": "partial",
+  "phase": "done",
+  "current_url": null,
+  "updated_at": "2026-12-01T16:11:04.090Z",
+  "android_import": {
+    "imported_at": "2026-12-01T16:11:04.090Z",
+    "source": "Documents/dedgram",
+    "new_captures": 9,
+    "updated_captures": 0
+  },
+  "android_analysis": {
+    "status": "partial",
+    "phase": "stopped",
+    "username": "dexter.aep8",
+    "started_at_epoch_ms": 1796104159209,
+    "updated_at_epoch_ms": 1796104349134,
+    "saved_count": 9,
+    "reused_count": 0,
+    "fresh_capture_count": 9,
+    "captured_count": 9,
+    "reels_with_errors": 1,
+    "profile_complete": true,
+    "scan_complete": false,
+    "total_reels": null,
+    "detail": "Reel URL was not verified; traversal stopped. Reel identity changed during link capture; copied URL was discarded.",
+    "captured_shortcodes": [
+      "DgYl4a9NkMi",
+      "DgYl2pWN3LW",
+      "DgYl0ZCtLCk",
+      "DgYlzPotZEh",
+      "DgYlwzltp3c",
+      "DgYlvKNtz15",
+      "DgYltnIN78W",
+      "DgYlrM9NwWy",
+      "DgYlpxiNBjL"
+    ],
+    "visited_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "url_verified_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "boundary_skipped_positions": [],
+    "resume_blocks": [],
+    "resume_error": null,
+    "pending_resume": null,
+    "coverage_verification": "per_reel_url"
+  },
+  "android_summary": {
+    "saved_reels": 9,
+    "full_data": 8,
+    "partial": 1,
+    "scan_complete": false,
+    "total_reels": null,
+    "native_status": "partial",
+    "native_checkpoint_count": 9
+  },
+  "progress": {
+    "task": "android_import",
+    "label": "Imported saved phone observations",
+    "completed": 9,
+    "total": null,
+    "detail": "Saved observations imported; account scan remains unfinished",
+    "updated_at": "2026-12-01T16:11:04.090Z"
+  }
+}

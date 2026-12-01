@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "lamjrftbl",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-01T16:11:04.090Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-01T16:11:04.090Z",
+  "profile_fetched_at": "2026-12-01T03:17:18.073Z",
+  "item_count": 28,
+  "complete_item_count": 13,
+  "discovery": {
+    "reel": {
+      "count": 28,
+      "complete": false,
+      "error": "Reel URL was not verified; traversal stopped. A fresh copied reel link was not readable; stale clipboard content was ignored.",
+      "attempted_at": "2026-12-01T15:52:32.255Z"
+    }
+  }
+}

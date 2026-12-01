@@ -1,0 +1,105 @@
+{
+  "records": [
+    {
+      "url": "https://www.instagram.com/reel/DgZG3lFvlH5/",
+      "shortcode": "DgZG3lFvlH5",
+      "kind": "reel",
+      "account": "one8.exee",
+      "caption": "#TVアニメ 『性別 「モナリザ」の君へ。』 2027放送決定! インビジュアル&メインP第1弾を公開! 新キャスト7名も解禁!",
+      "last_fetched_at": "2026-12-01T12:05:14.186Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "8 hours ago",
+        "observed_at": "2026-12-01T12:05:19.419Z",
+        "observed_at_epoch_ms": 1796126719419,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DgZG3lFvlH5",
+          "url": "https://www.instagram.com/reel/DgZG3lFvlH5/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1796126715741,
+            "verified_at_epoch_ms": 1796126717929,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "one8.exee",
+          "captured_at": "1796126714186",
+          "likes": {
+            "value": 6092,
+            "error": null
+          },
+          "comments": {
+            "value": 7,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 48004,
+            "error": null
+          },
+          "shares": {
+            "value": 729,
+            "error": null
+          },
+          "reposts": {
+            "value": 143,
+            "error": null
+          },
+          "saves": {
+            "value": 773,
+            "error": null
+          },
+          "date_posted": {
+            "value": "8 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "#TVアニメ 『性別 「モナリザ」の君へ。』 2027放送決定! インビジュアル&メインP第1弾を公開! 新キャスト7名も解禁!",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "8 hours ago",
+            "observed_at": "2026-12-01T12:05:19.419Z",
+            "observed_at_epoch_ms": 1796126719419,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by one8.exee\n#TVアニメ 『性別 「モナリザ」の君へ。』 2027放送決定! インビジュアル&メインP第1弾を公開! 新キャスト7名も解禁!\n8 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "likes_count": 6092,
+      "comments_count": 7,
+      "views_count": 48004,
+      "reposts_count": 143,
+      "shares_count": 729,
+      "saves_count": 773
+    }
+  ]
+}
