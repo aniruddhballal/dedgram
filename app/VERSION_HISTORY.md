@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.14 - Remove unsafe Copy-link container fallback
+
+Reel URL capture now activates only Instagram's exact semantic Copy link button or label. It no longer clicks a broader parent container, which could route to Camera, Audio or another Instagram action on changed layouts. If the exact control is unavailable, the capture fails safely and preserves the partial checkpoint.
+
+Validation: Copy-link regression tests and the full debug unit-test suite pass; optimized preview installation is verified in place with the persistent signing key.
+
 ## 3.1.13 - Attribute complete-analysis reels to the selected profile
 
 Complete account analysis now treats the profile that started the run as the authoritative reel owner. Instagram can expose another username or multiple users around a reel; those labels no longer stop analysis, invalidate Copy-link return verification, or assign the saved reel to the wrong account. Manual queued-reel capture keeps its existing account verification.

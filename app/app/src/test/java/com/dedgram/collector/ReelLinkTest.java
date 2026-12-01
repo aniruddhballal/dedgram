@@ -65,17 +65,9 @@ public class ReelLinkTest {
     @Test public void selectorDoesNotTreatOtherShareActionsAsCopy()throws Exception{
         AccessibilityNodeInfo root=fixture("share","Copy link","Send");assertFalse(ReelLink.hasCopy(root));assertFalse(ReelLink.copy(root));
     }
-    @Test public void copiesUsingOnlyTheCopyTileContainerFromPhoneTree()throws Exception{
-        final int[] clicks={0};
-        nodeActions=(node,action)->{
-            if(node.getChildCount()>0 && ReelLink.hasCopy(node)
-                    && !"com.instagram.android:id/direct_external_reshare_row".equals(node.getViewIdResourceName())){
-                assertEquals(AccessibilityNodeInfo.ACTION_CLICK,action.intValue());clicks[0]++;return true;
-            }
-            return false;
-        };
-        AccessibilityNodeInfo root=fixture("share-container","__none__","");
-        assertTrue(ReelLink.copy(root));assertEquals(1,clicks[0]);
+    @Test public void neverClicksTheCopyTileContainerFallback()throws Exception{
+        nodeActions=(node,action)->{if(node.getChildCount()>0)fail("Clicked a Copy link container");return false;};
+        assertFalse(ReelLink.copy(fixture("share-container","__none__","")));
     }
     @Test public void neverFallsBackToViewerAncestorOrUnrelatedShareTile()throws Exception{
         nodeActions=(node,action)->{
