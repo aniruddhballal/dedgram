@@ -27,3 +27,25 @@ Repository import completed **30 November 2026, 16:22 IST**: 239 indexed profile
 Compared with the previous import, the phone has **1 new profile** (`wordsdontdoanything`) and **91 new saved reel captures** for `panther.63621715`. The latter now has 100 saved reels. `wordsdontdoanything` has a captured profile but no verified reel URL; its failed first-reel capture remains in the archived phone source and was not counted as a reel. Neither account has a verified finished scan.
 
 The repository now contains **240 profiles and 359 saved phone reels**. The validated import preserved prior records and archived the phone documents and checksums in the [import manifest](collector/data/imports/android/2026-11-30T15-31-52-113Z-split/manifest.json).
+
+## 1 December 2026, 10:58 IST
+
+Compared with the last database phone import (**30 November 2026, 23:05 IST**, [manifest](collector/data/imports/android/2026-11-30T17-35-46-187Z-split/manifest.json)), the phone has **4 new profiles and 119 new saved reel captures**. Two existing accounts have refreshed profile details and newly saved reels.
+
+| Username / profile | New profile | Profile captured | Reels saved | Full data | Partial | Scan finished | Overall complete |
+|---|---|---|---:|---:|---:|---|---|
+| [@dexter.aep8](https://www.instagram.com/dexter.aep8/) | Yes | Yes | 0 | 0 | 0 | No | No |
+| [@lamjrftbl](https://www.instagram.com/lamjrftbl/) | Yes | Yes | 23 | 13 | 10 | No | No |
+| [@trevor.100k](https://www.instagram.com/trevor.100k/) | Yes | Yes | 0 | 0 | 0 | No | No |
+| [@xcuse.fc](https://www.instagram.com/xcuse.fc/) | Yes | No | 0 | 0 | 0 | Not started | No |
+| [@mmk746072](https://www.instagram.com/mmk746072/) | No | Yes, refreshed | 58 | 58 | 0 | Yes | Yes |
+| [@oggy675908](https://www.instagram.com/oggy675908/) | No | Yes, refreshed | 38 | 38 | 0 | Yes | Yes |
+| **Changed accounts** | **4 new** | **5 captured** | **119** | **109** | **10** | **2 yes** | **2 yes** |
+
+All 119 captures are new since that import; no previously saved URL-linked reel capture changed. None of these 119 captures is present in the current collector or website snapshots. Saved counts remain separate from verified account totals.
+
+Full phone export totals: **244 profiles**, including **17 complete native profile captures**, and **614 URL-linked saved reel captures** (**596 full / 18 partial**). Another **10 unlinked capture attempts** retain their errors and observations in the raw export; they are not counted as verified saved reels. This explains a combined capture count of 624 without treating failed attempts as identified reels.
+
+Extraction completed: **489 files**, with every file's SHA-256 verified against the phone. Raw source, including embedded avatars, queue records, checkpoints and failed captures: [phone archive](collector/data/imports/android/2026-12-01T05-28-24Z-extracted/phone/). Checksums and totals: [extraction manifest](collector/data/imports/android/2026-12-01T05-28-24Z-extracted/manifest.json). Per-account changes and failed-capture diagnostics: [comparison report](data/phone-extraction-2026-12-01.json).
+
+**Extraction only:** these files have not yet been merged into the database or collector, and the website snapshot has not been refreshed. Earlier import records and phone files are preserved.
