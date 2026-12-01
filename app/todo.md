@@ -9,3 +9,5 @@ i think it just skipped the url reading of the very first profile's first reel a
 no use of checking lo0gging anymore, i think dedgram stopped running now - because i dont see no overlay on my screen on the reel right now, so i just closed the phone. now, are you able to identify the issue?
 and it was running at like 8 in the morning, it stopped oafter that only - some code changes after 8am caused this i feel. but be careful, some changes were made to add new features or prevent older bugs, so yeah
 see that parent click was removed becauser i think it had started clicking on the top right corner "+" sign afor each reel, and it was sometimes clicking on the audio of that reel  and that opened the audio page - all of which was unwanted
+
+IT STILL ENDS UP OPENING THE CAMERA AT TIMES MAN SMH
