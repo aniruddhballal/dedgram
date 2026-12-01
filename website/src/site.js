@@ -125,6 +125,10 @@ if (countryMap && countryMapLayer) {
       const country = countryMapLayer.querySelector(`[data-country="${CSS.escape(label.dataset.labelFor)}"]`);
       const value = Number(country.dataset[metric] || 0);
       label.style.display = '';
+      // Keep labels readable while the map is zoomed. The label lives inside
+      // the zoomed group, so counter-scale its text and outline in user units.
+      label.style.fontSize = `${8 / scale}px`;
+      label.style.strokeWidth = `${2 / scale}px`;
       label.style.fill = value / max > 0.38 ? '#fff' : '#111';
       label.style.stroke = value / max > 0.38 ? 'rgba(0,0,0,.72)' : 'rgba(255,255,255,.78)';
       occupied.push(box);
@@ -158,12 +162,14 @@ if (countryMap && countryMapLayer) {
     mark.addEventListener('mousemove', (event) => showMapTooltip(mark, event));
     mark.addEventListener('focus', () => showMapTooltip(mark));
     mark.addEventListener('click', (event) => showMapTooltip(mark, event));
+    mark.addEventListener('mouseleave', hideMapTooltip);
   });
   countryMapLayer.querySelectorAll('.map-country-label').forEach((label) => {
     const country = countryMapLayer.querySelector(`[data-country="${CSS.escape(label.dataset.labelFor)}"]`);
     if (country) {
       label.addEventListener('mouseenter', (event) => showMapTooltip(country, event));
       label.addEventListener('mousemove', (event) => showMapTooltip(country, event));
+      label.addEventListener('mouseleave', hideMapTooltip);
     }
   });
   metricControl?.addEventListener('change', () => { hideMapTooltip(); shadeMap(); });

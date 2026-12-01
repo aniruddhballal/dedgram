@@ -395,7 +395,9 @@ for (const { profile, observations } of profileTableData) {
   countryMetricMap.set(country, row);
 }
 const countryMetricRows = [...countryMetricMap.values()].sort((a, b) => b.profiles - a.profiles || a.name.localeCompare(b.name));
-const countryAliases = { 'united states': 'united states of america' };
+// The profile source and world-atlas use different names for the US. Resolve
+// aliases in the direction used by the map geometry (map name -> data name).
+const countryAliases = { 'united states of america': 'united states' };
 const countryMetricByName = new Map(countryMetricRows.map((row) => [row.name.toLowerCase(), row]));
 const countryMetricValue = (row, metric) => metric === 'profiles' ? row.profiles : metric.endsWith('_total') ? row[metric.replace('_total', '')] : row[metric] / Math.max(row.profiles, 1);
 const worldMapCountryPaths = worldFeatures.map((country) => {
