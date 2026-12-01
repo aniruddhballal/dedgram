@@ -300,7 +300,7 @@ public class CompleteAnalysisRunnerTest {
                 active[0]=next;runs.add(next);
             }
             public void analyze(){
-                active[0].onFinished=message->{assertFalse(active[0].captureActive);batch[0].finished(message,false);};
+                active[0].onFinished=message->{assertFalse(active[0].captureActive);batch[0].finished(message,false,false);};
                 active[0].start();
             }
             public void progress(String message){}
