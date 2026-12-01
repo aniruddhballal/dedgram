@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.12 - Smoother catalog return and profile search
+
+Returning to dedgram keeps the existing workspace visible instead of showing the full loading screen again. Profile search updates are debounced while typing, and the profile pagination control is separated into a padded footer with a visible progress count.
+
+Validation: debug unit tests pass and optimized preview assembly passes. The APK was installed on the connected phone after a full uninstall because the original signing keystore was unavailable; the external profile/reel store was backed up and verified unchanged at 247 profile files and 247 reel files.
+
 ## 3.1.11 - Verify reel position across Copy link and stop on phone rate limits
 
 Fixed post-copy identity comparison rejecting a stable reel when live engagement counters changed. Unchanged account, caption and collection position now confirm return when position metadata exists; absent position metadata retains strict signature verification. Loading/unavailable return states get bounded settling retries. Paging tolerates a changed loaded collection size at the same verified position without treating a partial inventory as a complete scan.
