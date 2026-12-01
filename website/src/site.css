@@ -324,7 +324,9 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
   .availability-stat-strip > div { flex-basis: 50%; }
   .overview-grid { grid-template-columns: 1fr; gap: 45px; }
   .world-map { min-width: 0; }
-  .map-metric { max-width: calc(100% - 145px); font-size: 10px; }
+  .world-map { display: flex; flex-direction: column; }
+  .map-metric { position: static; width: auto; max-width: none; margin: 10px 10px 0; font-size: 10px; }
+  .map-toolbar { position: static; justify-content: flex-end; margin: 8px 10px 10px; }
   .country-explorer { margin-bottom: 45px; }
   .overview-grid .overview-reels-panel { grid-column: auto; }
   .profile-status-legend { grid-template-columns: 1fr 1fr; gap: 18px 12px; }
