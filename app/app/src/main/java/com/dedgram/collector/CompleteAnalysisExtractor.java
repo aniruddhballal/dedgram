@@ -13,10 +13,13 @@ public final class CompleteAnalysisExtractor {
         public boolean viewer,loading,forward;
         public int count=-1,index=-1;
     }
-    public static Viewer viewer(AccessibilityNodeInfo root){
+    public static Viewer viewer(AccessibilityNodeInfo root){return viewer(root,"");}
+    /** Complete analysis supplies the selected profile because a reel can expose another user label. */
+    public static Viewer viewer(AccessibilityNodeInfo root,String ownerOverride){
         Viewer v=new Viewer();ReelAccessibilityExtractor.Snapshot s=ReelAccessibilityExtractor.snapshot(root);
         v.viewer=s.isLikelyReel() && !s.hasCaptionSheet() && !s.hasLikesAndPlaysSheet() && !ReelLink.hasShareSheet(root);
-        v.owner=ProfileStore.normalizeUsername(s.account());v.signature=ReelLink.fingerprint(root);v.issue=s.queueIssue();
+        v.owner=ProfileStore.normalizeUsername(ownerOverride);if(v.owner.isEmpty())v.owner=ProfileStore.normalizeUsername(s.account());
+        v.signature=ReelLink.fingerprint(root);v.issue=s.queueIssue();
         v.contentIdentity=v.owner+"\n"+s.caption();
         AccessibilityNodeInfo pager=find(root,"clips_viewer_view_pager");
         if(pager!=null){Rect viewport=new Rect();pager.getBoundsInScreen(viewport);metadata(pager,v,viewport);pager.recycle();}

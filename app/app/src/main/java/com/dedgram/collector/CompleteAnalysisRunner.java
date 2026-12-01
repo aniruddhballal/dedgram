@@ -27,6 +27,7 @@ public final class CompleteAnalysisRunner {
     public CompleteAnalysisRunner(Handler handler,Host host){this.handler=handler;this.host=host;}
     public boolean isRunning(){return running;}
     public boolean isCapturing(){return running&&capturing;}
+    public String analyzedUsername(){return run==null?(resume==null?"":resume.username):run.username;}
     public boolean awaitingProfile(){return running&&phase.equals("profile");}
     public void start(){start(null);}
     void start(AnalysisResumeState resume){
@@ -90,7 +91,7 @@ public final class CompleteAnalysisRunner {
     private void viewer(){
         AccessibilityNodeInfo root=host.root();
         if(root==null){retry(this::viewer,"Reel viewer did not become readable.");return;}
-        CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root);
+        CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root,analyzedUsername());
         android.util.Log.i("dedgramAnalysis","viewer owner="+view.owner+" index="+view.index+" count="+view.count+" event="+eventIndex+"/"+eventCount+" forward="+view.forward+" loading="+view.loading);
         if(view.issue!=null){root.recycle();stop("Instagram requires attention: "+view.issue);return;}
         if(phase.equals("viewer") && run.username.equals(view.owner) && view.count>0 && view.index>=0){
@@ -209,6 +210,9 @@ public final class CompleteAnalysisRunner {
         if(!isCapturing())return;capturing=false;
         if(!saved){stop("Reel save failed; capture stopped before advancing.");return;}
         try{
+            // Complete analysis reaches reels through the selected profile, so Instagram's
+            // visible author label must not reassign or reject that reel.
+            if(reel!=null)reel.account=run.username;
             if(!run.accept(reel,activePosition)){if(++duplicates>1){stop("Repeated reels encountered without a verified end.");return;}}
             else {
                 duplicates=0;
@@ -221,7 +225,7 @@ public final class CompleteAnalysisRunner {
     private void advance(){
         AccessibilityNodeInfo root=host.root();
         if(root==null){retry(this::advance,"Could not return to the reel viewer.");return;}
-        CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root);
+        CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root,analyzedUsername());
         if(view.issue!=null){root.recycle();stop("Instagram requires attention: "+view.issue);return;}
         if(!view.viewer || view.loading){root.recycle();retry(this::advance,"Reel panels did not close or content is still loading.");return;}
         boolean samePosition=view.index>=0 && view.index==activePosition

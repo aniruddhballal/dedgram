@@ -11,9 +11,10 @@ public final class ReelLinkCapture {
         void clipboard(long copyIssuedAt,BiConsumer<String,String> result);
         void finished(String url,String error,boolean returned,long copiedAt);
     }
-    private final Host host;private final Handler handler;private final String expected;
+    private final Host host;private final Handler handler;private final String expected;private final String ownerOverride;
     private boolean running=true;private int attempts;private String url,error;private long copiedAt;
-    public ReelLinkCapture(Handler handler,Host host,String fingerprint){this.handler=handler;this.host=host;expected=fingerprint;}
+    public ReelLinkCapture(Handler handler,Host host,String fingerprint){this(handler,host,fingerprint,"");}
+    public ReelLinkCapture(Handler handler,Host host,String fingerprint,String ownerOverride){this.handler=handler;this.host=host;expected=fingerprint;this.ownerOverride=ProfileStore.normalizeUsername(ownerOverride);}
     private CompleteAnalysisExtractor.Viewer anchor;
     public void start(){initial();}
     public void cancel(){running=false;}
@@ -21,7 +22,7 @@ public final class ReelLinkCapture {
     private void initial(){
         AccessibilityNodeInfo root=host.root();
         if(root==null){if(++attempts<6)later(this::initial);else finish(null,"Reel disappeared before link capture.",false);return;}
-        CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root);
+        CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root,ownerOverride);
         if(blocked(root))return;
         if(!view.viewer || view.loading){root.recycle();if(++attempts<8)later(this::initial);else finish(null,"Reel did not stabilize before opening Share.",false);return;}
         if(anchor==null){
@@ -59,7 +60,7 @@ public final class ReelLinkCapture {
             if(dismissed && ++attempts<8){later(this::returned);return;}
             finish(null,"Could not dismiss the reel Share sheet.",false);return;
         }
-        CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root);
+        CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root,ownerOverride);
         if(!view.viewer || view.loading){root.recycle();if(++attempts<8)later(this::returned);else finish(null,"Reel viewer did not settle after Copy link.",false);return;}
         boolean same=sameReel(anchor,view);root.recycle();
         if(!same){

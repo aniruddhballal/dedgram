@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.13 - Attribute complete-analysis reels to the selected profile
+
+Complete account analysis now treats the profile that started the run as the authoritative reel owner. Instagram can expose another username or multiple users around a reel; those labels no longer stop analysis, invalidate Copy-link return verification, or assign the saved reel to the wrong account. Manual queued-reel capture keeps its existing account verification.
+
+Validation: all debug unit tests pass, including the mixed-author complete-analysis regression.
+
 ## 3.1.12 - Smoother catalog return and profile search
 
 Returning to dedgram keeps the existing workspace visible instead of showing the full loading screen again. Profile search updates are debounced while typing, and the profile pagination control is separated into a padded footer with a visible progress count.

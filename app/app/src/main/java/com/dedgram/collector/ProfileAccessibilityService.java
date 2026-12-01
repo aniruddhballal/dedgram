@@ -465,7 +465,8 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         if((pendingQueue==null || !pendingQueue.isCapturing()) && ReelLink.isAd(root)){
             root.recycle();reelCaptureInProgress=false;showProfileStatus("Ad skipped",false);return;
         }
-        Reel reel = buildReel(snapshot);
+        String analysisOwner=completeAnalysis!=null&&completeAnalysis.isCapturing()?completeAnalysis.analyzedUsername():"";
+        Reel reel = buildReel(snapshot,analysisOwner);
         ReelMetricAvailability.observe(reel, snapshot, true);
         if(pendingQueue!=null && pendingQueue.isCapturing()){
             root.recycle();beginReelDetails(reel);return;
@@ -499,7 +500,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                     completeAnalysis.capturingFreshReel();
                 beginReelDetails(reel);
             }
-        },fingerprint);
+        },fingerprint,analysisOwner);
         reelLinkCapture.start();
     }
 
@@ -608,7 +609,8 @@ public final class ProfileAccessibilityService extends AccessibilityService {
             return;
         }
         String account = snapshot.account();
-        if (!reel.account.equals("Unknown") && !account.equals(reel.account)) {
+        String analysisOwner=completeAnalysis!=null&&completeAnalysis.isCapturing()?completeAnalysis.analyzedUsername():"";
+        if (analysisOwner.isEmpty() && !reel.account.equals("Unknown") && !account.equals(reel.account)) {
             root.recycle(); reel.viewsOrPlaysError = "Reel identity changed during capture; metrics were not read."; saveReel(reel); return;
         }
         reel.captureStage = "metrics";
@@ -663,9 +665,10 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         mainHandler.postDelayed(() -> saveReel(reel), 350L);
     }
 
-    private Reel buildReel(ReelAccessibilityExtractor.Snapshot snapshot) {
+    private Reel buildReel(ReelAccessibilityExtractor.Snapshot snapshot,String ownerOverride) {
         Reel reel = new Reel();
-        reel.account = snapshot.account();
+        reel.account = ProfileStore.normalizeUsername(ownerOverride);
+        if (reel.account.isEmpty()) reel.account = snapshot.account();
         reel.shortcode = snapshot.shortcode();
         reel.capturedAt = Long.toString(System.currentTimeMillis());
         reel.likes = snapshot.metric("like");

@@ -362,9 +362,10 @@ public class CompleteAnalysisRunnerTest {
         Host host=new Host();host.noMetadata=true;host.count=1;host.start();host.idle(30);
         assertEquals(1,host.captures);assertTrue(host.last().isNull("total_reels"));assertEquals("partial",host.last().getString("status"));
     }
-    @Test public void foreignAccountStopsBeforeCapturingItsReels()throws Exception{
+    @Test public void reelAuthorLabelDoesNotOverrideTheSelectedAnalysisProfile()throws Exception{
         Host host=new Host();host.wrongOwner=true;host.start();host.idle(30);
-        assertEquals(1,host.captures);assertTrue(host.last().isNull("total_reels"));assertTrue(host.finished.contains("other account"));
+        assertEquals(2,host.captures);assertEquals("complete",host.last().getString("status"));
+        assertEquals("owner",host.durableCaptures.get(1).account);
     }
     @Test public void stopCancelsPendingCallbacksAndLateResultsAreIgnored()throws Exception{
         Host host=new Host();host.stall=true;host.start();host.idle(5);assertTrue(host.runner.isCapturing());
