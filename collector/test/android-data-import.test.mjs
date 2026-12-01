@@ -103,3 +103,28 @@ test('invalid later profile fails before any earlier profile data is written', a
   await assert.rejects(readdir(join(repo, 'collector/data')), { code: 'ENOENT' });
   assert.deepEqual(JSON.parse(await readFile(join(repo, 'data/dedgram-catalog.json'))).profiles, []);
 });
+
+test('verified URL with failed caption preserves raw partial data without promoting panel text or metrics', () => {
+  const f = fixture(), capture = f.entries[0].capture;
+  f.entries[0].status = 'partial';
+  capture.caption_expanded = false;
+  capture.caption = { value: 'Create a reel', error: 'Expanded caption could not be verified as complete.' };
+  capture.url_observation = { source: 'instagram_android_share_copy_link',
+    verification: 'matching_reel_before_and_after_copy', copied_at_epoch_ms: Number(epoch), verified_at_epoch_ms: Number(epoch) + 1000 };
+  const previous = { kind: 'reel', shortcode: 'CODE', url: capture.url, caption: 'Earlier valid caption',
+    likes: { value: 12 }, fetched_at: '2026-11-29T07:00:00.000Z' };
+  const merged = mergePhoneReel(previous, f.entries[0], 'owner', at);
+  assert.equal(merged.status, 'partial');
+  assert.equal(merged.caption, 'Earlier valid caption');
+  assert.equal(merged.likes.value, 12);
+  assert.equal(merged.fetched_at, previous.fetched_at);
+  assert.deepEqual(merged.raw.android_capture, capture);
+  assert.ok(merged.missing.includes('caption'));
+  assert.equal(merged.android_capture_complete, false);
+  assert.deepEqual(mergePhoneReel(merged, f.entries[0], 'owner', at), merged);
+  const fresh = mergePhoneReel(undefined, f.entries[0], 'owner', at);
+  assert.equal(fresh.caption, undefined);
+  assert.equal(fresh.likes, undefined);
+  delete capture.url_observation;
+  assert.throws(() => mergePhoneReel(undefined, f.entries[0], 'owner', at), /lacks verified URL evidence/);
+});

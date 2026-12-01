@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "mmk746072",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-01T05:31:58.282Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-01T05:31:58.282Z",
+  "profile_fetched_at": "2026-12-01T02:43:30.523Z",
+  "item_count": 58,
+  "complete_item_count": 35,
+  "discovery": {
+    "reel": {
+      "count": 58,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-01T03:00:42.929Z"
+    }
+  }
+}

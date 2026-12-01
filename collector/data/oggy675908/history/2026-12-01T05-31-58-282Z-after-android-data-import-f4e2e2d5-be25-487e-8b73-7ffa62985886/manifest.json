@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "oggy675908",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-01T05:31:58.282Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-01T05:31:58.282Z",
+  "profile_fetched_at": "2026-12-01T02:20:20.773Z",
+  "item_count": 38,
+  "complete_item_count": 37,
+  "discovery": {
+    "reel": {
+      "count": 67,
+      "complete": false,
+      "error": "Terminal collection position 37 of 38; every position covered by captures or matched resume boundaries; next action unavailable on repeated stable observations.",
+      "attempted_at": "2026-12-01T02:40:11.397Z"
+    }
+  }
+}

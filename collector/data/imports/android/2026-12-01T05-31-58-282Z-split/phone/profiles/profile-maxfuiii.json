@@ -1,0 +1,127 @@
+{
+  "version": 4,
+  "profile": {
+    "desktop_profile": {
+      "username": "maxfuiii",
+      "url": "https:\/\/www.instagram.com\/maxfuiii\/",
+      "fetched_at": "2026-11-29T10:03:03.726Z",
+      "display_name": null,
+      "bio": "#SPRINKLES 最もバイラルなトッピングアップデートがついに公開されました 思わず目を奪われるカップルモーメントをお届けします!",
+      "posts_count": {
+        "value": 60,
+        "raw": "60",
+        "approximate": false
+      },
+      "posts_count_observed_at": "2026-11-29T10:03:03.726Z",
+      "followers_count": {
+        "value": 31761,
+        "raw": "31,761",
+        "approximate": false,
+        "source": "header_title"
+      },
+      "following_count": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false,
+        "source": "header_text"
+      },
+      "count_evidence": {
+        "followers": {
+          "header": {
+            "value": 31700,
+            "raw": "31.7K",
+            "approximate": true
+          },
+          "exact_title": {
+            "value": 31761,
+            "raw": "31,761",
+            "approximate": false
+          },
+          "metadata": {
+            "value": 128,
+            "raw": "128",
+            "approximate": false
+          }
+        },
+        "following": {
+          "header": {
+            "value": 1,
+            "raw": "1",
+            "approximate": false
+          },
+          "metadata": {
+            "value": 1,
+            "raw": "1",
+            "approximate": false
+          },
+          "conflict": false
+        },
+        "posts": {
+          "header": {
+            "value": 60,
+            "raw": "60",
+            "approximate": false
+          },
+          "metadata": {
+            "value": 60,
+            "raw": "60",
+            "approximate": false
+          }
+        }
+      },
+      "category": null,
+      "ai_generated_profile": true,
+      "profile_picture_url": "https:\/\/instagram.fblr1-7.fna.fbcdn.net\/v\/t51.82787-19\/925732171_17869684677680462_7161321380595335655_n.jpg?_nc_cat=1&ig_cache_key=GEuNLTdOHXYvYnw-AOeBy3TaH2JjbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=nSHbukeW8GMQ7kNvwEqmHjF&_nc_oc=AdoU5LgV-b74-LU9ucEB2oL7AcwzEtnWC0NZMpo4VdsEu1Khv2heilouNMvGmUsJMB7wW57pbyaCkfSXsy6dYHJ_&_nc_zt=24&_nc_ht=instagram.fblr1-7.fna&_nc_gid=xO0Y_c0kE7D-BCFPRbY1HQ&_nc_ss=7b7a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWIDCT6drFF-KawQPNDDFm_Q418fF3WONoxQIkrozx2kg&oe=6B11B075",
+      "date_joined": "November 2026",
+      "account_based_in": "Not shared",
+      "former_usernames_count": null,
+      "raw": {
+        "header_text": "maxfuiii\n60 posts\n31.7K followers\n1 following\nAI-generated profile\n#SPRINKLES 最もバイラルなトッピングアップデートがついに公開されました 思わず目を奪われるカップルモーメントをお届けします!\nFollow\nMessage\n💌",
+        "about_text": "About this account\nmaxfuiii\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nNot shared\nClose",
+        "description": "128 Followers, 1 Following, 60 Posts - @maxfuiii on Instagram: \"#SPRINKLES 最もバイラルなトッピングアップデートがついに公開されました 思わず目を奪われるカップルモーメントをお届けします!\"",
+        "stat_evidence": {
+          "posts": {
+            "label": "",
+            "exact_title": ""
+          },
+          "followers": {
+            "label": "31.7K followers",
+            "exact_title": "31,761"
+          },
+          "following": {
+            "label": "1 following",
+            "exact_title": ""
+          }
+        }
+      },
+      "issues": [],
+      "current_username": "maxfuiii",
+      "username_history": [
+        {
+          "username": "maxfuiii",
+          "role": "current username",
+          "first_seen_at": "2026-11-29T10:03:03.719Z"
+        }
+      ],
+      "username_change_observed_at": null
+    },
+    "desktop_workflow": {
+      "profile_complete": true,
+      "grid_complete": true,
+      "reel_count": 60,
+      "urls_found": 60,
+      "collected": 0,
+      "partial": 0,
+      "failed": 0,
+      "deleted": 0,
+      "review": 0,
+      "pending": 60,
+      "run_status": "complete",
+      "account_status": null,
+      "excluded_from_collection": false
+    },
+    "username": "maxfuiii",
+    "normalized_username": "maxfuiii",
+    "first_seen_at": "2026-11-29T09:56:18.437Z"
+  }
+}

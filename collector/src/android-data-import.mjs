@@ -87,6 +87,31 @@ export function mergePhoneReel(previous, entry, username, importedAt) {
   if (oldAt && Date.parse(oldAt) > Date.parse(captureTime(capture.captured_at))) return previous;
   if (previous?.android_import?.source === source && previous.android_import.phone_status === entry.status
       && same(previous.raw?.android_capture, capture)) return previous;
+  const incompleteIdentityDetails = !capture.caption_expanded || capture.caption?.error
+    || !capture.caption?.value || capture.navigation_error;
+  if (entry.status === 'partial' && incompleteIdentityDetails) {
+    const evidence = capture.url_observation;
+    if (capture.identity_source !== 'instagram_copy_link_verified_reel'
+        || evidence?.verification !== 'matching_reel_before_and_after_copy'
+        || evidence.source !== 'instagram_android_share_copy_link'
+        || !Number.isSafeInteger(evidence.copied_at_epoch_ms)
+        || !Number.isSafeInteger(evidence.verified_at_epoch_ms)
+        || evidence.verified_at_epoch_ms < evidence.copied_at_epoch_ms)
+      throw new Error(`Partial capture lacks verified URL evidence: ${capture.shortcode}`);
+    // URL identity was verified before detail extraction failed. Preserve the failed
+    // observation without promoting captions or metrics from an uncertain panel.
+    const missing = [...new Set([...(previous?.missing || []), 'caption'])];
+    return { ...previous, kind: 'reel', shortcode: capture.shortcode, url: capture.url,
+      status: 'partial', android_capture_complete: false, missing,
+      missing_reasons: { ...previous?.missing_reasons,
+        caption: capture.caption?.error || capture.navigation_error || 'Full caption was not verified.' },
+      last_attempt_at: captureTime(capture.captured_at),
+      last_error: 'Phone detail extraction failed; see raw.android_capture.',
+      extraction_review: 'Verified reel URL; failed detail observations retained without promotion.',
+      android_import: { imported_at: importedAt, captured_at: captureTime(capture.captured_at),
+        phone_status: entry.status, source },
+      raw: { ...previous?.raw, android_capture: structuredClone(capture) } };
+  }
   const next = mergeAndroidCapture(previous || { kind: 'reel', shortcode: capture.shortcode, url: capture.url, status: 'pending' },
     capture, { ...entry, expected_account: username }, importedAt);
   next.android_import.source = source;

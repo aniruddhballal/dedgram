@@ -1,0 +1,32 @@
+{
+  "reel": {
+    "items": [],
+    "complete": false,
+    "error": "Capture session ended; scan is partial.",
+    "attempted_at": "2026-12-01T05:18:08.297Z",
+    "android_analysis": {
+      "status": "partial",
+      "phase": "stopped",
+      "username": "dexter.aep8",
+      "started_at_epoch_ms": 1796102283807,
+      "updated_at_epoch_ms": 1796102288297,
+      "saved_count": 0,
+      "reused_count": 0,
+      "fresh_capture_count": 0,
+      "captured_count": 0,
+      "reels_with_errors": 0,
+      "profile_complete": true,
+      "scan_complete": false,
+      "total_reels": null,
+      "detail": "Capture session ended; scan is partial.",
+      "captured_shortcodes": [],
+      "visited_positions": [],
+      "url_verified_positions": [],
+      "boundary_skipped_positions": [],
+      "resume_blocks": [],
+      "resume_error": null,
+      "pending_resume": null,
+      "coverage_verification": "per_reel_url"
+    }
+  }
+}

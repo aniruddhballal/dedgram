@@ -1,0 +1,32 @@
+{
+  "reel": {
+    "items": [],
+    "complete": false,
+    "error": "Reel URL was not verified; traversal stopped.",
+    "attempted_at": "2026-12-01T05:01:04.338Z",
+    "android_analysis": {
+      "status": "partial",
+      "phase": "stopped",
+      "username": "trevor.100k",
+      "started_at_epoch_ms": 1796101240441,
+      "updated_at_epoch_ms": 1796101264338,
+      "saved_count": 0,
+      "reused_count": 0,
+      "fresh_capture_count": 0,
+      "captured_count": 0,
+      "reels_with_errors": 0,
+      "profile_complete": true,
+      "scan_complete": false,
+      "total_reels": null,
+      "detail": "Reel URL was not verified; traversal stopped.",
+      "captured_shortcodes": [],
+      "visited_positions": [],
+      "url_verified_positions": [],
+      "boundary_skipped_positions": [],
+      "resume_blocks": [],
+      "resume_error": null,
+      "pending_resume": null,
+      "coverage_verification": "per_reel_url"
+    }
+  }
+}

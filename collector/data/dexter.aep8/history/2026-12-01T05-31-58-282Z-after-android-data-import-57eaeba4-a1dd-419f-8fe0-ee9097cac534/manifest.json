@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "dexter.aep8",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-01T05:31:58.282Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-01T05:31:58.282Z",
+  "profile_fetched_at": "2026-12-01T05:18:00.944Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 0,
+      "complete": false,
+      "error": "Capture session ended; scan is partial.",
+      "attempted_at": "2026-12-01T05:18:08.297Z"
+    }
+  }
+}

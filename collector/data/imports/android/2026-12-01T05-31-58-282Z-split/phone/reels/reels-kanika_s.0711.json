@@ -1,0 +1,1388 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUE83IBAWD\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUE83IBAWD",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUE83IBAWD\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946049696,
+          "verified_at_epoch_ms": 1795946051631,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "kanika_s.0711",
+        "captured_at": "1795946047895",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 8,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 235106,
+          "error": null
+        },
+        "shares": {
+          "value": 1,
+          "error": null
+        },
+        "reposts": {
+          "value": 100,
+          "error": null
+        },
+        "saves": {
+          "value": 151,
+          "error": null
+        },
+        "date_posted": {
+          "value": "4 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#トムとジェリーが繰り広げる",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "4 hours ago",
+          "observed_at": "2026-11-29T09:54:13.224Z",
+          "observed_at_epoch_ms": 1795946053224,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946047895",
+      "updated_at": 1795946056465
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTjSlQTngL\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgTjSlQTngL",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTjSlQTngL\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946066079,
+          "verified_at_epoch_ms": 1795946068028,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "kanika_s.0711",
+        "captured_at": "1795946064434",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 15,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 129376,
+          "error": null
+        },
+        "shares": {
+          "value": 193,
+          "error": null
+        },
+        "reposts": {
+          "value": 175,
+          "error": null
+        },
+        "saves": {
+          "value": 181,
+          "error": null
+        },
+        "date_posted": {
+          "value": "9 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#トムとジェリーが繰り広げる",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "9 hours ago",
+          "observed_at": "2026-11-29T09:54:29.565Z",
+          "observed_at_epoch_ms": 1795946069565,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946064434",
+      "updated_at": 1795946073127
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgRoI2bNfo5\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgRoI2bNfo5",
+        "url": "https:\/\/www.instagram.com\/reel\/DgRoI2bNfo5\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946083299,
+          "verified_at_epoch_ms": 1795946085417,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "kanika_s.0711",
+        "captured_at": "1795946081614",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 42,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1940892,
+          "error": null
+        },
+        "shares": {
+          "value": 1089,
+          "error": null
+        },
+        "reposts": {
+          "value": 973,
+          "error": null
+        },
+        "saves": {
+          "value": 1305,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#トムとジェリーが繰り広げる",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-11-29T09:54:46.691Z",
+          "observed_at_epoch_ms": 1795946086691,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946081614",
+      "updated_at": 1795946090467
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgRm6MhtDJE\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgRm6MhtDJE",
+        "url": "https:\/\/www.instagram.com\/reel\/DgRm6MhtDJE\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946100626,
+          "verified_at_epoch_ms": 1795946102318,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946098908,
+            "confirmed_at": 1795946104352,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946098908,
+            "confirmed_at": 1795946104352,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946098908,
+            "confirmed_at": 1795946104352,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946098908,
+            "confirmed_at": 1795946104352,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "kanika_s.0711",
+        "captured_at": "1795946098895",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2916,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "✨\n#28november #29november #explore #trending #fyp",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-11-29T09:55:03.661Z",
+          "observed_at_epoch_ms": 1795946103661,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946098895",
+      "updated_at": 1795946107164
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgRM8hbuIxu\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgRM8hbuIxu",
+        "url": "https:\/\/www.instagram.com\/reel\/DgRM8hbuIxu\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946116979,
+          "verified_at_epoch_ms": 1795946118751,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "kanika_s.0711",
+        "captured_at": "1795946115027",
+        "likes": {
+          "value": 1967,
+          "error": null
+        },
+        "comments": {
+          "value": 4,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 151757,
+          "error": null
+        },
+        "shares": {
+          "value": 35,
+          "error": null
+        },
+        "reposts": {
+          "value": 42,
+          "error": null
+        },
+        "saves": {
+          "value": 45,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#トムとジェリーが繰り広げる",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-11-29T09:55:20.231Z",
+          "observed_at_epoch_ms": 1795946120231,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795946115027",
+      "updated_at": 1795946123427
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgRMg5UPTT0\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgRMg5UPTT0",
+        "url": "https:\/\/www.instagram.com\/reel\/DgRMg5UPTT0\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946133370,
+          "verified_at_epoch_ms": 1795946135420,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "kanika_s.0711",
+        "captured_at": "1795946131718",
+        "likes": {
+          "value": 4158,
+          "error": null
+        },
+        "comments": {
+          "value": 6,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 225607,
+          "error": null
+        },
+        "shares": {
+          "value": 41,
+          "error": null
+        },
+        "reposts": {
+          "value": 91,
+          "error": null
+        },
+        "saves": {
+          "value": 84,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#トムとジェリーが繰り広げる",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-11-29T09:55:36.760Z",
+          "observed_at_epoch_ms": 1795946136761,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795946131718",
+      "updated_at": 1795946140595
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgPkZvAhCKJ\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgPkZvAhCKJ",
+        "url": "https:\/\/www.instagram.com\/reel\/DgPkZvAhCKJ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946151017,
+          "verified_at_epoch_ms": 1795946152841,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946149263,
+            "confirmed_at": 1795946154944,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946149263,
+            "confirmed_at": 1795946154944,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946149263,
+            "confirmed_at": 1795946154944,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946149263,
+            "confirmed_at": 1795946154944,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "kanika_s.0711",
+        "captured_at": "1795946149250",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3733,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "✨\n#27november #28november #explore #trending #fyp",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-11-29T09:55:54.250Z",
+          "observed_at_epoch_ms": 1795946154250,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946149250",
+      "updated_at": 1795946157211
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgOuS6HhpGa\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgOuS6HhpGa",
+        "url": "https:\/\/www.instagram.com\/reel\/DgOuS6HhpGa\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946166761,
+          "verified_at_epoch_ms": 1795946168521,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946165052,
+            "confirmed_at": 1795946170496,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946165052,
+            "confirmed_at": 1795946170496,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946165052,
+            "confirmed_at": 1795946170496,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946165052,
+            "confirmed_at": 1795946170496,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "kanika_s.0711",
+        "captured_at": "1795946165023",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 4371,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "✨\n#27november #28november #explore #trending #fyp",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-11-29T09:56:09.880Z",
+          "observed_at_epoch_ms": 1795946169880,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946165023",
+      "updated_at": 1795946173052
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgMlDUjJThT\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgMlDUjJThT",
+        "url": "https:\/\/www.instagram.com\/reel\/DgMlDUjJThT\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946183225,
+          "verified_at_epoch_ms": 1795946185082,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946181118,
+            "confirmed_at": 1795946187110,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946181118,
+            "confirmed_at": 1795946187110,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946181118,
+            "confirmed_at": 1795946187110,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "kanika_s.0711",
+        "captured_at": "1795946181103",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 4364,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "✨\n#26november #27november #explore #trending #fyp",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-11-29T09:56:26.463Z",
+          "observed_at_epoch_ms": 1795946186464,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946181103",
+      "updated_at": 1795946189472
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgK93BlPlfW\/",
+      "expected_account": "kanika_s.0711",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgK93BlPlfW",
+        "url": "https:\/\/www.instagram.com\/reel\/DgK93BlPlfW\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946199328,
+          "verified_at_epoch_ms": 1795946201290,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946197752,
+            "confirmed_at": 1795946203352,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946197752,
+            "confirmed_at": 1795946203352,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "kanika_s.0711",
+        "captured_at": "1795946197734",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 6121,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "4 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "✨\n#25november #26november #explore #trending #fyp",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "4 days ago",
+          "observed_at": "2026-11-29T09:56:42.667Z",
+          "observed_at_epoch_ms": 1795946202667,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946197734",
+      "updated_at": 1795946205982
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Df90FrszneY\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Df90FrszneY",
+        "url": "https:\/\/www.instagram.com\/reel\/Df90FrszneY\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946216170,
+          "verified_at_epoch_ms": 1795946217984,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946214334,
+            "confirmed_at": 1795946219899,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946214334,
+            "confirmed_at": 1795946219899,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946214334,
+            "confirmed_at": 1795946219899,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946214334,
+            "confirmed_at": 1795946219899,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "kanika_s.0711",
+        "captured_at": "1795946214313",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 4724,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 November",
+          "error": null
+        },
+        "caption": {
+          "value": "✨\n#20november #21november #explore #trending #fyp",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 November",
+          "observed_at": "2026-11-29T09:56:59.230Z",
+          "observed_at_epoch_ms": 1795946219230,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946214313",
+      "updated_at": 1795946222185
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Df6TCI7BW8K\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Df6TCI7BW8K",
+        "url": "https:\/\/www.instagram.com\/reel\/Df6TCI7BW8K\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946232380,
+          "verified_at_epoch_ms": 1795946234024,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946230460,
+            "confirmed_at": 1795946236031,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946230460,
+            "confirmed_at": 1795946236031,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "kanika_s.0711",
+        "captured_at": "1795946230442",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 8129,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "19 November",
+          "error": null
+        },
+        "caption": {
+          "value": "✨\n#19november #20november #explore #trending #fyp",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "19 November",
+          "observed_at": "2026-11-29T09:57:15.353Z",
+          "observed_at_epoch_ms": 1795946235354,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946230442",
+      "updated_at": 1795946238595
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Df4piahP9Cy\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Df4piahP9Cy",
+        "url": "https:\/\/www.instagram.com\/reel\/Df4piahP9Cy\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946249171,
+          "verified_at_epoch_ms": 1795946250786,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946247351,
+            "confirmed_at": 1795946252786,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946247351,
+            "confirmed_at": 1795946252786,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946247351,
+            "confirmed_at": 1795946252786,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "kanika_s.0711",
+        "captured_at": "1795946247316",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 8526,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "18 November",
+          "error": null
+        },
+        "caption": {
+          "value": "✨\n#18november #19november #explore #trending #fyp",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "18 November",
+          "observed_at": "2026-11-29T09:57:32.104Z",
+          "observed_at_epoch_ms": 1795946252104,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946247316",
+      "updated_at": 1795946255502
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DftTdQZhptr\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DftTdQZhptr",
+        "url": "https:\/\/www.instagram.com\/reel\/DftTdQZhptr\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946266466,
+          "verified_at_epoch_ms": 1795946268310,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795946264463,
+            "confirmed_at": 1795946270387,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "kanika_s.0711",
+        "captured_at": "1795946264453",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 14026,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "14 November",
+          "error": null
+        },
+        "caption": {
+          "value": "✨\n#14november #15november #explore #trending #fyp",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "14 November",
+          "observed_at": "2026-11-29T09:57:49.697Z",
+          "observed_at_epoch_ms": 1795946269697,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1795946264453",
+      "updated_at": 1795946274484
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DeQkeKOzLhA\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DeQkeKOzLhA",
+        "url": "https:\/\/www.instagram.com\/reel\/DeQkeKOzLhA\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946285403,
+          "verified_at_epoch_ms": 1795946287415,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "kanika_s.0711",
+        "captured_at": "1795946283574",
+        "likes": {
+          "value": 1694,
+          "error": null
+        },
+        "comments": {
+          "value": 9,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 107162,
+          "error": null
+        },
+        "shares": {
+          "value": 1366,
+          "error": null
+        },
+        "reposts": {
+          "value": 33,
+          "error": null
+        },
+        "saves": {
+          "value": 47,
+          "error": null
+        },
+        "date_posted": {
+          "value": "9 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "9 October",
+          "observed_at": "2026-11-29T09:58:08.827Z",
+          "observed_at_epoch_ms": 1795946288828,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795946283574",
+      "updated_at": 1795946293282
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dd_9a_UTGdZ\/",
+      "expected_account": "kanika_s.0711",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dd_9a_UTGdZ",
+        "url": "https:\/\/www.instagram.com\/reel\/Dd_9a_UTGdZ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795946303933,
+          "verified_at_epoch_ms": 1795946305972,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "kanika_s.0711",
+        "captured_at": "1795946301985",
+        "likes": {
+          "value": 60836,
+          "error": null
+        },
+        "comments": {
+          "value": 578,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2550348,
+          "error": null
+        },
+        "shares": {
+          "value": 65178,
+          "error": null
+        },
+        "reposts": {
+          "value": 420,
+          "error": null
+        },
+        "saves": {
+          "value": 2193,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 October",
+          "observed_at": "2026-11-29T09:58:27.355Z",
+          "observed_at_epoch_ms": 1795946307355,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795946301985",
+      "updated_at": 1795946311088
+    }
+  ]
+}

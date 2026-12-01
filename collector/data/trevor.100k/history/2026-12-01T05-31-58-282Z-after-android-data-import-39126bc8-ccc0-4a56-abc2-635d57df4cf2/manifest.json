@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "trevor.100k",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-01T05:31:58.282Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-01T05:31:58.282Z",
+  "profile_fetched_at": "2026-12-01T04:58:54.828Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 0,
+      "complete": false,
+      "error": "Reel URL was not verified; traversal stopped.",
+      "attempted_at": "2026-12-01T05:01:04.338Z"
+    }
+  }
+}
