@@ -178,6 +178,26 @@ public final class ProfileStore {
             return false;
         }
     }
+
+    /** Permanently excludes an account Instagram has explicitly reported as unavailable. */
+    public static boolean markAccountUnavailable(Context context,String username,String reason){
+        synchronized(LOCK){
+            List<Profile> profiles=read(context);if(readFailed)return false;
+            for(int i=0;i<profiles.size();i++){
+                Profile p=profiles.get(i);if(!p.normalizedUsername.equals(normalizeUsername(username)))continue;
+                try{
+                    JSONObject details=new JSONObject(p.details.toString());
+                    details.put("excluded_from_collection",true)
+                            .put("account_status","unavailable")
+                            .put("batch_issue",reason)
+                            .put("batch_issue_at",System.currentTimeMillis());
+                    profiles.set(i,new Profile(p.username,p.normalizedUsername,p.firstSeenAt,details));
+                    return write(context,profiles);
+                }catch(JSONException error){return false;}
+            }
+            return false;
+        }
+    }
     public static boolean saveCount(Context context,String username,int count,String evidence){
         if(count<0)return false;
         synchronized(LOCK){

@@ -58,6 +58,12 @@ public final class ProfileAccessibilityExtractor {
             return username.equals(expected) && header!=null && tree.id("profile_header_metrics_full_width")!=null
                     && tree.id("profile_header_actions_top_row")!=null && header.bounds.top>=0;
         }
+        public boolean isUnavailableProfile() {
+            String text=tree.textTree().toLowerCase(Locale.ROOT);
+            return text.matches("(?s).*\\b(?:user|profile|account)\\s+(?:does\\s+not\\s+exist|doesn't\\s+exist|isn't\\s+available|is\\s+unavailable)\\b.*")
+                    || text.matches("(?s).*\\buser\\s+not\\s+found\\b.*")
+                    || text.matches("(?s).*\\bpage\\s+is\\s+not\\s+available\\b.*");
+        }
         public boolean isAbout(String expected) {
             Node title=tree.id("action_bar_title");
             return title!=null && title.text.equalsIgnoreCase("About this account")

@@ -78,6 +78,14 @@ public final class DirectAnalysisBatchRunner {
                 root.recycle();host.progress("Stopped at @"+name+": Instagram access blocked");stop();host.stopSession();return;
             }
             ProfileAccessibilityExtractor.Snapshot snapshot=ProfileAccessibilityExtractor.snapshot(root);
+            if(snapshot.isUnavailableProfile()){
+                root.recycle();
+                if(!ProfileStore.markAccountUnavailable(context,name,"Instagram reported that this profile does not exist or is unavailable.")){
+                    host.progress("Storage failed; batch stopped");stop();host.stopSession();return;
+                }
+                host.progress((index+1)+" / "+names.size()+" Â· Excluded unavailable @"+name);
+                index++;handler.postDelayed(this::next,800);return;
+            }
             String fingerprint=snapshot.isHeader(name)?snapshot.headerText():"";
             root.recycle();
             stableReads=!fingerprint.isEmpty()&&fingerprint.equals(stable)?stableReads+1:0;

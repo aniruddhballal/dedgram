@@ -63,6 +63,7 @@ public final class MainActivity extends Activity {
     private boolean keyboardVisible;
     private int scrollBeforeKeyboard;
     private ProfileWorkflowState.Stage stageFilter;
+    private boolean workFilter=true;
     private boolean analysisReadyFilter;
     private boolean countNeededFilter;
     private ProfileWorkflowState.Issue issueFilter;
@@ -875,7 +876,7 @@ public final class MainActivity extends Activity {
 
         String query=normalizeSearchQuery(searchInput==null?"":searchInput.getText().toString().trim().toLowerCase(Locale.ROOT));
         List<Profile> matches=filteredProfiles();
-        if(filterSummary!=null)filterSummary.setText((analysisReadyFilter?"Account analysis ready":countNeededFilter?"Reel count missing":stageFilter==null?"All work":stageLabel(stageFilter))+" · "+(issueFilter==null?"All issues":issueLabel(issueFilter))+" · "+orderLabel());
+        if(filterSummary!=null)filterSummary.setText((workFilter?"Unfinished work":analysisReadyFilter?"Account analysis ready":countNeededFilter?"Reel count missing":stageFilter==null?"All work":stageLabel(stageFilter))+" · "+(issueFilter==null?"All issues":issueLabel(issueFilter))+" · "+orderLabel());
 
         if (profileCount != null) {
             if (query.isEmpty()&&stageFilter==null&&!analysisReadyFilter&&!countNeededFilter&&issueFilter==null) {
@@ -917,8 +918,9 @@ public final class MainActivity extends Activity {
         List<Profile> result=new ArrayList<>();
         for(Profile profile:loadedProfiles){
             ProfileWorkflowState state=ProfileWorkflowState.of(profile,catalogQueue);
+            if(workFilter&&stageFilter==null&&(state.stage==ProfileWorkflowState.Stage.COMPLETE||state.stage==ProfileWorkflowState.Stage.EXCLUDED))continue;
             if(stageFilter!=null&&state.stage!=stageFilter)continue;
-            if(analysisReadyFilter&&(state.stage==ProfileWorkflowState.Stage.PROFILE||state.stage==ProfileWorkflowState.Stage.COMPLETE||state.stage==ProfileWorkflowState.Stage.EXCLUDED))continue;
+            if(stageFilter==null&&analysisReadyFilter&&(state.stage==ProfileWorkflowState.Stage.PROFILE||state.stage==ProfileWorkflowState.Stage.COMPLETE||state.stage==ProfileWorkflowState.Stage.EXCLUDED))continue;
             if(countNeededFilter&&(state.reelCount>=0||state.stage==ProfileWorkflowState.Stage.PROFILE||!state.canRunInBatch()))continue;
             if(issueFilter!=null&&state.issue!=issueFilter)continue;
             String searchable=("@"+profile.username+" "+profile.normalizedUsername+" instagram.com/"+profile.normalizedUsername+"/").toLowerCase(Locale.ROOT);
@@ -947,6 +949,7 @@ public final class MainActivity extends Activity {
     private void showCatalogFilters(){
         List<String> labels=new ArrayList<>();List<Runnable> actions=new ArrayList<>();
         labels.add("Work · All ("+loadedProfiles.size()+")");actions.add(()->{stageFilter=null;analysisReadyFilter=false;countNeededFilter=false;});
+        actions.set(0,()->{workFilter=false;stageFilter=null;analysisReadyFilter=false;countNeededFilter=false;});
         int ready=0,counts=0;
         for(Profile profile:loadedProfiles){ProfileWorkflowState state=ProfileWorkflowState.of(profile,catalogQueue);
             if(state.stage!=ProfileWorkflowState.Stage.PROFILE&&state.stage!=ProfileWorkflowState.Stage.COMPLETE&&state.stage!=ProfileWorkflowState.Stage.EXCLUDED)ready++;

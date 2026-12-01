@@ -74,6 +74,14 @@ public final class ProfileBatchRunner {
                 root.recycle();host.progress("Stopped at @"+name+": "+(block==null?"Instagram access gate":block));stop();host.stopSession();return;
             }
             ProfileAccessibilityExtractor.Snapshot profile=ProfileAccessibilityExtractor.snapshot(root);
+            if(profile.isUnavailableProfile()){
+                root.recycle();
+                if(!ProfileStore.markAccountUnavailable(context,name,"Instagram reported that this profile does not exist or is unavailable.")){
+                    host.progress("Storage failed; batch stopped");stop();host.stopSession();return;
+                }
+                host.progress((index+1)+" / "+usernames.size()+" Â· Excluded unavailable @"+name);
+                index++;handler.postDelayed(this::next,800);return;
+            }
             boolean valid=profile.isHeader(name);
             String fingerprint=valid?profile.headerText():"";
             root.recycle();
