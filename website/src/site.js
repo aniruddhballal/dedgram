@@ -207,19 +207,30 @@ if (timelineData) {
   const datasets = JSON.parse(timelineData.textContent);
   let mode = 'reels';
   const format = (value) => new Intl.NumberFormat('en-IN').format(value);
-  const labelDate = (day) => new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${day}T00:00:00Z`));
+  const formatHoverDate = (day) => {
+    const [year, month, date = '01'] = day.split('-');
+    return `${date.padStart(2, '0')}-${month.padStart(2, '0')}-${year}`;
+  };
+  const labelDate = formatHoverDate;
   const render = (range) => {
     const data = datasets[mode].map(([day, count]) => ({ day, count }));
     const end = data.at(-1).day;
     const filtered = range === 'all' ? data : data.filter((item) => item.day >= new Date(new Date(`${end}T00:00:00Z`).getTime() - Number(range) * 86400000).toISOString().slice(0, 10));
     const max = Math.max(...filtered.map((item) => item.count), 1);
-    const points = filtered.map((item, index) => ({ ...item, x: 60 + index / Math.max(filtered.length - 1, 1) * 840, y: 220 - item.count / max * 170 }));
+    // Zero-value days are still part of the source data, but rendering every
+    // one as a marker creates a heavy false baseline over long ranges.
+    const visible = filtered.map((item, index) => ({ ...item, sourceIndex: index })).filter((item) => item.count > 0);
+    const points = visible.map((item) => ({ ...item, x: 60 + item.sourceIndex / Math.max(filtered.length - 1, 1) * 840, y: 220 - item.count / max * 170 }));
     line.setAttribute('d', points.map((point, index) => `${index ? 'L' : 'M'}${point.x.toFixed(1)},${point.y.toFixed(1)}`).join(' '));
-    pointsLayer.innerHTML = points.map((point) => `<circle class="timeline-point" cx="${point.x.toFixed(1)}" cy="${point.y.toFixed(1)}" r="${point.count ? 4 : 2}" tabindex="0" data-day="${point.day}" data-count="${point.count}"></circle>`).join('');
-    const labelDate = (day) => new Intl.DateTimeFormat('en-IN', { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${day}T00:00:00Z`));
+    pointsLayer.innerHTML = points.map((point) => `<circle class="timeline-point" cx="${point.x.toFixed(1)}" cy="${point.y.toFixed(1)}" r="${point.count ? 2 : 1.5}" tabindex="0" data-day="${point.day}" data-count="${point.count}"><title>${formatHoverDate(point.day)}: ${point.count}</title></circle>`).join('');
+    const axisLabelDate = (day) => new Intl.DateTimeFormat('en-IN', { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${day}T00:00:00Z`));
     const tickCount = range === '30' ? 5 : range === '90' ? 6 : range === '180' ? 6 : 8;
-    const tickPoints = Array.from({ length: Math.min(tickCount, points.length) }, (_, index) => points[Math.round(index * (points.length - 1) / Math.max(Math.min(tickCount, points.length) - 1, 1))]);
-    labelsLayer.innerHTML = tickPoints.map((point) => `<text class="timeline-x-label" x="${point.x.toFixed(1)}" y="258">${labelDate(point.day)}</text>`).join('');
+    const tickPoints = Array.from({ length: Math.min(tickCount, filtered.length) }, (_, index) => {
+      const sourceIndex = Math.round(index * (filtered.length - 1) / Math.max(Math.min(tickCount, filtered.length) - 1, 1));
+      const point = filtered[sourceIndex];
+      return { ...point, x: 60 + sourceIndex / Math.max(filtered.length - 1, 1) * 840 };
+    });
+    labelsLayer.innerHTML = tickPoints.map((point) => `<text class="timeline-x-label" x="${point.x.toFixed(1)}" y="258">${axisLabelDate(point.day)}</text>`).join('');
     gridLayer.innerHTML = [0, .5, 1].map((ratio) => `<line class="timeline-grid-line" x1="60" y1="${220 - ratio * 170}" x2="900" y2="${220 - ratio * 170}"></line><text class="timeline-y-label" x="45" y="${225 - ratio * 170}">${format(Math.round(max * ratio))}</text>`).join('');
     chart.querySelectorAll('.timeline-point').forEach((point) => {
       const show = () => { const unit = mode === 'profiles' ? 'profile' : mode === 'average' ? 'reels / profile' : 'reel'; tooltip.textContent = `${labelDate(point.dataset.day)} · ${format(Number(point.dataset.count))} ${unit}${mode === 'average' || Number(point.dataset.count) === 1 ? '' : 's'}${mode === 'reels' ? ' posted' : ''}`; };
