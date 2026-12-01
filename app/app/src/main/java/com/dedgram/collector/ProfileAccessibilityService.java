@@ -491,6 +491,12 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                                 .put("verification","matching_reel_before_and_after_copy").put("tracking_parameters_removed",true);
                     }catch(Exception invalid){reel.url="";reel.shortcode="";reel.urlError="Copied reel URL was invalid.";}
                 }
+                if(error!=null && error.toLowerCase(java.util.Locale.ROOT).contains("rate_limited")){
+                    reel.navigationError=error;reel.captureStage="access_gate";saveReel(reel);
+                    if(completeAnalysis!=null && completeAnalysis.isRunning())completeAnalysis.cancel("Instagram requires attention: rate_limited");
+                    else stopCaptureSession();
+                    return;
+                }
                 if((!returned || reel.urlError!=null) && completeAnalysis!=null
                         && completeAnalysis.resumeBoundaryFailed(error==null?"Reel link could not be verified":error))return;
                 if(!returned){reel.navigationError=error;reel.captureStage="url_failed";saveReel(reel);return;}

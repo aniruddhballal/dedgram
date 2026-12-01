@@ -104,8 +104,8 @@ public final class ReelAccessibilityExtractor {
         public String queueIssue() {
             // Throttling takes priority even when a warning is also present.
             for (Entry e : entries) {
-                String t=e.display().trim().toLowerCase(Locale.ROOT);
-                if(t.matches(".*(?:http\\s*429|429.*too many requests|too many requests|please wait a few minutes|try again later).*"))return "rate_limited";
+                String t=e.display().trim().toLowerCase(Locale.ROOT).replace("\u2019", "'");
+                if(t.contains("this action could not be completed")||t.contains("this action couldn't be completed")||t.contains("could not complete this action")||t.contains("couldn't complete this action")||t.matches(".*(?:http\\s*429|429.*too many requests|too many requests|please wait a few minutes|try again later).*"))return "rate_limited";
             }
             for (Entry e : entries) {
                 String t=e.display().trim().toLowerCase(Locale.ROOT).replace("\u2019", "'").replaceAll("[.!]+$", "");

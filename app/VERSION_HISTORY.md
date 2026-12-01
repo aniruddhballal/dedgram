@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.16 - Stop immediately on Instagram action rate limits
+
+Instagram post-copy warning messages, including "This action could not/couldn't be completed" and "Try again later," are classified as rate limits. URL capture checks for that warning while waiting for the clipboard and stops the entire analysis before returning, retrying or advancing.
+
+Validation: all 205 debug unit tests pass.
+
 ## 3.1.15 - Safely activate non-clickable Copy-link labels
 
 When Instagram exposes Copy link as a non-clickable semantic label, URL capture may activate only its nearest tightly bounded clickable tile inside `direct_external_reshare_row`. The whole row, reel viewer, mixed-action containers and unrelated ancestors are rejected, preventing Camera, Audio or Create actions while retaining URL extraction.

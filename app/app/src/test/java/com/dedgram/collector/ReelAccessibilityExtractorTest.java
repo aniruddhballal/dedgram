@@ -210,6 +210,13 @@ public final class ReelAccessibilityExtractorTest {
         assertFalse(ReelAccessibilityExtractor.snapshot(root).continueSensitiveReel());
     }
 
+    @Test public void actionCompletionWarningIsRateLimit() {
+        AccessibilityNodeInfo root=node(INSTAGRAM,"This action couldn't be completed. Please try again later.",false);
+        assertEquals("rate_limited",ReelAccessibilityExtractor.snapshot(root).queueIssue());
+        root.setText("This action could not be completed. Please try again later.");
+        assertEquals("rate_limited",ReelAccessibilityExtractor.snapshot(root).queueIssue());
+    }
+
     private static AccessibilityNodeInfo reel(String packageName) {
         AccessibilityNodeInfo root = node(packageName, "", false);
         shadowOf(root).addChild(node(packageName, "like", false));

@@ -48,6 +48,14 @@ public final class ReelLinkCapture {
         if(!copied){error="The visible Copy link control could not be activated.";attempts=0;later(this::returned);return;}
         host.clipboard(copiedAt,(link,failure)->{
             if(!running)return;
+            if(failure!=null){
+                AccessibilityNodeInfo state=host.root();
+                String issue=null;
+                if(state!=null){issue=ReelAccessibilityExtractor.snapshot(state).queueIssue();state.recycle();}
+                if("rate_limited".equals(issue)){
+                    finish(null,"Instagram requires attention: rate_limited",false);return;
+                }
+            }
             url=link;error=failure;attempts=0;later(this::returned);
         });
     }
