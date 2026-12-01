@@ -12,6 +12,10 @@ if (versionParts.size() != 3 || versionParts.any { !it.isInteger() }) {
     throw new GradleException("VERSION must contain a semantic version such as 2.2.0")
 }
 def appVersionCode = versionParts[0].toInteger() * 10000 + versionParts[1].toInteger() * 100 + versionParts[2].toInteger()
+def stableDebugKeystore = file('debug.keystore')
+if (!stableDebugKeystore.exists()) {
+    throw new GradleException('Missing app/debug.keystore. Restore the persistent Dedgram signing keystore before building an installable APK; refusing to generate a new key.')
+}
 
 android {
     namespace 'com.dedgram.collector'
@@ -27,6 +31,17 @@ android {
         targetSdk 36
         versionCode appVersionCode
         versionName appVersion
+    }
+
+    // Keep this file local and backed up, like mp3fy's android/app/debug.keystore.
+    // A changing debug key makes Android reject an otherwise valid in-place update.
+    signingConfigs {
+        debug {
+            storeFile stableDebugKeystore
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
     }
 
     buildTypes {

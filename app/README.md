@@ -16,7 +16,7 @@ Caption, metrics, Share/Copy link and pre-scroll steps now inspect visible acces
 
 Regression coverage includes fresh profiles, new reels around saved complete blocks, partial captures splitting reusable blocks, position changes, counter changes, growing loaded inventories and rate-limit batch termination. All 202 unit tests and an optimized build pass. The changes have not been verified in a new live phone run; the connected phone was left untouched during this work.
 
-## Current release: 3.1.10
+## Current release: 3.1.12
 
 The profile workspace defaults to unfinished work. Profiles explicitly reported unavailable by Instagram are excluded from subsequent collection while earlier data remains saved. Filters can expose excluded and completed accounts when needed.
 
@@ -157,13 +157,13 @@ Debug, optimized preview, and optimized release APKs are written under:
 app/build/outputs/apk/
 ```
 
-Optimized APKs are the default delivery format for Android apps in this repository. The preview build enables R8 code shrinking and resource shrinking, is non-debuggable, and uses the generated debug signing key. An in-place upgrade requires the same signing certificate as the installed app; a newly generated key on another machine may differ even though the package identity is unchanged. A successful preview build also refreshes the repository artifact at `app/dedgram.apk`. Debug builds are reserved for development and tests. To install the optimized preview build on a connected device:
+Optimized APKs are the default delivery format for Android apps in this repository. The preview build enables R8 code shrinking and resource shrinking, is non-debuggable, and uses the persistent project-local `app/debug.keystore`, matching mp3fy's release workflow. The keystore is intentionally ignored by Git; keep a secure backup and copy that same file when building on another machine. Gradle fails if it is missing instead of silently generating a different signing key. A successful preview build also refreshes the repository artifact at `app/dedgram.apk`. Debug builds are reserved for development and tests. To install the optimized preview build on a connected device:
 
 ```powershell
-adb install -r app\build\outputs\apk\preview\app-preview.apk
+adb install -r -d app\build\outputs\apk\preview\app-preview.apk
 ```
 
-On Linux/macOS, use `bash gradlew` instead of `.\gradlew.bat`; the equivalent install command from `app/` is `adb install -r app/build/outputs/apk/preview/app-preview.apk`.
+On Linux/macOS, use `bash gradlew` instead of `.\gradlew.bat`; the equivalent install command from `app/` is `adb install -r -d app/build/outputs/apk/preview/app-preview.apk`.
 
 If signing certificates differ, first copy and verify the whole phone workspace before uninstalling. `Documents/dedgram` survives app removal, but app settings and its persisted folder grant do not. Reinstall, reconnect that exact folder in the document picker, and verify the restored profile/reel counts. Reinstalling an APK can cause Android to reset the accessibility-service toggle. Upgrades remove the general overlay permission; the current app does not use a previous overlay grant. If a prepared run does not start after reinstalling, check dedgram in Accessibility settings again.
 
