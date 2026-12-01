@@ -2,6 +2,14 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.11 - Verify reel position across Copy link and stop on phone rate limits
+
+Fixed post-copy identity comparison rejecting a stable reel when live engagement counters changed. Unchanged account, caption and collection position now confirm return when position metadata exists; absent position metadata retains strict signature verification. Loading/unavailable return states get bounded settling retries. Paging tolerates a changed loaded collection size at the same verified position without treating a partial inventory as a complete scan.
+
+Added access-gate checks during Share, caption, metrics and pre-scroll processing. Rate-limit reasons survive navigation failure reporting so the direct-account batch stops its session instead of continuing to another profile. Warning dialogs are not dismissed by these steps. Existing Copy link tile restrictions and camera/audio navigation protections remain unchanged.
+
+Validation: 202 unit tests pass, including new-top/saved-block/partial/new-end coverage, fresh-account capture, changed counter and position checks, growing collection metadata, and rate-limit termination. Optimized assembly passes. No phone interaction or installation was performed; the exact stop reason of the latest reported live run remains unverified without its saved checkpoint.
+
 ## 3.1.7 - Find offscreen Copy link in the Instagram Share sheet
 
 Reel URL capture now searches the Share sheet's horizontal action row in both directions for the labeled Copy link control. The action order is not assumed. The URL still requires a fresh clipboard observation and matching reel before and after copying. Version code is 30107.

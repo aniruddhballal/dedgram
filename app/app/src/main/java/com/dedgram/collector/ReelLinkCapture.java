@@ -12,17 +12,23 @@ public final class ReelLinkCapture {
         void finished(String url,String error,boolean returned,long copiedAt);
     }
     private final Host host;private final Handler handler;private final String expected;
-    private boolean running=true;private int attempts;private String previous="",url,error;private long copiedAt;
+    private boolean running=true;private int attempts;private String url,error;private long copiedAt;
     public ReelLinkCapture(Handler handler,Host host,String fingerprint){this.handler=handler;this.host=host;expected=fingerprint;}
+    private CompleteAnalysisExtractor.Viewer anchor;
     public void start(){initial();}
     public void cancel(){running=false;}
     private void later(Runnable action){handler.postDelayed(()->{if(running)action.run();},550L);}
     private void initial(){
         AccessibilityNodeInfo root=host.root();
         if(root==null){if(++attempts<6)later(this::initial);else finish(null,"Reel disappeared before link capture.",false);return;}
-        String now=ReelLink.fingerprint(root);
-        if(expected.isEmpty() || !expected.equals(now)){root.recycle();finish(null,"Reel identity changed before opening Share.",false);return;}
-        if(!now.equals(previous)){previous=now;root.recycle();later(this::initial);return;}
+        CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root);
+        if(blocked(root))return;
+        if(!view.viewer || view.loading){root.recycle();if(++attempts<8)later(this::initial);else finish(null,"Reel did not stabilize before opening Share.",false);return;}
+        if(anchor==null){
+            if(expected.isEmpty() || !expected.equals(view.signature)){root.recycle();finish(null,"Reel identity changed before opening Share.",false);return;}
+            anchor=view;root.recycle();later(this::initial);return;
+        }
+        if(!sameReel(anchor,view)){root.recycle();finish(null,"Reel identity changed before opening Share.",false);return;}
         boolean opened=ReelLink.share(root);root.recycle();
         if(!opened){finish(null,"The reel's Share control could not be opened.",true);return;}
         attempts=0;later(this::sheet);
@@ -30,6 +36,7 @@ public final class ReelLinkCapture {
     private void sheet(){
         AccessibilityNodeInfo root=host.root();
         if(root==null){if(++attempts<8)later(this::sheet);else finish(null,"Share sheet did not load.",false);return;}
+        if(blocked(root))return;
         if(!ReelLink.hasCopy(root)){
             if(++attempts<14){ReelLink.scrollShareActions(root,attempts<7);root.recycle();later(this::sheet);return;}
             error="Copy link control was not exposed in the reel's Share sheet.";
@@ -46,14 +53,39 @@ public final class ReelLinkCapture {
     private void returned(){
         AccessibilityNodeInfo root=host.root();
         if(root==null){if(++attempts<8)later(this::returned);else finish(null,"Could not return to the captured reel after Copy link.",false);return;}
+        if(blocked(root))return;
         if(ReelLink.hasShareSheet(root)){
             boolean dismissed=ReelLink.dismiss(root);root.recycle();
             if(dismissed && ++attempts<8){later(this::returned);return;}
             finish(null,"Could not dismiss the reel Share sheet.",false);return;
         }
-        boolean same=expected.equals(ReelLink.fingerprint(root));root.recycle();
-        if(!same){finish(null,"Reel identity changed during link capture; copied URL was discarded.",false);return;}
+        CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root);
+        if(!view.viewer || view.loading){root.recycle();if(++attempts<8)later(this::returned);else finish(null,"Reel viewer did not settle after Copy link.",false);return;}
+        boolean same=sameReel(anchor,view);root.recycle();
+        if(!same){
+            android.util.Log.w("dedgramAnalysis","Copy link return mismatch: owner="+anchor.owner.equals(view.owner)
+                    +" position="+anchor.index+"/"+view.index+" caption="+anchor.contentIdentity.equals(view.contentIdentity));
+            finish(null,"Reel identity changed during link capture; copied URL was discarded.",false);return;
+        }
         finish(url,error,true);
     }
-    private void finish(String link,String failure,boolean returned){if(!running)return;running=false;host.finished(link,failure,returned,copiedAt);}
+    /** Collection position plus unchanged owner/caption survives live counter changes.
+     * Without a position, keep the strict signature check; identical captions alone are ambiguous. */
+    static boolean sameReel(CompleteAnalysisExtractor.Viewer before,CompleteAnalysisExtractor.Viewer after){
+        if(before==null || !before.viewer || !after.viewer || after.loading
+                || before.owner.isEmpty() || !before.owner.equals(after.owner)
+                || !before.contentIdentity.equals(after.contentIdentity))return false;
+        if(before.index>=0)return after.index==before.index;
+        return !before.signature.isEmpty() && before.signature.equals(after.signature);
+    }
+    private boolean blocked(AccessibilityNodeInfo root){
+        String issue=ReelAccessibilityExtractor.snapshot(root).queueIssue();
+        if(issue==null)return false;
+        root.recycle();finish(null,"Instagram requires attention: "+issue,false);return true;
+    }
+    private void finish(String link,String failure,boolean returned){
+        if(!running)return;running=false;
+        if(failure!=null)android.util.Log.w("dedgramAnalysis","Copy link stopped: "+failure+" returned="+returned);
+        host.finished(link,failure,returned,copiedAt);
+    }
 }

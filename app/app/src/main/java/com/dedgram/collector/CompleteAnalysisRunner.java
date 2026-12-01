@@ -215,15 +215,16 @@ public final class CompleteAnalysisRunner {
                 if(reused)run.reusedCount++;else run.freshCaptureCount++;
             }
         }catch(Exception invalid){stop(invalid.getMessage());return;}
-        if(reel.navigationError!=null){stop("Reel navigation failed; captured data is saved.");return;}
+        if(reel.navigationError!=null){stop("Reel navigation failed; captured data is saved. "+reel.navigationError);return;}
         run.phase="advancing";if(!checkpoint())return;progress(skipBlock!=null?"Entry matched · "+skipBlock.size()+" saved · exit #"+(skipExitPosition+1):reused?"Saved reel matched":"New capture saved");reset();terminalChecks=0;lastTerminalAt=0;later(this::advance);
     }
     private void advance(){
         AccessibilityNodeInfo root=host.root();
         if(root==null){retry(this::advance,"Could not return to the reel viewer.");return;}
         CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root);
+        if(view.issue!=null){root.recycle();stop("Instagram requires attention: "+view.issue);return;}
         if(!view.viewer || view.loading){root.recycle();retry(this::advance,"Reel panels did not close or content is still loading.");return;}
-        boolean samePosition=view.count>0 && view.count==lastCount && view.index==activePosition
+        boolean samePosition=view.index>=0 && view.index==activePosition
                 && lastContentIdentity.equals(view.contentIdentity);
         if(!run.username.equals(view.owner) || (!samePosition && !lastSignature.equals(view.signature))){
             android.util.Log.i("dedgramAnalysis","Paging identity mismatch: owner="+run.username.equals(view.owner)
@@ -269,7 +270,8 @@ public final class CompleteAnalysisRunner {
                 +(run.fieldErrors>0?" · "+run.fieldErrors+" with errors":""));
     }
     private void stop(String reason){
-        if(!running)return;running=false;capturing=false;
+        if(!running)return;
+        android.util.Log.w("dedgramAnalysis","Analysis stopped: "+reason);running=false;capturing=false;
         if(run!=null){run.status="partial";run.phase="stopped";run.note=reason;run.total=null;host.checkpoint(run.username,run.json());}
         host.finished((run==null?"Analysis stopped":run.savedCodes.size()+" saved · "+run.reusedCount+" reused · partial")+"\n"+reason,false);
     }

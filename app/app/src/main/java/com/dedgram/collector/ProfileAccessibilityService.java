@@ -503,9 +503,17 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         reelLinkCapture.start();
     }
 
+    private boolean stopForReelGate(AccessibilityNodeInfo root,Reel reel,ReelAccessibilityExtractor.Snapshot snapshot){
+        String issue=snapshot.queueIssue();
+        if(issue==null)return false;
+        root.recycle();reel.navigationError="Instagram requires attention: "+issue;
+        reel.captureStage="access_gate";saveReel(reel);return true;
+    }
+
     private void beginReelDetails(Reel reel){
         AccessibilityNodeInfo root=currentInstagramRoot();
         if(root==null)return;
+        if(stopForReelGate(root,reel,ReelAccessibilityExtractor.snapshot(root)))return;
         boolean expanded = ReelAccessibilityExtractor.clickCaption(root);
         root.recycle();
         reel.captureStage = "caption";
@@ -521,6 +529,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         AccessibilityNodeInfo root = currentInstagramRoot();
         if (root == null || session == null || session.isStopped()) { if (root != null) root.recycle(); return; }
         ReelAccessibilityExtractor.Snapshot snapshot = ReelAccessibilityExtractor.snapshot(root);
+        if(stopForReelGate(root,reel,snapshot))return;
         String caption = snapshot.caption(), date = snapshot.datePosted();
         String observed = caption + "\n" + date;
         if (!date.isEmpty() && !caption.isEmpty() && observed.equals(previous)) {
@@ -562,6 +571,10 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         AccessibilityNodeInfo root = currentInstagramRoot();
         if (root == null) return false;
         ReelAccessibilityExtractor.Snapshot state = ReelAccessibilityExtractor.snapshot(root);
+        if(state.queueIssue()!=null){
+            reel.navigationError="Instagram requires attention: "+state.queueIssue();
+            root.recycle();return false;
+        }
         String currentCaption = state.caption();
         if (currentCaption.startsWith(reel.account + " said ")) currentCaption = currentCaption.substring(reel.account.length() + 6);
         boolean owned = caption ? reel.captionExpanded && (state.hasCaptionSheet() || !state.isLikelyReel())
@@ -587,6 +600,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
         AccessibilityNodeInfo root = currentInstagramRoot();
         if (root == null || session == null || session.isStopped()) { if (root != null) root.recycle(); return; }
         ReelAccessibilityExtractor.Snapshot snapshot = ReelAccessibilityExtractor.snapshot(root);
+        if(stopForReelGate(root,reel,snapshot))return;
         if (!snapshot.isLikelyReel()) {
             root.recycle();
             if (attempt < 4) mainHandler.postDelayed(() -> openReelMetrics(reel, attempt + 1), 350L);
@@ -618,6 +632,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
             return;
         }
         ReelAccessibilityExtractor.Snapshot snapshot = ReelAccessibilityExtractor.snapshot(root);
+        if(stopForReelGate(root,reel,snapshot))return;
         if (!snapshot.hasLikesAndPlaysSheet()) {
             root.recycle();
             if (attempt < MAX_CAPTURE_ATTEMPTS) {

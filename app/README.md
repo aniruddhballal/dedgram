@@ -8,6 +8,14 @@ The app has one profile-centered workspace. Connect the exact `Documents/dedgram
 
 Each account has a profile-details JSON under `Documents/dedgram/profiles/` and a reel-data JSON under `Documents/dedgram/reels/`. The app verifies writes and does not retain older copies. See [pipeline storage design](PIPELINE_STORAGE_DESIGN.md). The sections below document earlier 3.0.0 and 2.x behavior where they mention separate tabs or shared files.
 
+## 3.1.11 capture and rate-limit corrections
+
+Copy-link return verification uses unchanged owner, caption and accessibility collection position when position evidence is available, allowing live like/comment counters and the loaded collection size to change. Missing position evidence keeps the strict signature check; a different owner, caption or position still rejects the copied URL. A transient unavailable/loading viewer gets bounded settling retries before failure.
+
+Caption, metrics, Share/Copy link and pre-scroll steps now inspect visible access gates. A rate-limit warning preserves progress and its `rate_limited` reason, stops the selected-account batch and ends the capture session without dismissing the warning or automatically retrying another account. This handles Instagram's restriction; it does not remove the restriction or establish a cooldown duration.
+
+Regression coverage includes fresh profiles, new reels around saved complete blocks, partial captures splitting reusable blocks, position changes, counter changes, growing loaded inventories and rate-limit batch termination. All 202 unit tests and an optimized build pass. The changes have not been verified in a new live phone run; the connected phone was left untouched during this work.
+
 ## Current release: 3.1.10
 
 The profile workspace defaults to unfinished work. Profiles explicitly reported unavailable by Instagram are excluded from subsequent collection while earlier data remains saved. Filters can expose excluded and completed accounts when needed.

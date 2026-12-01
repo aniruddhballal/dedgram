@@ -39,7 +39,7 @@ public class CompleteAnalysisRunnerTest {
         int failCheckpointAfter=Integer.MAX_VALUE;
         int index,count=2,captures,actions;boolean wrongOwner,blocked,noMetadata,empty,failSave,stall,fieldError,acceptAtEnd,failCheckpoint,restoredShare;
         long captureDelay;
-        boolean changingCounts,identicalCaptions;
+        boolean changingCounts,identicalCaptions,growingCollection,rateAfterCapture;
         int stallAfter=Integer.MAX_VALUE;
         final List<JSONObject> states=new ArrayList<>();
         final List<String> progress=new ArrayList<>();
@@ -60,7 +60,7 @@ public class CompleteAnalysisRunnerTest {
                 return root;
             }
             AccessibilityNodeInfo pager=node("clips_viewer_view_pager","");pager.setScrollable(true);
-            if(!noMetadata)pager.setCollectionInfo(AccessibilityNodeInfo.CollectionInfo.obtain(count,1,false));
+            if(!noMetadata)pager.setCollectionInfo(AccessibilityNodeInfo.CollectionInfo.obtain(count+(growingCollection && captures>0?1:0),1,false));
             if(index<count-1)pager.addAction(AccessibilityNodeInfo.ACTION_SCROLL_FORWARD);
             shadowOf(pager).setOnPerformActionListener((a,b)->{
                 if(a!=AccessibilityNodeInfo.ACTION_SCROLL_FORWARD)return false;actions++;
@@ -77,6 +77,7 @@ public class CompleteAnalysisRunnerTest {
                 AccessibilityNodeInfo dismiss=node("background_dimmer","");dismiss.setContentDescription("Dismiss");dismiss.setClickable(true);
                 shadowOf(dismiss).setOnPerformActionListener((a,b)->{restoredShare=false;return true;});shadowOf(root).addChild(dismiss);
             }
+            if(rateAfterCapture && captures>0)shadowOf(root).addChild(node(null,"Try again later"));
             return root;
         }
         public void profile(){
@@ -229,6 +230,29 @@ public class CompleteAnalysisRunnerTest {
         assertEquals(java.util.Arrays.asList(0,2),host.urlPositions);assertEquals(0,host.captures);
         assertEquals("exit_url_unverified",host.last().getJSONObject("resume_error").getString("kind"));
         assertFalse(host.captureActive);assertEquals(1,host.last().getInt("reused_count"));
+    }
+    @Test public void growingLoadedInventoryDoesNotPreventAdvancingSameReel()throws Exception{
+        Host host=new Host();host.changingCounts=true;host.growingCollection=true;host.start();host.idle(40);
+        assertEquals(2,host.captures);assertTrue(host.actions>0);
+        assertTrue(host.last().isNull("total_reels"));
+    }
+    @Test public void rateLimitAfterSavingStopsBeforeAnotherScroll()throws Exception{
+        Host host=new Host();host.rateAfterCapture=true;host.start();host.idle(20);
+        assertEquals(1,host.captures);assertEquals(0,host.actions);
+        assertTrue(host.finished.contains("rate_limited"));assertFalse(host.runner.isRunning());
+    }
+    @Test public void newAndPartialReelsAreCapturedBetweenVerifiedCompleteBlocks()throws Exception{
+        List<Reel> records=new ArrayList<>();
+        for(int i=0;i<7;i++)records.add(AnalysisResumeStateTest.reel("CODE"+i));
+        records.get(3).captionError="Incomplete";
+        Host host=new Host();host.count=9;host.order=new String[]{"NEW_TOP","CODE0","CODE1","CODE2","CODE3","CODE4","CODE5","CODE6","NEW_END"};
+        host.resume=new AnalysisResumeState("owner",AnalysisResumeStateTest.profile(),records);
+        host.start();host.idle(60);
+        assertEquals(java.util.Arrays.asList(0,1,3,4,5,7,8),host.urlPositions);
+        assertEquals(3,host.captures);assertEquals(6,host.last().getInt("reused_count"));
+        assertEquals(9,host.last().getInt("total_reels"));assertEquals("complete",host.last().getString("status"));
+        Host fresh=new Host();fresh.start();fresh.idle(30);
+        assertEquals(1,fresh.profileCaptures);assertEquals(2,fresh.captures);assertEquals("complete",fresh.last().getString("status"));
     }
     @Test public void partialSavedCaptureSplitsBlocksAndIsRetriedInFull()throws Exception{
         List<Reel> records=new ArrayList<>();

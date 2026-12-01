@@ -20,6 +20,7 @@ import static org.robolectric.Shadows.shadowOf;
 
 @RunWith(RobolectricTestRunner.class) @Config(sdk=28) @LooperMode(LooperMode.Mode.PAUSED)
 public class ReelLinkTest {
+    private boolean withPosition;
     private java.util.function.BiFunction<String,Integer,Boolean> actions;
     private java.util.function.BiFunction<AccessibilityNodeInfo,Integer,Boolean> nodeActions;
     private AccessibilityNodeInfo fixture(String name,String before,String after)throws Exception{
@@ -33,6 +34,10 @@ public class ReelLinkTest {
         n.setVisibleToUser(true);n.setClickable(Boolean.parseBoolean(element.getAttribute("clickable")));
         n.setScrollable(Boolean.parseBoolean(element.getAttribute("scrollable")));
         java.util.regex.Matcher bounds=java.util.regex.Pattern.compile("[0-9]+").matcher(element.getAttribute("bounds"));int[] b=new int[4];for(int i=0;i<4 && bounds.find();i++)b[i]=Integer.parseInt(bounds.group());n.setBoundsInScreen(new Rect(b[0],b[1],b[2],b[3]));
+        if(withPosition && String.valueOf(n.getViewIdResourceName()).endsWith(":id/clips_viewer_view_pager")){
+            n.setCollectionInfo(AccessibilityNodeInfo.CollectionInfo.obtain(3,1,false));
+            n.setCollectionItemInfo(AccessibilityNodeInfo.CollectionItemInfo.obtain(0,1,0,1,false));
+        }
         String label=element.getAttribute("content-desc").isEmpty()?element.getAttribute("text"):element.getAttribute("content-desc");
         if(actions!=null)shadowOf(n).setOnPerformActionListener((action,args)->actions.apply(label,action));
         if(nodeActions!=null)shadowOf(n).setOnPerformActionListener((action,args)->nodeActions.apply(n,action));
@@ -122,7 +127,47 @@ public class ReelLinkTest {
     @Test public void changedReelDiscardsCopiedUrl()throws Exception{run(true,false,null);}
     @Test public void staleClipboardFailureIsRetainedWhileReturningToReel()throws Exception{run(false,false,"Stale clipboard ignored");}
     @Test public void changedReelBeforeSharePreventsAnyCopy()throws Exception{run(false,true,null);}
+    @Test public void rateLimitInShareStopsWithoutCopyingOrDismissingWarning()throws Exception{
+        final boolean[] opened={false},finished={false};final String[] failure={null};
+        String baseline=ReelLink.fingerprint(fixture("reel","__none__",""));
+        actions=(label,action)->{
+            if("Share".equals(label)){opened[0]=true;return true;}
+            fail("Action after rate limit: "+label);return false;
+        };
+        ReelLinkCapture.Host host=new ReelLinkCapture.Host(){
+            public AccessibilityNodeInfo root(){try{return opened[0]
+                ?fixture("share","Copy link","Try again later"):fixture("reel","__none__","");}
+                catch(Exception e){throw new RuntimeException(e);}}
+            public void clipboard(long at,BiConsumer<String,String> callback){fail("Read clipboard after rate limit");}
+            public void finished(String url,String error,boolean same,long at){
+                assertNull(url);assertFalse(same);finished[0]=true;failure[0]=error;
+            }
+        };
+        new ReelLinkCapture(new Handler(Looper.getMainLooper()),host,baseline).start();
+        shadowOf(Looper.getMainLooper()).idleFor(Duration.ofSeconds(10));
+        assertTrue(finished[0]);assertTrue(failure[0].contains("rate_limited"));
+    }
+    @Test public void sameCaptionOnDifferentPositionOrOwnerIsNeverAccepted(){
+        CompleteAnalysisExtractor.Viewer a=new CompleteAnalysisExtractor.Viewer();
+        a.viewer=true;a.owner="owner";a.contentIdentity="owner\ncaption";a.signature="old counters";a.index=0;
+        CompleteAnalysisExtractor.Viewer b=new CompleteAnalysisExtractor.Viewer();
+        b.viewer=true;b.owner="owner";b.contentIdentity=a.contentIdentity;b.signature="new counters";b.index=0;
+        assertTrue(ReelLinkCapture.sameReel(a,b));
+        b.index=1;assertFalse(ReelLinkCapture.sameReel(a,b));
+        b.index=-1;assertFalse(ReelLinkCapture.sameReel(a,b));
+        b.index=0;b.owner="another";assertFalse(ReelLinkCapture.sameReel(a,b));
+        b.owner=a.owner;b.loading=true;assertFalse(ReelLinkCapture.sameReel(a,b));
+    }
+    @Test public void liveLikeChangesAfterCopyDoNotAbortPositionVerifiedReel()throws Exception{
+        withPosition=true;run(false,false,null,true);
+    }
+    @Test public void ambiguousReelWithoutPositionStillRejectsCounterChanges()throws Exception{
+        run(false,false,null,true);
+    }
     private void run(boolean changedAfter,boolean changedBefore,String clipboardError)throws Exception{
+        run(changedAfter,changedBefore,clipboardError,false);
+    }
+    private void run(boolean changedAfter,boolean changedBefore,String clipboardError,boolean counterChanges)throws Exception{
         String baseline=ReelLink.fingerprint(fixture("reel","__none__",""));assertFalse(baseline.isEmpty());
         final String[] page={"reel"};final int[] copies={0};final String[] result={null,null};final boolean[] returned={false},finished={false};
         actions=(label,action)->{
@@ -133,12 +178,14 @@ public class ReelLinkTest {
             throw new AssertionError("Unexpected action: "+label);
         };
         ReelLinkCapture.Host host=new ReelLinkCapture.Host(){
-            public AccessibilityNodeInfo root(){try{return fixture(page[0],(changedBefore || changedAfter && copies[0]>0)?"reposted":"__none__","different_owner");}catch(Exception e){throw new RuntimeException(e);}}
+            public AccessibilityNodeInfo root(){try{
+                if(counterChanges && copies[0]>0)return fixture(page[0],"The like number is 17", "The like number is 18");
+                return fixture(page[0],(changedBefore || changedAfter && copies[0]>0)?"reposted":"__none__","different_owner");}catch(Exception e){throw new RuntimeException(e);}}
             public void clipboard(long at,BiConsumer<String,String> callback){callback.accept(clipboardError==null?"https://www.instagram.com/reel/DSuwCXpDJ_v/":null,clipboardError);}
             public void finished(String url,String error,boolean same,long at){finished[0]=true;result[0]=url;result[1]=error;returned[0]=same;}
         };
         new ReelLinkCapture(new Handler(Looper.getMainLooper()),host,baseline).start();shadowOf(Looper.getMainLooper()).idleFor(Duration.ofSeconds(15));assertTrue(finished[0]);
-        if(changedBefore || changedAfter){assertNull(result[0]);assertNotNull(result[1]);assertFalse(returned[0]);}
+        if(changedBefore || changedAfter || counterChanges && !withPosition){assertNull(result[0]);assertNotNull(result[1]);assertFalse(returned[0]);}
         else if(clipboardError!=null){assertNull(result[0]);assertEquals(clipboardError,result[1]);assertTrue(returned[0]);}
         else{assertEquals("https://www.instagram.com/reel/DSuwCXpDJ_v/",result[0]);assertNull(result[1]);assertTrue(returned[0]);}
         assertEquals(changedBefore?0:1,copies[0]);
