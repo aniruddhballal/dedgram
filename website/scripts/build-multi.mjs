@@ -293,6 +293,7 @@ const profileTableData = publishedSnapshotProfiles.map((username) => {
 const publishedReelRows = profileTableData.flatMap(({ username, observations }) => observations.map(item => ({ username, ...item })));
 // Discovery is historical: excluding an account must not erase its saved URLs.
 const publishedReelUrls = snapshotProfiles.reduce((sum, username) => sum + (snapshotData.get(username).discovery.reel.items || []).length, 0);
+const reelDiscoveryProfileCount = snapshotProfiles.filter((username) => (snapshotData.get(username).discovery.reel.items || []).length > 0).length;
 const resolvedReelStatuses = new Set(['archived', 'metrics_unavailable']);
 const isCompleteReel = (item) => item.status === 'complete' && !item.last_error;
 const isResolvedReel = (item) => resolvedReelStatuses.has(item.status) && !item.last_error && !item.access_review;
@@ -419,10 +420,12 @@ const overview = {
   completelyAnalyzedProfiles: completelyAnalyzedProfiles.size,
   profileRecords: publishedSnapshotProfiles.length,
   excludedRecords: excludedProfiles.length,
+  availableProfiles: publishedProfiles.length - excludedProfiles.length - retainedMetricProfiles.length,
+  reelDiscoveryProfileCount,
   futureCandidates: index.profile_keys.length - publishedProfiles.length,
   nearTerm: tableTotals.nextToAnalyze,
   reelUrls: publishedReelUrls,
-  reelDetails: completeReels.length,
+  reelDetails: completeReels.length + publishedReelRows.filter(isResolvedReel).length,
   reelPending: publishedSnapshotProfiles.reduce((total, username) => {
     const saved = snapshotData.get(username);
     const detailed = new Map(saved.items.filter((item) => item.kind === 'reel').map((item) => [item.url, item]));
@@ -444,7 +447,7 @@ const overview = {
   likesApproximate: measuredMetric(publishedReelRows, 'likes').some((item) => item.likes.approximate),
   commentsApproximate: measuredMetric(publishedReelRows, 'comments').some((item) => item.comments.approximate)
 };
-const reelStatusTotal = overview.reelDetails + overview.reelPending + overview.reelPartial + overview.reelFailed + overview.reelAccessReview + overview.reelResolved + overview.reelExcluded;
+const reelStatusTotal = overview.reelDetails + overview.reelPending + overview.reelPartial + overview.reelFailed + overview.reelAccessReview + overview.reelExcluded;
 if (reelStatusTotal !== overview.reelUrls) throw new Error(`Reel status totals cover ${reelStatusTotal} of ${overview.reelUrls} discovered URLs.`);
 
 
@@ -568,9 +571,17 @@ const profileTotalMetric = (summary, label) => totalCell({
   actual: summary.covered ? fmt(summary.value) : 'Unavailable',
   title: summary.covered ? `Full stored total: ${fmt(summary.value)}${summary.approximate ? ' · Some source labels were abbreviated by Instagram.' : ''}` : 'No saved value is available.'
 }, label);
-const collectedMetricCard = (label, value, note) => `<div><span>${label}</span><strong>${value}</strong><small>${note}</small></div>`;
-const collectedMetricsHtml = `<section class="stat-strip overview-stat-strip secondary-stats" aria-label="Totals for the profile performance table">${[
-  collectedMetricCard('PROFILES IN TABLE', fmt(tableTotals.profiles), 'Profiles included in these totals'),
+const metricUnit = (label) => label.includes('FOLLOWER') ? 'followers' : label.includes('VIEW') ? 'views' : label.includes('LIKE') ? 'likes' : label.includes('COMMENT') ? 'comments' : label.includes('POST') ? 'posts' : label.includes('COUNTR') ? 'countries' : label.includes('JOIN') ? 'profile records' : label.includes('REEL') || label.includes('ANALYZED') || label.includes('FAILED') || label.includes('REVIEW') || label.includes('EXCLUDED') ? 'reels' : 'profiles';
+const collectedMetricCard = (label, value, note) => ['REELS FOUND', 'REELS ANALYZED / RESOLVED'].includes(label) ? '' : `<div><span>${label}</span><strong>${value}</strong><small>${note} · ${metricUnit(label)}</small></div>`;
+const collectedMetricsHtml = `<section class="stat-strip overview-stat-strip secondary-stats combined-stats" aria-label="Public collection statistics"><div class="combined-stats-heading"><span class="overline">ACTUAL STORED NUMBERS</span><h2>Saved profile and reel totals</h2><p>Collection status and stored totals from the current public snapshot.</p></div>${[
+  collectedMetricCard('AVAILABLE PROFILES', `${fmt(overview.availableProfiles)}/${fmt(overview.publicRecords)}`, 'Active profiles; excluded and historical records omitted'),
+  collectedMetricCard('REELS DISCOVERED', fmt(overview.reelUrls), `${fmt(overview.reelDiscoveryProfileCount)} profiles with saved reel URL inventories`),
+  collectedMetricCard('REELS ANALYZED', fmt(overview.reelDetails), `${fmt(completelyAnalyzedProfiles.size)} profiles with complete reel coverage`),
+  collectedMetricCard('REELS PENDING', fmt(overview.reelPending), 'URLs saved; reel-detail collection not completed'),
+  collectedMetricCard('PARTIALLY ANALYZED', fmt(overview.reelPartial), 'Some details collected; required information missing'),
+  collectedMetricCard('REELS FAILED', fmt(overview.reelFailed), 'Collection attempts failed'),
+  collectedMetricCard('ACCESS / CAPTURE REVIEW', fmt(overview.reelAccessReview), 'Access confirmation or uncertain extraction needs review'),
+  collectedMetricCard('REELS EXCLUDED', fmt(overview.reelExcluded), 'Saved URLs from profiles excluded from analysis'),
   collectedMetricCard('COUNTRIES REPRESENTED', fmt(tableTotals.countries), `${fmt(tableTotals.countryCoverage)} profiles with a shared country`),
   collectedMetricCard('JOIN DATES SAVED', fmt(tableTotals.joinedCoverage), `Of ${fmt(tableTotals.profiles)} profiles in the table`),
   collectedMetricCard('INSTAGRAM POSTS', fmt(tableTotals.posts.value), `${fmt(tableTotals.posts.covered)} profiles with saved counts`),
@@ -596,7 +607,7 @@ const overviewHtml = shell({ title: 'How dead is the internet? One reel at a tim
   <section class="status-panels" aria-label="Profiles excluded from analysis"><div class="status-intro"><span class="overline">PROFILES NO LONGER AVAILABLE FOR ANALYSIS</span><p>These profiles were available during the initial scan. They were later found unavailable under the original username, age-restricted, or incorrectly identified, so they are kept as status records and excluded from the analysis totals below.</p></div><div class="status-panel-grid"><section class="status-panel"><span class="overline">DELETED OR RENAMED PROFILES</span><h3>Original username unavailable</h3><p>Collected first, then found unavailable under the original username. The account may have been deleted or the username may have changed.</p><div class="table-wrap"><table><thead><tr><th>USERNAME</th><th>COLLECTED ON</th><th>FLAGGED AS UNAVAILABLE</th></tr></thead><tbody>${overviewDeletedRows}</tbody></table></div></section><section class="status-panel"><span class="overline">AGE-RESTRICTED PROFILES</span><h3>Later became age-restricted</h3><p>Collected first, then found behind Instagram’s age restriction.</p><div class="table-wrap"><table><thead><tr><th>USERNAME</th><th>AGE REQUIREMENT</th><th>COLLECTED ON</th><th>FLAGGED AS AGE-RESTRICTED</th></tr></thead><tbody>${overviewAgeRestrictedRows}</tbody></table></div></section><section class="status-panel status-panel-full"><span class="overline">FALSE IDENTIFICATION</span><h3>Removed from the analysis set</h3><p>This capture did not provide enough evidence that the username represented a real Instagram profile.</p><div class="table-wrap"><table><thead><tr><th>USERNAME</th><th>COLLECTED ON</th><th>FLAGGED AS FALSE IDENTIFICATION</th><th>REASON</th></tr></thead><tbody>${overviewFalseIdentificationRows}</tbody></table></div></section></div></section>
   <section class="process-note"><div><h2>${fmt(overview.futureCandidates)} future candidates are hidden by default</h2><p>They are indexed but do not have a public saved record yet. Use the Profiles tab or the button above to reveal them.</p></div></section>
   <p class="method-note">Totals are from the current saved snapshot, not a time series. Instagram's abbreviated K/M counts are kept where applicable; missing metrics are shown as unavailable.</p>` });
-const overviewWithStatusBreakdown = overviewHtml.replace('<section class="metric-note">', `${profileStatusBreakdownHtml}<section class="metric-note">`);
+const overviewWithStatusBreakdown = overviewHtml.replace('</main>', `${profileStatusBreakdownHtml}</main>`);
 const overviewAliasHtml = overviewWithStatusBreakdown
   .replace('href="../">View published profiles', 'href="../profiles/">View published profiles')
   .replace('href="../#future"', 'href="../profiles/#future"');

@@ -193,6 +193,10 @@ if (countryMap && countryMapLayer) {
 const timelineData = document.querySelector('#reel-timeline-data');
 if (timelineData) {
   const chart = document.querySelector('#reel-timeline-chart');
+  const timelineSection = document.querySelector('.timeline-section');
+  const overviewGrid = document.querySelector('.overview-grid');
+  const topReelsPanel = document.querySelector('.overview-reels-panel');
+  if (timelineSection && overviewGrid && topReelsPanel) overviewGrid.insertBefore(timelineSection, topReelsPanel);
   const line = document.querySelector('#timeline-line');
   const pointsLayer = document.querySelector('#timeline-points');
   const labelsLayer = document.querySelector('#timeline-labels');

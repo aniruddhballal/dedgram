@@ -63,6 +63,12 @@ main { max-width: 1360px; margin: auto; padding: 0 32px; }
 .metric-note p { margin: 0; color: var(--muted); font-size: 12px; }
 .compact-total { cursor: help; text-decoration: underline dotted; text-underline-offset: 3px; }
 .overview-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin: 68px 0 90px; }
+.overview-grid > .timeline-section { grid-column: 1 / -1; }
+.availability-stat-strip, .metric-note { display: none; }
+.combined-stats { display: grid; }
+.combined-stats-heading { grid-column: 1 / -1; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 2px; }
+.combined-stats-heading h2 { margin: 7px 0 2px; font-size: 22px; font-weight: 740; letter-spacing: -.03em; }
+.combined-stats-heading p { margin: 0; color: var(--muted); font-size: 12px; }
 .country-explorer { display: block; margin: 68px 0 40px; }
 .country-explorer.map-only .country-map-panel { width: 100%; }
 .overview-grid .country-ranking { margin: 0; }
