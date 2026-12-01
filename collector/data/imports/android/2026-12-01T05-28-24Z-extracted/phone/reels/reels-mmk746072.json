@@ -1,0 +1,4422 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUxX9-xlRJ\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUxX9-xlRJ",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUxX9-xlRJ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093027618,
+          "verified_at_epoch_ms": 1796093029450,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093025966,
+            "confirmed_at": 1796093032080,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093025911",
+        "likes": {
+          "value": 7,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1130,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display. @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:43:51.448Z",
+          "observed_at_epoch_ms": 1796093031448,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093025911",
+      "updated_at": 1796093034748
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUw4LVx0Ph\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUw4LVx0Ph",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUw4LVx0Ph\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093045572,
+          "verified_at_epoch_ms": 1796093047431,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093044101,
+            "confirmed_at": 1796093049225,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093044101,
+            "confirmed_at": 1796093049225,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093044101,
+            "confirmed_at": 1796093049225,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093044087",
+        "likes": {
+          "value": 5,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1349,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display.  @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:44:08.611Z",
+          "observed_at_epoch_ms": 1796093048611,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093044087",
+      "updated_at": 1796093051352
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUxMz2RQ2L\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUxMz2RQ2L",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUxMz2RQ2L\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093062505,
+          "verified_at_epoch_ms": 1796093064386,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093061137,
+            "confirmed_at": 1796093066328,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093061137,
+            "confirmed_at": 1796093066328,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093061126",
+        "likes": {
+          "value": 4,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 981,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display. @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:44:25.678Z",
+          "observed_at_epoch_ms": 1796093065678,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093061126",
+      "updated_at": 1796093068419
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUzDtgovNt\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUzDtgovNt",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUzDtgovNt\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093079504,
+          "verified_at_epoch_ms": 1796093081386,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093078138,
+            "confirmed_at": 1796093083366,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093078138,
+            "confirmed_at": 1796093083366,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093078129",
+        "likes": {
+          "value": 12,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1226,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display. @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:44:42.648Z",
+          "observed_at_epoch_ms": 1796093082649,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093078129",
+      "updated_at": 1796093086142
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUy8uCI7Q5\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUy8uCI7Q5",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUy8uCI7Q5\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093097343,
+          "verified_at_epoch_ms": 1796093099223,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093095894,
+            "confirmed_at": 1796093101079,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093095894,
+            "confirmed_at": 1796093101079,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093095857",
+        "likes": {
+          "value": 3,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1272,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display. @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:45:00.485Z",
+          "observed_at_epoch_ms": 1796093100485,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093095857",
+      "updated_at": 1796093103466
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUyW6tIbm_\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUyW6tIbm_",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUyW6tIbm_\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093114777,
+          "verified_at_epoch_ms": 1796093116537,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093113348,
+            "confirmed_at": 1796093118364,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093113336",
+        "likes": {
+          "value": 6,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1083,
+          "error": null
+        },
+        "shares": {
+          "value": 1,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display. @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:45:17.733Z",
+          "observed_at_epoch_ms": 1796093117733,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093113336",
+      "updated_at": 1796093120539
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUyfT3Ivoy\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUyfT3Ivoy",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUyfT3Ivoy\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093132011,
+          "verified_at_epoch_ms": 1796093133810,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093130555,
+            "confirmed_at": 1796093135670,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093130555,
+            "confirmed_at": 1796093135670,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093130535",
+        "likes": {
+          "value": 7,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1336,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display. @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:45:35.007Z",
+          "observed_at_epoch_ms": 1796093135007,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093130535",
+      "updated_at": 1796093138531
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUyQkdo5JU\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUyQkdo5JU",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUyQkdo5JU\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093149641,
+          "verified_at_epoch_ms": 1796093151496,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093148122,
+            "confirmed_at": 1796093153478,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093148122,
+            "confirmed_at": 1796093153478,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093148111",
+        "likes": {
+          "value": 2,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 786,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display. @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:45:52.826Z",
+          "observed_at_epoch_ms": 1796093152827,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093148111",
+      "updated_at": 1796093156008
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUxR0bxQ1U\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUxR0bxQ1U",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUxR0bxQ1U\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093167488,
+          "verified_at_epoch_ms": 1796093169329,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093165846,
+            "confirmed_at": 1796093171185,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093165846,
+            "confirmed_at": 1796093171185,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093165833",
+        "likes": {
+          "value": 4,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 872,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display. @betonlin_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:46:10.534Z",
+          "observed_at_epoch_ms": 1796093170534,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093165833",
+      "updated_at": 1796093173333
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUxFWHxcd0\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUxFWHxcd0",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUxFWHxcd0\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093184506,
+          "verified_at_epoch_ms": 1796093186398,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093183003",
+        "likes": {
+          "value": 39,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2760,
+          "error": null
+        },
+        "shares": {
+          "value": 17,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 9,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:46:27.837Z",
+          "observed_at_epoch_ms": 1796093187840,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093183003",
+      "updated_at": 1796093191091
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUwxVrRjbF\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUwxVrRjbF",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUwxVrRjbF\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093201981,
+          "verified_at_epoch_ms": 1796093203872,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093200547,
+            "confirmed_at": 1796093205742,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093200547,
+            "confirmed_at": 1796093205742,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093200534",
+        "likes": {
+          "value": 12,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1532,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:46:45.046Z",
+          "observed_at_epoch_ms": 1796093205046,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093200534",
+      "updated_at": 1796093208420
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUwV-fRwof\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUwV-fRwof",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUwV-fRwof\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093219482,
+          "verified_at_epoch_ms": 1796093221386,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093217942,
+            "confirmed_at": 1796093223159,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093217928",
+        "likes": {
+          "value": 11,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1445,
+          "error": null
+        },
+        "shares": {
+          "value": 1,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display. @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:47:02.521Z",
+          "observed_at_epoch_ms": 1796093222521,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093217928",
+      "updated_at": 1796093225956
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUwOezxQVN\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUwOezxQVN",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUwOezxQVN\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093236831,
+          "verified_at_epoch_ms": 1796093238737,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093235301,
+            "confirmed_at": 1796093240583,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093235301,
+            "confirmed_at": 1796093240583,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093235290",
+        "likes": {
+          "value": 20,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1637,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:47:19.878Z",
+          "observed_at_epoch_ms": 1796093239879,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093235290",
+      "updated_at": 1796093243298
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUvvatR3hu\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUvvatR3hu",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUvvatR3hu\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093253958,
+          "verified_at_epoch_ms": 1796093255838,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093252492,
+            "confirmed_at": 1796093257670,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093252492,
+            "confirmed_at": 1796093257670,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093252477",
+        "likes": {
+          "value": 1,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 797,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display. @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:47:37.040Z",
+          "observed_at_epoch_ms": 1796093257040,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093252477",
+      "updated_at": 1796093259727
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUwAlxxRNx\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUwAlxxRNx",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUwAlxxRNx\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093270943,
+          "verified_at_epoch_ms": 1796093272786,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093269455,
+            "confirmed_at": 1796093274604,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093269455,
+            "confirmed_at": 1796093274604,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093269444",
+        "likes": {
+          "value": 16,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2119,
+          "error": null
+        },
+        "shares": {
+          "value": 12,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:47:53.971Z",
+          "observed_at_epoch_ms": 1796093273972,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093269444",
+      "updated_at": 1796093277423
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUvYUKxn4U\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUvYUKxn4U",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUvYUKxn4U\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093288592,
+          "verified_at_epoch_ms": 1796093290442,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093287071,
+            "confirmed_at": 1796093292578,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093287038",
+        "likes": {
+          "value": 5,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 800,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display.  @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:48:11.844Z",
+          "observed_at_epoch_ms": 1796093291844,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093287038",
+      "updated_at": 1796093294645
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUvfqLRoP_\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUvfqLRoP_",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUvfqLRoP_\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093305824,
+          "verified_at_epoch_ms": 1796093307647,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093304382,
+            "confirmed_at": 1796093309418,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093304355",
+        "likes": {
+          "value": 31,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1235,
+          "error": null
+        },
+        "shares": {
+          "value": 5,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 7,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:48:28.741Z",
+          "observed_at_epoch_ms": 1796093308741,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093304355",
+      "updated_at": 1796093311923
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUupELxhgL\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUupELxhgL",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUupELxhgL\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093323090,
+          "verified_at_epoch_ms": 1796093324954,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093321637,
+            "confirmed_at": 1796093326761,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093321625",
+        "likes": {
+          "value": 34,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1927,
+          "error": null
+        },
+        "shares": {
+          "value": 7,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:48:46.106Z",
+          "observed_at_epoch_ms": 1796093326106,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093321625",
+      "updated_at": 1796093329545
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUujZ6RBZN\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUujZ6RBZN",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUujZ6RBZN\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093340335,
+          "verified_at_epoch_ms": 1796093342209,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093338889,
+            "confirmed_at": 1796093343943,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093338877",
+        "likes": {
+          "value": 26,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3430,
+          "error": null
+        },
+        "shares": {
+          "value": 13,
+          "error": null
+        },
+        "reposts": {
+          "value": 4,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:49:03.338Z",
+          "observed_at_epoch_ms": 1796093343339,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093338877",
+      "updated_at": 1796093346373
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUnrrxxVqw\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUnrrxxVqw",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUnrrxxVqw\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093357350,
+          "verified_at_epoch_ms": 1796093359251,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093355899",
+        "likes": {
+          "value": 39,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2340,
+          "error": null
+        },
+        "shares": {
+          "value": 1,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 6,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:49:20.569Z",
+          "observed_at_epoch_ms": 1796093360569,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093355899",
+      "updated_at": 1796093363502
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUnWc4RGwn\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUnWc4RGwn",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUnWc4RGwn\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093374322,
+          "verified_at_epoch_ms": 1796093376158,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093372954,
+            "confirmed_at": 1796093377880,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093372954,
+            "confirmed_at": 1796093377880,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093372954,
+            "confirmed_at": 1796093377880,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093372926",
+        "likes": {
+          "value": 15,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3314,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:49:37.257Z",
+          "observed_at_epoch_ms": 1796093377257,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093372926",
+      "updated_at": 1796093380583
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgUnUDax7Sd\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgUnUDax7Sd",
+        "url": "https:\/\/www.instagram.com\/reel\/DgUnUDax7Sd\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093391745,
+          "verified_at_epoch_ms": 1796093393420,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093390244,
+            "confirmed_at": 1796093395184,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093390219",
+        "likes": {
+          "value": 194,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 7033,
+          "error": null
+        },
+        "shares": {
+          "value": 35,
+          "error": null
+        },
+        "reposts": {
+          "value": 18,
+          "error": null
+        },
+        "saves": {
+          "value": 15,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:49:54.537Z",
+          "observed_at_epoch_ms": 1796093394537,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093390219",
+      "updated_at": 1796093399622
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTeoRyIBgC\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgTeoRyIBgC",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTeoRyIBgC\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093410703,
+          "verified_at_epoch_ms": 1796093412311,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093409138",
+        "likes": {
+          "value": 174,
+          "error": null
+        },
+        "comments": {
+          "value": 4,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 10480,
+          "error": null
+        },
+        "shares": {
+          "value": 61,
+          "error": null
+        },
+        "reposts": {
+          "value": 6,
+          "error": null
+        },
+        "saves": {
+          "value": 21,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:50:13.737Z",
+          "observed_at_epoch_ms": 1796093413738,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093409138",
+      "updated_at": 1796093416881
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTefruILEQ\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgTefruILEQ",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTefruILEQ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093427861,
+          "verified_at_epoch_ms": 1796093429697,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093426446",
+        "likes": {
+          "value": 208,
+          "error": null
+        },
+        "comments": {
+          "value": 3,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 8277,
+          "error": null
+        },
+        "shares": {
+          "value": 97,
+          "error": null
+        },
+        "reposts": {
+          "value": 12,
+          "error": null
+        },
+        "saves": {
+          "value": 27,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:50:31.366Z",
+          "observed_at_epoch_ms": 1796093431367,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093426446",
+      "updated_at": 1796093435238
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTeXByo6Xv\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgTeXByo6Xv",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTeXByo6Xv\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093445929,
+          "verified_at_epoch_ms": 1796093447854,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093444455",
+        "likes": {
+          "value": 38,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 6730,
+          "error": null
+        },
+        "shares": {
+          "value": 5,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 7,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display.  @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:50:49.063Z",
+          "observed_at_epoch_ms": 1796093449064,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093444455",
+      "updated_at": 1796093453537
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTd2YGIAYV\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgTd2YGIAYV",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTd2YGIAYV\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093464562,
+          "verified_at_epoch_ms": 1796093466398,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093462991",
+        "likes": {
+          "value": 155,
+          "error": null
+        },
+        "comments": {
+          "value": 11,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 13616,
+          "error": null
+        },
+        "shares": {
+          "value": 225,
+          "error": null
+        },
+        "reposts": {
+          "value": 18,
+          "error": null
+        },
+        "saves": {
+          "value": 28,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:51:07.740Z",
+          "observed_at_epoch_ms": 1796093467740,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093462991",
+      "updated_at": 1796093471390
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTdVKWI5Dh\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgTdVKWI5Dh",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTdVKWI5Dh\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093481956,
+          "verified_at_epoch_ms": 1796093483632,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093480450",
+        "likes": {
+          "value": 141,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 11370,
+          "error": null
+        },
+        "shares": {
+          "value": 77,
+          "error": null
+        },
+        "reposts": {
+          "value": 11,
+          "error": null
+        },
+        "saves": {
+          "value": 22,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:51:25.069Z",
+          "observed_at_epoch_ms": 1796093485069,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093480450",
+      "updated_at": 1796093488759
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgTcdzaIBFt\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgTcdzaIBFt",
+        "url": "https:\/\/www.instagram.com\/reel\/DgTcdzaIBFt\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093499761,
+          "verified_at_epoch_ms": 1796093501646,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093498212,
+            "confirmed_at": 1796093503563,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093498199",
+        "likes": {
+          "value": 58,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 7033,
+          "error": null
+        },
+        "shares": {
+          "value": 17,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 9,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Tonight, Rosé watched the latest collections come to life at #MilanFashionWeek alongside industry insiders from around the globe. No stranger to the front row, the BLACKPINK star embraced the evening in a look that belonged among the designs on display. @betonline_ag",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:51:42.837Z",
+          "observed_at_epoch_ms": 1796093502838,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093498199",
+      "updated_at": 1796093506071
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSeowzotLH\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSeowzotLH",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSeowzotLH\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093517006,
+          "verified_at_epoch_ms": 1796093518709,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093515545",
+        "likes": {
+          "value": 391,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 30267,
+          "error": null
+        },
+        "shares": {
+          "value": 34,
+          "error": null
+        },
+        "reposts": {
+          "value": 12,
+          "error": null
+        },
+        "saves": {
+          "value": 26,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:51:59.905Z",
+          "observed_at_epoch_ms": 1796093519905,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093515545",
+      "updated_at": 1796093522971
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSeTMeISvE\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSeTMeISvE",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSeTMeISvE\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093533922,
+          "verified_at_epoch_ms": 1796093535761,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093532541",
+        "likes": {
+          "value": 659173,
+          "error": null
+        },
+        "comments": {
+          "value": 2167,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 10440786,
+          "error": null
+        },
+        "shares": {
+          "value": 257763,
+          "error": null
+        },
+        "reposts": {
+          "value": 14518,
+          "error": null
+        },
+        "saves": {
+          "value": 25195,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:52:17.079Z",
+          "observed_at_epoch_ms": 1796093537079,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093532541",
+      "updated_at": 1796093541102
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSeJGOIU8Q\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSeJGOIU8Q",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSeJGOIU8Q\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093551851,
+          "verified_at_epoch_ms": 1796093553702,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093550265",
+        "likes": {
+          "value": 255582,
+          "error": null
+        },
+        "comments": {
+          "value": 3032,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 6712596,
+          "error": null
+        },
+        "shares": {
+          "value": 275957,
+          "error": null
+        },
+        "reposts": {
+          "value": 10642,
+          "error": null
+        },
+        "saves": {
+          "value": 18719,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:52:35.022Z",
+          "observed_at_epoch_ms": 1796093555022,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093550265",
+      "updated_at": 1796093558581
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSeAKmIASQ\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSeAKmIASQ",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSeAKmIASQ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093569631,
+          "verified_at_epoch_ms": 1796093571329,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093568022",
+        "likes": {
+          "value": 326812,
+          "error": null
+        },
+        "comments": {
+          "value": 654,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 6336858,
+          "error": null
+        },
+        "shares": {
+          "value": 171364,
+          "error": null
+        },
+        "reposts": {
+          "value": 10590,
+          "error": null
+        },
+        "saves": {
+          "value": 11320,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:52:52.762Z",
+          "observed_at_epoch_ms": 1796093572763,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093568022",
+      "updated_at": 1796093577111
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSd3DVIW9s\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSd3DVIW9s",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSd3DVIW9s\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093588028,
+          "verified_at_epoch_ms": 1796093589734,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093586442",
+        "likes": {
+          "value": 487,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 25463,
+          "error": null
+        },
+        "shares": {
+          "value": 92,
+          "error": null
+        },
+        "reposts": {
+          "value": 15,
+          "error": null
+        },
+        "saves": {
+          "value": 27,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:53:11.012Z",
+          "observed_at_epoch_ms": 1796093591012,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093586442",
+      "updated_at": 1796093594568
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSdv2VoXfr\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSdv2VoXfr",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSdv2VoXfr\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093605786,
+          "verified_at_epoch_ms": 1796093607478,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093604263",
+        "likes": {
+          "value": 93663,
+          "error": null
+        },
+        "comments": {
+          "value": 330,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3073733,
+          "error": null
+        },
+        "shares": {
+          "value": 31489,
+          "error": null
+        },
+        "reposts": {
+          "value": 3367,
+          "error": null
+        },
+        "saves": {
+          "value": 4057,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:53:28.745Z",
+          "observed_at_epoch_ms": 1796093608746,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093604263",
+      "updated_at": 1796093611823
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSdgEroREJ\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSdgEroREJ",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSdgEroREJ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093622617,
+          "verified_at_epoch_ms": 1796093624300,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093621175",
+        "likes": {
+          "value": 308,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 26269,
+          "error": null
+        },
+        "shares": {
+          "value": 66,
+          "error": null
+        },
+        "reposts": {
+          "value": 9,
+          "error": null
+        },
+        "saves": {
+          "value": 23,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:53:45.652Z",
+          "observed_at_epoch_ms": 1796093625652,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093621175",
+      "updated_at": 1796093628976
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSdaBCILC8\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSdaBCILC8",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSdaBCILC8\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093639757,
+          "verified_at_epoch_ms": 1796093641603,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093638217",
+        "likes": {
+          "value": 292,
+          "error": null
+        },
+        "comments": {
+          "value": 6,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 19208,
+          "error": null
+        },
+        "shares": {
+          "value": 56,
+          "error": null
+        },
+        "reposts": {
+          "value": 19,
+          "error": null
+        },
+        "saves": {
+          "value": 38,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:54:02.842Z",
+          "observed_at_epoch_ms": 1796093642842,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093638217",
+      "updated_at": 1796093645980
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSdUBHoSJG\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSdUBHoSJG",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSdUBHoSJG\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093656744,
+          "verified_at_epoch_ms": 1796093658582,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093655343,
+            "confirmed_at": 1796093660358,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093655306",
+        "likes": {
+          "value": 207,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 19300,
+          "error": null
+        },
+        "shares": {
+          "value": 42,
+          "error": null
+        },
+        "reposts": {
+          "value": 13,
+          "error": null
+        },
+        "saves": {
+          "value": 27,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:54:19.712Z",
+          "observed_at_epoch_ms": 1796093659712,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093655306",
+      "updated_at": 1796093662832
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSdFlJohDx\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSdFlJohDx",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSdFlJohDx\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093673826,
+          "verified_at_epoch_ms": 1796093675707,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093672315",
+        "likes": {
+          "value": 273,
+          "error": null
+        },
+        "comments": {
+          "value": 3,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 23467,
+          "error": null
+        },
+        "shares": {
+          "value": 84,
+          "error": null
+        },
+        "reposts": {
+          "value": 13,
+          "error": null
+        },
+        "saves": {
+          "value": 30,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:54:37.036Z",
+          "observed_at_epoch_ms": 1796093677037,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093672315",
+      "updated_at": 1796093680342
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSTqUvISjg\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSTqUvISjg",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSTqUvISjg\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093691288,
+          "verified_at_epoch_ms": 1796093693020,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093689784",
+        "likes": {
+          "value": 435,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 15011,
+          "error": null
+        },
+        "shares": {
+          "value": 46,
+          "error": null
+        },
+        "reposts": {
+          "value": 13,
+          "error": null
+        },
+        "saves": {
+          "value": 43,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:54:54.346Z",
+          "observed_at_epoch_ms": 1796093694346,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093689784",
+      "updated_at": 1796093697698
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSTnXKIx7F\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSTnXKIx7F",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSTnXKIx7F\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093708813,
+          "verified_at_epoch_ms": 1796093710670,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093707378",
+        "likes": {
+          "value": 214,
+          "error": null
+        },
+        "comments": {
+          "value": 3,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 13238,
+          "error": null
+        },
+        "shares": {
+          "value": 61,
+          "error": null
+        },
+        "reposts": {
+          "value": 11,
+          "error": null
+        },
+        "saves": {
+          "value": 32,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:55:12.012Z",
+          "observed_at_epoch_ms": 1796093712013,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093707378",
+      "updated_at": 1796093715262
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSTh5jIy9z\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSTh5jIy9z",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSTh5jIy9z\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093726189,
+          "verified_at_epoch_ms": 1796093728083,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093724718",
+        "likes": {
+          "value": 217,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 17907,
+          "error": null
+        },
+        "shares": {
+          "value": 12,
+          "error": null
+        },
+        "reposts": {
+          "value": 6,
+          "error": null
+        },
+        "saves": {
+          "value": 14,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:55:29.319Z",
+          "observed_at_epoch_ms": 1796093729319,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093724718",
+      "updated_at": 1796093732627
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSTdlgIqLB\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSTdlgIqLB",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSTdlgIqLB\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093743672,
+          "verified_at_epoch_ms": 1796093745348,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093742193,
+            "confirmed_at": 1796093747221,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093742177",
+        "likes": {
+          "value": 234,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 14690,
+          "error": null
+        },
+        "shares": {
+          "value": 7,
+          "error": null
+        },
+        "reposts": {
+          "value": 6,
+          "error": null
+        },
+        "saves": {
+          "value": 13,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:55:46.576Z",
+          "observed_at_epoch_ms": 1796093746576,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093742177",
+      "updated_at": 1796093750248
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSTaQyIDQ6\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSTaQyIDQ6",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSTaQyIDQ6\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093761151,
+          "verified_at_epoch_ms": 1796093762855,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093759636",
+        "likes": {
+          "value": 19049,
+          "error": null
+        },
+        "comments": {
+          "value": 80,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 623902,
+          "error": null
+        },
+        "shares": {
+          "value": 524,
+          "error": null
+        },
+        "reposts": {
+          "value": 262,
+          "error": null
+        },
+        "saves": {
+          "value": 640,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:56:04.175Z",
+          "observed_at_epoch_ms": 1796093764176,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093759636",
+      "updated_at": 1796093767370
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSTUdtobkX\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSTUdtobkX",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSTUdtobkX\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093778096,
+          "verified_at_epoch_ms": 1796093779778,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093776657",
+        "likes": {
+          "value": 3635,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 78094,
+          "error": null
+        },
+        "shares": {
+          "value": 881,
+          "error": null
+        },
+        "reposts": {
+          "value": 63,
+          "error": null
+        },
+        "saves": {
+          "value": 91,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:56:21.101Z",
+          "observed_at_epoch_ms": 1796093781101,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093776657",
+      "updated_at": 1796093785585
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSTRAXoDCQ\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSTRAXoDCQ",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSTRAXoDCQ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093796132,
+          "verified_at_epoch_ms": 1796093797974,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093794678,
+            "confirmed_at": 1796093799779,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093794665",
+        "likes": {
+          "value": 29,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 9538,
+          "error": null
+        },
+        "shares": {
+          "value": 8,
+          "error": null
+        },
+        "reposts": {
+          "value": 8,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:56:39.129Z",
+          "observed_at_epoch_ms": 1796093799130,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093794665",
+      "updated_at": 1796093802467
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSTOLvI6KG\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSTOLvI6KG",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSTOLvI6KG\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093813285,
+          "verified_at_epoch_ms": 1796093815086,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093811838",
+        "likes": {
+          "value": 24973,
+          "error": null
+        },
+        "comments": {
+          "value": 26,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 507647,
+          "error": null
+        },
+        "shares": {
+          "value": 11622,
+          "error": null
+        },
+        "reposts": {
+          "value": 1417,
+          "error": null
+        },
+        "saves": {
+          "value": 1126,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:56:56.436Z",
+          "observed_at_epoch_ms": 1796093816436,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093811838",
+      "updated_at": 1796093820784
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSTJ1UoSWl\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSTJ1UoSWl",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSTJ1UoSWl\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093831202,
+          "verified_at_epoch_ms": 1796093833072,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093829704",
+        "likes": {
+          "value": 143,
+          "error": null
+        },
+        "comments": {
+          "value": 3,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 11229,
+          "error": null
+        },
+        "shares": {
+          "value": 43,
+          "error": null
+        },
+        "reposts": {
+          "value": 7,
+          "error": null
+        },
+        "saves": {
+          "value": 10,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:57:14.431Z",
+          "observed_at_epoch_ms": 1796093834431,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093829704",
+      "updated_at": 1796093837746
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSTE_RI9B_\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSTE_RI9B_",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSTE_RI9B_\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093848400,
+          "verified_at_epoch_ms": 1796093850217,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093847003",
+        "likes": {
+          "value": 209,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 10333,
+          "error": null
+        },
+        "shares": {
+          "value": 15,
+          "error": null
+        },
+        "reposts": {
+          "value": 8,
+          "error": null
+        },
+        "saves": {
+          "value": 7,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:57:31.521Z",
+          "observed_at_epoch_ms": 1796093851521,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093847003",
+      "updated_at": 1796093855446
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSQOxuoQOW\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSQOxuoQOW",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSQOxuoQOW\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093866221,
+          "verified_at_epoch_ms": 1796093868075,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093864779",
+        "likes": {
+          "value": 350,
+          "error": null
+        },
+        "comments": {
+          "value": 12,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 11279,
+          "error": null
+        },
+        "shares": {
+          "value": 48,
+          "error": null
+        },
+        "reposts": {
+          "value": 16,
+          "error": null
+        },
+        "saves": {
+          "value": 39,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:57:49.509Z",
+          "observed_at_epoch_ms": 1796093869509,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093864779",
+      "updated_at": 1796093872707
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSQIdBIHHS\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSQIdBIHHS",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSQIdBIHHS\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093883837,
+          "verified_at_epoch_ms": 1796093885736,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796093882233,
+            "confirmed_at": 1796093887622,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mmk746072",
+        "captured_at": "1796093882215",
+        "likes": {
+          "value": 177,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 14106,
+          "error": null
+        },
+        "shares": {
+          "value": 34,
+          "error": null
+        },
+        "reposts": {
+          "value": 7,
+          "error": null
+        },
+        "saves": {
+          "value": 19,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:58:06.937Z",
+          "observed_at_epoch_ms": 1796093886939,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093882215",
+      "updated_at": 1796093890261
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSPY_xoa9Y\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSPY_xoa9Y",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSPY_xoa9Y\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093901326,
+          "verified_at_epoch_ms": 1796093903224,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093899828",
+        "likes": {
+          "value": 267,
+          "error": null
+        },
+        "comments": {
+          "value": 6,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 12981,
+          "error": null
+        },
+        "shares": {
+          "value": 45,
+          "error": null
+        },
+        "reposts": {
+          "value": 24,
+          "error": null
+        },
+        "saves": {
+          "value": 28,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:58:24.505Z",
+          "observed_at_epoch_ms": 1796093904506,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093899828",
+      "updated_at": 1796093908211
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSOsBuq2WW\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSOsBuq2WW",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSOsBuq2WW\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093919107,
+          "verified_at_epoch_ms": 1796093920981,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093917651",
+        "likes": {
+          "value": 232,
+          "error": null
+        },
+        "comments": {
+          "value": 10,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 12277,
+          "error": null
+        },
+        "shares": {
+          "value": 141,
+          "error": null
+        },
+        "reposts": {
+          "value": 14,
+          "error": null
+        },
+        "saves": {
+          "value": 36,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:58:42.138Z",
+          "observed_at_epoch_ms": 1796093922138,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093917651",
+      "updated_at": 1796093925950
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSOfbOqTEl\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSOfbOqTEl",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSOfbOqTEl\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093936557,
+          "verified_at_epoch_ms": 1796093938306,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093935117",
+        "likes": {
+          "value": 32053,
+          "error": null
+        },
+        "comments": {
+          "value": 1468,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1859030,
+          "error": null
+        },
+        "shares": {
+          "value": 49582,
+          "error": null
+        },
+        "reposts": {
+          "value": 801,
+          "error": null
+        },
+        "saves": {
+          "value": 2276,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:58:59.431Z",
+          "observed_at_epoch_ms": 1796093939432,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093935117",
+      "updated_at": 1796093943527
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSOWCQqTVu\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSOWCQqTVu",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSOWCQqTVu\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093954348,
+          "verified_at_epoch_ms": 1796093956174,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093952919",
+        "likes": {
+          "value": 207610,
+          "error": null
+        },
+        "comments": {
+          "value": 1268,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 4174275,
+          "error": null
+        },
+        "shares": {
+          "value": 191059,
+          "error": null
+        },
+        "reposts": {
+          "value": 4625,
+          "error": null
+        },
+        "saves": {
+          "value": 13345,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:59:17.452Z",
+          "observed_at_epoch_ms": 1796093957453,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093952919",
+      "updated_at": 1796093961108
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSOGOMI1-v\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSOGOMI1-v",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSOGOMI1-v\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093971829,
+          "verified_at_epoch_ms": 1796093973741,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093970397",
+        "likes": {
+          "value": 150,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 9394,
+          "error": null
+        },
+        "shares": {
+          "value": 29,
+          "error": null
+        },
+        "reposts": {
+          "value": 5,
+          "error": null
+        },
+        "saves": {
+          "value": 15,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:59:34.973Z",
+          "observed_at_epoch_ms": 1796093974973,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093970397",
+      "updated_at": 1796093978250
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSJkHjof-b\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSJkHjof-b",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSJkHjof-b\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796093989200,
+          "verified_at_epoch_ms": 1796093991146,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796093987743",
+        "likes": {
+          "value": 8746,
+          "error": null
+        },
+        "comments": {
+          "value": 135,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 904077,
+          "error": null
+        },
+        "shares": {
+          "value": 74,
+          "error": null
+        },
+        "reposts": {
+          "value": 183,
+          "error": null
+        },
+        "saves": {
+          "value": 283,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T02:59:52.569Z",
+          "observed_at_epoch_ms": 1796093992569,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796093987743",
+      "updated_at": 1796093995756
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSIPeRIKH8\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSIPeRIKH8",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSIPeRIKH8\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796094006663,
+          "verified_at_epoch_ms": 1796094008502,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796094005289",
+        "likes": {
+          "value": 880762,
+          "error": null
+        },
+        "comments": {
+          "value": 2121,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 11898873,
+          "error": null
+        },
+        "shares": {
+          "value": 361869,
+          "error": null
+        },
+        "reposts": {
+          "value": 47880,
+          "error": null
+        },
+        "saves": {
+          "value": 47015,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T03:00:09.793Z",
+          "observed_at_epoch_ms": 1796094009793,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796094005289",
+      "updated_at": 1796094014243
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgSGjTERgWM\/",
+      "expected_account": "mmk746072",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgSGjTERgWM",
+        "url": "https:\/\/www.instagram.com\/reel\/DgSGjTERgWM\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796094025519,
+          "verified_at_epoch_ms": 1796094027647,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mmk746072",
+        "captured_at": "1796094023873",
+        "likes": {
+          "value": 68267,
+          "error": null
+        },
+        "comments": {
+          "value": 1054,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3701310,
+          "error": null
+        },
+        "shares": {
+          "value": 21721,
+          "error": null
+        },
+        "reposts": {
+          "value": 1969,
+          "error": null
+        },
+        "saves": {
+          "value": 2467,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "> あけましておめでとうございます！\n\n> 今年も幸せいっぱいの一年になりますように！",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-01T03:00:28.946Z",
+          "observed_at_epoch_ms": 1796094028953,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796094023873",
+      "updated_at": 1796094033429
+    }
+  ]
+}
