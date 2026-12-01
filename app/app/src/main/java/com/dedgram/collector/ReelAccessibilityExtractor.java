@@ -258,11 +258,22 @@ public final class ReelAccessibilityExtractor {
         Snapshot s = snapshot(root);
         for (Entry e : s.entries) {
             String id = String.valueOf(e.node.getViewIdResourceName());
-            if (id.contains("caption") && !e.text().isEmpty() && click(e)) return true;
+            // Only open Instagram's explicit caption expander. Never click a generic
+            // caption/audio/title container: those are navigable links in the reel UI.
+            if (id.endsWith(":id/clips_caption_component") && e.node.isClickable() && click(e)) return true;
+            if (e.description.equalsIgnoreCase("See more") && click(e)) return true;
         }
         String caption = s.caption();
-        for (Entry e : s.entries) if (!caption.isEmpty() && e.text().equals(caption) && click(e)) return true;
+        for (Entry e : s.entries) {
+            if (!caption.isEmpty() && e.node.isClickable() && e.description.equals(caption)
+                    && !looksLikeNavigableMedia(e.description) && click(e)) return true;
+        }
         return false;
+    }
+
+    private static boolean looksLikeNavigableMedia(String text) {
+        String value = text == null ? "" : text.toLowerCase(Locale.ROOT);
+        return value.matches(".*(?:use audio|original audio|\baudio\b|sound by|reel by .*double-tap|double-tap to play).*" );
     }
 
     public static boolean scrollCaption(AccessibilityNodeInfo root) {
@@ -298,15 +309,7 @@ public final class ReelAccessibilityExtractor {
 
     private static boolean click(Entry entry) {
         if (!isInstagramNode(entry.node) || !entry.node.isVisibleToUser()) return false;
-        if (entry.node.isClickable() && entry.node.performAction(AccessibilityNodeInfo.ACTION_CLICK)) return true;
-        AccessibilityNodeInfo parent = entry.node.getParent();
-        if (parent != null) {
-            boolean clicked = isInstagramNode(parent) && parent.isClickable()
-                    && parent.performAction(AccessibilityNodeInfo.ACTION_CLICK);
-            parent.recycle();
-            if (clicked) return true;
-        }
-        return false;
+        return entry.node.isClickable() && entry.node.performAction(AccessibilityNodeInfo.ACTION_CLICK);
     }
 
     private static boolean isInstagramNode(AccessibilityNodeInfo node) {

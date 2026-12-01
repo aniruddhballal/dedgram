@@ -53,15 +53,6 @@ public final class ReelLink {
         if(("com.instagram.android:id/"+id).equals(root.getViewIdResourceName()) && root.isVisibleToUser()
                 && (label.equalsIgnoreCase(String.valueOf(root.getText())) || label.equalsIgnoreCase(String.valueOf(root.getContentDescription())))){
                 boolean result=!click || root.performAction(AccessibilityNodeInfo.ACTION_CLICK);
-                if(click && !result){
-                    AccessibilityNodeInfo parent=root.getParent();
-                    for(int i=0;parent!=null && i<3;i++){
-                        boolean ok=parent.isClickable() && parent.performAction(AccessibilityNodeInfo.ACTION_CLICK);
-                        AccessibilityNodeInfo next=ok?null:parent.getParent();parent.recycle();parent=next;
-                        if(ok){result=true;break;}
-                    }
-                    if(parent!=null)parent.recycle();
-                }
                 if(result)return true;
         }
         for(int i=0;i<root.getChildCount();i++){
