@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.15 - Safely activate non-clickable Copy-link labels
+
+When Instagram exposes Copy link as a non-clickable semantic label, URL capture may activate only its nearest tightly bounded clickable tile inside `direct_external_reshare_row`. The whole row, reel viewer, mixed-action containers and unrelated ancestors are rejected, preventing Camera, Audio or Create actions while retaining URL extraction.
+
+Validation: all 202 debug unit tests pass, including exact-control, safe-tile and viewer-ancestor rejection cases.
+
 ## 3.1.14 - Remove unsafe Copy-link container fallback
 
 Reel URL capture now activates only Instagram's exact semantic Copy link button or label. It no longer clicks a broader parent container, which could route to Camera, Audio or another Instagram action on changed layouts. If the exact control is unavailable, the capture fails safely and preserves the partial checkpoint.

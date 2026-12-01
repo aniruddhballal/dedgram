@@ -65,9 +65,10 @@ public class ReelLinkTest {
     @Test public void selectorDoesNotTreatOtherShareActionsAsCopy()throws Exception{
         AccessibilityNodeInfo root=fixture("share","Copy link","Send");assertFalse(ReelLink.hasCopy(root));assertFalse(ReelLink.copy(root));
     }
-    @Test public void neverClicksTheCopyTileContainerFallback()throws Exception{
-        nodeActions=(node,action)->{if(node.getChildCount()>0)fail("Clicked a Copy link container");return false;};
-        assertFalse(ReelLink.copy(fixture("share-container","__none__","")));
+    @Test public void clicksOnlyTheTightlyBoundedCopyTileContainerWhenLabelCannotClick()throws Exception{
+        final int[] clicks={0};
+        nodeActions=(node,action)->{if(node.getChildCount()>0){clicks[0]++;return true;}return false;};
+        assertTrue(ReelLink.copy(fixture("share-container","__none__","")));assertEquals(1,clicks[0]);
     }
     @Test public void neverFallsBackToViewerAncestorOrUnrelatedShareTile()throws Exception{
         nodeActions=(node,action)->{
@@ -75,11 +76,7 @@ public class ReelLinkTest {
             if("com.instagram.android:id/direct_external_reshare_row".equals(node.getViewIdResourceName()))fail("Clicked entire row");
             return false;
         };
-        assertFalse(ReelLink.copy(fixture("share-container","__none__","")));
-        nodeActions=(node,action)->{
-            if(node.getChildCount()>0)fail("Clicked parent outside share row");
-            return false;
-        };
+        nodeActions=(node,action)->{if(node.getChildCount()>0)fail("Clicked parent outside share row");return false;};
         assertFalse(ReelLink.copy(fixture("share-container","direct_external_reshare_row","clips_viewer_view_pager")));
     }
     @Test public void refusesContainerWithAnotherLabeledAction()throws Exception{
