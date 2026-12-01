@@ -74,7 +74,11 @@ public final class MainActivity extends Activity {
     private final java.util.concurrent.ExecutorService catalogExecutor = java.util.concurrent.Executors.newSingleThreadExecutor();
     private int refreshGeneration;
     private boolean screenVisible;
+    private boolean needsWorkspaceRefresh = true;
     private int visibleProfileLimit = 80;
+    private final Runnable searchRefresh = () -> {
+        if (screenVisible) renderProfiles();
+    };
 
     private android.app.Dialog loadingDialog;
     private int activeLoads;
@@ -167,7 +171,7 @@ public final class MainActivity extends Activity {
     protected void onResume() {
         super.onResume();
         screenVisible = true;
-        if (profileList != null) refreshScreen();
+        if (profileList != null && needsWorkspaceRefresh) refreshScreen();
         for(Profile profile:loadedProfiles){
             org.json.JSONObject analysis=profile.details.optJSONObject("complete_analysis");
             if(analysis!=null && "running".equals(analysis.optString("status"))){statusHandler.postDelayed(this::refreshScreen,650L);break;}
@@ -769,6 +773,7 @@ public final class MainActivity extends Activity {
             final PendingReels loadedQueue = queue;
             return () -> {
                 if (!screenVisible || generation != refreshGeneration) return;
+                needsWorkspaceRefresh = false;
                 loadedProfiles = profiles;
                 savedReelCount = reels.size();
                 catalogQueue = loadedQueue;
@@ -855,7 +860,8 @@ public final class MainActivity extends Activity {
             @Override
             public void onTextChanged(CharSequence text, int start, int before, int count) {
                 visibleProfileLimit = 80;
-                renderProfiles();
+                searchInput.removeCallbacks(searchRefresh);
+                searchInput.postDelayed(searchRefresh, 120L);
             }
 
             @Override
@@ -902,10 +908,17 @@ public final class MainActivity extends Activity {
             profileList.addView(line);
         }
         if (matches.size() > visibleProfileLimit) {
-            profileList.addView(UiStyles.button(this, "SHOW MORE PROFILES (" + (matches.size() - visibleProfileLimit) + " LEFT)", v -> {
+            LinearLayout pagination = new LinearLayout(this);
+            pagination.setOrientation(LinearLayout.VERTICAL);
+            pagination.setGravity(Gravity.CENTER_HORIZONTAL);
+            TextView showing = UiStyles.utility(this, "SHOWING " + Math.min(matches.size(), visibleProfileLimit) + " OF " + matches.size());
+            showing.setGravity(Gravity.CENTER);
+            pagination.addView(showing, margin(0, 16, 0, 8));
+            pagination.addView(UiStyles.button(this, "SHOW MORE PROFILES (" + (matches.size() - visibleProfileLimit) + " LEFT)", v -> {
                 visibleProfileLimit += 80;
                 renderProfiles();
-            }, false));
+            }, false), new LinearLayout.LayoutParams(-1, UiStyles.dp(this, 52)));
+            profileList.addView(pagination, margin(0, 8, 0, 24));
         }
     }
     private void selectMatches(){
