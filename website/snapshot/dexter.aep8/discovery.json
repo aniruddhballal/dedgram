@@ -1,27 +1,103 @@
 {
   "reel": {
-    "items": [],
+    "items": [
+      {
+        "kind": "reel",
+        "shortcode": "DgYl4a9NkMi",
+        "url": "https://www.instagram.com/reel/DgYl4a9NkMi/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgYl2pWN3LW",
+        "url": "https://www.instagram.com/reel/DgYl2pWN3LW/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgYl0ZCtLCk",
+        "url": "https://www.instagram.com/reel/DgYl0ZCtLCk/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgYlzPotZEh",
+        "url": "https://www.instagram.com/reel/DgYlzPotZEh/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgYlwzltp3c",
+        "url": "https://www.instagram.com/reel/DgYlwzltp3c/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgYlvKNtz15",
+        "url": "https://www.instagram.com/reel/DgYlvKNtz15/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgYltnIN78W",
+        "url": "https://www.instagram.com/reel/DgYltnIN78W/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgYlrM9NwWy",
+        "url": "https://www.instagram.com/reel/DgYlrM9NwWy/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgYlpxiNBjL",
+        "url": "https://www.instagram.com/reel/DgYlpxiNBjL/"
+      }
+    ],
     "complete": false,
-    "error": "Capture session ended; scan is partial.",
-    "attempted_at": "2026-12-01T05:18:08.297Z",
+    "error": "Reel URL was not verified; traversal stopped. Reel identity changed during link capture; copied URL was discarded.",
+    "attempted_at": "2026-12-01T05:52:29.134Z",
     "android_analysis": {
       "status": "partial",
       "phase": "stopped",
       "username": "dexter.aep8",
-      "started_at_epoch_ms": 1796102283807,
-      "updated_at_epoch_ms": 1796102288297,
-      "saved_count": 0,
+      "started_at_epoch_ms": 1796104159209,
+      "updated_at_epoch_ms": 1796104349134,
+      "saved_count": 9,
       "reused_count": 0,
-      "fresh_capture_count": 0,
-      "captured_count": 0,
-      "reels_with_errors": 0,
+      "fresh_capture_count": 9,
+      "captured_count": 9,
+      "reels_with_errors": 1,
       "profile_complete": true,
       "scan_complete": false,
       "total_reels": null,
-      "detail": "Capture session ended; scan is partial.",
-      "captured_shortcodes": [],
-      "visited_positions": [],
-      "url_verified_positions": [],
+      "detail": "Reel URL was not verified; traversal stopped. Reel identity changed during link capture; copied URL was discarded.",
+      "captured_shortcodes": [
+        "DgYl4a9NkMi",
+        "DgYl2pWN3LW",
+        "DgYl0ZCtLCk",
+        "DgYlzPotZEh",
+        "DgYlwzltp3c",
+        "DgYlvKNtz15",
+        "DgYltnIN78W",
+        "DgYlrM9NwWy",
+        "DgYlpxiNBjL"
+      ],
+      "visited_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "url_verified_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
       "boundary_skipped_positions": [],
       "resume_blocks": [],
       "resume_error": null,

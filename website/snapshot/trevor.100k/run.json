@@ -2,31 +2,37 @@
   "status": "partial",
   "phase": "done",
   "current_url": null,
-  "updated_at": "2026-12-01T05:31:58.282Z",
+  "updated_at": "2026-12-01T16:11:04.090Z",
   "android_import": {
-    "imported_at": "2026-12-01T05:31:58.282Z",
+    "imported_at": "2026-12-01T16:11:04.090Z",
     "source": "Documents/dedgram",
-    "new_captures": 0,
+    "new_captures": 1,
     "updated_captures": 0
   },
   "android_analysis": {
     "status": "partial",
     "phase": "stopped",
     "username": "trevor.100k",
-    "started_at_epoch_ms": 1796101240441,
-    "updated_at_epoch_ms": 1796101264338,
-    "saved_count": 0,
+    "started_at_epoch_ms": 1796104360733,
+    "updated_at_epoch_ms": 1796104390464,
+    "saved_count": 1,
     "reused_count": 0,
-    "fresh_capture_count": 0,
-    "captured_count": 0,
-    "reels_with_errors": 0,
+    "fresh_capture_count": 1,
+    "captured_count": 1,
+    "reels_with_errors": 1,
     "profile_complete": true,
     "scan_complete": false,
     "total_reels": null,
-    "detail": "Reel URL was not verified; traversal stopped.",
-    "captured_shortcodes": [],
-    "visited_positions": [],
-    "url_verified_positions": [],
+    "detail": "Reel changed before automatic paging.",
+    "captured_shortcodes": [
+      "DgX-1_TpYV5"
+    ],
+    "visited_positions": [
+      0
+    ],
+    "url_verified_positions": [
+      0
+    ],
     "boundary_skipped_positions": [],
     "resume_blocks": [],
     "resume_error": null,
@@ -34,20 +40,20 @@
     "coverage_verification": "per_reel_url"
   },
   "android_summary": {
-    "saved_reels": 0,
+    "saved_reels": 1,
     "full_data": 0,
-    "partial": 0,
+    "partial": 1,
     "scan_complete": false,
     "total_reels": null,
     "native_status": "partial",
-    "native_checkpoint_count": 0
+    "native_checkpoint_count": 1
   },
   "progress": {
     "task": "android_import",
     "label": "Imported saved phone observations",
-    "completed": 0,
+    "completed": 1,
     "total": null,
     "detail": "Saved observations imported; account scan remains unfinished",
-    "updated_at": "2026-12-01T05:31:58.282Z"
+    "updated_at": "2026-12-01T16:11:04.090Z"
   }
 }

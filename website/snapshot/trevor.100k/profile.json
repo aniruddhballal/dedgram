@@ -129,20 +129,26 @@
       "status": "partial",
       "phase": "stopped",
       "username": "trevor.100k",
-      "started_at_epoch_ms": 1796101240441,
-      "updated_at_epoch_ms": 1796101264338,
-      "saved_count": 0,
+      "started_at_epoch_ms": 1796104360733,
+      "updated_at_epoch_ms": 1796104390464,
+      "saved_count": 1,
       "reused_count": 0,
-      "fresh_capture_count": 0,
-      "captured_count": 0,
-      "reels_with_errors": 0,
+      "fresh_capture_count": 1,
+      "captured_count": 1,
+      "reels_with_errors": 1,
       "profile_complete": true,
       "scan_complete": false,
       "total_reels": null,
-      "detail": "Reel URL was not verified; traversal stopped.",
-      "captured_shortcodes": [],
-      "visited_positions": [],
-      "url_verified_positions": [],
+      "detail": "Reel changed before automatic paging.",
+      "captured_shortcodes": [
+        "DgX-1_TpYV5"
+      ],
+      "visited_positions": [
+        0
+      ],
+      "url_verified_positions": [
+        0
+      ],
       "boundary_skipped_positions": [],
       "resume_blocks": [],
       "resume_error": null,
