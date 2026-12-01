@@ -23,7 +23,8 @@ public final class DirectAnalysisBatchRunner {
     private final Host host;
     private final Handler handler=new Handler(Looper.getMainLooper());
     private final List<String> names;
-    private int index;
+    private int index,completed,failed,excluded;
+    private String lastFailure="";
     private boolean running,analyzing;
     private long openedAt;
     private String stable="";
@@ -61,12 +62,13 @@ public final class DirectAnalysisBatchRunner {
         if(!running)return;
         while(index<names.size()){
             String name=names.get(index);
-            if(!ProfileStore.canRunInBatch(context,name)){index++;continue;}
+            if(!ProfileStore.canRunInBatch(context,name)){excluded++;index++;continue;}
             analyzing=false;stable="";stableReads=0;openedAt=SystemClock.elapsedRealtime();
             host.progress((index+1)+" / "+names.size()+" · Opening @"+name);
             host.open(name);handler.postDelayed(this::poll,800);return;
         }
-        host.progress("Selected account analysis finished");stop();
+        host.progress("Account analysis ended: "+completed+" complete, "+failed+" failed, "+excluded+" excluded"
+                +(lastFailure.isEmpty()?"":" · "+lastFailure));stop();
     }
     private void poll(){
         if(!running||index>=names.size())return;
@@ -84,7 +86,7 @@ public final class DirectAnalysisBatchRunner {
                     host.progress("Storage failed; batch stopped");stop();host.stopSession();return;
                 }
                 host.progress((index+1)+" / "+names.size()+" Â· Excluded unavailable @"+name);
-                index++;handler.postDelayed(this::next,800);return;
+                excluded++;index++;handler.postDelayed(this::next,800);return;
             }
             String fingerprint=snapshot.isHeader(name)?snapshot.headerText():"";
             root.recycle();
@@ -99,14 +101,16 @@ public final class DirectAnalysisBatchRunner {
             if(!ProfileStore.saveBatchIssue(context,name,"Profile header was not verified within 45 seconds.")){
                 host.progress("Storage failed; batch stopped");stop();host.stopSession();return;
             }
+            failed++;lastFailure="@"+name+": Profile header was not verified within 45 seconds.";
             index++;handler.postDelayed(this::next,800);return;
         }
         handler.postDelayed(this::poll,500);
     }
-    public void finished(String message,boolean rateLimited){
+    public void finished(String message,boolean rateLimited,boolean complete){
         if(!running||!analyzing)return;
         analyzing=false;
         if(rateLimited){host.progress("Stopped at @"+names.get(index)+": "+message);stop();host.stopSession();return;}
+        if(complete)completed++;else{failed++;lastFailure="@"+names.get(index)+": "+message;}
         host.progress((index+1)+" / "+names.size()+" · "+message);
         index++;handler.postDelayed(this::next,1000);
     }

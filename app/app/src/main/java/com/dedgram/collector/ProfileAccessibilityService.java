@@ -317,7 +317,7 @@ public final class ProfileAccessibilityService extends AccessibilityService {
                         limited=limited||"rate_limited".equals(ReelAccessibilityExtractor.snapshot(active).queueIssue());
                         active.recycle();
                     }
-                    directAnalysisBatch.finished(message,limited);
+                    directAnalysisBatch.finished(message,limited,complete);
                 }
             }
         });completeAnalysis.start(resume);

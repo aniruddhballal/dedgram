@@ -34,7 +34,33 @@ public final class ReelLink {
         return false;
     }
     public static boolean hasCopy(AccessibilityNodeInfo root){return control(root,"button","Copy link",false) || control(root,"label","Copy link",false);}
-    public static boolean copy(AccessibilityNodeInfo root){return control(root,"button","Copy link",true) || control(root,"label","Copy link",true);}
+    public static boolean copy(AccessibilityNodeInfo root){
+        if(control(root,"button","Copy link",true) || control(root,"label","Copy link",true))return true;
+        return copyTile(root,false);
+    }
+    /** Only a Copy link tile inside Instagram's external action row may receive a fallback click.
+     * Never climb arbitrary ancestors: the reel viewer can route those clicks to Create a reel. */
+    private static boolean copyTile(AccessibilityNodeInfo root,boolean inRow){
+        boolean row="com.instagram.android:id/direct_external_reshare_row".equals(root.getViewIdResourceName());
+        for(int i=0;i<root.getChildCount();i++){
+            AccessibilityNodeInfo child=root.getChild(i);
+            if(child!=null){boolean copied=copyTile(child,inRow || row);child.recycle();if(copied)return true;}
+        }
+        return inRow && !row && root.isVisibleToUser() && root.isClickable()
+                && hasCopy(root) && onlyCopyLabels(root)
+                && root.performAction(AccessibilityNodeInfo.ACTION_CLICK);
+    }
+    private static boolean onlyCopyLabels(AccessibilityNodeInfo root){
+        for(CharSequence value:new CharSequence[]{root.getText(),root.getContentDescription()}){
+            if(value!=null && !value.toString().trim().isEmpty()
+                    && !"Copy link".equalsIgnoreCase(value.toString().trim()))return false;
+        }
+        for(int i=0;i<root.getChildCount();i++){
+            AccessibilityNodeInfo child=root.getChild(i);
+            if(child!=null){boolean safe=onlyCopyLabels(child);child.recycle();if(!safe)return false;}
+        }
+        return true;
+    }
     /** Instagram keeps Copy link in a horizontal action row that may start offscreen. */
     public static boolean scrollShareActions(AccessibilityNodeInfo root,boolean forward){
         if("com.instagram.android:id/direct_external_reshare_row".equals(root.getViewIdResourceName())

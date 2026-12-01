@@ -58,6 +58,48 @@ public class ReelLinkTest {
     @Test public void selectorDoesNotTreatOtherShareActionsAsCopy()throws Exception{
         AccessibilityNodeInfo root=fixture("share","Copy link","Send");assertFalse(ReelLink.hasCopy(root));assertFalse(ReelLink.copy(root));
     }
+    @Test public void copiesUsingOnlyTheCopyTileContainerFromPhoneTree()throws Exception{
+        AccessibilityNodeInfo root=fixture("share-container","__none__","");
+        final int[] clicks={0};
+        rejectClicks(root);
+        for(int i=0;i<root.getChildCount();i++){
+            AccessibilityNodeInfo tile=root.getChild(i);
+            if(ReelLink.hasCopy(tile))shadowOf(tile).setOnPerformActionListener((action,args)->{
+                assertEquals(AccessibilityNodeInfo.ACTION_CLICK,action);clicks[0]++;return true;
+            });
+        }
+        assertTrue(ReelLink.copy(root));assertEquals(1,clicks[0]);
+    }
+    private void rejectClicks(AccessibilityNodeInfo root){
+        shadowOf(root).setOnPerformActionListener((action,args)->false);
+        for(int i=0;i<root.getChildCount();i++)rejectClicks(root.getChild(i));
+    }
+    @Test public void neverFallsBackToViewerAncestorOrUnrelatedShareTile()throws Exception{
+        AccessibilityNodeInfo root=fixture("share-container","__none__","");rejectClicks(root);
+        shadowOf(root).setOnPerformActionListener((action,args)->{fail("Clicked entire action row");return false;});
+        for(int i=0;i<root.getChildCount();i++){
+            AccessibilityNodeInfo tile=root.getChild(i);
+            if(!ReelLink.hasCopy(tile))shadowOf(tile).setOnPerformActionListener((action,args)->{fail("Clicked another share action");return false;});
+        }
+        assertFalse(ReelLink.copy(root));
+        // Same Copy link subtree under a viewer instead of the external share row must not activate its parent.
+        root.setViewIdResourceName("com.instagram.android:id/clips_viewer_view_pager");
+        for(int i=0;i<root.getChildCount();i++){
+            AccessibilityNodeInfo tile=root.getChild(i);
+            shadowOf(tile).setOnPerformActionListener((action,args)->{fail("Clicked parent outside share row");return false;});
+        }
+        assertFalse(ReelLink.copy(root));
+    }
+    @Test public void refusesContainerWithAnotherLabeledAction()throws Exception{
+        AccessibilityNodeInfo root=fixture("share-container","__none__","");rejectClicks(root);
+        for(int i=0;i<root.getChildCount();i++){
+            AccessibilityNodeInfo tile=root.getChild(i);
+            if(!ReelLink.hasCopy(tile))continue;
+            tile.setContentDescription("Create a reel");
+            shadowOf(tile).setOnPerformActionListener((action,args)->{fail("Clicked mixed-action container");return false;});
+        }
+        assertFalse(ReelLink.copy(root));
+    }
     @Test public void scrollsOnlyTheShareActionRowInEitherDirection(){
         AccessibilityNodeInfo root=AccessibilityNodeInfo.obtain();
         AccessibilityNodeInfo recipients=AccessibilityNodeInfo.obtain();

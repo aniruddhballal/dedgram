@@ -25,7 +25,7 @@ public final class CompleteAnalysisRun {
     public boolean acceptBoundary(Reel reel,int position)throws Exception{return accept(reel,position,false);}
     private boolean accept(Reel reel,int position,boolean urlVerified)throws Exception{
         if(!username.equals(ProfileStore.normalizeUsername(reel.account)))throw new Exception("Reel belongs to a different account.");
-        if(reel.urlError!=null || reel.url.isEmpty() || !PendingReels.canonicalUrl(reel.url).equals(reel.url))throw new Exception("Reel URL was not verified; traversal stopped.");
+        if(reel.urlError!=null || reel.url.isEmpty() || !PendingReels.canonicalUrl(reel.url).equals(reel.url))throw new Exception("Reel URL was not verified; traversal stopped."+(reel.urlError==null?"":" "+reel.urlError));
         String code=PendingReels.shortcode(reel.url);
         if(!code.equals(reel.shortcode))throw new Exception("Reel URL and shortcode disagree.");
         if(position>=0){
