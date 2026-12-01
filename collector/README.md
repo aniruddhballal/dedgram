@@ -13,7 +13,11 @@ This supports the current `profiles/profile-*.json` and `reels/reels-*.json` fol
 
 Newer observations replace older ones without discarding valid existing fields or historical reel URLs. Unknown account totals remain unknown; a saved count or stale running checkpoint cannot establish scan completion. Native partial fields remain partial even when the collector's core metrics are present. Reimporting the same snapshot is a no-op. The import is local and does not scrape Instagram, modify the phone, or publish the website.
 
-## Import saved Android reel captures
+Verified-URL captures can still have failed caption or navigation/detail extraction. For split-layout partial records, matching Share/Copy link evidence permits preserving the record under `raw.android_capture`, while leaving its status partial. Uncertain text such as "Create a reel" and metrics from an unverified detail panel are not promoted; valid previous captions and metrics remain. Missing or invalid URL-verification evidence still rejects that partial record. Unlinked capture attempts are archived without assigning a reel URL.
+
+The December 1 import added four profiles and 119 captures, bringing the shared index to 244 profiles and the saved phone captures to 614. Raw extraction, database import and website refresh are separate steps; consult [`phone data record.md`](../phone%20data%20record.md) and `data/database/meta.json` for receipts. Historical URL inventories remain intact: a phone scan of 38 reels does not erase an earlier 67-URL inventory or prove that merged inventory complete.
+
+## Import legacy combined Android reel files
 
 Copy `Documents/dedgram/reels.json` and `pending_reels.json` from the phone into a local folder, then preview the offline merge from the repository root:
 

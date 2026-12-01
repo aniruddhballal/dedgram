@@ -16,7 +16,9 @@ From this folder, run:
 npm run refresh
 ```
 
-`sync` copies the current catalog and the published collector outputs from the parent repository into `snapshot/`, records account outcomes excluded after initial collection from `data/database/profiles/`, and refreshes thumbnails. `build` generates the static `dist/` site solely from `snapshot/`. Commit the refreshed snapshot to publish a new version. For a local preview, serve `dist` with any static file server, for example `npx serve dist`.
+`sync` copies the current catalog and the published collector outputs from the parent repository into `snapshot/`, records account outcomes excluded after initial collection from `data/database/profiles/`, and refreshes thumbnails. `build` generates the static `dist/` site solely from `snapshot/`. Commit the refreshed snapshot for publication through the Vercel deployment workflow. Refreshing, building or committing locally does not change the live deployment until those commits reach it.
+
+For a local preview after building, run `npm run serve`. The Node launcher finds Python 3 (`py`, `python`, or `python3` on Windows; `python3` or `python` on Linux/macOS), then serves `dist` on localhost. It tries ports 3000 through 3100 and prints the chosen URL, so an occupied port does not require stopping another application. Ctrl+C stops the preview.
 
 To sync using saved data and images without contacting Instagram, run `node scripts/sync.mjs --offline`, then `npm run build`. Offline sync copies locally saved profile avatars and preserves existing reel thumbnails. Profiles with only header details show reel discovery as not started; interrupted grids show their partial URL inventory without claiming a verified final reel count. The current publication lists include 243 published records from 244 indexed profiles: 213 active records, 7 unavailable accounts with saved metrics retained for historical analysis (`jellyfish.m3mes`, `prxctm0l`, `coopyyz`, `extreme_laugh_07`, `dank.meemz420`, `bollyxedit.7`, and `funny.exe07`), and 23 excluded records. An unavailable account with retained metrics stays in historical engagement totals while further collection and retries are stopped.
 
@@ -31,3 +33,9 @@ Website values are saved observations, not live counters. Sync fills missing fie
 Access restrictions and uncertain extraction are counted separately as review work; readable content alone does not prove that missing metrics are hidden.
 
 The Overview's saved-total cards and Profile performance footer summarize the same table population. They include total followers, profiles, posts, saved reel URLs, analyzed/resolved reels and reel engagement. Countries are distinct reported countries; join-date coverage counts saved join-date records. Missing fields do not become zeroes, and source precision is preserved in total tooltips. The analyzed numerator includes full records and resolved reels, while the global full-record statistic remains separate. Next to analyze counts distinct profiles with work remaining and excludes confirmed empty grids, completed/resolved profiles and stopped historical profiles.
+
+## Temporal and geographic coverage
+
+The temporal chart is rebuilt from the snapshot: reel posting volume uses complete records with accepted calendar dates, profile creation uses saved join months, and the average divides posting volume by profiles created in the same month. That average is not a cohort analysis of reels posted by those particular profiles. Relative and yearless posting labels remain in downloaded evidence and are not assigned invented calendar dates. The December 1 snapshot has 1,280 dated complete reels; none of its 119 newly imported phone captures adds an accepted calendar date.
+
+The country map groups published profile observations by their saved account country and sums the available reel engagement for each group, including saved grid view evidence. Unknown country labels are excluded. Country totals are saved observations, not live geolocation. Historical reel URL inventories remain visible even when a newer phone export captures only part of them; missing detail rows appear as pending on full reel pages.

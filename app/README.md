@@ -8,6 +8,14 @@ The app has one profile-centered workspace. Connect the exact `Documents/dedgram
 
 Each account has a profile-details JSON under `Documents/dedgram/profiles/` and a reel-data JSON under `Documents/dedgram/reels/`. The app verifies writes and does not retain older copies. See [pipeline storage design](PIPELINE_STORAGE_DESIGN.md). The sections below document earlier 3.0.0 and 2.x behavior where they mention separate tabs or shared files.
 
+## Current release: 3.1.10
+
+The profile workspace defaults to unfinished work. Profiles explicitly reported unavailable by Instagram are excluded from subsequent collection while earlier data remains saved. Filters can expose excluded and completed accounts when needed.
+
+Share → Copy link searches the horizontal external-action row in both directions. If the labeled icon cannot receive an accessibility click, the app may activate a visible clickable container inside that row only when it contains Copy link and no other labeled action. It does not climb arbitrary ancestors in the reel viewer; the safeguards against opening Create a reel or the audio page remain in place. A fresh clipboard observation and matching reel before/after copying are still required. Failed URL verification retains its specific error in the analysis checkpoint. Batch-end feedback reports complete, failed and excluded counts and the last account failure.
+
+Version 3.1.10's optimized preview APK passed all 194 unit tests and was installed on the connected phone. Reconnecting the existing workspace restored 244 profiles and 624 capture records: 614 URL-linked captures plus 10 unlinked attempts. This verifies build and restoration; a new live account run is still needed to confirm Copy link behavior end to end on the installed version.
+
 ## Resume interrupted account analysis
 
 Select an unfinished account and choose **Run → Analyze selected accounts** again. A successful saved profile is reused after checking the visible account header. New reels at the top are captured normally. When a copied URL matches a successful saved capture, the app finds the remaining consecutive complete captures in saved order, including that entry reel. It scrolls through the block without copying intermediate URLs, then copies the exit reel’s URL and compares it with the expected saved exit. After a match it resumes full capture at the next unsaved or incomplete reel.
@@ -141,13 +149,15 @@ Debug, optimized preview, and optimized release APKs are written under:
 app/build/outputs/apk/
 ```
 
-Optimized APKs are the default delivery format for Android apps in this repository. The preview build enables R8 code shrinking and resource shrinking, is non-debuggable, and uses the generated debug signing key so it can upgrade the installed testing app without changing its package identity. A successful preview build also refreshes the repository artifact at `app/dedgram.apk`. Debug builds are reserved for development and tests. To install the optimized preview build on a connected device:
+Optimized APKs are the default delivery format for Android apps in this repository. The preview build enables R8 code shrinking and resource shrinking, is non-debuggable, and uses the generated debug signing key. An in-place upgrade requires the same signing certificate as the installed app; a newly generated key on another machine may differ even though the package identity is unchanged. A successful preview build also refreshes the repository artifact at `app/dedgram.apk`. Debug builds are reserved for development and tests. To install the optimized preview build on a connected device:
 
 ```powershell
 adb install -r app\build\outputs\apk\preview\app-preview.apk
 ```
 
-Reinstalling an APK can cause Android to reset the accessibility-service toggle. Upgrades remove the general overlay permission; the current app does not use a previous overlay grant. If a prepared run does not start after reinstalling, check dedgram in Accessibility settings again.
+On Linux/macOS, use `bash gradlew` instead of `.\gradlew.bat`; the equivalent install command from `app/` is `adb install -r app/build/outputs/apk/preview/app-preview.apk`.
+
+If signing certificates differ, first copy and verify the whole phone workspace before uninstalling. `Documents/dedgram` survives app removal, but app settings and its persisted folder grant do not. Reinstall, reconnect that exact folder in the document picker, and verify the restored profile/reel counts. Reinstalling an APK can cause Android to reset the accessibility-service toggle. Upgrades remove the general overlay permission; the current app does not use a previous overlay grant. If a prepared run does not start after reinstalling, check dedgram in Accessibility settings again.
 
 ## Platform limitation
 

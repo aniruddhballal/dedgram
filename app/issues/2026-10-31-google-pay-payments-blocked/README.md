@@ -38,3 +38,9 @@ Google Pay blocked payments and directed the user to remove unknown accessibilit
 ## Implementation and verification
 
 See [INVESTIGATION.md](INVESTIGATION.md) for commit evidence, the implemented mitigation, automated validation, and pending device checks. The updated installable artifact is [app/dedgram.apk](../../dedgram.apk). This issue remains open until the affected phone confirms the outcome.
+
+## Current implementation note — 1 December 2026
+
+This report and its investigation describe the original incident and 2.2.2 mitigation; the pending Google Pay recovery checks have not been completed by subsequent collection tests. Current app behavior is documented in [the app README](../../README.md). Version 3.1.10 retains temporary Instagram capture sessions, explicit Stop and accessibility disablement. Its Copy link fallback is restricted to the labeled tile inside Instagram's Share action row, without restoring arbitrary ancestor clicks in the reel viewer.
+
+The current app can also use scoped screenshot capture for profile-avatar crops and verified Back navigation for known capture panels; the original investigation's capability and acceptance tables should be read as historical evidence rather than a complete specification of today's app. The December 1 build and workspace-restoration checks do not establish whether Google Pay's warning or payment functionality recovered. The issue remains open pending affected-device verification.

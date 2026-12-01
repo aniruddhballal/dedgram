@@ -22,9 +22,9 @@ The Android app, collector, shared data store, and public showcase have separate
 
 The recommended workflow is:
 
-1. Capture candidate usernames with the Android app.
-2. Copy or merge the phone catalog into the repository catalog when new captures are ready.
-3. Run the collector locally to collect profile information, reel URLs, and reel details.
+1. Capture profiles and reel details with the Android app, or collect them with the desktop collector.
+2. Copy the phone workspace and preview/apply its validated import into the shared database and collector.
+3. Use the local collector to review records and collect remaining profile fields, reel URLs, or reel details.
 4. Review saved JSON, CSV, HTML reports, progress, failures, and history in the local Collector UI.
 5. Refresh the public snapshot and build the Vercel showcase when a new set of records is ready to publish.
 
@@ -32,25 +32,32 @@ The public showcase focuses on collected reel research. Profile post counts rema
 
 ## 1. Capture profiles on Android
 
-Install the app, enable a temporary dedgram capture session in Android accessibility settings, open an Instagram profile within 60 seconds, and tap the capture bubble. Capture turns accessibility off when you leave Instagram, lock the phone, stop capture, or reach 30 minutes. Verify capture is OFF before using payment apps; see the [Google Pay compatibility issue](app/issues/2026-10-31-google-pay-payments-blocked/README.md). The app validates the visible identity, rejects common interface labels, de-duplicates usernames, and saves successful captures to:
+Connect the exact `Documents/dedgram` folder in the app, select profiles and choose a Run action for profile details, reel counts, account analysis, or imported reel URLs. Enable the temporary accessibility session when prompted. Capture stops when you leave Instagram, lock the phone, press Stop, or reach 30 minutes. Verify capture is OFF before using payment apps; see the [Google Pay compatibility issue](app/issues/2026-10-31-google-pay-payments-blocked/README.md).
+
+The phone's durable workspace uses one profile document and one reel document per account:
 
 ```text
-Documents/dedgram/profiles.json
+Documents/dedgram/
+  profiles/profile-<username>.json
+  reels/reels-<username>.json
+  system/pipeline-ready.json
+  unattributed/reels.json             # when unattributed captures exist
 ```
 
-Profile capture stores usernames and timestamps. Saved-profile highlighting also inspects the active Instagram tree on relevant events; reel capture saves captions, dates, and visible reel metrics separately. The service's event filter includes only Instagram, and captures never search background app windows.
+Records preserve profile fields, embedded avatars, reel captions and metrics, source observations, errors, and unfinished checkpoints. Account analysis can discover reel URLs directly through Share → Copy link without a desktop URL inventory. Successful records are retained on retries; failed fields remain explicit. See [`app/README.md`](app/README.md) for current actions, resume verification and historical formats.
 
-See [`app/README.md`](app/README.md) for permissions, platform limitations, build commands, and device installation instructions.
+## 2. Bring phone data into the repository
 
-## 2. Bring the phone catalog into the repository
+There is no automatic phone-to-computer sync. Copy the entire `Documents/dedgram` folder, then run these commands from the repository root:
 
-There is no automatic phone-to-computer sync. Copy the phone catalog to the computer, then merge its `profiles` entries into the catalog used by the local tools, matching by `normalized_username` so existing records are not duplicated.
+```sh
+node collector/scripts/import-android-data.mjs --source=/path/to/dedgram
+node collector/scripts/import-android-data.mjs --source=/path/to/dedgram --apply
+```
 
-The shared catalog and database are stored in the repository under `data/`:
+The importer validates identities and checkpoints, archives original files and SHA-256 hashes under `collector/data/imports/android/`, and updates `data/dedgram-catalog.json`, `data/database/profiles/index.json`, database profile/reel mirrors, and collector records and reports. Before/after snapshots preserve changed collector records. Reimporting the same export is a no-op. Unlinked attempts stay in the source archive; failed caption/detail observations with verified URLs remain partial raw evidence rather than accepted captions or metrics.
 
-- The collector reads the profile index at `data/database/profiles/index.json`.
-- Confirmed username migrations mirror updated profile records into `data/database/profiles/`.
-- The Android app writes the user-visible phone file at `Documents/dedgram/profiles.json`.
+[`phone data record.md`](phone%20data%20record.md) records dated audits and imports. The December 1 import contains 244 indexed profiles and 614 URL-linked phone captures; 10 additional unlinked attempts remain archived. Saved captures and partial inventories are not assumed to be complete account totals. The website requires a separate snapshot refresh.
 
 ## 3. Use the collector locally
 
@@ -128,7 +135,9 @@ Current routes:
 - `/profiles/<username>/` — individual published profile record.
 - `/overview/` — compatibility alias for the Overview.
 
-The public Overview includes profile performance, profile country and join information, reel counts, analyzed reel counts, total reel likes/comments/views, most-viewed reels, local reel cover images, and records excluded after initial collection because they were unavailable-or-renamed, age-restricted, or falsely identified. Engagement totals are displayed compactly with hover text containing the full stored value. The public site hides uncollected candidates from its first view.
+The public Overview includes profile performance, profile country and join information, reel counts, analyzed reel counts, total reel likes/comments/views, most-viewed reels, local reel cover images, and records excluded after initial collection because they were unavailable-or-renamed, age-restricted, or falsely identified. Geography uses saved account-country observations and engagement from the published records. Temporal charts use complete reels with accepted calendar dates for posting volume and saved join months for profile creation; yearless or relative phone labels are retained without inventing dates.
+
+Engagement totals are displayed compactly with hover text containing the full stored value. The public site hides uncollected candidates from its first view.
 
 To refresh and build the showcase after new collector outputs are ready:
 
@@ -137,9 +146,12 @@ cd website
 npm install
 npm run refresh       # sync published data and build dist
 npm run build         # build only from the committed snapshot
+npm run serve         # local preview; prints the available localhost URL
 ```
 
-`website/snapshot/` is the source committed for publication. `website/dist/` is generated output. The root `vercel.json` runs the website build for Vercel. No Instagram login, browser session, database connection, or server function is used by the public site.
+For an offline refresh, run `node scripts/sync.mjs --offline` from `website`, then `npm run build`. The preview command requires Python 3 and selects an available port starting at 3000 on Windows, macOS and Linux.
+
+`website/snapshot/` is the source committed for publication. A local refresh or commit does not update the live site until the deployment workflow receives it. `website/dist/` is generated output. The root `vercel.json` runs the website build for Vercel. No Instagram login, browser session, database connection, or server function is used by the public site.
 
 See [`website/README.md`](website/README.md) for the publication list, snapshot rules, thumbnail handling, and deployment details.
 
@@ -166,6 +178,8 @@ cd app
 .\gradlew.bat :app:assemblePreview
 .\gradlew.bat :app:assembleRelease
 ```
+
+On Linux/macOS, use `bash gradlew` instead of `.\gradlew.bat` in these commands.
 
 Build outputs are written under `app/app/build/outputs/apk/`. The optimized preview build uses R8/resource shrinking and the generated debug signing key for device testing; it also synchronizes the installable artifact to [`app/dedgram.apk`](app/dedgram.apk). Detailed instructions are in [`app/README.md`](app/README.md).
 
