@@ -1,3 +1,12 @@
+for (const table of document.querySelectorAll('table')) {
+  const labels = [...table.querySelectorAll('thead th')].map((cell) => cell.textContent.trim());
+  for (const row of table.querySelectorAll('tbody tr')) {
+    [...row.children].forEach((cell, index) => {
+      if (cell.tagName === 'TD' && labels[index]) cell.dataset.label = labels[index];
+    });
+  }
+}
+
 const catalogSearch = document.querySelector('#catalog-search');
 if (catalogSearch) {
   const rows = [...document.querySelectorAll('[data-catalog-row]')];
