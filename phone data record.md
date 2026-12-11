@@ -53,3 +53,11 @@ Extraction completed: **489 files**, with every file's SHA-256 verified against 
 Repository merge completed **1 December 2026, 11:01 IST**: the shared catalog/index now has **244 profiles** and all **614 URL-linked phone reel captures** are represented in the collector and database mirrors. Added **4 profiles / 119 reel captures**; refreshed profile observations for `mmk746072` and `oggy675908`. Import receipt and archived source checksums: [import manifest](collector/data/imports/android/2026-12-01T05-31-58-282Z-split/manifest.json). Before/after collector snapshots and regenerated CSV/HTML reports preserve the affected records.
 
 The importer was extended to retain 10 verified-URL captures with failed captions as partial raw observations, without promoting uncertain captions or metrics. Existing valid fields remain intact. All 16 importer tests pass; every saved phone capture matches its collector and database raw evidence, and a second import preview reports no changes. The 10 unlinked attempts remain in the source archive. The website snapshot has not been refreshed.
+
+## 11 December 2026, 21:10 IST
+
+The connected Android workspace contained **271 profiles** and **636 saved reel records** (**614 full / 22 partial**). Compared with the repository's 247 profiles, it contained **24 new profiles** and **4 new reel captures**. The import also refreshed the existing `lamjrftbl` profile record.
+
+New profiles: `arzenfilms`, `babadovvip`, `cedrx.verse`, `cnan.4k`, `cw.nusrat`, `detrex.vf`, `dexta.91`, `duet.100k`, `feeling.aee`, `hey_harry_kuxx`, `ijohsb.try7052`, `kalesh.kumar00`, `memezeecharge`, `mr.griffin_family_guy`, `noble.cx`, `oggycn40`, `pink_mandesrt`, `professor.sergi0`, `speed999k`, `toilet_paper_446`, `toonhub_adults`, `usa.770k`, `viralclipsx_01`, and `yera5h`.
+
+Repository import completed at **11 December 2026, 21:10 IST**. The shared catalog/index, database mirrors, and collector records now contain 271 profiles. The validated phone source and SHA-256 manifest are archived in [the import manifest](collector/data/imports/android/2026-12-11T15-40-53-470Z-split/manifest.json); the website snapshot has not been refreshed yet.

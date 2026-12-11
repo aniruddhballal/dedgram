@@ -5300,23 +5300,23 @@
           "status": "partial",
           "phase": "stopped",
           "username": "lamjrftbl",
-          "started_at_epoch_ms": 1796140298606,
-          "updated_at_epoch_ms": 1796140352255,
-          "saved_count": 28,
-          "reused_count": 5,
-          "fresh_capture_count": 0,
+          "started_at_epoch_ms": 1796191109551,
+          "updated_at_epoch_ms": 1796191240099,
+          "saved_count": 32,
+          "reused_count": 1,
+          "fresh_capture_count": 4,
           "captured_count": 5,
           "reels_with_errors": 0,
           "profile_complete": true,
           "scan_complete": false,
           "total_reels": null,
-          "detail": "Reel URL was not verified; traversal stopped. A fresh copied reel link was not readable; stale clipboard content was ignored.",
+          "detail": "Resume exit URL mismatch. Expected https://www.instagram.com/reel/DgVtLM9N1Nd/ but found https://www.instagram.com/reel/DgUNjGvNa-7/. Profile stopped; continuing the batch.",
           "captured_shortcodes": [
-            "DgaIZO_tcv-",
-            "DgaIV19NlLB",
-            "DgaIL8At2Vx",
-            "DgaB0KstvAh",
-            "DgaBfaQtPPT"
+            "Dgau95Utedx",
+            "Dgau24hM8l9",
+            "DgauvbWsakk",
+            "DgaupX1MoxE",
+            "DgaIZO_tcv-"
           ],
           "visited_positions": [
             0,
@@ -5327,27 +5327,26 @@
           ],
           "url_verified_positions": [
             0,
-            4
-          ],
-          "boundary_skipped_positions": [
             1,
             2,
-            3
+            3,
+            4
           ],
-          "resume_blocks": [
-            {
-              "entry_url": "https://www.instagram.com/reel/DgaIZO_tcv-/",
-              "expected_exit_url": "https://www.instagram.com/reel/DgaBfaQtPPT/",
-              "entry_position": 0,
-              "exit_position": 4,
-              "saved_block_size": 5,
-              "verified_exit_url": "https://www.instagram.com/reel/DgaBfaQtPPT/",
-              "verified_at_epoch_ms": 1796140324388
-            }
-          ],
-          "resume_error": null,
+          "boundary_skipped_positions": [],
+          "resume_blocks": [],
+          "resume_error": {
+            "kind": "exit_url_mismatch",
+            "entry_url": "https://www.instagram.com/reel/DgaIZO_tcv-/",
+            "saved_block_size": 16,
+            "failed_at_epoch_ms": 1796191240099,
+            "expected_exit_url": "https://www.instagram.com/reel/DgVtLM9N1Nd/",
+            "observed_exit_url": "https://www.instagram.com/reel/DgUNjGvNa-7/",
+            "entry_position": 4,
+            "exit_position": 19,
+            "observed_position": 19
+          },
           "pending_resume": null,
-          "coverage_verification": "entry_exit_resume"
+          "coverage_verification": "per_reel_url"
         },
         "reels_count": 23
       }
@@ -5817,6 +5816,126 @@
       "username": "pigi.la",
       "normalized_username": "pigi.la",
       "first_seen_at": "2026-12-01T12:12:25.439Z"
+    },
+    {
+      "username": "arzenfilms",
+      "normalized_username": "arzenfilms",
+      "first_seen_at": "2026-12-03T02:54:53.730Z"
+    },
+    {
+      "username": "babadovvip",
+      "normalized_username": "babadovvip",
+      "first_seen_at": "2026-12-02T05:51:31.403Z"
+    },
+    {
+      "username": "cedrx.verse",
+      "normalized_username": "cedrx.verse",
+      "first_seen_at": "2026-12-09T13:22:32.304Z"
+    },
+    {
+      "username": "cnan.4k",
+      "normalized_username": "cnan.4k",
+      "first_seen_at": "2026-12-03T05:27:09.804Z"
+    },
+    {
+      "username": "cw.nusrat",
+      "normalized_username": "cw.nusrat",
+      "first_seen_at": "2026-12-03T09:49:01.960Z"
+    },
+    {
+      "username": "detrex.vf",
+      "normalized_username": "detrex.vf",
+      "first_seen_at": "2026-12-08T02:41:41.333Z"
+    },
+    {
+      "username": "dexta.91",
+      "normalized_username": "dexta.91",
+      "first_seen_at": "2026-12-03T09:05:24.105Z"
+    },
+    {
+      "username": "duet.100k",
+      "normalized_username": "duet.100k",
+      "first_seen_at": "2026-12-08T02:41:00.062Z"
+    },
+    {
+      "username": "feeling.aee",
+      "normalized_username": "feeling.aee",
+      "first_seen_at": "2026-12-03T09:28:26.471Z"
+    },
+    {
+      "username": "hey_harry_kuxx",
+      "normalized_username": "hey_harry_kuxx",
+      "first_seen_at": "2026-12-08T06:44:00.286Z"
+    },
+    {
+      "username": "ijohsb.try7052",
+      "normalized_username": "ijohsb.try7052",
+      "first_seen_at": "2026-12-11T12:35:09.654Z"
+    },
+    {
+      "username": "kalesh.kumar00",
+      "normalized_username": "kalesh.kumar00",
+      "first_seen_at": "2026-12-05T05:29:02.778Z"
+    },
+    {
+      "username": "memezeecharge",
+      "normalized_username": "memezeecharge",
+      "first_seen_at": "2026-12-03T05:12:29.962Z"
+    },
+    {
+      "username": "mr.griffin_family_guy",
+      "normalized_username": "mr.griffin_family_guy",
+      "first_seen_at": "2026-12-05T18:30:38.584Z"
+    },
+    {
+      "username": "noble.cx",
+      "normalized_username": "noble.cx",
+      "first_seen_at": "2026-12-01T16:22:10.625Z"
+    },
+    {
+      "username": "oggycn40",
+      "normalized_username": "oggycn40",
+      "first_seen_at": "2026-12-08T05:05:33.329Z"
+    },
+    {
+      "username": "pink_mandesrt",
+      "normalized_username": "pink_mandesrt",
+      "first_seen_at": "2026-12-03T11:10:20.029Z"
+    },
+    {
+      "username": "professor.sergi0",
+      "normalized_username": "professor.sergi0",
+      "first_seen_at": "2026-12-08T11:38:44.912Z"
+    },
+    {
+      "username": "speed999k",
+      "normalized_username": "speed999k",
+      "first_seen_at": "2026-12-09T05:27:27.152Z"
+    },
+    {
+      "username": "toilet_paper_446",
+      "normalized_username": "toilet_paper_446",
+      "first_seen_at": "2026-12-08T05:56:52.504Z"
+    },
+    {
+      "username": "toonhub_adults",
+      "normalized_username": "toonhub_adults",
+      "first_seen_at": "2026-12-08T05:06:17.068Z"
+    },
+    {
+      "username": "usa.770k",
+      "normalized_username": "usa.770k",
+      "first_seen_at": "2026-12-03T16:18:53.922Z"
+    },
+    {
+      "username": "viralclipsx_01",
+      "normalized_username": "viralclipsx_01",
+      "first_seen_at": "2026-12-03T09:13:25.141Z"
+    },
+    {
+      "username": "yera5h",
+      "normalized_username": "yera5h",
+      "first_seen_at": "2026-12-03T01:07:05.248Z"
     }
   ]
 }

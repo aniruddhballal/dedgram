@@ -1,0 +1,2670 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgT-MfyRV0n\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgT-MfyRV0n",
+        "url": "https:\/\/www.instagram.com\/reel\/DgT-MfyRV0n\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091638245,
+          "verified_at_epoch_ms": 1796091640010,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796091636615,
+            "confirmed_at": 1796091642098,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796091636615,
+            "confirmed_at": 1796091642098,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "oggy675908",
+        "captured_at": "1796091636601",
+        "likes": {
+          "value": 41,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2009,
+          "error": null
+        },
+        "shares": {
+          "value": 5,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "The hyena kingdom 😁🦁\n #zigandsharko #cartoon #mermaid #bernie #king",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-01T02:20:41.397Z",
+          "observed_at_epoch_ms": 1796091641397,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091636601",
+      "updated_at": 1796091646089
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgFlGdmsWI-\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgFlGdmsWI-",
+        "url": "https:\/\/www.instagram.com\/reel\/DgFlGdmsWI-\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091656501,
+          "verified_at_epoch_ms": 1796091658326,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796091655070,
+            "confirmed_at": 1796091660204,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "oggy675908",
+        "captured_at": "1796091655052",
+        "likes": {
+          "value": 169,
+          "error": null
+        },
+        "comments": {
+          "value": 45,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 54153,
+          "error": null
+        },
+        "shares": {
+          "value": 198,
+          "error": null
+        },
+        "reposts": {
+          "value": 71,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "23 November",
+          "error": null
+        },
+        "caption": {
+          "value": "Customer is god 💪🏻♥️",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "23 November",
+          "observed_at": "2026-12-01T02:20:59.606Z",
+          "observed_at_epoch_ms": 1796091659607,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091655052",
+      "updated_at": 1796091663146
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgE9gt6tUlQ\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgE9gt6tUlQ",
+        "url": "https:\/\/www.instagram.com\/reel\/DgE9gt6tUlQ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091673984,
+          "verified_at_epoch_ms": 1796091675746,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091672433",
+        "likes": {
+          "value": 81,
+          "error": null
+        },
+        "comments": {
+          "value": 23,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 19416,
+          "error": null
+        },
+        "shares": {
+          "value": 205,
+          "error": null
+        },
+        "reposts": {
+          "value": 53,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "23 November",
+          "error": null
+        },
+        "caption": {
+          "value": "Watch India Ke Top 1%, starting this Saturday at 8 PM onwards. #IndiakeTop1%\n #The1percentAnilKapoorShow",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "23 November",
+          "observed_at": "2026-12-01T02:21:17.028Z",
+          "observed_at_epoch_ms": 1796091677028,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091672433",
+      "updated_at": 1796091681418
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgE85H4OHmu\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgE85H4OHmu",
+        "url": "https:\/\/www.instagram.com\/reel\/DgE85H4OHmu\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091692318,
+          "verified_at_epoch_ms": 1796091694152,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091690798",
+        "likes": {
+          "value": 88,
+          "error": null
+        },
+        "comments": {
+          "value": 23,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 15467,
+          "error": null
+        },
+        "shares": {
+          "value": 100,
+          "error": null
+        },
+        "reposts": {
+          "value": 52,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "23 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#MotaChips #Motas\n@motaseveryday",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "23 November",
+          "observed_at": "2026-12-01T02:21:35.452Z",
+          "observed_at_epoch_ms": 1796091695452,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091690798",
+      "updated_at": 1796091699332
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgCicimhbN_\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgCicimhbN_",
+        "url": "https:\/\/www.instagram.com\/reel\/DgCicimhbN_\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091709970,
+          "verified_at_epoch_ms": 1796091711751,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091708402",
+        "likes": {
+          "value": 89,
+          "error": null
+        },
+        "comments": {
+          "value": 18,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 17059,
+          "error": null
+        },
+        "shares": {
+          "value": 122,
+          "error": null
+        },
+        "reposts": {
+          "value": 56,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 November",
+          "error": null
+        },
+        "caption": {
+          "value": "Watch India Ke Top 1%, starting this Saturday at 8 PM onwards. #IndiakeTop1%\n #The1percentAnilKapoorShow",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 November",
+          "observed_at": "2026-12-01T02:21:53.202Z",
+          "observed_at_epoch_ms": 1796091713203,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091708402",
+      "updated_at": 1796091716803
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgCHcBpvBC2\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgCHcBpvBC2",
+        "url": "https:\/\/www.instagram.com\/reel\/DgCHcBpvBC2\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091727348,
+          "verified_at_epoch_ms": 1796091729092,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091725804",
+        "likes": {
+          "value": 95,
+          "error": null
+        },
+        "comments": {
+          "value": 29,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 35156,
+          "error": null
+        },
+        "shares": {
+          "value": 110,
+          "error": null
+        },
+        "reposts": {
+          "value": 59,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#DaayraOnNetflix",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 November",
+          "observed_at": "2026-12-01T02:22:10.645Z",
+          "observed_at_epoch_ms": 1796091730646,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091725804",
+      "updated_at": 1796091734171
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgAgmANzQ3l\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgAgmANzQ3l",
+        "url": "https:\/\/www.instagram.com\/reel\/DgAgmANzQ3l\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091745002,
+          "verified_at_epoch_ms": 1796091746807,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091743431",
+        "likes": {
+          "value": 192,
+          "error": null
+        },
+        "comments": {
+          "value": 32,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 53348,
+          "error": null
+        },
+        "shares": {
+          "value": 253,
+          "error": null
+        },
+        "reposts": {
+          "value": 78,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "21 November",
+          "error": null
+        },
+        "caption": {
+          "value": "Watch Sayoneee on Starplus and Jio Hotstar at 7:30pm everyday #SaanviKiDuniya #Sayoneee\n@",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "21 November",
+          "observed_at": "2026-12-01T02:22:28.181Z",
+          "observed_at_epoch_ms": 1796091748181,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091743431",
+      "updated_at": 1796091751693
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Df-YasFTDl1\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Df-YasFTDl1",
+        "url": "https:\/\/www.instagram.com\/reel\/Df-YasFTDl1\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091762459,
+          "verified_at_epoch_ms": 1796091764206,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091760917",
+        "likes": {
+          "value": 141,
+          "error": null
+        },
+        "comments": {
+          "value": 38,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 29846,
+          "error": null
+        },
+        "shares": {
+          "value": 370,
+          "error": null
+        },
+        "reposts": {
+          "value": 60,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "21 November",
+          "error": null
+        },
+        "caption": {
+          "value": "Saari responsibilities toh nibha di, par kya kabhi khud ke liye jeeya? Manav is beginning to question the life he's lived. Watch Dil Ki Bewafaiyaan on Starplus and JioHotstar from 24th November, kabhi bhi!\n #KaashYaKaafi #DilKiBewafaiyaan",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "21 November",
+          "observed_at": "2026-12-01T02:22:45.540Z",
+          "observed_at_epoch_ms": 1796091765540,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091760917",
+      "updated_at": 1796091769843
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Df-XUQjziP0\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Df-XUQjziP0",
+        "url": "https:\/\/www.instagram.com\/reel\/Df-XUQjziP0\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091780645,
+          "verified_at_epoch_ms": 1796091782435,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091779099",
+        "likes": {
+          "value": 122,
+          "error": null
+        },
+        "comments": {
+          "value": 34,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 34247,
+          "error": null
+        },
+        "shares": {
+          "value": 280,
+          "error": null
+        },
+        "reposts": {
+          "value": 66,
+          "error": null
+        },
+        "saves": {
+          "value": 5,
+          "error": null
+        },
+        "date_posted": {
+          "value": "21 November",
+          "error": null
+        },
+        "caption": {
+          "value": "Saari responsibilities toh nibha di, par kya kabhi khud ke liye jeeya? Manav is beginning to question the life he's lived. Watch Dil Ki Bewafaiyaan on Starplus and JioHotstar from 24th November, kabhi bhi!\n #KaashYaKaafi #DilKiBewafaiyaan",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "21 November",
+          "observed_at": "2026-12-01T02:23:03.920Z",
+          "observed_at_epoch_ms": 1796091783920,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091779099",
+      "updated_at": 1796091787322
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DezOYqlzkVt\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DezOYqlzkVt",
+        "url": "https:\/\/www.instagram.com\/reel\/DezOYqlzkVt\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092752702,
+          "verified_at_epoch_ms": 1796092754351,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796092751307,
+            "confirmed_at": 1796092756459,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "oggy675908",
+        "captured_at": "1796092751293",
+        "likes": {
+          "value": 39673,
+          "error": null
+        },
+        "comments": {
+          "value": 37,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 969837,
+          "error": null
+        },
+        "shares": {
+          "value": 582,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1393,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 October",
+          "error": null
+        },
+        "caption": {
+          "value": "She doesn know she in danger!\n#zig #cartoon #animation #mermaid #zigandsharko",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 October",
+          "observed_at": "2026-12-01T02:39:15.739Z",
+          "observed_at_epoch_ms": 1796092755740,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092751293",
+      "updated_at": 1796092759173
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DeyHti3tsds\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DeyHti3tsds",
+        "url": "https:\/\/www.instagram.com\/reel\/DeyHti3tsds\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091815458,
+          "verified_at_epoch_ms": 1796091817359,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091813869",
+        "likes": {
+          "value": 107200,
+          "error": null
+        },
+        "comments": {
+          "value": 41,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1307430,
+          "error": null
+        },
+        "shares": {
+          "value": 1914,
+          "error": null
+        },
+        "reposts": {
+          "value": 977,
+          "error": null
+        },
+        "saves": {
+          "value": 1881,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 October",
+          "error": null
+        },
+        "caption": {
+          "value": "Why did you try to bite that, Deedee ? 😩 #Oggy_and_the_Cockroaches #cartoon #comedy",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 October",
+          "observed_at": "2026-12-01T02:23:39.109Z",
+          "observed_at_epoch_ms": 1796091819109,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091813869",
+      "updated_at": 1796091822667
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DeyFxJdxs7u\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DeyFxJdxs7u",
+        "url": "https:\/\/www.instagram.com\/reel\/DeyFxJdxs7u\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091833135,
+          "verified_at_epoch_ms": 1796091835026,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091831530",
+        "likes": {
+          "value": 77605,
+          "error": null
+        },
+        "comments": {
+          "value": 52,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1876460,
+          "error": null
+        },
+        "shares": {
+          "value": 1865,
+          "error": null
+        },
+        "reposts": {
+          "value": 753,
+          "error": null
+        },
+        "saves": {
+          "value": 2255,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 October",
+          "error": null
+        },
+        "caption": {
+          "value": "No one gardens better than him! \n#zigandsharko #zigetsharko #cartoon",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 October",
+          "observed_at": "2026-12-01T02:23:56.533Z",
+          "observed_at_epoch_ms": 1796091836533,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091831530",
+      "updated_at": 1796091840417
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Deuh1iRzTCT\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Deuh1iRzTCT",
+        "url": "https:\/\/www.instagram.com\/reel\/Deuh1iRzTCT\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091851052,
+          "verified_at_epoch_ms": 1796091853102,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091849489",
+        "likes": {
+          "value": 52908,
+          "error": null
+        },
+        "comments": {
+          "value": 51,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 744203,
+          "error": null
+        },
+        "shares": {
+          "value": 1774,
+          "error": null
+        },
+        "reposts": {
+          "value": 508,
+          "error": null
+        },
+        "saves": {
+          "value": 2035,
+          "error": null
+        },
+        "date_posted": {
+          "value": "21 October",
+          "error": null
+        },
+        "caption": {
+          "value": "Even better than archaeology \n#zigandsharko #zigetsharko #cartoon #animation",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "21 October",
+          "observed_at": "2026-12-01T02:24:14.555Z",
+          "observed_at_epoch_ms": 1796091854555,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091849489",
+      "updated_at": 1796091858223
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DeuP7XMzF7-\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DeuP7XMzF7-",
+        "url": "https:\/\/www.instagram.com\/reel\/DeuP7XMzF7-\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091868884,
+          "verified_at_epoch_ms": 1796091870756,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091867355",
+        "likes": {
+          "value": 67752,
+          "error": null
+        },
+        "comments": {
+          "value": 50,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1339167,
+          "error": null
+        },
+        "shares": {
+          "value": 886,
+          "error": null
+        },
+        "reposts": {
+          "value": 645,
+          "error": null
+        },
+        "saves": {
+          "value": 1976,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 October",
+          "error": null
+        },
+        "caption": {
+          "value": "Focus, Zig 🤣 \n#zigandsharko #zigetsharko #cartoon #animation",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 October",
+          "observed_at": "2026-12-01T02:24:32.132Z",
+          "observed_at_epoch_ms": 1796091872133,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091867355",
+      "updated_at": 1796091875383
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Det02GFO92l\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Det02GFO92l",
+        "url": "https:\/\/www.instagram.com\/reel\/Det02GFO92l\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091885850,
+          "verified_at_epoch_ms": 1796091887644,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091884386",
+        "likes": {
+          "value": 204528,
+          "error": null
+        },
+        "comments": {
+          "value": 109,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2592548,
+          "error": null
+        },
+        "shares": {
+          "value": 4731,
+          "error": null
+        },
+        "reposts": {
+          "value": 1343,
+          "error": null
+        },
+        "saves": {
+          "value": 4830,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 October",
+          "error": null
+        },
+        "caption": {
+          "value": "😎 Dee-Dee and the Capone Company 😎 \n\n#capone #business #prohibition #Oggy #Oggy_and_the_Cockroaches",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 October",
+          "observed_at": "2026-12-01T02:24:48.928Z",
+          "observed_at_epoch_ms": 1796091888929,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091884386",
+      "updated_at": 1796091893123
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DetcblSs6P-\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DetcblSs6P-",
+        "url": "https:\/\/www.instagram.com\/reel\/DetcblSs6P-\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091903532,
+          "verified_at_epoch_ms": 1796091905378,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091902028",
+        "likes": {
+          "value": 243811,
+          "error": null
+        },
+        "comments": {
+          "value": 326,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 4203385,
+          "error": null
+        },
+        "shares": {
+          "value": 5116,
+          "error": null
+        },
+        "reposts": {
+          "value": 2191,
+          "error": null
+        },
+        "saves": {
+          "value": 4067,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる #oggyandthecockroaches",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 October",
+          "observed_at": "2026-12-01T02:25:06.571Z",
+          "observed_at_epoch_ms": 1796091906571,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091902028",
+      "updated_at": 1796091910162
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Der7i-mTKuj\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Der7i-mTKuj",
+        "url": "https:\/\/www.instagram.com\/reel\/Der7i-mTKuj\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091920706,
+          "verified_at_epoch_ms": 1796091922597,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091919205",
+        "likes": {
+          "value": 388012,
+          "error": null
+        },
+        "comments": {
+          "value": 734,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 4616711,
+          "error": null
+        },
+        "shares": {
+          "value": 47539,
+          "error": null
+        },
+        "reposts": {
+          "value": 7332,
+          "error": null
+        },
+        "saves": {
+          "value": 17375,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる #oggyandthecockroaches",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 October",
+          "observed_at": "2026-12-01T02:25:23.868Z",
+          "observed_at_epoch_ms": 1796091923868,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091919205",
+      "updated_at": 1796091927737
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Der36YGzWKh\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Der36YGzWKh",
+        "url": "https:\/\/www.instagram.com\/reel\/Der36YGzWKh\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091938597,
+          "verified_at_epoch_ms": 1796091940464,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091937046",
+        "likes": {
+          "value": 87704,
+          "error": null
+        },
+        "comments": {
+          "value": 82,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1968147,
+          "error": null
+        },
+        "shares": {
+          "value": 1445,
+          "error": null
+        },
+        "reposts": {
+          "value": 840,
+          "error": null
+        },
+        "saves": {
+          "value": 2989,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 October",
+          "error": null
+        },
+        "caption": {
+          "value": "It's Shark Hunting \n\n#hunt #cartoon #boat #Zig_and_Sharko #marina",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 October",
+          "observed_at": "2026-12-01T02:25:42.271Z",
+          "observed_at_epoch_ms": 1796091942272,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091937046",
+      "updated_at": 1796091946360
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DerSarGzDNT\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DerSarGzDNT",
+        "url": "https:\/\/www.instagram.com\/reel\/DerSarGzDNT\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091957119,
+          "verified_at_epoch_ms": 1796091958803,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091955650",
+        "likes": {
+          "value": 39278,
+          "error": null
+        },
+        "comments": {
+          "value": 11,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 979521,
+          "error": null
+        },
+        "shares": {
+          "value": 687,
+          "error": null
+        },
+        "reposts": {
+          "value": 414,
+          "error": null
+        },
+        "saves": {
+          "value": 1174,
+          "error": null
+        },
+        "date_posted": {
+          "value": "19 October",
+          "error": null
+        },
+        "caption": {
+          "value": "Look behind you !\n#zigandsharko #cartoon #animation",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "19 October",
+          "observed_at": "2026-12-01T02:26:00.151Z",
+          "observed_at_epoch_ms": 1796091960151,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091955650",
+      "updated_at": 1796091964124
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DeqlG9th8nZ\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DeqlG9th8nZ",
+        "url": "https:\/\/www.instagram.com\/reel\/DeqlG9th8nZ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091974686,
+          "verified_at_epoch_ms": 1796091976542,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091973220",
+        "likes": {
+          "value": 8037,
+          "error": null
+        },
+        "comments": {
+          "value": 10,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 180292,
+          "error": null
+        },
+        "shares": {
+          "value": 131,
+          "error": null
+        },
+        "reposts": {
+          "value": 142,
+          "error": null
+        },
+        "saves": {
+          "value": 158,
+          "error": null
+        },
+        "date_posted": {
+          "value": "19 October",
+          "error": null
+        },
+        "caption": {
+          "value": "Tom i Jerry Show | Wędkowanie | Cartoonito\n#cartoon #tomandjerry #follow #tom #follow",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "19 October",
+          "observed_at": "2026-12-01T02:26:17.838Z",
+          "observed_at_epoch_ms": 1796091977839,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091973220",
+      "updated_at": 1796091981516
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DeqihTIBdrG\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DeqihTIBdrG",
+        "url": "https:\/\/www.instagram.com\/reel\/DeqihTIBdrG\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796091992274,
+          "verified_at_epoch_ms": 1796091994158,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796091990777",
+        "likes": {
+          "value": 149527,
+          "error": null
+        },
+        "comments": {
+          "value": 71,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2669992,
+          "error": null
+        },
+        "shares": {
+          "value": 3768,
+          "error": null
+        },
+        "reposts": {
+          "value": 1346,
+          "error": null
+        },
+        "saves": {
+          "value": 3888,
+          "error": null
+        },
+        "date_posted": {
+          "value": "19 October",
+          "error": null
+        },
+        "caption": {
+          "value": "Every day is summer in \n #oggyandthecockroaches #cartoon #follow",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "19 October",
+          "observed_at": "2026-12-01T02:26:35.533Z",
+          "observed_at_epoch_ms": 1796091995534,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796091990777",
+      "updated_at": 1796091998734
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DeqhKZchI4O\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DeqhKZchI4O",
+        "url": "https:\/\/www.instagram.com\/reel\/DeqhKZchI4O\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092009458,
+          "verified_at_epoch_ms": 1796092011279,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092008042",
+        "likes": {
+          "value": 83763,
+          "error": null
+        },
+        "comments": {
+          "value": 49,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1604777,
+          "error": null
+        },
+        "shares": {
+          "value": 3847,
+          "error": null
+        },
+        "reposts": {
+          "value": 797,
+          "error": null
+        },
+        "saves": {
+          "value": 2611,
+          "error": null
+        },
+        "date_posted": {
+          "value": "19 October",
+          "error": null
+        },
+        "caption": {
+          "value": "The magic kiss 😘 #oggyandthecockroaches #cartoon #cat #fun #kitty",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "19 October",
+          "observed_at": "2026-12-01T02:26:52.604Z",
+          "observed_at_epoch_ms": 1796092012604,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092008042",
+      "updated_at": 1796092016345
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DepZQoYz59t\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DepZQoYz59t",
+        "url": "https:\/\/www.instagram.com\/reel\/DepZQoYz59t\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092026784,
+          "verified_at_epoch_ms": 1796092028492,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092025422",
+        "likes": {
+          "value": 34992,
+          "error": null
+        },
+        "comments": {
+          "value": 1574,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 739533,
+          "error": null
+        },
+        "shares": {
+          "value": 942,
+          "error": null
+        },
+        "reposts": {
+          "value": 855,
+          "error": null
+        },
+        "saves": {
+          "value": 1012,
+          "error": null
+        },
+        "date_posted": {
+          "value": "19 October",
+          "error": null
+        },
+        "caption": {
+          "value": "Tom & Jerry\n#cartoon #tomandjerry #follow",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "19 October",
+          "observed_at": "2026-12-01T02:27:09.751Z",
+          "observed_at_epoch_ms": 1796092029755,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092025422",
+      "updated_at": 1796092033577
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DepUuOuTqKH\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DepUuOuTqKH",
+        "url": "https:\/\/www.instagram.com\/reel\/DepUuOuTqKH\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092044136,
+          "verified_at_epoch_ms": 1796092045840,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092042712",
+        "likes": {
+          "value": 2346,
+          "error": null
+        },
+        "comments": {
+          "value": 7,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 79533,
+          "error": null
+        },
+        "shares": {
+          "value": 164,
+          "error": null
+        },
+        "reposts": {
+          "value": 41,
+          "error": null
+        },
+        "saves": {
+          "value": 99,
+          "error": null
+        },
+        "date_posted": {
+          "value": "19 October",
+          "error": null
+        },
+        "caption": {
+          "value": "Том и Джерри - Джерри и Слонёнок \n#tomandjerry #cartoon #oggyandthecockroaches #tom",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "19 October",
+          "observed_at": "2026-12-01T02:27:26.990Z",
+          "observed_at_epoch_ms": 1796092046990,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092042712",
+      "updated_at": 1796092050801
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Deo0-pjztCZ\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Deo0-pjztCZ",
+        "url": "https:\/\/www.instagram.com\/reel\/Deo0-pjztCZ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092061155,
+          "verified_at_epoch_ms": 1796092063001,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092059721",
+        "likes": {
+          "value": 137978,
+          "error": null
+        },
+        "comments": {
+          "value": 109,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 5732003,
+          "error": null
+        },
+        "shares": {
+          "value": 3785,
+          "error": null
+        },
+        "reposts": {
+          "value": 1745,
+          "error": null
+        },
+        "saves": {
+          "value": 5423,
+          "error": null
+        },
+        "date_posted": {
+          "value": "18 October",
+          "error": null
+        },
+        "caption": {
+          "value": "He wishes it so bad\n #zigandsharko #cartoon",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "18 October",
+          "observed_at": "2026-12-01T02:27:44.273Z",
+          "observed_at_epoch_ms": 1796092064274,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092059721",
+      "updated_at": 1796092067861
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Deorxoozcle\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Deorxoozcle",
+        "url": "https:\/\/www.instagram.com\/reel\/Deorxoozcle\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092078237,
+          "verified_at_epoch_ms": 1796092080110,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092076800",
+        "likes": {
+          "value": 2150,
+          "error": null
+        },
+        "comments": {
+          "value": 12,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 89669,
+          "error": null
+        },
+        "shares": {
+          "value": 134,
+          "error": null
+        },
+        "reposts": {
+          "value": 29,
+          "error": null
+        },
+        "saves": {
+          "value": 144,
+          "error": null
+        },
+        "date_posted": {
+          "value": "18 October",
+          "error": null
+        },
+        "caption": {
+          "value": "got caught \n#zigandsharko #cartoon",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "18 October",
+          "observed_at": "2026-12-01T02:28:01.444Z",
+          "observed_at_epoch_ms": 1796092081444,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092076800",
+      "updated_at": 1796092085066
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DeoAbP8hvIy\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DeoAbP8hvIy",
+        "url": "https:\/\/www.instagram.com\/reel\/DeoAbP8hvIy\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092095566,
+          "verified_at_epoch_ms": 1796092097404,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092094171",
+        "likes": {
+          "value": 570,
+          "error": null
+        },
+        "comments": {
+          "value": 4,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 70382,
+          "error": null
+        },
+        "shares": {
+          "value": 78,
+          "error": null
+        },
+        "reposts": {
+          "value": 12,
+          "error": null
+        },
+        "saves": {
+          "value": 45,
+          "error": null
+        },
+        "date_posted": {
+          "value": "18 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる #tomandjerry",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "18 October",
+          "observed_at": "2026-12-01T02:28:18.761Z",
+          "observed_at_epoch_ms": 1796092098761,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092094171",
+      "updated_at": 1796092102009
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dem2uGDTC_K\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dem2uGDTC_K",
+        "url": "https:\/\/www.instagram.com\/reel\/Dem2uGDTC_K\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092112732,
+          "verified_at_epoch_ms": 1796092114993,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092111329",
+        "likes": {
+          "value": 2441,
+          "error": null
+        },
+        "comments": {
+          "value": 6,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 120222,
+          "error": null
+        },
+        "shares": {
+          "value": 140,
+          "error": null
+        },
+        "reposts": {
+          "value": 23,
+          "error": null
+        },
+        "saves": {
+          "value": 75,
+          "error": null
+        },
+        "date_posted": {
+          "value": "18 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる #oggyandthecockroaches",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "18 October",
+          "observed_at": "2026-12-01T02:28:36.288Z",
+          "observed_at_epoch_ms": 1796092116288,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092111329",
+      "updated_at": 1796092119967
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dem05OMTibU\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dem05OMTibU",
+        "url": "https:\/\/www.instagram.com\/reel\/Dem05OMTibU\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092130456,
+          "verified_at_epoch_ms": 1796092132298,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092129027",
+        "likes": {
+          "value": 153262,
+          "error": null
+        },
+        "comments": {
+          "value": 62,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2335266,
+          "error": null
+        },
+        "shares": {
+          "value": 2586,
+          "error": null
+        },
+        "reposts": {
+          "value": 1334,
+          "error": null
+        },
+        "saves": {
+          "value": 3469,
+          "error": null
+        },
+        "date_posted": {
+          "value": "18 October",
+          "error": null
+        },
+        "caption": {
+          "value": "😨 Who are the cockroaches planning to kidnapp #Oggy_and_the_Cockroaches",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "18 October",
+          "observed_at": "2026-12-01T02:28:53.715Z",
+          "observed_at_epoch_ms": 1796092133716,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092129027",
+      "updated_at": 1796092138043
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Demzq3Gz540\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Demzq3Gz540",
+        "url": "https:\/\/www.instagram.com\/reel\/Demzq3Gz540\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092148426,
+          "verified_at_epoch_ms": 1796092150291,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092146959",
+        "likes": {
+          "value": 7530,
+          "error": null
+        },
+        "comments": {
+          "value": 9,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 249811,
+          "error": null
+        },
+        "shares": {
+          "value": 298,
+          "error": null
+        },
+        "reposts": {
+          "value": 123,
+          "error": null
+        },
+        "saves": {
+          "value": 465,
+          "error": null
+        },
+        "date_posted": {
+          "value": "18 October",
+          "error": null
+        },
+        "caption": {
+          "value": "Ben lost his omnitrix || #ben #ben10 #Kevin #vilgax #fighter",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "18 October",
+          "observed_at": "2026-12-01T02:29:11.638Z",
+          "observed_at_epoch_ms": 1796092151639,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092146959",
+      "updated_at": 1796092155843
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Demlq-ezNgc\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Demlq-ezNgc",
+        "url": "https:\/\/www.instagram.com\/reel\/Demlq-ezNgc\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092165967,
+          "verified_at_epoch_ms": 1796092167840,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092164584",
+        "likes": {
+          "value": 677881,
+          "error": null
+        },
+        "comments": {
+          "value": 952,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 14213334,
+          "error": null
+        },
+        "shares": {
+          "value": 31058,
+          "error": null
+        },
+        "reposts": {
+          "value": 8156,
+          "error": null
+        },
+        "saves": {
+          "value": 29220,
+          "error": null
+        },
+        "date_posted": {
+          "value": "17 October",
+          "error": null
+        },
+        "caption": {
+          "value": "Marina is not interested… #zigandsharko #zigetsharko #cartoon #animation",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "17 October",
+          "observed_at": "2026-12-01T02:29:29.287Z",
+          "observed_at_epoch_ms": 1796092169288,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092164584",
+      "updated_at": 1796092172690
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DemWwtDThwB\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DemWwtDThwB",
+        "url": "https:\/\/www.instagram.com\/reel\/DemWwtDThwB\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092183329,
+          "verified_at_epoch_ms": 1796092185195,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092181897",
+        "likes": {
+          "value": 56213,
+          "error": null
+        },
+        "comments": {
+          "value": 61,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1356412,
+          "error": null
+        },
+        "shares": {
+          "value": 899,
+          "error": null
+        },
+        "reposts": {
+          "value": 603,
+          "error": null
+        },
+        "saves": {
+          "value": 1024,
+          "error": null
+        },
+        "date_posted": {
+          "value": "17 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる #oggyandthecockroaches #Zig_and_Sharko #marina",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "17 October",
+          "observed_at": "2026-12-01T02:29:46.555Z",
+          "observed_at_epoch_ms": 1796092186555,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092181897",
+      "updated_at": 1796092190581
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DemGUQHz0du\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DemGUQHz0du",
+        "url": "https:\/\/www.instagram.com\/reel\/DemGUQHz0du\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092201005,
+          "verified_at_epoch_ms": 1796092202657,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092199606",
+        "likes": {
+          "value": 663,
+          "error": null
+        },
+        "comments": {
+          "value": 4,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 49070,
+          "error": null
+        },
+        "shares": {
+          "value": 45,
+          "error": null
+        },
+        "reposts": {
+          "value": 21,
+          "error": null
+        },
+        "saves": {
+          "value": 63,
+          "error": null
+        },
+        "date_posted": {
+          "value": "17 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる #oggyandthecockroaches #tomandjerry",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "17 October",
+          "observed_at": "2026-12-01T02:30:03.983Z",
+          "observed_at_epoch_ms": 1796092203984,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092199606",
+      "updated_at": 1796092207784
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DemEOGlzpi9\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DemEOGlzpi9",
+        "url": "https:\/\/www.instagram.com\/reel\/DemEOGlzpi9\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092218378,
+          "verified_at_epoch_ms": 1796092220228,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092216886",
+        "likes": {
+          "value": 19679,
+          "error": null
+        },
+        "comments": {
+          "value": 22,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 543167,
+          "error": null
+        },
+        "shares": {
+          "value": 903,
+          "error": null
+        },
+        "reposts": {
+          "value": 266,
+          "error": null
+        },
+        "saves": {
+          "value": 815,
+          "error": null
+        },
+        "date_posted": {
+          "value": "17 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる #oggyandthecockroaches",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "17 October",
+          "observed_at": "2026-12-01T02:30:21.673Z",
+          "observed_at_epoch_ms": 1796092221673,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092216886",
+      "updated_at": 1796092225904
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DemDQY4zHTI\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DemDQY4zHTI",
+        "url": "https:\/\/www.instagram.com\/reel\/DemDQY4zHTI\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092236201,
+          "verified_at_epoch_ms": 1796092238171,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092234766",
+        "likes": {
+          "value": 65272,
+          "error": null
+        },
+        "comments": {
+          "value": 44,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1561293,
+          "error": null
+        },
+        "shares": {
+          "value": 1487,
+          "error": null
+        },
+        "reposts": {
+          "value": 573,
+          "error": null
+        },
+        "saves": {
+          "value": 909,
+          "error": null
+        },
+        "date_posted": {
+          "value": "17 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる #oggyandthecockroaches",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "17 October",
+          "observed_at": "2026-12-01T02:30:39.375Z",
+          "observed_at_epoch_ms": 1796092239376,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092234766",
+      "updated_at": 1796092243663
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DejkK34z5kw\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DejkK34z5kw",
+        "url": "https:\/\/www.instagram.com\/reel\/DejkK34z5kw\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092254194,
+          "verified_at_epoch_ms": 1796092256194,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092252701",
+        "likes": {
+          "value": 2016,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 53292,
+          "error": null
+        },
+        "shares": {
+          "value": 99,
+          "error": null
+        },
+        "reposts": {
+          "value": 32,
+          "error": null
+        },
+        "saves": {
+          "value": 59,
+          "error": null
+        },
+        "date_posted": {
+          "value": "16 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる #oggyandthecockroaches",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "16 October",
+          "observed_at": "2026-12-01T02:30:57.503Z",
+          "observed_at_epoch_ms": 1796092257504,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092252701",
+      "updated_at": 1796092260941
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DeisUM4Am9j\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DeisUM4Am9j",
+        "url": "https:\/\/www.instagram.com\/reel\/DeisUM4Am9j\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092271494,
+          "verified_at_epoch_ms": 1796092273230,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092270066",
+        "likes": {
+          "value": 2759,
+          "error": null
+        },
+        "comments": {
+          "value": 5,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 87197,
+          "error": null
+        },
+        "shares": {
+          "value": 102,
+          "error": null
+        },
+        "reposts": {
+          "value": 35,
+          "error": null
+        },
+        "saves": {
+          "value": 76,
+          "error": null
+        },
+        "date_posted": {
+          "value": "16 October",
+          "error": null
+        },
+        "caption": {
+          "value": "ついに結末! 😂🪳❤️ オギーとゴキブリたちの追いかけっこ、最後はどうなる!?🤣 パート2も最後まで見てね! 👀✨ #オギーとゴキブリたち #オギー #oggy #oggyandthecockroaches #アニメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "16 October",
+          "observed_at": "2026-12-01T02:31:14.545Z",
+          "observed_at_epoch_ms": 1796092274545,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092270066",
+      "updated_at": 1796092277675
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DegQBM6tL9F\/",
+      "expected_account": "oggy675908",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DegQBM6tL9F",
+        "url": "https:\/\/www.instagram.com\/reel\/DegQBM6tL9F\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796092288301,
+          "verified_at_epoch_ms": 1796092290181,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "oggy675908",
+        "captured_at": "1796092286869",
+        "likes": {
+          "value": 164862,
+          "error": null
+        },
+        "comments": {
+          "value": 133,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3419397,
+          "error": null
+        },
+        "shares": {
+          "value": 9451,
+          "error": null
+        },
+        "reposts": {
+          "value": 1461,
+          "error": null
+        },
+        "saves": {
+          "value": 4429,
+          "error": null
+        },
+        "date_posted": {
+          "value": "15 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる #oggyandthecockroaches",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 October",
+          "observed_at": "2026-12-01T02:31:31.722Z",
+          "observed_at_epoch_ms": 1796092291723,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796092286869",
+      "updated_at": 1796092297286
+    }
+  ]
+}

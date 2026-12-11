@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "lamjrftbl",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-11T15:40:53.470Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-11T15:40:53.470Z",
+  "profile_fetched_at": "2026-12-01T03:17:18.073Z",
+  "item_count": 32,
+  "complete_item_count": 16,
+  "discovery": {
+    "reel": {
+      "count": 32,
+      "complete": false,
+      "error": "Resume exit URL mismatch. Expected https://www.instagram.com/reel/DgVtLM9N1Nd/ but found https://www.instagram.com/reel/DgUNjGvNa-7/. Profile stopped; continuing the batch.",
+      "attempted_at": "2026-12-02T06:00:40.099Z"
+    }
+  }
+}

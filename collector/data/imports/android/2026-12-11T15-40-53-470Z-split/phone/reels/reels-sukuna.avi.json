@@ -1,0 +1,983 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfpBQyEimg8\/",
+      "expected_account": "sukuna.avi",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfpBQyEimg8",
+        "url": "https:\/\/www.instagram.com\/reel\/DfpBQyEimg8\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796029970147,
+          "verified_at_epoch_ms": 1796029972765,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796029968388,
+            "confirmed_at": 1796029974970,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796029968388,
+            "confirmed_at": 1796029974970,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796029968388,
+            "confirmed_at": 1796029974970,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796029968388,
+            "confirmed_at": 1796029974970,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "sukuna.avi",
+        "captured_at": "1796029968373",
+        "likes": {
+          "value": 1,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 171,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "12 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ『ONE PIECE』 エルバフ編\n最新情報を一挙発表＆最新PV公開！\nオープニング主題歌＆エンディング主題歌、さらに重要人物「ロキ」を担当するキャスト情報が明らかに！！◆ 公式最新情報",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "12 November",
+          "observed_at": "2026-11-30T09:12:54.244Z",
+          "observed_at_epoch_ms": 1796029974244,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796029968373",
+      "updated_at": 1796029978826
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfpBF5GCliU\/",
+      "expected_account": "sukuna.avi",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfpBF5GCliU",
+        "url": "https:\/\/www.instagram.com\/reel\/DfpBF5GCliU\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796029990491,
+          "verified_at_epoch_ms": 1796029992408,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796029988918,
+            "confirmed_at": 1796029994545,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796029988918,
+            "confirmed_at": 1796029994545,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796029988918,
+            "confirmed_at": 1796029994545,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796029988918,
+            "confirmed_at": 1796029994545,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "sukuna.avi",
+        "captured_at": "1796029988907",
+        "likes": {
+          "value": 4,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 352,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "12 November",
+          "error": null
+        },
+        "caption": {
+          "value": "【解禁】『ONE PIECE』オフィシャルショップにてエルバフ編のオリジナルグッズ予約受付がスタート！\n描き下ろしイラストを使用したアクリルスタンドや限定Tシャツが勢揃い！ #ONEPIECE #麦わらストア",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "12 November",
+          "observed_at": "2026-11-30T09:13:13.801Z",
+          "observed_at_epoch_ms": 1796029993802,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796029988907",
+      "updated_at": 1796029998161
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dfk8ElEC6FR\/",
+      "expected_account": "sukuna.avi",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dfk8ElEC6FR",
+        "url": "https:\/\/www.instagram.com\/reel\/Dfk8ElEC6FR\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796030009436,
+          "verified_at_epoch_ms": 1796030011433,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030007726,
+            "confirmed_at": 1796030015253,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030007726,
+            "confirmed_at": 1796030015253,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030007726,
+            "confirmed_at": 1796030015253,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030007726,
+            "confirmed_at": 1796030015253,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "sukuna.avi",
+        "captured_at": "1796030007712",
+        "likes": {
+          "value": 2,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 189,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "11 November",
+          "error": null
+        },
+        "caption": {
+          "value": "TVアニメ\n\n  ONE PIECE\n\n  エルバフ編 最新PV公開\n\n  OP主題歌「ルミナス -Luminous-」\n\n  重要キャラ「ロキ」ボイスキャスト発表！\"\n\n\"#TVアニメ『ONE PIECE』 エルバフ編\nアイナ・ジ・エンドが歌うオープニング主題歌「ルミナス -Luminous-」を試聴できる最新PVが絶賛公開中！\n新章の迫力映像を今すぐ体感しよう！◆\n#ONEPIECE #エルバフ編 #公式最新情報",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "11 November",
+          "observed_at": "2026-11-30T09:13:34.647Z",
+          "observed_at_epoch_ms": 1796030014647,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796030007712",
+      "updated_at": 1796030017132
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dfk7y96C7pD\/",
+      "expected_account": "sukuna.avi",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dfk7y96C7pD",
+        "url": "https:\/\/www.instagram.com\/reel\/Dfk7y96C7pD\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796030028718,
+          "verified_at_epoch_ms": 1796030030864,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030026743,
+            "confirmed_at": 1796030032726,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030026743,
+            "confirmed_at": 1796030032726,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030026743,
+            "confirmed_at": 1796030032726,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030026743,
+            "confirmed_at": 1796030032726,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "sukuna.avi",
+        "captured_at": "1796030026729",
+        "likes": {
+          "value": 2,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 148,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "11 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ『ONE PIECE』\nエルバフ編 最新特報PV＆新規ビジュアルが一挙解禁！\n戦士の国エルバフで繰り広げられる新たな冒険と「ロキ」の迫力ボイスを公式PVでチェック！◆\n#ONEPIECE #エルバフ編\"\n\n205.\n\n\"【速報】『ONE PIECE』オフィシャル限定ストアにてエルバフ編描き下ろし限定アクリルスタンド予約開始！\n描き下ろしイラストを使用した豪華グッズラインナップが勢揃い！ #ONEPIECE #麦わらストア梅田",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "11 November",
+          "observed_at": "2026-11-30T09:13:52.044Z",
+          "observed_at_epoch_ms": 1796030032045,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796030026729",
+      "updated_at": 1796030034809
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dfh8YbzCTk9\/",
+      "expected_account": "sukuna.avi",
+      "status": "partial",
+      "capture": {
+        "shortcode": "Dfh8YbzCTk9",
+        "url": "https:\/\/www.instagram.com\/reel\/Dfh8YbzCTk9\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796030046143,
+          "verified_at_epoch_ms": 1796030048015,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "sukuna.avi",
+        "captured_at": "1796030044355",
+        "likes": {
+          "value": null,
+          "error": "Could not read the likes count from the reel UI."
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "Could not open Likes and plays from this reel."
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": null,
+          "error": "Could not read the saves count from the reel UI."
+        },
+        "date_posted": {
+          "value": "9 November",
+          "error": null
+        },
+        "caption": {
+          "value": "TVアニメ\n\n  ONE PIECE\n\n  エルバフ編 最新PV公開\n\n  OP主題歌「ルミナス -Luminous-」\n\n  重要キャラ「ロキ」キャスト決定！\"\n\n\"#TVアニメ『ONE PIECE』 エルバフ編\nアイナ・ジ・エンドが歌うオープニング主題歌「ルミナス -Luminous-」を試聴できる最新PVが公開！\n新章の迫力映像を今すぐチェック！◆\n#ONEPIECE #エルバフ編 #公式最新情報",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "9 November",
+          "observed_at": "2026-11-30T09:14:11.113Z",
+          "observed_at_epoch_ms": 1796030051113,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "metrics",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796030044355",
+      "updated_at": 1796030052585
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dfh8JzTCI6J\/",
+      "expected_account": "sukuna.avi",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dfh8JzTCI6J",
+        "url": "https:\/\/www.instagram.com\/reel\/Dfh8JzTCI6J\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796030063769,
+          "verified_at_epoch_ms": 1796030065746,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030061976,
+            "confirmed_at": 1796030067925,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030061976,
+            "confirmed_at": 1796030067925,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030061976,
+            "confirmed_at": 1796030067925,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "sukuna.avi",
+        "captured_at": "1796030061965",
+        "likes": {
+          "value": 7,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 848,
+          "error": null
+        },
+        "shares": {
+          "value": 2,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "9 November",
+          "error": null
+        },
+        "caption": {
+          "value": "【速報】『ONE PIECE』オフィシャル限定ストアにてエルバフ編描き下ろし限定アクリルスタンド予約開始！\n描き下ろしイラストを使用した豪華グッズが勢揃い！ #ONEPIECE #麦わらストア",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "9 November",
+          "observed_at": "2026-11-30T09:14:27.139Z",
+          "observed_at_epoch_ms": 1796030067139,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796030061965",
+      "updated_at": 1796030071147
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DffIrKDig1J\/",
+      "expected_account": "sukuna.avi",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DffIrKDig1J",
+        "url": "https:\/\/www.instagram.com\/reel\/DffIrKDig1J\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796030081914,
+          "verified_at_epoch_ms": 1796030083786,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030080426,
+            "confirmed_at": 1796030085723,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030080426,
+            "confirmed_at": 1796030085723,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030080426,
+            "confirmed_at": 1796030085723,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030080426,
+            "confirmed_at": 1796030085723,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "sukuna.avi",
+        "captured_at": "1796030080415",
+        "likes": {
+          "value": 2,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 464,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "8 November",
+          "error": null
+        },
+        "caption": {
+          "value": "『ONE PIECE CARD GAME』最新ブースターパック「エルバフの戦士たち」発売決定！\n新イラストの麦わらの一味＆ロキがカードゲームに参戦！\nリーダーカードのパラレルビジュアルを初公開！ #ワンピカード #ONEPIECE",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "8 November",
+          "observed_at": "2026-11-30T09:14:45.062Z",
+          "observed_at_epoch_ms": 1796030085063,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796030080415",
+      "updated_at": 1796030087788
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dfb5tYAiyID\/",
+      "expected_account": "sukuna.avi",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dfb5tYAiyID",
+        "url": "https:\/\/www.instagram.com\/reel\/Dfb5tYAiyID\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796030098791,
+          "verified_at_epoch_ms": 1796030100644,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030096974,
+            "confirmed_at": 1796030102545,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030096974,
+            "confirmed_at": 1796030102545,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030096974,
+            "confirmed_at": 1796030102545,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030096974,
+            "confirmed_at": 1796030102545,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "sukuna.avi",
+        "captured_at": "1796030096962",
+        "likes": {
+          "value": 5,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 366,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "7 November",
+          "error": null
+        },
+        "caption": {
+          "value": "【速報】『ONE PIECE CARD GAME』エルバフ編テーマのスタートデッキ発売決定！\n新描き下ろしイラスト＆新効果のカードが勢揃い！\n公式大会での先行体験会も実施予定！ #ワンピカード #ONEPIECE",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "7 November",
+          "observed_at": "2026-11-30T09:15:01.883Z",
+          "observed_at_epoch_ms": 1796030101883,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796030096962",
+      "updated_at": 1796030104584
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfaKOs1iUU4\/",
+      "expected_account": "sukuna.avi",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfaKOs1iUU4",
+        "url": "https:\/\/www.instagram.com\/reel\/DfaKOs1iUU4\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796030115561,
+          "verified_at_epoch_ms": 1796030117530,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796030113905,
+            "confirmed_at": 1796030119684,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "sukuna.avi",
+        "captured_at": "1796030113887",
+        "likes": {
+          "value": 31,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1318,
+          "error": null
+        },
+        "shares": {
+          "value": 18,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 November",
+          "error": null
+        },
+        "caption": {
+          "value": "『ONE PIECE CARD GAME』最新ブースターパック登場！\nエルバフ編のキャラクターたちが新カラー＆新効果でカードゲームに参戦！\n新規描き下ろしリーダーカードのビジュアルを一挙公開！ #ワンピカード #ONEPIECE",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 November",
+          "observed_at": "2026-11-30T09:15:18.874Z",
+          "observed_at_epoch_ms": 1796030118874,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796030113887",
+      "updated_at": 1796030122800
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfXu93vi5q_\/",
+      "expected_account": "sukuna.avi",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfXu93vi5q_",
+        "url": "https:\/\/www.instagram.com\/reel\/DfXu93vi5q_\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796030133644,
+          "verified_at_epoch_ms": 1796030136158,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "sukuna.avi",
+        "captured_at": "1796030131833",
+        "likes": {
+          "value": 755861,
+          "error": null
+        },
+        "comments": {
+          "value": 1466,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 8952292,
+          "error": null
+        },
+        "shares": {
+          "value": 270204,
+          "error": null
+        },
+        "reposts": {
+          "value": 23464,
+          "error": null
+        },
+        "saves": {
+          "value": 35950,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 November",
+          "error": null
+        },
+        "caption": {
+          "value": "『僕のヒーローアカデミア』クライマックスに向けた新PV解禁！\nヒーローとヴィランの最終決戦を描く最高のキービジュアルが公開されました！ #ヒロアカ #heroaca_a",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 November",
+          "observed_at": "2026-11-30T09:15:37.686Z",
+          "observed_at_epoch_ms": 1796030137686,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796030131833",
+      "updated_at": 1796030142523
+    }
+  ]
+}

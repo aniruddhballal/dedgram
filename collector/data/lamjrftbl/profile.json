@@ -129,23 +129,23 @@
       "status": "partial",
       "phase": "stopped",
       "username": "lamjrftbl",
-      "started_at_epoch_ms": 1796140298606,
-      "updated_at_epoch_ms": 1796140352255,
-      "saved_count": 28,
-      "reused_count": 5,
-      "fresh_capture_count": 0,
+      "started_at_epoch_ms": 1796191109551,
+      "updated_at_epoch_ms": 1796191240099,
+      "saved_count": 32,
+      "reused_count": 1,
+      "fresh_capture_count": 4,
       "captured_count": 5,
       "reels_with_errors": 0,
       "profile_complete": true,
       "scan_complete": false,
       "total_reels": null,
-      "detail": "Reel URL was not verified; traversal stopped. A fresh copied reel link was not readable; stale clipboard content was ignored.",
+      "detail": "Resume exit URL mismatch. Expected https://www.instagram.com/reel/DgVtLM9N1Nd/ but found https://www.instagram.com/reel/DgUNjGvNa-7/. Profile stopped; continuing the batch.",
       "captured_shortcodes": [
-        "DgaIZO_tcv-",
-        "DgaIV19NlLB",
-        "DgaIL8At2Vx",
-        "DgaB0KstvAh",
-        "DgaBfaQtPPT"
+        "Dgau95Utedx",
+        "Dgau24hM8l9",
+        "DgauvbWsakk",
+        "DgaupX1MoxE",
+        "DgaIZO_tcv-"
       ],
       "visited_positions": [
         0,
@@ -156,27 +156,26 @@
       ],
       "url_verified_positions": [
         0,
-        4
-      ],
-      "boundary_skipped_positions": [
         1,
         2,
-        3
+        3,
+        4
       ],
-      "resume_blocks": [
-        {
-          "entry_url": "https://www.instagram.com/reel/DgaIZO_tcv-/",
-          "expected_exit_url": "https://www.instagram.com/reel/DgaBfaQtPPT/",
-          "entry_position": 0,
-          "exit_position": 4,
-          "saved_block_size": 5,
-          "verified_exit_url": "https://www.instagram.com/reel/DgaBfaQtPPT/",
-          "verified_at_epoch_ms": 1796140324388
-        }
-      ],
-      "resume_error": null,
+      "boundary_skipped_positions": [],
+      "resume_blocks": [],
+      "resume_error": {
+        "kind": "exit_url_mismatch",
+        "entry_url": "https://www.instagram.com/reel/DgaIZO_tcv-/",
+        "saved_block_size": 16,
+        "failed_at_epoch_ms": 1796191240099,
+        "expected_exit_url": "https://www.instagram.com/reel/DgVtLM9N1Nd/",
+        "observed_exit_url": "https://www.instagram.com/reel/DgUNjGvNa-7/",
+        "entry_position": 4,
+        "exit_position": 19,
+        "observed_position": 19
+      },
       "pending_resume": null,
-      "coverage_verification": "entry_exit_resume"
+      "coverage_verification": "per_reel_url"
     },
     "reels_count": 23
   },
