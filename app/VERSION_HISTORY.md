@@ -2,6 +2,10 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.18 - Instant workspace resume
+
+Dedgram now restores a validated app-private workspace snapshot before touching the Documents provider. The full no-action loading state remains in place until profiles, reels, and queue data are ready, while subsequent launches avoid reopening hundreds of individual JSON documents. The snapshot is refreshed whenever Dedgram writes workspace data and is rejected when the connected workspace file layout changes.
+
 ## 3.1.17 - Fast workspace startup
 
 Startup keeps the blocking no-action loading state until the complete workspace is ready, while avoiding duplicate reads of the per-profile and per-reel Documents/dedgram records. Profile and reel data are loaded through one cached document pass, and repeated workspace checks reuse the in-process cache instead of rescanning the folder. This keeps reopening the app responsive without exposing profile actions before its data is ready.

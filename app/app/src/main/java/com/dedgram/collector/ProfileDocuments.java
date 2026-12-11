@@ -25,18 +25,23 @@ final class ProfileDocuments {
     private static final String BACKUPS_DIR="backups";
     private static final String SYSTEM_DIR="system";
     private static final String UNATTRIBUTED_DIR="unattributed";
+    private static final String CACHE_FILE="workspace-cache.json";
+    private static final int CACHE_VERSION=1;
     private static Uri loadedFolder;
     private static LinkedHashMap<String,JSONObject> cache;
     private static List<Profile> profileCache;
+    private static JSONArray unlinkedCache;
+    private static boolean unlinkedCacheLoaded;
     private static boolean legacyArchived;
     private ProfileDocuments(){}
     static boolean enabled(Context context){return SharedReelDocuments.folder(context)!=null;}
-    static void reset(){synchronized(LOCK){loadedFolder=null;cache=null;profileCache=null;legacyArchived=false;}}
+    static void reset(){synchronized(LOCK){loadedFolder=null;cache=null;profileCache=null;unlinkedCache=null;unlinkedCacheLoaded=false;legacyArchived=false;}}
     static void bootstrap(Context context)throws Exception{
         synchronized(LOCK){
             Uri tree=SharedReelDocuments.folder(context);
             if(tree==null)throw new java.io.IOException("Choose Documents/dedgram first");
             if(tree.equals(loadedFolder)&&(cache!=null||profileCache!=null))return;
+            if(loadWorkspaceCache(context,tree))return;
             Uri markerFile=categoryFile(context,tree,SYSTEM_DIR,"pipeline-ready.json",false);
             if(markerFile==null)markerFile=child(context,tree,"pipeline-ready.json",false);
             if(markerFile!=null)try{
@@ -196,6 +201,80 @@ final class ProfileDocuments {
         String username=name.substring(PREFIX.length(),name.length()-5);
         return username.equals(ProfileStore.normalizeUsername(username));
     }
+    private static String directorySignature(Context context,Uri tree,Uri folder)throws Exception{
+        if(folder==null)return "missing";
+        String parentId=tree.equals(folder)?DocumentsContract.getTreeDocumentId(tree):DocumentsContract.getDocumentId(folder);
+        Uri children=DocumentsContract.buildChildDocumentsUriUsingTree(tree,parentId);
+        List<String> entries=new ArrayList<>();
+        try(Cursor cursor=context.getContentResolver().query(children,new String[]{
+                DocumentsContract.Document.COLUMN_DISPLAY_NAME,
+                DocumentsContract.Document.COLUMN_LAST_MODIFIED,
+                DocumentsContract.Document.COLUMN_SIZE},null,null,null)){
+            if(cursor==null)throw new java.io.IOException("Folder is not readable: "+folder);
+            while(cursor.moveToNext()){
+                String name=cursor.getString(0);
+                long modified=cursor.isNull(1)?-1L:cursor.getLong(1);
+                long size=cursor.isNull(2)?-1L:cursor.getLong(2);
+                entries.add(name+"|"+modified+"|"+size);
+            }
+        }
+        entries.sort(String::compareTo);
+        return Integer.toHexString(entries.toString().hashCode())+":"+entries.size();
+    }
+    private static String workspaceSignature(Context context,Uri tree)throws Exception{
+        return directorySignature(context,tree,directory(context,tree,PROFILES_DIR,false))+"/"+
+                directorySignature(context,tree,directory(context,tree,REELS_DIR,false));
+    }
+    private static boolean loadWorkspaceCache(Context context,Uri tree){
+        try(InputStream in=context.openFileInput(CACHE_FILE);ByteArrayOutputStream out=new ByteArrayOutputStream()){
+            byte[] buffer=new byte[8192];int n;
+            while((n=in.read(buffer))!=-1){out.write(buffer,0,n);if(out.size()>64*1024*1024)return false;}
+            JSONObject root=new JSONObject(new String(out.toByteArray(),StandardCharsets.UTF_8));
+            if(root.optInt("version",-1)!=CACHE_VERSION||!tree.toString().equals(root.optString("folder"))
+                    ||!workspaceSignature(context,tree).equals(root.optString("signature")))return false;
+            JSONArray saved=root.optJSONArray("records");
+            if(saved==null)return false;
+            LinkedHashMap<String,JSONObject> found=new LinkedHashMap<>();
+            for(int i=0;i<saved.length();i++){
+                JSONObject document=new JSONObject(saved.getJSONObject(i).toString());
+                JSONObject identity=document.optJSONObject("profile");
+                if(identity==null)continue;
+                String username=ProfileStore.normalizeUsername(identity.optString("username"));
+                if(username.isEmpty()||found.containsKey(username))return false;
+                found.put(username,document);
+            }
+            if(found.size()!=saved.length())return false;
+            cache=found;profileCache=null;loadedFolder=tree;
+            JSONArray savedUnlinked=root.optJSONArray("unlinked_captures");
+            unlinkedCache=savedUnlinked==null?new JSONArray():new JSONArray(savedUnlinked.toString());
+            unlinkedCacheLoaded=true;
+            return true;
+        }catch(Exception ignored){return false;}
+    }
+    private static JSONArray readUnlinked(Context context,Uri tree)throws Exception{
+        Uri folder=directory(context,tree,UNATTRIBUTED_DIR,false);
+        if(folder==null)return new JSONArray();
+        Uri target=childIn(context,tree,DocumentsContract.getDocumentId(folder),"reels.json",false,"application/json");
+        if(target==null)return new JSONArray();
+        return new JSONObject(new String(bytes(context,target),StandardCharsets.UTF_8)).getJSONArray("reels");
+    }
+    private static void saveWorkspaceCache(Context context,Uri tree,Map<String,JSONObject> records){
+        try{
+            JSONArray saved=new JSONArray();
+            for(JSONObject document:records.values())saved.put(document);
+            JSONArray unlinked=readUnlinked(context,tree);
+            JSONObject root=new JSONObject().put("version",CACHE_VERSION).put("folder",tree.toString())
+                    .put("signature",workspaceSignature(context,tree)).put("records",saved)
+                    .put("unlinked_captures",unlinked);
+            try(OutputStream out=context.openFileOutput(CACHE_FILE,Context.MODE_PRIVATE)){
+                out.write((root.toString()+"\n").getBytes(StandardCharsets.UTF_8));out.flush();
+            }
+            unlinkedCache=new JSONArray(unlinked.toString());
+            unlinkedCacheLoaded=true;
+        }catch(Exception ignored){
+            // The Documents workspace remains the source of truth if the local snapshot cannot be written.
+        }
+    }
     private static Uri getOrCreate(Context context,Uri tree,Uri folder,Map<String,Uri> files,String name)throws Exception{
         Uri found=files.get(name);
         if(found!=null)return found;
@@ -255,6 +334,7 @@ final class ProfileDocuments {
             Uri tree=SharedReelDocuments.folder(context);
             if(tree==null)throw new java.io.IOException("Choose Documents/dedgram first");
             if(cache!=null&&tree.equals(loadedFolder))return cache;
+            if(loadWorkspaceCache(context,tree))return cache;
             migrateLayout(context,tree);
             LinkedHashMap<String,JSONObject> found=new LinkedHashMap<>();
             Uri folder=directory(context,tree,PROFILES_DIR);
@@ -284,7 +364,7 @@ final class ProfileDocuments {
                 if(username.isEmpty()||!name.equals(PREFIX+username+".json"))throw new java.io.IOException("Profile identity disagrees with filename: "+name);
                 found.put(username,document);
             }
-            cache=found;loadedFolder=tree;return cache;
+            cache=found;loadedFolder=tree;profileCache=null;saveWorkspaceCache(context,tree,cache);return cache;
         }
     }
     private static void migrateLayout(Context context,Uri tree)throws Exception{
@@ -395,6 +475,7 @@ final class ProfileDocuments {
                     reelFile(context,tree,reelName,true),reels);
             records(context).put(key,combine(profile,reels));
             profileCache=null;
+            saveWorkspaceCache(context,tree,cache);
         }
     }
     private static void savePart(Context context,Uri old,Uri target,JSONObject next)throws Exception{
@@ -457,6 +538,7 @@ final class ProfileDocuments {
             Uri oldReelBackup=reelBackupFile(context,tree,"reels-"+oldKey+".json",false);
             if(oldReelBackup!=null)DocumentsContract.deleteDocument(context.getContentResolver(),oldReelBackup);
             records(context).remove(oldKey);
+            saveWorkspaceCache(context,tree,cache);
         }
     }
     static List<Reel> captures(Context context)throws Exception{
@@ -470,10 +552,11 @@ final class ProfileDocuments {
                 JSONArray unlinked=document.optJSONArray("unlinked_captures");
                 if(unlinked!=null)for(int i=0;i<unlinked.length();i++)result.add(Reel.fromJson(unlinked.getJSONObject(i)));
             }
-            Uri extra=categoryFile(context,SharedReelDocuments.folder(context),UNATTRIBUTED_DIR,"reels.json",false);
-            if(extra!=null){JSONArray unlinked=new JSONObject(new String(bytes(context,extra),StandardCharsets.UTF_8)).getJSONArray("reels");
-                for(int i=0;i<unlinked.length();i++)result.add(Reel.fromJson(unlinked.getJSONObject(i)));
+            if(!unlinkedCacheLoaded){
+                unlinkedCache=readUnlinked(context,SharedReelDocuments.folder(context));
+                unlinkedCacheLoaded=true;
             }
+            for(int i=0;i<unlinkedCache.length();i++)result.add(Reel.fromJson(unlinkedCache.getJSONObject(i)));
             return result;
         }
     }
@@ -510,7 +593,10 @@ final class ProfileDocuments {
             if(out==null)throw new java.io.IOException("Cannot save unattributed reel");
             out.write((root.toString(2)+"\n").getBytes(StandardCharsets.UTF_8));out.flush();
         }
-        new JSONObject(new String(bytes(context,target),StandardCharsets.UTF_8));
+        JSONObject verified=new JSONObject(new String(bytes(context,target),StandardCharsets.UTF_8));
+        unlinkedCache=new JSONArray(verified.getJSONArray("reels").toString());
+        unlinkedCacheLoaded=true;
+        saveWorkspaceCache(context,tree,cache);
     }
     static boolean saveCapture(Context context,Reel capture)throws Exception{
         synchronized(LOCK){
