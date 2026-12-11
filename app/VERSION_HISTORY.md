@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.1.17 - Fast workspace startup
+
+Startup keeps the blocking no-action loading state until the complete workspace is ready, while avoiding duplicate reads of the per-profile and per-reel Documents/dedgram records. Profile and reel data are loaded through one cached document pass, and repeated workspace checks reuse the in-process cache instead of rescanning the folder. This keeps reopening the app responsive without exposing profile actions before its data is ready.
+
+Validation: debug unit tests and optimized preview assembly pass; the preview APK is version 3.1.17.
+
 ## 3.1.16 - Stop immediately on Instagram action rate limits
 
 Instagram post-copy warning messages, including "This action could not/couldn't be completed" and "Try again later," are classified as rate limits. URL capture checks for that warning while waiting for the clipboard and stops the entire analysis before returning, retrying or advancing.

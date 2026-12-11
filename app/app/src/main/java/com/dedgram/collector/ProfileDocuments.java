@@ -36,6 +36,7 @@ final class ProfileDocuments {
         synchronized(LOCK){
             Uri tree=SharedReelDocuments.folder(context);
             if(tree==null)throw new java.io.IOException("Choose Documents/dedgram first");
+            if(tree.equals(loadedFolder)&&(cache!=null||profileCache!=null))return;
             Uri markerFile=categoryFile(context,tree,SYSTEM_DIR,"pipeline-ready.json",false);
             if(markerFile==null)markerFile=child(context,tree,"pipeline-ready.json",false);
             if(markerFile!=null)try{
@@ -413,18 +414,9 @@ final class ProfileDocuments {
                 for(JSONObject document:cache.values())result.add(Profile.fromJson(document.getJSONObject("profile")));
                 profileCache=result;return new ArrayList<>(result);
             }
-            Map<String,Uri> files=listFiles(context,tree,directory(context,tree,PROFILES_DIR));
-            Uri backups=directory(context,tree,BACKUPS_DIR,false);
-            Uri backupFolder=backups==null?null:childIn(context,tree,
-                    DocumentsContract.getDocumentId(backups),PROFILES_DIR,false,DocumentsContract.Document.MIME_TYPE_DIR);
-            Map<String,Uri> backupFiles=backupFolder==null?java.util.Collections.emptyMap():listFiles(context,tree,backupFolder);
             List<Profile> result=new ArrayList<>();
-            for(Map.Entry<String,Uri> entry:files.entrySet()){
-                if(!isProfileName(entry.getKey()))continue;
-                JSONObject data=loadOne(context,entry.getValue(),backupFiles.get(entry.getKey()));
+            for(JSONObject data:records(context).values()){
                 Profile profile=Profile.fromJson(data.getJSONObject("profile"));
-                if(!entry.getKey().equals(PREFIX+profile.normalizedUsername+".json"))
-                    throw new java.io.IOException("Profile identity disagrees with filename: "+entry.getKey());
                 result.add(profile);
             }
             profileCache=result;loadedFolder=tree;return new ArrayList<>(result);
