@@ -29,9 +29,7 @@ const site = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const repo = resolve(site, '..');
 const snapshot = join(site, 'snapshot');
 const offline = process.argv.includes('--offline');
-const usernameAliases = {
-  'edlt.shox': 'coldex7.ae'
-};
+const usernameAliases = {};
 const sourceUsername = (username) => Object.entries(usernameAliases).find(([, current]) => current === username)?.[0] || username;
 const fullProfiles = [
   'mmk746072',
@@ -88,7 +86,7 @@ const fullProfiles = [
 const profileLevelProfiles = [
   'dexter.aep8',
   'trevor.100k',
-  'coldex7.ae',
+  'edlt.shox',
   'illmisguideyou',
   '1sntreal',
   '2xamca',
@@ -249,6 +247,10 @@ const profileLevelProfiles = [
   'usa.077k',
   'tha_memes_.11x',
   'wordsdontdoanything',
+  'mark_the_emperornumber1',
+  'one8.exee',
+  'pigi.la',
+  'xcuse.fc',
 ];
 const retainedMetricProfiles = ['jellyfish.m3mes', 'prxctm0l', 'coopyyz', 'extreme_laugh_07', 'dank.meemz420', 'bollyxedit.7', 'funny.exe07'];
 const excludedProfiles = ['hnvx.07', 'prime_senchui', 'vlad.aep_', 'nxx._.nmercy', 'dexea.100k', 'igpostinggang', 'rzk.mp4', 'renyajichu', 'hammergag', 'caodogsfofo', 'back', '41.3k', 'short_vibesz', 'oooiway', 'zuxxie.pov', 'extreme.laugh8', 'iron_block2', 'memes.fatafat', 'waytoway__', 'luffytheegear5', 'chir.eze', 'dinosaur.24252627', 'ig_tarraaa'];
@@ -321,6 +323,10 @@ for (const username of [...fullProfiles, ...profileLevelProfiles, ...retainedMet
   if (profileCsvLines[1]) profileCsvLines[1] = profileCsvLines[1].replace(/^"[^"]*"/, JSON.stringify(username));
   await writeFile(join(snapshot, username, 'profile.csv'), profileCsvLines.join('\n'), 'utf8');
   const discovery = await optionalJson(join(snapshot, username, 'discovery.json'), {});
+  if (!discovery.reel || typeof discovery.reel !== 'object') {
+    discovery.reel = { items: [], complete: false, error: 'Grid has not been scanned.', attempted_at: null };
+    await writeFile(join(snapshot, username, 'discovery.json'), JSON.stringify(discovery, null, 2) + '\n');
+  }
   const grids = new Map((discovery.reel?.items || []).map(item => [item.url, item]));
   const candidates = new Map();
   for (const saved of [...history, { source: 'previous_website_snapshot', items: previousItems }]) {

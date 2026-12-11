@@ -32,7 +32,7 @@ const fullProfiles = [
   'scoobyjacks_',
   'the.ravshanbek_',
   'blunt.fun4',
-  'coldex7.ae',
+  'edlt.shox',
   'not.your.ordinary.nga',
   '9ineesss',
   'hulksmash.exe',
@@ -232,6 +232,10 @@ const profileLevelProfiles = [
   'usa.077k',
   'tha_memes_.11x',
   'wordsdontdoanything',
+  'mark_the_emperornumber1',
+  'one8.exee',
+  'pigi.la',
+  'xcuse.fc',
 ];
 const retainedMetricProfiles = ['jellyfish.m3mes', 'prxctm0l', 'coopyyz', 'extreme_laugh_07', 'dank.meemz420', 'bollyxedit.7', 'funny.exe07'];
 const retainedMetricSet = new Set(retainedMetricProfiles);
