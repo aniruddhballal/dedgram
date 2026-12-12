@@ -71,6 +71,7 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .availability-stat-strip, .metric-note { display: none; }
 .combined-stats { display: grid; }
 .summary-face { display: flex; flex-direction: column; align-items: start; }
+.summary-face .summary-ratio { font: inherit; font-size: clamp(19px, 2.15vw, 30px); letter-spacing: inherit; white-space: nowrap; }
 .summary-card-control, .summary-card-hint { display: none; }
 .combined-stats-heading { grid-column: 1 / -1; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 2px; }
 .combined-stats-heading h2 { margin: 7px 0 2px; font-size: 22px; font-weight: 740; letter-spacing: -.03em; }
@@ -323,6 +324,7 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
 .footer > div:last-child { display: flex; flex-direction: column; align-items: end; color: var(--muted); }
 
 @media (max-width: 1100px) {
+  .combined-stats > .summary-card { padding-inline: 14px; }
   .overview-hero .headline-line { white-space: normal; }
   .availability-stat-strip > div { flex-basis: calc(100% / 3); }
   .profile-list, .reel-grid { grid-template-columns: 1fr; }
@@ -375,6 +377,7 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
   }
   .combined-stats.has-card-controls.is-preview > .summary-card:nth-child(n+8) { display: none; }
   .summary-card > .summary-face, .summary-card > .summary-description { grid-area: 1 / 1; }
+  .summary-face .summary-ratio { font-size: clamp(19px, 5.9vw, 29px); }
   .has-card-controls .summary-card:not(.is-revealed) > .summary-description,
   .has-card-controls .summary-card.is-revealed > .summary-face { visibility: hidden; }
   .combined-stats.has-card-controls > .summary-card.is-revealed { background: #fff; }
