@@ -100,7 +100,7 @@ const countryMap = document.querySelector('#country-map');
 const countryMapLayer = document.querySelector('#country-map-layer');
 if (countryMap && countryMapLayer) {
   let scale = 1, offsetX = 0, offsetY = 0, dragging = false, startX = 0, startY = 0;
-  const mapViewBox = { x: 100, y: 0, width: 760, height: 380 };
+  const mapViewBox = { x: 115, y: 12, width: 730, height: 356 };
   const mapFrame = countryMap.closest('.world-map');
   const mapTooltip = document.createElement('div');
   mapTooltip.className = 'map-tooltip'; mapTooltip.hidden = true; mapFrame.append(mapTooltip);
