@@ -100,6 +100,7 @@ const countryMap = document.querySelector('#country-map');
 const countryMapLayer = document.querySelector('#country-map-layer');
 if (countryMap && countryMapLayer) {
   let scale = 1, offsetX = 0, offsetY = 0, dragging = false, startX = 0, startY = 0;
+  const mapViewBox = { x: 100, y: 0, width: 760, height: 380 };
   const mapFrame = countryMap.closest('.world-map');
   const mapTooltip = document.createElement('div');
   mapTooltip.className = 'map-tooltip'; mapTooltip.hidden = true; mapFrame.append(mapTooltip);
@@ -190,9 +191,9 @@ if (countryMap && countryMapLayer) {
   document.querySelector('[data-map-zoom="in"]')?.addEventListener('click', () => zoom(1.35));
   document.querySelector('[data-map-zoom="out"]')?.addEventListener('click', () => zoom(1 / 1.35));
   document.querySelector('[data-map-zoom="reset"]')?.addEventListener('click', () => { scale = 1; offsetX = 0; offsetY = 0; renderMap(); });
-  countryMap.addEventListener('wheel', (event) => { event.preventDefault(); const point = new DOMPoint(event.offsetX * 960 / countryMap.clientWidth, event.offsetY * 380 / countryMap.clientHeight); zoom(event.deltaY < 0 ? 1.15 : 1 / 1.15, point.x, point.y); }, { passive: false });
+  countryMap.addEventListener('wheel', (event) => { event.preventDefault(); const point = new DOMPoint(mapViewBox.x + event.offsetX * mapViewBox.width / countryMap.clientWidth, mapViewBox.y + event.offsetY * mapViewBox.height / countryMap.clientHeight); zoom(event.deltaY < 0 ? 1.15 : 1 / 1.15, point.x, point.y); }, { passive: false });
   countryMap.addEventListener('pointerdown', (event) => { dragging = true; startX = event.clientX; startY = event.clientY; countryMap.setPointerCapture(event.pointerId); });
-  countryMap.addEventListener('pointermove', (event) => { if (!dragging) return; offsetX += (event.clientX - startX) * 960 / countryMap.clientWidth; offsetY += (event.clientY - startY) * 380 / countryMap.clientHeight; startX = event.clientX; startY = event.clientY; renderMap(); });
+  countryMap.addEventListener('pointermove', (event) => { if (!dragging) return; offsetX += (event.clientX - startX) * mapViewBox.width / countryMap.clientWidth; offsetY += (event.clientY - startY) * mapViewBox.height / countryMap.clientHeight; startX = event.clientX; startY = event.clientY; renderMap(); });
   countryMap.addEventListener('pointerup', () => { dragging = false; });
   countryMap.addEventListener('pointercancel', () => { dragging = false; });
 }
