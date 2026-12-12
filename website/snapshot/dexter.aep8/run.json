@@ -1,8 +1,8 @@
 {
-  "status": "partial",
-  "phase": "done",
+  "status": "blocked",
+  "phase": "profile",
   "current_url": null,
-  "updated_at": "2026-12-01T16:11:04.090Z",
+  "updated_at": "2026-12-12T03:53:50.407Z",
   "android_import": {
     "imported_at": "2026-12-01T16:11:04.090Z",
     "source": "Documents/dedgram",
@@ -73,11 +73,22 @@
     "native_checkpoint_count": 9
   },
   "progress": {
-    "task": "android_import",
-    "label": "Imported saved phone observations",
-    "completed": 9,
-    "total": null,
-    "detail": "Saved observations imported; account scan remains unfinished",
-    "updated_at": "2026-12-01T16:11:04.090Z"
-  }
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-12T03:53:50.407Z"
+  },
+  "started_at": "2026-12-12T03:53:48.139Z",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "error": "Instagram reports this page is unavailable.",
+  "browser_left_open": false
 }

@@ -18,7 +18,13 @@
       "source": "instagram_android_ui",
       "observed_at": "2026-12-01T05:52:47.881Z"
     },
-    "views": null,
+    "views": {
+      "value": 5372,
+      "raw": "5,372",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-12T04:06:06.141Z"
+    },
     "reshares": {
       "value": 3,
       "raw": "3",

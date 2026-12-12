@@ -3941,5 +3941,690 @@
       "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dgau95Utedx",
+    "url": "https://www.instagram.com/reel/Dgau95Utedx/",
+    "status": "complete",
+    "likes": {
+      "value": 205242,
+      "raw": "205242",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:58:40.115Z"
+    },
+    "comments": {
+      "value": 1738,
+      "raw": "1738",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:58:40.115Z"
+    },
+    "views": {
+      "value": 2003751,
+      "raw": "2003751",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:58:40.115Z"
+    },
+    "reshares": {
+      "value": 8960,
+      "raw": "8960",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:58:40.115Z"
+    },
+    "shares": {
+      "value": 34704,
+      "raw": "34704",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:58:40.115Z"
+    },
+    "saves": {
+      "value": 10567,
+      "raw": "10567",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:58:40.115Z"
+    },
+    "caption": "#オギーとゴキブリたち #tvアニメ...",
+    "fetched_at": "2026-12-02T05:58:40.115Z",
+    "last_attempt_at": "2026-12-02T05:58:40.115Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [
+      "#オギーとゴキブリたち",
+      "#tvアニメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "lamjrftbl",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-02T05:58:40.115Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "10 hours ago",
+      "observed_at": "2026-12-02T05:58:47.546Z",
+      "observed_at_epoch_ms": 1796191127603,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-11T15:40:53.470Z",
+      "captured_at": "2026-12-02T05:58:40.115Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-lamjrftbl.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dgau95Utedx",
+        "url": "https://www.instagram.com/reel/Dgau95Utedx/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796191122131,
+          "verified_at_epoch_ms": 1796191124495,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796191120115",
+        "likes": {
+          "value": 205242,
+          "error": null
+        },
+        "comments": {
+          "value": 1738,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2003751,
+          "error": null
+        },
+        "shares": {
+          "value": 34704,
+          "error": null
+        },
+        "reposts": {
+          "value": 8960,
+          "error": null
+        },
+        "saves": {
+          "value": 10567,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#オギーとゴキブリたち #tvアニメ...",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 hours ago",
+          "observed_at": "2026-12-02T05:58:47.546Z",
+          "observed_at_epoch_ms": 1796191127603,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by lamjrftbl\n#オギーとゴキブリたち #tvアニメ...\n10 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dgau24hM8l9",
+    "url": "https://www.instagram.com/reel/Dgau24hM8l9/",
+    "status": "complete",
+    "likes": {
+      "value": 1061,
+      "raw": "1061",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:08.217Z"
+    },
+    "comments": {
+      "value": 6,
+      "raw": "6",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:08.217Z"
+    },
+    "views": {
+      "value": 11655,
+      "raw": "11655",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:08.217Z"
+    },
+    "reshares": {
+      "value": 67,
+      "raw": "67",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:08.217Z"
+    },
+    "shares": {
+      "value": 57,
+      "raw": "57",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:08.217Z"
+    },
+    "saves": {
+      "value": 106,
+      "raw": "106",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:08.217Z"
+    },
+    "caption": "#オギーとゴキブリたち #tvアニメ...",
+    "fetched_at": "2026-12-02T05:59:08.217Z",
+    "last_attempt_at": "2026-12-02T05:59:08.217Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [
+      "#オギーとゴキブリたち",
+      "#tvアニメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "lamjrftbl",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-02T05:59:08.217Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "10 hours ago",
+      "observed_at": "2026-12-02T05:59:13.798Z",
+      "observed_at_epoch_ms": 1796191153799,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-11T15:40:53.470Z",
+      "captured_at": "2026-12-02T05:59:08.217Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-lamjrftbl.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dgau24hM8l9",
+        "url": "https://www.instagram.com/reel/Dgau24hM8l9/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796191149928,
+          "verified_at_epoch_ms": 1796191152252,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "lamjrftbl",
+        "captured_at": "1796191148217",
+        "likes": {
+          "value": 1061,
+          "error": null
+        },
+        "comments": {
+          "value": 6,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 11655,
+          "error": null
+        },
+        "shares": {
+          "value": 57,
+          "error": null
+        },
+        "reposts": {
+          "value": 67,
+          "error": null
+        },
+        "saves": {
+          "value": 106,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#オギーとゴキブリたち #tvアニメ...",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 hours ago",
+          "observed_at": "2026-12-02T05:59:13.798Z",
+          "observed_at_epoch_ms": 1796191153799,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by lamjrftbl\n#オギーとゴキブリたち #tvアニメ...\n10 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DgauvbWsakk",
+    "url": "https://www.instagram.com/reel/DgauvbWsakk/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 160,
+      "raw": "160",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:29.980Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 5167,
+      "raw": "5167",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:29.980Z"
+    },
+    "reshares": {
+      "value": 7,
+      "raw": "7",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:29.980Z"
+    },
+    "shares": {
+      "value": 9,
+      "raw": "9",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:29.980Z"
+    },
+    "saves": {
+      "value": 11,
+      "raw": "11",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:29.980Z"
+    },
+    "caption": "あなたが一番好きな『シーンは』？です。コメントで教えてね!",
+    "fetched_at": "2026-12-02T05:59:29.980Z",
+    "last_attempt_at": "2026-12-02T05:59:29.980Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-02T05:59:29.980Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "lamjrftbl",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-02T05:59:29.980Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "11 hours ago",
+      "observed_at": "2026-12-02T05:59:35.580Z",
+      "observed_at_epoch_ms": 1796191175580,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1796191170003,
+        "confirmed_at": 1796191176264,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-11T15:40:53.470Z",
+      "captured_at": "2026-12-02T05:59:29.980Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-lamjrftbl.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DgauvbWsakk",
+        "url": "https://www.instagram.com/reel/DgauvbWsakk/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796191171617,
+          "verified_at_epoch_ms": 1796191174196,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796191170003,
+            "confirmed_at": 1796191176264,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "lamjrftbl",
+        "captured_at": "1796191169980",
+        "likes": {
+          "value": 160,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 5167,
+          "error": null
+        },
+        "shares": {
+          "value": 9,
+          "error": null
+        },
+        "reposts": {
+          "value": 7,
+          "error": null
+        },
+        "saves": {
+          "value": 11,
+          "error": null
+        },
+        "date_posted": {
+          "value": "11 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あなたが一番好きな『シーンは』？です。コメントで教えてね!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "11 hours ago",
+          "observed_at": "2026-12-02T05:59:35.580Z",
+          "observed_at_epoch_ms": 1796191175580,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by lamjrftbl\nあなたが一番好きな『シーンは』？です。コメントで教えてね!\n11 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DgaupX1MoxE",
+    "url": "https://www.instagram.com/reel/DgaupX1MoxE/",
+    "status": "complete",
+    "likes": {
+      "value": 23,
+      "raw": "23",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:50.993Z"
+    },
+    "comments": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:50.993Z"
+    },
+    "views": {
+      "value": 1027,
+      "raw": "1027",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:50.993Z"
+    },
+    "reshares": {
+      "value": 3,
+      "raw": "3",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:50.993Z"
+    },
+    "shares": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-02T05:59:50.993Z"
+    },
+    "saves": null,
+    "caption": "#オギーとゴキブリたち #tvアニ\nメ...",
+    "fetched_at": "2026-12-02T05:59:50.993Z",
+    "last_attempt_at": "2026-12-02T05:59:50.993Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [
+      "#オギーとゴキブリたち",
+      "#tvアニ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "lamjrftbl",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-02T05:59:50.993Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "11 hours ago",
+      "observed_at": "2026-12-02T05:59:56.815Z",
+      "observed_at_epoch_ms": 1796191196815,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "saves": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1796191191013,
+        "confirmed_at": 1796191197493,
+        "control_evidence": "visible_save_control_without_count_before_more",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-11T15:40:53.470Z",
+      "captured_at": "2026-12-02T05:59:50.993Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-lamjrftbl.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DgaupX1MoxE",
+        "url": "https://www.instagram.com/reel/DgaupX1MoxE/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796191192944,
+          "verified_at_epoch_ms": 1796191195168,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1796191191013,
+            "confirmed_at": 1796191197493,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "lamjrftbl",
+        "captured_at": "1796191190993",
+        "likes": {
+          "value": 23,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1027,
+          "error": null
+        },
+        "shares": {
+          "value": 1,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "11 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#オギーとゴキブリたち #tvアニ\nメ...",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "11 hours ago",
+          "observed_at": "2026-12-02T05:59:56.815Z",
+          "observed_at_epoch_ms": 1796191196815,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by lamjrftbl\n#オギーとゴキブリたち #tvアニ\nメ...\n11 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
   }
 ]
