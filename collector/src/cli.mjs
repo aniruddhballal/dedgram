@@ -96,11 +96,17 @@ async function importFirefox() {
   if (!cookies.some((cookie) => cookie.name === 'sessionid')) throw new Error('Firefox does not have a usable Instagram session cookie.');
   const { context, page } = await launch(root, { headless: true });
   try {
+    // Remove stale Instagram sessions first. Keeping an old cookie with the same
+    // name but a different domain/path can make Chromium send the invalid session
+    // alongside Firefox's current one.
+    for (const cookie of (await context.cookies()).filter((entry) => entry.domain.includes('instagram.com'))) {
+      await context.clearCookies({ name: cookie.name, domain: cookie.domain, path: cookie.path });
+    }
     await context.addCookies(cookies);
-    await page.goto(`https://www.instagram.com/${username}/`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await page.goto('https://www.instagram.com/accounts/edit/', { waitUntil: 'domcontentloaded', timeout: 45000 });
     await page.waitForTimeout(1800);
     const text = (await page.locator('body').innerText()).slice(0, 500);
-    if (/^Log In\s+Sign Up/i.test(text) || /\/accounts\/login/.test(page.url())) {
+    if (/^Log In\s+Sign Up/i.test(text) || /\/accounts\/(?:login|challenge)/.test(page.url())) {
       throw new Error('Imported cookies did not produce a signed in page; use npm run login instead.');
     }
     log(`Imported ${cookies.length} Instagram cookies into the isolated browser profile. No cookie values were printed.`);
