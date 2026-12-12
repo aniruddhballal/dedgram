@@ -1,0 +1,127 @@
+{
+  "version": 4,
+  "profile": {
+    "desktop_profile": {
+      "username": "usa.077k",
+      "url": "https:\/\/www.instagram.com\/usa.077k\/",
+      "fetched_at": "2026-11-29T10:46:35.209Z",
+      "display_name": "USA 🇺🇸",
+      "bio": "毎日の暮らしに楽しいひとときと笑顔をお届けします！こちらはディズニー公式Instagramです！人気のアニメーション作品はディズニープラスで配中。ディズニープラスでデジタル配信！ディズニー作品はデジタル配／ブルーレイでお楽しみいただけます。",
+      "posts_count": {
+        "value": 91,
+        "raw": "91",
+        "approximate": false
+      },
+      "posts_count_observed_at": "2026-11-29T10:46:35.209Z",
+      "followers_count": {
+        "value": 25617,
+        "raw": "25,617",
+        "approximate": false,
+        "source": "header_title"
+      },
+      "following_count": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false,
+        "source": "header_text"
+      },
+      "count_evidence": {
+        "followers": {
+          "header": {
+            "value": 25600,
+            "raw": "25.6K",
+            "approximate": true
+          },
+          "exact_title": {
+            "value": 25617,
+            "raw": "25,617",
+            "approximate": false
+          },
+          "metadata": {
+            "value": 113,
+            "raw": "113",
+            "approximate": false
+          }
+        },
+        "following": {
+          "header": {
+            "value": 0,
+            "raw": "0",
+            "approximate": false
+          },
+          "metadata": {
+            "value": 0,
+            "raw": "0",
+            "approximate": false
+          },
+          "conflict": false
+        },
+        "posts": {
+          "header": {
+            "value": 91,
+            "raw": "91",
+            "approximate": false
+          },
+          "metadata": {
+            "value": 91,
+            "raw": "91",
+            "approximate": false
+          }
+        }
+      },
+      "category": null,
+      "ai_generated_profile": false,
+      "profile_picture_url": "https:\/\/instagram.fblr1-7.fna.fbcdn.net\/v\/t51.82787-19\/935064532_17927681481224126_6719044812634100018_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GNTzuze_r1WeIbE-ADKR-Hao1z5dbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41MTIuQzMifQ%3D%3D&_nc_ohc=hWpRRkMijBsQ7kNvwF-xPR1&_nc_oc=AdoMA1oDQXjzv7CFB-J9rw6CYnSeZTCdFcpaQMWKBzo-Zq7lh12HGiGO8e3iB869wfhou0Syfbn0cZ7mxY7hRHK0&_nc_zt=24&_nc_ht=instagram.fblr1-7.fna&_nc_gid=ohjUKMDeg0WX_vUh6E3RJw&_nc_ss=7f7a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQUsPO4WvONY4y-hQJXAbdBw0wZowDKrMqMncHXgEoc0Ag&oe=6B11DDB9",
+      "date_joined": "November 2026",
+      "account_based_in": "Not shared",
+      "former_usernames_count": null,
+      "raw": {
+        "header_text": "usa.077k\nUSA 🇺🇸\n91 posts\n25.6K followers\n0 following\n毎日の暮らしに楽しいひとときと笑顔をお届けします！こちらはディズニー公式Instagramです！人気のアニメーション作品はディズニープラスで配中。ディズニープラスでデジタル配信！ディズニー作品はデジタル配／ブルーレイでお楽しみいただけます。\nFollow",
+        "about_text": "About this account\nusa.077k\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nNot shared\nClose",
+        "description": "113 Followers, 0 Following, 91 Posts - USA 🇺🇸 (@usa.077k) on Instagram: \"毎日の暮らしに楽しいひとときと笑顔をお届けします！こちらはディズニー公式Instagramです！人気のアニメーション作品はディズニープラスで配中。ディズニープラスでデジタル配信！ディズニー作品はデジタル配／ブルーレイでお楽しみいただけます。\"",
+        "stat_evidence": {
+          "posts": {
+            "label": "",
+            "exact_title": ""
+          },
+          "followers": {
+            "label": "25.6K followers",
+            "exact_title": "25,617"
+          },
+          "following": {
+            "label": "0 following",
+            "exact_title": ""
+          }
+        }
+      },
+      "issues": [],
+      "current_username": "usa.077k",
+      "username_history": [
+        {
+          "username": "usa.077k",
+          "role": "current username",
+          "first_seen_at": "2026-11-29T10:46:35.202Z"
+        }
+      ],
+      "username_change_observed_at": null
+    },
+    "desktop_workflow": {
+      "profile_complete": true,
+      "grid_complete": true,
+      "reel_count": 90,
+      "urls_found": 90,
+      "collected": 0,
+      "partial": 0,
+      "failed": 0,
+      "deleted": 0,
+      "review": 0,
+      "pending": 90,
+      "run_status": "complete",
+      "account_status": null,
+      "excluded_from_collection": false
+    },
+    "username": "usa.077k",
+    "normalized_username": "usa.077k",
+    "first_seen_at": "2026-11-29T10:45:00.000Z"
+  }
+}

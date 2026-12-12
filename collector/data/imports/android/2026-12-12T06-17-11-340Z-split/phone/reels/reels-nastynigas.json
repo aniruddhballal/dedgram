@@ -1,0 +1,1196 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfQQwA0omgA\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfQQwA0omgA",
+        "url": "https:\/\/www.instagram.com\/reel\/DfQQwA0omgA\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944624338,
+          "verified_at_epoch_ms": 1795944627727,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795944622570,
+            "confirmed_at": 1795944630471,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "nastynigas",
+        "captured_at": "1795944622555",
+        "likes": {
+          "value": 12,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 473,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 4,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 November",
+          "error": null
+        },
+        "caption": {
+          "value": "有村架純が俳優として歩む中で感じた変化とは。これまでの経験から学んだ自分らしさや、新たな自分を発見することの意味、そして最新作『さとこはいつも』に込めた思いを語る。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 November",
+          "observed_at": "2026-11-29T09:30:29.633Z",
+          "observed_at_epoch_ms": 1795944629633,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944622555",
+      "updated_at": 1795944634179
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfQPfQFolJK\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfQPfQFolJK",
+        "url": "https:\/\/www.instagram.com\/reel\/DfQPfQFolJK\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944642518,
+          "verified_at_epoch_ms": 1795944644516,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795944640556,
+            "confirmed_at": 1795944646631,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795944640556,
+            "confirmed_at": 1795944646631,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "nastynigas",
+        "captured_at": "1795944640530",
+        "likes": {
+          "value": 18,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 592,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 6,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 November",
+          "error": null
+        },
+        "caption": {
+          "value": "有村架純が俳優として歩む中で感じた変化とは。これまでの経験から学んだ自分らしさや、新たな自分を発見することの意味、そして最新作『さとこはいつも』に込めた思いを語る。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 November",
+          "observed_at": "2026-11-29T09:30:45.853Z",
+          "observed_at_epoch_ms": 1795944645854,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944640530",
+      "updated_at": 1795944649750
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfQOt1ro_7W\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfQOt1ro_7W",
+        "url": "https:\/\/www.instagram.com\/reel\/DfQOt1ro_7W\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944658503,
+          "verified_at_epoch_ms": 1795944660503,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "nastynigas",
+        "captured_at": "1795944656569",
+        "likes": {
+          "value": 12,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 430,
+          "error": null
+        },
+        "shares": {
+          "value": 6,
+          "error": null
+        },
+        "reposts": {
+          "value": 4,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 November",
+          "error": null
+        },
+        "caption": {
+          "value": "有村架純が俳優として歩む中で感じた変化とは。これまでの経験から学んだ自分らしさや、新たな自分を発見することの意味、そして最新作『さとこはいつも』に込めた思いを語る。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 November",
+          "observed_at": "2026-11-29T09:31:01.794Z",
+          "observed_at_epoch_ms": 1795944661794,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944656569",
+      "updated_at": 1795944664953
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfP5CLxhN1r\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfP5CLxhN1r",
+        "url": "https:\/\/www.instagram.com\/reel\/DfP5CLxhN1r\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944673769,
+          "verified_at_epoch_ms": 1795944675624,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "nastynigas",
+        "captured_at": "1795944672016",
+        "likes": {
+          "value": 40,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 887,
+          "error": null
+        },
+        "shares": {
+          "value": 4,
+          "error": null
+        },
+        "reposts": {
+          "value": 5,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 November",
+          "error": null
+        },
+        "caption": {
+          "value": "有村架純が俳優として歩む中で感じた変化とは。これまでの経験から学んだ自分らしさや、新たな自分を発見することの意味、そして最新作『さとこはいつも』に込めた思いを語る。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 November",
+          "observed_at": "2026-11-29T09:31:16.922Z",
+          "observed_at_epoch_ms": 1795944676922,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944672016",
+      "updated_at": 1795944680077
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfP4GL2B1NH\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfP4GL2B1NH",
+        "url": "https:\/\/www.instagram.com\/reel\/DfP4GL2B1NH\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944688892,
+          "verified_at_epoch_ms": 1795944691094,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795944687331,
+            "confirmed_at": 1795944693151,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "nastynigas",
+        "captured_at": "1795944687312",
+        "likes": {
+          "value": 16,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 494,
+          "error": null
+        },
+        "shares": {
+          "value": 19,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 November",
+          "error": null
+        },
+        "caption": {
+          "value": "有村架純が俳優として歩む中で感じた変化とは。これまでの経験から学んだ自分らしさや、新たな自分を発見することの意味、そして最新作『さとこはいつも』に込めた思いを語る。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 November",
+          "observed_at": "2026-11-29T09:31:32.392Z",
+          "observed_at_epoch_ms": 1795944692393,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944687312",
+      "updated_at": 1795944695807
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfP3PAPhRFz\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfP3PAPhRFz",
+        "url": "https:\/\/www.instagram.com\/reel\/DfP3PAPhRFz\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944704415,
+          "verified_at_epoch_ms": 1795944706346,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "nastynigas",
+        "captured_at": "1795944702821",
+        "likes": {
+          "value": 32,
+          "error": null
+        },
+        "comments": {
+          "value": 3,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1255,
+          "error": null
+        },
+        "shares": {
+          "value": 14,
+          "error": null
+        },
+        "reposts": {
+          "value": 10,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 November",
+          "error": null
+        },
+        "caption": {
+          "value": "有村架純が俳優として歩む中で感じた変化とは。これまでの経験から学んだ自分らしさや、新たな自分を発見することの意味、そして最新作『さとこはいつも』に込めた思いを語る。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 November",
+          "observed_at": "2026-11-29T09:31:47.910Z",
+          "observed_at_epoch_ms": 1795944707910,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944702821",
+      "updated_at": 1795944711117
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/De7_fzboFO-\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "De7_fzboFO-",
+        "url": "https:\/\/www.instagram.com\/reel\/De7_fzboFO-\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944719983,
+          "verified_at_epoch_ms": 1795944721823,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795944718127,
+            "confirmed_at": 1795944723870,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "nastynigas",
+        "captured_at": "1795944718113",
+        "likes": {
+          "value": 42,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1182,
+          "error": null
+        },
+        "shares": {
+          "value": 18,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "26 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに 解禁！！思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました！！◆今回の注目ポイント：",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "26 October",
+          "observed_at": "2026-11-29T09:32:03.131Z",
+          "observed_at_epoch_ms": 1795944723131,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944718113",
+      "updated_at": 1795944726710
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/De5WuqaI5Zb\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "De5WuqaI5Zb",
+        "url": "https:\/\/www.instagram.com\/reel\/De5WuqaI5Zb\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944735778,
+          "verified_at_epoch_ms": 1795944737716,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795944734226,
+            "confirmed_at": 1795944739616,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "nastynigas",
+        "captured_at": "1795944734212",
+        "likes": {
+          "value": 872,
+          "error": null
+        },
+        "comments": {
+          "value": 41,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 11988,
+          "error": null
+        },
+        "shares": {
+          "value": 74,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 72,
+          "error": null
+        },
+        "date_posted": {
+          "value": "25 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに 解禁！！思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました！！◆今回の注目ポイント：",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "25 October",
+          "observed_at": "2026-11-29T09:32:18.931Z",
+          "observed_at_epoch_ms": 1795944738931,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944734212",
+      "updated_at": 1795944742468
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/De5PqF6zyvi\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "De5PqF6zyvi",
+        "url": "https:\/\/www.instagram.com\/reel\/De5PqF6zyvi\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944751885,
+          "verified_at_epoch_ms": 1795944753678,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795944749971,
+            "confirmed_at": 1795944755632,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "nastynigas",
+        "captured_at": "1795944749954",
+        "likes": {
+          "value": 46,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1758,
+          "error": null
+        },
+        "shares": {
+          "value": 10,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "25 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに 解禁！！思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました！！◆今回の注目ポイント：",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "25 October",
+          "observed_at": "2026-11-29T09:32:34.901Z",
+          "observed_at_epoch_ms": 1795944754901,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944749954",
+      "updated_at": 1795944757963
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/De5NWC_ocYR\/",
+      "expected_account": "nastynigas",
+      "status": "partial",
+      "capture": {
+        "shortcode": "De5NWC_ocYR",
+        "url": "https:\/\/www.instagram.com\/reel\/De5NWC_ocYR\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944766804,
+          "verified_at_epoch_ms": 1795944768747,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795944765247,
+            "confirmed_at": 1795944770971,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "nastynigas",
+        "captured_at": "1795944765231",
+        "likes": {
+          "value": 33,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1374,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "25 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに 解禁！！思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました！！◆今回の注目ポイント：",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "25 October",
+          "observed_at": "2026-11-29T09:32:50.252Z",
+          "observed_at_epoch_ms": 1795944770252,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944765231",
+      "updated_at": 1795944773454
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/De42-VDI1hr\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "De42-VDI1hr",
+        "url": "https:\/\/www.instagram.com\/reel\/De42-VDI1hr\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944782843,
+          "verified_at_epoch_ms": 1795944784651,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "nastynigas",
+        "captured_at": "1795944780924",
+        "likes": {
+          "value": 848,
+          "error": null
+        },
+        "comments": {
+          "value": 15,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 13714,
+          "error": null
+        },
+        "shares": {
+          "value": 614,
+          "error": null
+        },
+        "reposts": {
+          "value": 69,
+          "error": null
+        },
+        "saves": {
+          "value": 120,
+          "error": null
+        },
+        "date_posted": {
+          "value": "25 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに 解禁！！思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました！！◆今回の注目ポイント：",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "25 October",
+          "observed_at": "2026-11-29T09:33:05.912Z",
+          "observed_at_epoch_ms": 1795944785912,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944780924",
+      "updated_at": 1795944789966
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/De40HYaIXDI\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "De40HYaIXDI",
+        "url": "https:\/\/www.instagram.com\/reel\/De40HYaIXDI\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944799225,
+          "verified_at_epoch_ms": 1795944800992,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "nastynigas",
+        "captured_at": "1795944797714",
+        "likes": {
+          "value": 7811,
+          "error": null
+        },
+        "comments": {
+          "value": 83,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 102915,
+          "error": null
+        },
+        "shares": {
+          "value": 7126,
+          "error": null
+        },
+        "reposts": {
+          "value": 338,
+          "error": null
+        },
+        "saves": {
+          "value": 426,
+          "error": null
+        },
+        "date_posted": {
+          "value": "25 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに 解禁！！思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました！！◆今回の注目ポイント：",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "25 October",
+          "observed_at": "2026-11-29T09:33:22.341Z",
+          "observed_at_epoch_ms": 1795944802341,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944797714",
+      "updated_at": 1795944807229
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/De4ikuLIxnu\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "De4ikuLIxnu",
+        "url": "https:\/\/www.instagram.com\/reel\/De4ikuLIxnu\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944817103,
+          "verified_at_epoch_ms": 1795944818907,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "nastynigas",
+        "captured_at": "1795944815608",
+        "likes": {
+          "value": 264,
+          "error": null
+        },
+        "comments": {
+          "value": 5,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 7844,
+          "error": null
+        },
+        "shares": {
+          "value": 54,
+          "error": null
+        },
+        "reposts": {
+          "value": 20,
+          "error": null
+        },
+        "saves": {
+          "value": 55,
+          "error": null
+        },
+        "date_posted": {
+          "value": "24 October",
+          "error": null
+        },
+        "caption": {
+          "value": "@wrizz.app ✌️⛹️\n#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに 解禁！！思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました！！◆今回の注目ポイント：",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "24 October",
+          "observed_at": "2026-11-29T09:33:40.326Z",
+          "observed_at_epoch_ms": 1795944820326,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944815608",
+      "updated_at": 1795944823936
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/De2v-KgoJkP\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "De2v-KgoJkP",
+        "url": "https:\/\/www.instagram.com\/reel\/De2v-KgoJkP\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944833707,
+          "verified_at_epoch_ms": 1795944835543,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "nastynigas",
+        "captured_at": "1795944831834",
+        "likes": {
+          "value": 76443,
+          "error": null
+        },
+        "comments": {
+          "value": 100,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1181684,
+          "error": null
+        },
+        "shares": {
+          "value": 12185,
+          "error": null
+        },
+        "reposts": {
+          "value": 1844,
+          "error": null
+        },
+        "saves": {
+          "value": 2607,
+          "error": null
+        },
+        "date_posted": {
+          "value": "24 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに 解禁！！思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました！！◆今回の注目ポイント：",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "24 October",
+          "observed_at": "2026-11-29T09:33:56.907Z",
+          "observed_at_epoch_ms": 1795944836907,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944831834",
+      "updated_at": 1795944840767
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/De2huz7IJn0\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "De2huz7IJn0",
+        "url": "https:\/\/www.instagram.com\/reel\/De2huz7IJn0\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944850740,
+          "verified_at_epoch_ms": 1795944852914,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "nastynigas",
+        "captured_at": "1795944848845",
+        "likes": {
+          "value": 1626,
+          "error": null
+        },
+        "comments": {
+          "value": 6,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 21520,
+          "error": null
+        },
+        "shares": {
+          "value": 883,
+          "error": null
+        },
+        "reposts": {
+          "value": 183,
+          "error": null
+        },
+        "saves": {
+          "value": 175,
+          "error": null
+        },
+        "date_posted": {
+          "value": "24 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに 解禁！！思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました！！◆今回の注目ポイント：",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "24 October",
+          "observed_at": "2026-11-29T09:34:14.456Z",
+          "observed_at_epoch_ms": 1795944854457,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944848845",
+      "updated_at": 1795944858294
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/De2gUC1oupC\/",
+      "expected_account": "nastynigas",
+      "status": "collected",
+      "capture": {
+        "shortcode": "De2gUC1oupC",
+        "url": "https:\/\/www.instagram.com\/reel\/De2gUC1oupC\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795944868485,
+          "verified_at_epoch_ms": 1795944870658,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "nastynigas",
+        "captured_at": "1795944866437",
+        "likes": {
+          "value": 150644,
+          "error": null
+        },
+        "comments": {
+          "value": 1601,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2253226,
+          "error": null
+        },
+        "shares": {
+          "value": 244661,
+          "error": null
+        },
+        "reposts": {
+          "value": 10735,
+          "error": null
+        },
+        "saves": {
+          "value": 19805,
+          "error": null
+        },
+        "date_posted": {
+          "value": "24 October",
+          "error": null
+        },
+        "caption": {
+          "value": "#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに 解禁！！思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました！！◆今回の注目ポイント：",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "24 October",
+          "observed_at": "2026-11-29T09:34:31.908Z",
+          "observed_at_epoch_ms": 1795944871908,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1795944866437",
+      "updated_at": 1795944876142
+    }
+  ]
+}
