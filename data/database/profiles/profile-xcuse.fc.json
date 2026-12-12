@@ -189,12 +189,12 @@
   "profile_picture_url": "https://instagram.fixe1-1.fna.fbcdn.net/v/t51.82787-19/942014683_18139910242801029_7424623002385486746_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GNsAJjiFlUf6JnJAAJqTYYhIjwlnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=iI8bAj2f0zYQ7kNvwF9nYh5&_nc_oc=AdovhTEgNXeOyZ7yBaPfcKFNS0OrnUnMyTpTasIfRcEGu_DNzWca4cyll3J1Xtre01JYJv1Zk96K8ey4H59j6-8y&_nc_zt=24&_nc_ht=instagram.fixe1-1.fna&_nc_gid=3ysj1JSPJmn1f-s6_xKOFQ&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXzeHC-r31YRiom8QVtJo5IRLDyri29yzcV_PZ1QV7WNQ&oe=6B228331",
   "collector_sync": {
     "profile_fetched_at": "2026-12-12T04:07:10.381Z",
-    "reel_grid_count": 215,
-    "reel_grid_complete": true,
-    "reel_grid_error": null,
-    "reel_grid_attempted_at": "2026-12-12T04:08:17.194Z",
-    "run_status": "complete",
-    "run_updated_at": "2026-12-12T04:08:17.201Z",
+    "reel_grid_count": 216,
+    "reel_grid_complete": false,
+    "reel_grid_error": "Capture session ended; scan is partial.",
+    "reel_grid_attempted_at": "2026-12-01T05:54:18.703Z",
+    "run_status": "partial",
+    "run_updated_at": "2026-12-12T06:00:42.751Z",
     "run_error": null
   }
 }
