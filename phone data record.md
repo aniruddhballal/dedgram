@@ -61,3 +61,15 @@ The connected Android workspace contained **271 profiles** and **636 saved reel 
 New profiles: `arzenfilms`, `babadovvip`, `cedrx.verse`, `cnan.4k`, `cw.nusrat`, `detrex.vf`, `dexta.91`, `duet.100k`, `feeling.aee`, `hey_harry_kuxx`, `ijohsb.try7052`, `kalesh.kumar00`, `memezeecharge`, `mr.griffin_family_guy`, `noble.cx`, `oggycn40`, `pink_mandesrt`, `professor.sergi0`, `speed999k`, `toilet_paper_446`, `toonhub_adults`, `usa.770k`, `viralclipsx_01`, and `yera5h`.
 
 Repository import completed at **11 December 2026, 21:10 IST**. The shared catalog/index, database mirrors, and collector records now contain 271 profiles. The validated phone source and SHA-256 manifest are archived in [the import manifest](collector/data/imports/android/2026-12-11T15-40-53-470Z-split/manifest.json); the website snapshot has not been refreshed yet.
+
+## 12 December 2026
+
+At **11:30 IST**, the connected Android workspace contained **287 profiles** and **636 saved reel records** (**614 full / 22 partial**). Compared with the repository's 271 profiles, it added **16 profiles** and **0 new reel captures**. The validated source and complete input hashes are recorded in [the import manifest](collector/data/imports/android/2026-12-12T06-00-42-751Z-split/manifest.json). The shared catalog/index, database mirrors, and collector records now contain 287 profiles.
+
+New profiles: `1.fenizz`, `churan_khaayga`, `gecko.9295614`, `hawk.4161806`, `iguana.68410018`, `im_ovixe27`, `jayrock9929`, `lawkey_princee`, `memes_.hub02`, `panda.7286740`, `penguin.9459323`, `ranger_8x`, `rdd.appp`, `rp_lider`, `vnnasiif`, and `xenexah422`.
+
+At **11:47 IST**, a second phone export contained **308 profiles** and the same **636 saved reel records** (**614 full / 22 partial**). It added **21 more profiles** and **0 new reel captures**. The shared catalog/index, database mirrors, and collector records now contain 308 profiles. The validated source and complete input hashes are recorded in [the import manifest](collector/data/imports/android/2026-12-12T06-17-11-340Z-split/manifest.json).
+
+New profiles: `6feniz`, `abys.sx0`, `akiora1_`, `altrom.yt`, `chipmunk.34344272`, `clipper_ceater`, `clipsbyig`, `danebaev010`, `gojo.edith`, `gollumsnackbreak`, `hmt_beelwa_74`, `ivvyasif`, `kana_beelwa_76`, `leopard.84594654`, `mentalist.300k`, `mentalist_.10kk`, `ranger_9x`, `snow.meex`, `the.edit.zone59`, `trobss.ns`, and `zipx_rrr`.
+
+The website snapshot was not refreshed by these phone imports. Android source archives were subsequently deduplicated; the manifests retain all source hashes and locations for the retained byte-identical files.
