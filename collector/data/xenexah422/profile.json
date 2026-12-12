@@ -2,12 +2,103 @@
   "username": "xenexah422",
   "url": "https://www.instagram.com/xenexah422/",
   "current_username": "xenexah422",
-  "fetched_at": null,
+  "fetched_at": "2026-12-12T06:54:47.391Z",
   "username_history": [
     {
       "username": "xenexah422",
       "role": "current username",
       "first_seen_at": "2026-12-12T05:50:17.614Z"
     }
-  ]
+  ],
+  "display_name": null,
+  "bio": "1998年から2018年まで放送された、テレビシリーズ「オギー&コックローチ」の公式チャンネルです! 終わりのないドタバタの追いかけっこを、ぜひご覧ください! 現在、「オギー&コックローチはカートゥーンネットワークのほか、デジタル配信やブルーレイ・DVDでもお楽しみいただけます。",
+  "posts_count": {
+    "value": 8,
+    "raw": "8",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-12T06:54:47.391Z",
+  "followers_count": {
+    "value": 106865,
+    "raw": "106,865",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 2,
+    "raw": "2",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 106000,
+        "raw": "106K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 106865,
+        "raw": "106,865",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 87000,
+        "raw": "87K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 2,
+        "raw": "2",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 2,
+        "raw": "2",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 8,
+        "raw": "8",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 8,
+        "raw": "8",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-19/944729777_18141697816730092_3480422005302820882_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GLFuTzjsGf0tx3NAABIAh65f8UwwbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=C-H3G-DNjM8Q7kNvwEzC91T&_nc_oc=AdrFTLCfliqjoqt6SlTNkUiaiRksSd7PUY5XJrTeN9_klOOXdIlATUwUuAO7y9FqF5COb6GA4DUSTRsFOjC0b8GO&_nc_zt=24&_nc_ht=instagram.fixe1-3.fna&_nc_gid=3ICj5q8fNdDEzEbwunq86Q&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU_GaNonHMIb3_HP6wfeRke5XL5GFNHzaSgU2aPjJ2UJw&oe=6B22BB00",
+  "date_joined": "December 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "xenexah422\n8 posts\n106K followers\n2 following\n1998年から2018年まで放送された、テレビシリーズ「オギー&コックローチ」の公式チャンネルです! 終わりのないドタバタの追いかけっこを、ぜひご覧ください!... \nmore\nFollow",
+    "about_text": "About this account\nxenexah422\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nAccount based in\nIndia\nClose",
+    "description": "87K Followers, 2 Following, 8 Posts - @xenexah422 on Instagram: \"1998年から2018年まで放送された、テレビシリーズ「オギー&コックローチ」の公式チャンネルです! 終わりのないドタバタの追いかけっこを、ぜひご覧ください! 現在、「オギー&コックローチはカートゥーンネットワークのほか、デジタル配信やブルーレイ・DVDでもお楽しみいただけます。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "106K followers",
+        "exact_title": "106,865"
+      },
+      "following": {
+        "label": "2 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

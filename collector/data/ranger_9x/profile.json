@@ -2,12 +2,103 @@
   "username": "ranger_9x",
   "url": "https://www.instagram.com/ranger_9x/",
   "current_username": "ranger_9x",
-  "fetched_at": null,
+  "fetched_at": "2026-12-12T07:12:19.366Z",
   "username_history": [
     {
       "username": "ranger_9x",
       "role": "current username",
       "first_seen_at": "2026-12-12T06:04:38.529Z"
     }
-  ]
+  ],
+  "display_name": "ranger_9x",
+  "bio": "1998年から2018年まで放送された、テレビシリーズ 『オギー&コックローチの公式チャンネルです! 終わりのないドタバタの追いかけっこを、ぜひご覧ください!現在、『オギー&コックローチはカートゥーンネットワークのほか、デジタル配信やブルーレイ・ DVDでもお楽しみいただけます。",
+  "posts_count": {
+    "value": 212,
+    "raw": "212",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-12T07:12:19.366Z",
+  "followers_count": {
+    "value": 23830,
+    "raw": "23,830",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 23800,
+        "raw": "23.8K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 23830,
+        "raw": "23,830",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1143,
+        "raw": "1,143",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 212,
+        "raw": "212",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 212,
+        "raw": "212",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-19/954686881_18110492713992217_1146009862846007212_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GKFd5zgZwOysZVdAAKzHBwDmcecPbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=_hKjjl9KeagQ7kNvwFukX_e&_nc_oc=AdpBf3_PlLJulWCUbgpa607cqgUEpsn-jM-CACGt_UhMR-CKdzWLDZijrIa46FbbzZgO4Fz7B8Ej8NdraryF_cFt&_nc_zt=24&_nc_ht=instagram.fixe1-3.fna&_nc_gid=TFFnyTIo4QthvFTodVpymQ&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXQ9ZO_RphdxJAbSyMILry_5uRHVqlEG6aBxVi7dPH0aQ&oe=6B22ABF0",
+  "date_joined": "December 2026",
+  "account_based_in": "Not shared",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "ranger_9x\nranger_9x\n212 posts\n23.8K followers\n1 following\n1998年から2018年まで放送された、テレビシリーズ 『オギー&コックローチの公式チャンネルです!... \nmore\nFollow",
+    "about_text": "About this account\nranger_9x\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nAccount based in\nNot shared\nClose",
+    "description": "1,143 Followers, 1 Following, 212 Posts - @ranger_9x on Instagram: \"1998年から2018年まで放送された、テレビシリーズ 『オギー&コックローチの公式チャンネルです! 終わりのないドタバタの追いかけっこを、ぜひご覧ください!現在、『オギー&コックローチはカートゥーンネットワークのほか、デジタル配信やブルーレイ・ DVDでもお楽しみいただけます。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "23.8K followers",
+        "exact_title": "23,830"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

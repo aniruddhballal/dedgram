@@ -2,12 +2,103 @@
   "username": "gollumsnackbreak",
   "url": "https://www.instagram.com/gollumsnackbreak/",
   "current_username": "gollumsnackbreak",
-  "fetched_at": null,
+  "fetched_at": "2026-12-12T07:04:39.151Z",
   "username_history": [
     {
       "username": "gollumsnackbreak",
       "role": "current username",
       "first_seen_at": "2026-12-12T06:09:04.722Z"
     }
-  ]
+  ],
+  "display_name": "GollumSnackBreak",
+  "bio": "「ズダン」公式Instagramです!\n#みんなで楽しく遊んで学ぼう!",
+  "posts_count": {
+    "value": 253,
+    "raw": "253",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-12T07:04:39.151Z",
+  "followers_count": {
+    "value": 53744,
+    "raw": "53,744",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 5,
+    "raw": "5",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 53700,
+        "raw": "53.7K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 53744,
+        "raw": "53,744",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 50000,
+        "raw": "50K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 253,
+        "raw": "253",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 253,
+        "raw": "253",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Blogger",
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-19/943187853_18178728184459898_3075921055202408265_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GI3nNzh6Muf7dJVAAEn3exzn3a8qbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=1grJa2XCYRsQ7kNvwFDpOH0&_nc_oc=AdrgcDZdeig-Da9rnty68P2wJvDneLIyIZO2cPnqZR8nXWYwGHTsjf20UMsLHyKdbD2AaekJN6Umz9mtEvI5_21r&_nc_zt=24&_nc_ht=instagram.fixe1-3.fna&_nc_gid=CH2VjToF1TEF9P0N3Q8cbA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVEACzabUONY7fwxhQafTi9KwhRzaHrzoARJiu1MoGnuA&oe=6B22CEED",
+  "date_joined": "November 2026",
+  "account_based_in": "Georgia",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "gollumsnackbreak\nGollumSnackBreak\n253 posts\n53.7K followers\n5 following\nBlogger • \nAI-generated profile\n「ズダン」公式Instagramです!\n#みんなで楽しく遊んで学ぼう!\nFollow\nMessage",
+    "about_text": "About this account\ngollumsnackbreak\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nGeorgia\nClose",
+    "description": "50K Followers, 5 Following, 253 Posts - GollumSnackBreak (@gollumsnackbreak) on Instagram: \"「ズダン」公式Instagramです!\n#みんなで楽しく遊んで学ぼう!\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "53.7K followers",
+        "exact_title": "53,744"
+      },
+      "following": {
+        "label": "5 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

@@ -2,12 +2,107 @@
   "username": "danebaev010",
   "url": "https://www.instagram.com/danebaev010/",
   "current_username": "danebaev010",
-  "fetched_at": null,
+  "fetched_at": "2026-12-12T07:03:41.054Z",
   "username_history": [
     {
       "username": "danebaev010",
       "role": "current username",
       "first_seen_at": "2026-12-12T06:12:03.007Z"
     }
-  ]
+  ],
+  "display_name": "Pain",
+  "bio": "2-sanli Texnikum\n1/2\n@gojo.edith екинши акк",
+  "posts_count": {
+    "value": 83,
+    "raw": "83",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-12T07:03:41.054Z",
+  "followers_count": {
+    "value": 18553,
+    "raw": "18,553",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 180,
+    "raw": "180",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 18500,
+        "raw": "18.5K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 18553,
+        "raw": "18,553",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 18000,
+        "raw": "18K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 180,
+        "raw": "180",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 390,
+        "raw": "390",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 83,
+        "raw": "83",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 83,
+        "raw": "83",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Blogger",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-19/904565731_17920545600524157_2348381081075654638_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GOOT6jV9T7MqpKo-AO4fw6YmIJcgbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=v9Yfkmwetv0Q7kNvwEBU2H0&_nc_oc=AdpngGgZamV-uSIheokvhcxfHhRl5acn7chi7J3-zSCzBxuMWtmcF_TBynfjEmXLPfZGM5uU0sHpBsF9LCKupfjH&_nc_zt=24&_nc_ht=instagram.fixe1-3.fna&_nc_gid=D3cg67718UKc_b3KpBu1Ew&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXiBXPCN5q0MbhSRkbgAMd623og-8U3R89WKQUKNcoHRw&oe=6B22BEAD",
+  "date_joined": "July 2025",
+  "account_based_in": "Uzbekistan",
+  "former_usernames_count": {
+    "value": 7,
+    "raw": "7",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "danebaev010\nPain\n83 posts\n18.5K followers\n180 following\nBlogger\n2-sanli Texnikum\n1/2\n@gojo.edith екинши акк\nFollow\nMessage\nHighlights\nSpiderman👽\n10k",
+    "about_text": "About this account\ndanebaev010\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nJuly 2025\nAccount based in\nUzbekistan\nFormer usernames\n7\nClose",
+    "description": "18K Followers, 390 Following, 83 Posts - Pain (@danebaev010) on Instagram: \"2-sanli Texnikum\n1/2\n@gojo.edith екинши акк\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "18.5K followers",
+        "exact_title": "18,553"
+      },
+      "following": {
+        "label": "180 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

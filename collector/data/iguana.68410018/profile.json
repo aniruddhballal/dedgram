@@ -2,12 +2,103 @@
   "username": "iguana.68410018",
   "url": "https://www.instagram.com/iguana.68410018/",
   "current_username": "iguana.68410018",
-  "fetched_at": null,
+  "fetched_at": "2026-12-12T06:45:54.996Z",
   "username_history": [
     {
       "username": "iguana.68410018",
       "role": "current username",
       "first_seen_at": "2026-12-12T05:57:42.341Z"
     }
-  ]
+  ],
+  "display_name": "📈",
+  "bio": "1998年から2018年まで放送された、テレビシリーズ『オギー＆コックローチ』の公式チャンネルです！終わりのないドタバタの追いかけっこを、ぜひご覧ください！現在、『オギー＆コックローチ』はカートゥーン ネットワークのほか、デジタル配信やブルーレイ・DVDでもお楽しみいただけます。",
+  "posts_count": {
+    "value": 140,
+    "raw": "140",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-12T06:45:54.996Z",
+  "followers_count": {
+    "value": 29278,
+    "raw": "29,278",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 29200,
+        "raw": "29.2K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 29278,
+        "raw": "29,278",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 14000,
+        "raw": "14K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 140,
+        "raw": "140",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 140,
+        "raw": "140",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-19/948876205_17910776418350366_6518029795425023173_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GK2zjjgeNRGawaE-AMV0uJ_QsXRabmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=JK9ZxC4XamQQ7kNvwGZFPpb&_nc_oc=AdomGKe3eB7icaSG9RrTFR1ozwChv2Kd7uv16wrrej_MIg4k9mbImUVJaTQ0AtUjSn1II6UZmxsxW5f8IgnDIA5V&_nc_zt=24&_nc_ht=instagram.fixe1-3.fna&_nc_gid=owmAdsNfnoq9pesZSR98IQ&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX9zQRn69f4_CptIFP6UeFBkFuOCqf6EvRQv49p3ZrwkA&oe=6B22B512",
+  "date_joined": "December 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "iguana.68410018\n📈\n140 posts\n29.2K followers\n0 following\n1998年から2018年まで放送された、テレビシリーズ『オギー＆コックローチ』の公式チャンネルです！終わりのないドタバタの追いかけっこを、ぜひご覧ください！現在、『オギー＆コックローチ』はカートゥーン... \nmore\nFollow\nMessage",
+    "about_text": "About this account\niguana.68410018\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nAccount based in\nIndia\nClose",
+    "description": "14K Followers, 0 Following, 140 Posts - 📈 (@iguana.68410018) on Instagram: \"1998年から2018年まで放送された、テレビシリーズ『オギー＆コックローチ』の公式チャンネルです！終わりのないドタバタの追いかけっこを、ぜひご覧ください！現在、『オギー＆コックローチ』はカートゥーン ネットワークのほか、デジタル配信やブルーレイ・DVDでもお楽しみいただけます。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "29.2K followers",
+        "exact_title": "29,278"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

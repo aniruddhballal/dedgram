@@ -2,12 +2,103 @@
   "username": "rdd.appp",
   "url": "https://www.instagram.com/rdd.appp/",
   "current_username": "rdd.appp",
-  "fetched_at": null,
+  "fetched_at": "2026-12-12T06:53:03.631Z",
   "username_history": [
     {
       "username": "rdd.appp",
       "role": "current username",
       "first_seen_at": "2026-12-12T05:58:03.724Z"
     }
-  ]
+  ],
+  "display_name": "🥱",
+  "bio": "「クレヨンしんちゃん」公式instagram! しんのすけ と仲間たちのドタバタな毎日をお届けします! 「ク レヨンしんちゃん」は、テレビ朝日にて絶賛放送中!\nデ\nジタル配信でも",
+  "posts_count": {
+    "value": 160,
+    "raw": "160",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-12T06:53:03.631Z",
+  "followers_count": {
+    "value": 947,
+    "raw": "947",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 947,
+        "raw": "947",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 947,
+        "raw": "947",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 607,
+        "raw": "607",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 160,
+        "raw": "160",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 160,
+        "raw": "160",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-19/951039840_18127226650826377_4948041777866554721_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GGC3rziJFknZnWZAAGE9h-fH_apEbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Z8_c-1qi8g8Q7kNvwFl0RWe&_nc_oc=Adr8urtOPEArVpymT_w38u56QotArHTACfUTEyDEwS9LGP4yGYjcPJfStZQ4eC94K67hnA1VFNLoFkBVcMbLfbwL&_nc_zt=24&_nc_ht=instagram.fixe1-3.fna&_nc_gid=f4SM8OQsPmJb45vcSac2Fw&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV-0Vl-AR_MjwxVjOSmJwK-TSZ0qi-fogAVZFOmfIkyag&oe=6B22B6FB",
+  "date_joined": "December 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "rdd.appp\n🥱\n160 posts\n947 followers\n0 following\n「クレヨンしんちゃん」公式instagram! しんのすけ と仲間たちのドタバタな毎日をお届けします! 「ク レヨンしんちゃん」は、テレビ朝日にて絶賛放送中!\nデ\nジタル配信でも\nFollow\nMessage",
+    "about_text": "About this account\nrdd.appp\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nAccount based in\nIndia\nClose",
+    "description": "607 Followers, 0 Following, 160 Posts - 🥱 (@rdd.appp) on Instagram: \"「クレヨンしんちゃん」公式instagram! しんのすけ と仲間たちのドタバタな毎日をお届けします! 「ク レヨンしんちゃん」は、テレビ朝日にて絶賛放送中!\nデ\nジタル配信でも\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "947 followers",
+        "exact_title": "947"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

@@ -2,12 +2,107 @@
   "username": "clipper_ceater",
   "url": "https://www.instagram.com/clipper_ceater/",
   "current_username": "clipper_ceater",
-  "fetched_at": null,
+  "fetched_at": "2026-12-12T07:02:31.563Z",
   "username_history": [
     {
       "username": "clipper_ceater",
       "role": "current username",
       "first_seen_at": "2026-12-12T06:15:14.732Z"
     }
-  ]
+  ],
+  "display_name": "TFI 🎥",
+  "bio": "JioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17 languages, and coverage of every major",
+  "posts_count": {
+    "value": 77,
+    "raw": "77",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-12T07:02:31.563Z",
+  "followers_count": {
+    "value": 2465,
+    "raw": "2,465",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 4,
+    "raw": "4",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 2465,
+        "raw": "2,465",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 2465,
+        "raw": "2,465",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 547,
+        "raw": "547",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 4,
+        "raw": "4",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 77,
+        "raw": "77",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 77,
+        "raw": "77",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-19/950507291_18137087446802797_2746965486751623941_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GBuXpzht4Ya_lW9AAAWrFmCOLh8mbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=MpTMrft9ydEQ7kNvwF1-HIk&_nc_oc=AdpSjzIudKJ3mjv4IQlc_awspJ-j5HzSoGy6anTw3BikVIla1wkuP1kMtocgX14bkGwWZjvSt2N2NqB8_8-4qRM3&_nc_zt=24&_nc_ht=instagram.fixe1-3.fna&_nc_gid=ByLicEPJASeprkeGZe43YQ&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVU9E-TdGkYXCPklFCnZZgPRUMWwmPIIj-jLMZl_S4t8Q&oe=6B22C4AE",
+  "date_joined": "September 2026",
+  "account_based_in": "India",
+  "former_usernames_count": {
+    "value": 2,
+    "raw": "2",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "clipper_ceater\nTFI 🎥\n77 posts\n2,465 followers\n4 following\nJioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17... \nmore\nFollow\nMessage",
+    "about_text": "About this account\nclipper_ceater\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nSeptember 2026\nAccount based in\nIndia\nFormer usernames\n2\nClose",
+    "description": "547 Followers, 5 Following, 77 Posts - TFI 🎥 (@clipper_ceater) on Instagram: \"JioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17 languages, and coverage of every major\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "2,465 followers",
+        "exact_title": "2,465"
+      },
+      "following": {
+        "label": "4 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

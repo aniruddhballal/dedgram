@@ -2,12 +2,103 @@
   "username": "chipmunk.34344272",
   "url": "https://www.instagram.com/chipmunk.34344272/",
   "current_username": "chipmunk.34344272",
-  "fetched_at": null,
+  "fetched_at": "2026-12-12T07:00:48.547Z",
   "username_history": [
     {
       "username": "chipmunk.34344272",
       "role": "current username",
       "first_seen_at": "2026-12-12T06:09:27.780Z"
     }
-  ]
+  ],
+  "display_name": "📈",
+  "bio": "1998年から2018年まで放送された、テレビシリーズ『オギー&コックローチ』の公式チャンネルです! 終わりのないドタバタの追いかけっこを、ぜひご覧ください! 現在、『オギー&コックローチ』はカートゥーンネットワークのほか、デジタル配信やブルーレイ・DVDでもお楽しみいただけます。",
+  "posts_count": {
+    "value": 244,
+    "raw": "244",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-12T07:00:48.547Z",
+  "followers_count": {
+    "value": 36806,
+    "raw": "36,806",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 3,
+    "raw": "3",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 36800,
+        "raw": "36.8K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 36806,
+        "raw": "36,806",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 36000,
+        "raw": "36K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 3,
+        "raw": "3",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 3,
+        "raw": "3",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 244,
+        "raw": "244",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 244,
+        "raw": "244",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-19/938386520_17875603410692144_2296149853508357828_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GFik7jcwqHA-xIE-AMROblEgkN0fbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=xoPDMDZbLHcQ7kNvwF5kam4&_nc_oc=AdoWPm2XlJn18QEcf6MrMrWONeStpyto-G4kd55oGNYwNv7U8-SK1YIWVv3bGYU83QXpbwFgQ-SyXO-vJa6TfcJT&_nc_zt=24&_nc_ht=instagram.fixe1-3.fna&_nc_gid=1Mgp2BhILHuFk1fHPbtq6g&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVGk33xOZ_EJ8tSuHLg8f_dAujaodarNp_CW8SEgXgtXw&oe=6B22DF96",
+  "date_joined": "November 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "chipmunk.34344272\n📈\n244 posts\n36.8K followers\n3 following\n1998年から2018年まで放送された、テレビシリーズ『オギー&コックローチ』の公式チャンネルです! 終わりのないドタバタの追いかけっこを、ぜひご覧ください!... \nmore\nFollow\nMessage",
+    "about_text": "About this account\nchipmunk.34344272\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nIndia\nClose",
+    "description": "36K Followers, 3 Following, 244 Posts - 📈 (@chipmunk.34344272) on Instagram: \"1998年から2018年まで放送された、テレビシリーズ『オギー&コックローチ』の公式チャンネルです! 終わりのないドタバタの追いかけっこを、ぜひご覧ください! 現在、『オギー&コックローチ』はカートゥーンネットワークのほか、デジタル配信やブルーレイ・DVDでもお楽しみいただけます。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "36.8K followers",
+        "exact_title": "36,806"
+      },
+      "following": {
+        "label": "3 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

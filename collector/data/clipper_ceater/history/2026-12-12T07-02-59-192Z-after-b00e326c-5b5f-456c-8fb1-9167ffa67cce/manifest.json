@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "clipper_ceater",
+  "phase": "after",
+  "snapshot_at": "2026-12-12T07:02:59.192Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-12T07:02:59.185Z",
+  "profile_fetched_at": "2026-12-12T07:02:31.563Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 84,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-12T07:02:59.174Z"
+    }
+  }
+}

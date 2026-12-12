@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "churan_khaayga",
+  "phase": "after",
+  "snapshot_at": "2026-12-12T06:43:40.394Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-12T06:43:40.386Z",
+  "profile_fetched_at": "2026-12-12T06:41:55.106Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 343,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-12T06:43:40.375Z"
+    }
+  }
+}

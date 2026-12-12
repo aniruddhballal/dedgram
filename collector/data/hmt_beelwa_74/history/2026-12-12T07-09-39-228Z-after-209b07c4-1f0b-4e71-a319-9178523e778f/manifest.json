@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "hmt_beelwa_74",
+  "phase": "after",
+  "snapshot_at": "2026-12-12T07:09:39.228Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-12T07:09:39.199Z",
+  "profile_fetched_at": "2026-12-12T07:06:26.083Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 640,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-12T07:09:39.176Z"
+    }
+  }
+}
