@@ -1138,6 +1138,21 @@
     ],
     "complete": true,
     "error": "",
-    "attempted_at": "2026-12-12T03:59:13.223Z"
+    "attempted_at": "2026-11-30T07:49:59.542Z",
+    "android_analysis": {
+      "status": "running",
+      "phase": "reel_grid",
+      "username": "k4tbx.r9",
+      "started_at_epoch_ms": 1796024999542,
+      "updated_at_epoch_ms": 1796024999542,
+      "captured_count": 0,
+      "reels_with_errors": 0,
+      "profile_complete": true,
+      "scan_complete": false,
+      "total_reels": null,
+      "detail": "",
+      "captured_shortcodes": [],
+      "visited_positions": []
+    }
   }
 }
