@@ -64,8 +64,9 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .metric-note h2 { margin: 7px 0 2px; font-size: 18px; font-weight: 740; letter-spacing: -.03em; }
 .metric-note p { margin: 0; color: var(--muted); font-size: 12px; }
 .compact-total { cursor: help; text-decoration: underline dotted; text-underline-offset: 3px; }
-.overview-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin: 68px 0 90px; }
-.overview-grid > .timeline-section { grid-column: 1 / -1; }
+.overview-grid { display: grid; grid-template-columns: minmax(250px, .35fr) minmax(0, .65fr); gap: 40px; margin: 68px 0 90px; }
+.overview-grid > .hashtag-panel { grid-column: 1; grid-row: 1; }
+.overview-grid > .timeline-section { grid-column: 2; grid-row: 1; margin: 0 0 90px; }
 .availability-stat-strip, .metric-note { display: none; }
 .combined-stats { display: grid; }
 .combined-stats-heading { grid-column: 1 / -1; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 2px; }
@@ -325,6 +326,7 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
   .secondary-stats > div { flex-basis: 50%; }
   .availability-stat-strip > div { flex-basis: 50%; }
   .overview-grid { grid-template-columns: 1fr; gap: 45px; }
+  .overview-grid > .timeline-section { grid-column: 1; grid-row: auto; margin: 0 0 45px; }
   .world-map { min-width: 0; aspect-ratio: auto; overflow: visible; display: flex; flex-direction: column; }
   .world-map svg { position: static; width: 100%; height: auto; order: 3; }
   .map-metric { position: static; width: auto; max-width: none; margin: 10px 10px 0; font-size: 10px; }
