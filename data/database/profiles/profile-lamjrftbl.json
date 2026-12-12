@@ -198,5 +198,15 @@
     "total_reels": null,
     "native_status": "partial",
     "native_checkpoint_count": 5
+  },
+  "collector_sync": {
+    "profile_fetched_at": "2026-12-01T03:17:18.073Z",
+    "reel_grid_count": 32,
+    "reel_grid_complete": false,
+    "reel_grid_error": "Resume exit URL mismatch. Expected https://www.instagram.com/reel/DgVtLM9N1Nd/ but found https://www.instagram.com/reel/DgUNjGvNa-7/. Profile stopped; continuing the batch.",
+    "reel_grid_attempted_at": "2026-12-02T06:00:40.099Z",
+    "run_status": "blocked",
+    "run_updated_at": "2026-12-12T03:59:34.951Z",
+    "run_error": "Instagram reports this page is unavailable."
   }
 }

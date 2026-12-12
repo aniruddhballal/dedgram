@@ -255,5 +255,15 @@
     "former_usernames_count": null,
     "capture_status": "complete",
     "capture_finished_at": "2026-11-30T01:36:29.493Z"
+  },
+  "collector_sync": {
+    "profile_fetched_at": "2026-11-30T01:36:29.493Z",
+    "reel_grid_count": 7,
+    "reel_grid_complete": true,
+    "reel_grid_error": null,
+    "reel_grid_attempted_at": "2026-11-29T10:50:38.599Z",
+    "run_status": "complete",
+    "run_updated_at": "2026-11-29T10:50:38.609Z",
+    "run_error": null
   }
 }

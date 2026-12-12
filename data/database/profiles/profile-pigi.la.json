@@ -1,5 +1,34 @@
 {
   "username": "pigi.la",
   "url": "https://www.instagram.com/pigi.la/",
-  "status": "Pending"
+  "status": "Collected",
+  "country": "Not shared",
+  "date_joined": "December 2020",
+  "followers_count": {
+    "value": 4018,
+    "raw": "4,018",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "profile_picture_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.89012-19/573323465_1219825463302212_7278921664109726296_n.png?stp=dst-jpg_tt6&_nc_cat=1&ig_cache_key=YW5vbnltb3VzX3Byb2ZpbGVfcGlj.3-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=8nLvrw-UkZEQ7kNvwGwvBr8&_nc_oc=AdrSPvYooa9hhWbMiUu5vNJsyRi5r8SKLDxDUqOY8NA8e3NljGgVX62cNwhwA-eSOHGXDeiUoME5O5WY37L4IhaZ&_nc_zt=24&_nc_ht=instagram.fixe1-3.fna&_nc_gid=omExuWVZidpi5I79ADgYdQ&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXpm6alUn9UzYQOSa15H_d97RNYoGdxQCWjUacRa07mnw&oe=6B229719",
+  "posts_count": "0",
+  "last_fetched_at": "2026-12-12T04:04:01.371Z",
+  "profile_text": "pigi.la\n0 posts\n4,018 followers\n0 following\nFollow",
+  "about_text": "About this account\npigi.la\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2020\nAccount based in\nNot shared\nClose",
+  "collector_sync": {
+    "profile_fetched_at": "2026-12-12T04:04:01.371Z",
+    "reel_grid_count": 0,
+    "reel_grid_complete": true,
+    "reel_grid_error": null,
+    "reel_grid_attempted_at": "2026-12-12T04:04:08.614Z",
+    "run_status": "complete",
+    "run_updated_at": "2026-12-12T04:04:08.622Z",
+    "run_error": null
+  }
 }

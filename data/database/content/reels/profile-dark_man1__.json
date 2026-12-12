@@ -1,3 +1,34 @@
 {
-  "records": []
+  "records": [
+    {
+      "url": "https://www.instagram.com/reel/De19Z73O_ol/",
+      "shortcode": "De19Z73O_ol",
+      "kind": "reel",
+      "account": "dark_man1__",
+      "caption": null,
+      "last_fetched_at": "2026-10-28T16:09:05.687Z",
+      "fetch_status": "Collected",
+      "status": "archived",
+      "publication_observation": null,
+      "raw": null,
+      "fetch_errors": [],
+      "views_count": 9,
+      "grid_views_raw": "9"
+    },
+    {
+      "url": "https://www.instagram.com/reel/De1ay0qOEJX/",
+      "shortcode": "De1ay0qOEJX",
+      "kind": "reel",
+      "account": "dark_man1__",
+      "caption": null,
+      "last_fetched_at": "2026-10-28T16:09:05.687Z",
+      "fetch_status": "Collected",
+      "status": "archived",
+      "publication_observation": null,
+      "raw": null,
+      "fetch_errors": [],
+      "views_count": 2741,
+      "grid_views_raw": "2,741"
+    }
+  ]
 }

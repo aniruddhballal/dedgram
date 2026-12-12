@@ -595,5 +595,15 @@
     "total_reels": 136,
     "native_status": "partial",
     "native_checkpoint_count": 136
+  },
+  "collector_sync": {
+    "profile_fetched_at": "2026-11-30T14:45:47.580Z",
+    "reel_grid_count": 136,
+    "reel_grid_complete": true,
+    "reel_grid_error": "Reel URL was not verified; traversal stopped.",
+    "reel_grid_attempted_at": "2026-11-30T17:01:18.486Z",
+    "run_status": "partial",
+    "run_updated_at": "2026-11-30T17:35:46.187Z",
+    "run_error": null
   }
 }

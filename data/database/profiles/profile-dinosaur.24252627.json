@@ -22,5 +22,15 @@
     "username_change_confirmed": false,
     "saved_reel_urls": 0,
     "network_verification_performed": false
+  },
+  "collector_sync": {
+    "profile_fetched_at": null,
+    "reel_grid_count": 0,
+    "reel_grid_complete": null,
+    "reel_grid_error": null,
+    "reel_grid_attempted_at": null,
+    "run_status": "excluded",
+    "run_updated_at": "2026-11-13T16:49:19.373Z",
+    "run_error": null
   }
 }

@@ -1,3 +1,28 @@
 {
-  "records": []
+  "records": [
+    {
+      "url": "https://www.instagram.com/reel/DeRdDviM5Dn/",
+      "shortcode": "DeRdDviM5Dn",
+      "kind": "reel",
+      "account": "james_basas",
+      "caption": "eyes can't lie HAHAHA",
+      "last_fetched_at": "2026-10-28T11:28:28.944Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "143K likes, 1,841 comments - james_basas on October 9, 2026: \"eyes can't lie HAHAHA\". ",
+        "article_text": "james_basas\n•\nFollow\n• AI-generated profile\n• AI content\neyes can't lie HAHAHA\n143K\n1,841\n7,597\nsandy.tracks\n•\nFollow\nAustralia\nI’ll take the home on wheels any day…\n.\n#toyota #landcruiser\n481K\n1,096\n10.4K",
+        "aria_text": "james_basas reels\njames_basas reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nsandy.tracks reels\nsandy.tracks reels\nVerified\nLocation\nLocation\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-10-09",
+      "date_precision": "day",
+      "likes_count": 143000,
+      "comments_count": 1841,
+      "views_count": 3000000,
+      "grid_views_raw": "3M"
+    }
+  ]
 }

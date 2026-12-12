@@ -179,5 +179,15 @@
     "total_reels": null,
     "native_status": "partial",
     "native_checkpoint_count": 9
+  },
+  "collector_sync": {
+    "profile_fetched_at": "2026-11-30T09:55:41.441Z",
+    "reel_grid_count": 9,
+    "reel_grid_complete": false,
+    "reel_grid_error": "Reel URL was not verified; traversal stopped.",
+    "reel_grid_attempted_at": "2026-11-30T09:58:48.360Z",
+    "run_status": "blocked",
+    "run_updated_at": "2026-12-12T03:54:59.331Z",
+    "run_error": "Instagram reports this page is unavailable."
   }
 }

@@ -21,5 +21,15 @@
     "deleted_confirmed": false,
     "username_change_confirmed": false,
     "saved_reel_urls": 0
+  },
+  "collector_sync": {
+    "profile_fetched_at": null,
+    "reel_grid_count": 0,
+    "reel_grid_complete": null,
+    "reel_grid_error": null,
+    "reel_grid_attempted_at": null,
+    "run_status": "blocked",
+    "run_updated_at": "2026-11-29T10:35:52.453Z",
+    "run_error": "Instagram reports this page is unavailable."
   }
 }

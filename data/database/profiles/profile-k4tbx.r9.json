@@ -6,19 +6,21 @@
   "country": "India",
   "date_joined": "November 2026",
   "followers_count": {
-    "value": 6945,
-    "raw": "6,945",
-    "approximate": false
+    "value": 8755,
+    "raw": "8,755",
+    "approximate": false,
+    "source": "header_title"
   },
   "following_count": {
     "value": 6,
     "raw": "6",
-    "approximate": false
+    "approximate": false,
+    "source": "header_text"
   },
-  "posts_count": "116",
-  "last_fetched_at": "2026-11-30T07:49:54.247Z",
-  "profile_text": "k4tbx.r9\nProfile picture\nNew\n116posts\n116\nposts\n6,945followers\n6,945\nfollowers\n6following\n6\nfollowing\n爆笑アニメ『指が止まる雪の街』待望の新エピソードがついに公開 ミニオンたちが雪の街で巻き起こす、予測不能な大騒動と神回の名シーンを一挙にお届け!\nSee translation\nplaywallout.com",
-  "about_text": "k4tbx.r9\nTo help keep our community authentic, we're showing information about profiles on Instagram. See why this information is important.\nSee why this information is important.\nDate joined November 2026\nDate joined\nNovember 2026\nAccount based in\nAccount based in\nIndia\nBack\nAbout this account",
+  "posts_count": "162",
+  "last_fetched_at": "2026-12-12T03:58:22.802Z",
+  "profile_text": "k4tbx.r9\n162 posts\n8,755 followers\n6 following\n爆笑アニメ『指が止まる雪の街』待望の新エピソードがついに公開 ミニオンたちが雪の街で巻き起こす、予測不能な大騒動と神回の名シーンを一挙にお届け!\nFollow",
+  "about_text": "About this account\nk4tbx.r9\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nIndia\nClose",
   "android_capture": {
     "username": "k4tbx.r9",
     "normalized_username": "k4tbx.r9",
@@ -158,5 +160,16 @@
     "total_reels": null,
     "native_status": "running",
     "native_checkpoint_count": 0
+  },
+  "profile_picture_url": "https://instagram.fixe1-1.fna.fbcdn.net/v/t51.82787-19/921016983_17927929419223092_4963164923428781633_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GJea5TY0UJdYW7E-AEG_pq4ztOBEbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=ahN-S80B9OQQ7kNvwGWQLs5&_nc_oc=AdoVo1RvYk8uGfAJfw4ExBJc66LvYZXP9-VLXoupCFvQqUuPnrX02VCt5Jol6E8eA59mLiX15ea7PbLmKpCNugNa&_nc_zt=24&_nc_ht=instagram.fixe1-1.fna&_nc_gid=Vg834OjfcKSKhuwwlZ2T9A&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXAVEnst0bWAyF4808nRZ4e2wvN1c0JkN-9fjz7LHYZjg&oe=6B228AC9",
+  "collector_sync": {
+    "profile_fetched_at": "2026-12-12T03:58:22.802Z",
+    "reel_grid_count": 162,
+    "reel_grid_complete": true,
+    "reel_grid_error": null,
+    "reel_grid_attempted_at": "2026-12-12T03:59:13.223Z",
+    "run_status": "complete",
+    "run_updated_at": "2026-12-12T03:59:13.239Z",
+    "run_error": null
   }
 }

@@ -429,5 +429,15 @@
     "total_reels": 38,
     "native_status": "complete",
     "native_checkpoint_count": 38
+  },
+  "collector_sync": {
+    "profile_fetched_at": "2026-12-01T02:20:20.773Z",
+    "reel_grid_count": 67,
+    "reel_grid_complete": false,
+    "reel_grid_error": "Terminal collection position 37 of 38; every position covered by captures or matched resume boundaries; next action unavailable on repeated stable observations.",
+    "reel_grid_attempted_at": "2026-12-01T02:40:11.397Z",
+    "run_status": "blocked",
+    "run_updated_at": "2026-12-12T04:01:05.802Z",
+    "run_error": "Instagram reports this page is unavailable."
   }
 }

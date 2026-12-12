@@ -20,5 +20,15 @@
   "last_fetched_at": "2026-10-28T09:03:50.899Z",
   "profile_text": "Instagram did not show the profile header.",
   "about_text": "",
-  "catalog_first_seen_at": "2026-10-28T09:03:50.899Z"
+  "catalog_first_seen_at": "2026-10-28T09:03:50.899Z",
+  "collector_sync": {
+    "profile_fetched_at": null,
+    "reel_grid_count": 0,
+    "reel_grid_complete": null,
+    "reel_grid_error": null,
+    "reel_grid_attempted_at": null,
+    "run_status": "blocked",
+    "run_updated_at": "2026-10-28T09:04:23.903Z",
+    "run_error": "Instagram did not show the profile header."
+  }
 }

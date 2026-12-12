@@ -1,5 +1,15 @@
 {
   "username": "babadovvip",
   "url": "https://www.instagram.com/babadovvip/",
-  "status": "Pending"
+  "status": "Pending",
+  "collector_sync": {
+    "profile_fetched_at": null,
+    "reel_grid_count": 0,
+    "reel_grid_complete": null,
+    "reel_grid_error": null,
+    "reel_grid_attempted_at": null,
+    "run_status": "blocked",
+    "run_updated_at": "2026-12-12T03:51:56.124Z",
+    "run_error": "Instagram reports this page is unavailable."
+  }
 }

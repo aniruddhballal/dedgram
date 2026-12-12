@@ -30,5 +30,15 @@
     "approximate": false,
     "source": "header_text"
   },
-  "profile_picture_url": "https://instagram.fblr1-6.fna.fbcdn.net/v/t51.89012-19/573323465_1219825463302212_7278921664109726296_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy5DMyJ9&_nc_ohc=o_d969tGlSkQ7kNvwERFszP&_nc_oc=AdqkfB-FLxndovYGpCu2bunbpXLkG6lToTYWy4UIkA8UFSDipKwVtDlrgblh1-jD9Oy1okx-KxSuwf18yIthu6W0&_nc_zt=24&_nc_ht=instagram.fblr1-6.fna&_nc_gid=FeAWCTubyLDub-sG7MyiGQ&_nc_ss=7f6a8&oh=00_AQTDCZ-tfDPr3t9HzidfYaY3doxnYghzC83H_fhxrtbOgg&oe=6AE770E2"
+  "profile_picture_url": "https://instagram.fblr1-6.fna.fbcdn.net/v/t51.89012-19/573323465_1219825463302212_7278921664109726296_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy5DMyJ9&_nc_ohc=o_d969tGlSkQ7kNvwERFszP&_nc_oc=AdqkfB-FLxndovYGpCu2bunbpXLkG6lToTYWy4UIkA8UFSDipKwVtDlrgblh1-jD9Oy1okx-KxSuwf18yIthu6W0&_nc_zt=24&_nc_ht=instagram.fblr1-6.fna&_nc_gid=FeAWCTubyLDub-sG7MyiGQ&_nc_ss=7f6a8&oh=00_AQTDCZ-tfDPr3t9HzidfYaY3doxnYghzC83H_fhxrtbOgg&oe=6AE770E2",
+  "collector_sync": {
+    "profile_fetched_at": "2026-10-28T09:00:39.126Z",
+    "reel_grid_count": 0,
+    "reel_grid_complete": true,
+    "reel_grid_error": null,
+    "reel_grid_attempted_at": "2026-11-01T12:35:17.479Z",
+    "run_status": "partial",
+    "run_updated_at": "2026-11-01T12:35:17.489Z",
+    "run_error": "reel grid: Grid made no progress for 60 seconds at scroll 13/963 with 0 reel links."
+  }
 }

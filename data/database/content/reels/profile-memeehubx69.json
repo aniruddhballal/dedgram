@@ -1,3 +1,1260 @@
 {
-  "records": []
+  "records": [
+    {
+      "url": "https://www.instagram.com/reel/DeY5crXtbSy/",
+      "shortcode": "DeY5crXtbSy",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-14T09:53:58.956Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月12日、memeehubx69",
+        "article_text": "memeehubx69\nFollow\n#あらゆる追いかけっこを繰り広げる\nLikes\n4\n1\nchiragkohliii\nFollow\nFrankfurt, Germany\nAlone but not lonely\n.\n.\n.\n📸: @cineseele\n58K\n173\n5,268\n7,248",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nchiragkohliii reels\nchiragkohliii reels\nLocation\nLocation\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {},
+        "engagement": {
+          "scope": "reel_action_controls",
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "memeehubx69 can see the total number of people who liked this post.",
+              "source": "metric_dialog"
+            },
+            "comments": {
+              "state": "measured",
+              "evidence": "Comment"
+            },
+            "reshares": {
+              "state": "measured",
+              "evidence": "Repost"
+            },
+            "shares": {
+              "state": "not_captured",
+              "evidence": "Control located but no reliable numeric value parsed."
+            }
+          },
+          "likes_visibility": "not_shown",
+          "comments": {
+            "raw": "4",
+            "source": "dom_action_control",
+            "label": "Comment"
+          },
+          "reshares": {
+            "raw": "1",
+            "source": "dom_action_control",
+            "label": "Repost"
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "read_passes": 2,
+          "access_attempts": [],
+          "metric_panels": [
+            {
+              "field": "likes",
+              "stable": true,
+              "access_clear": true,
+              "evidence": "memeehubx69 can see the total number of people who liked this post.",
+              "repeated_evidence": "memeehubx69 can see the total number of people who liked this post.",
+              "panel_changed": true,
+              "read_passes": 4
+            }
+          ]
+        }
+      },
+      "fetch_errors": [],
+      "date": "2026-10-12",
+      "date_precision": "day",
+      "comments_count": 4,
+      "views_count": 51900,
+      "reposts_count": 1,
+      "grid_views_raw": "51.9K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeY3jxytR7p/",
+      "shortcode": "DeY3jxytR7p",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-14T08:53:30.253Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月12日、memeehubx69",
+        "article_text": "memeehubx69\nFollow\n#あらゆる追いかけっこを繰り広げる\nLikes\n2\nshubham2peak\nFollow\nBrah\n4,863\n63\n14\n396",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nshubham2peak reels\nshubham2peak reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {},
+        "engagement": {
+          "scope": "reel_action_controls",
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Likes\nmemeehubx69 can see the total number of people who liked this post.\nmanika_grg1\nManika 🎀ྀི\nFollow\n_.pantuaaaa.___\n🐼\nFollow\nanam.offcl\naنam.⭐\nFollow\ntaiyebamuskan\nTaiyeba Muskan\nFollow\nsaniya455727\nit's me.....sanu\nFollow\njasmineparveen308\nJasmin Parvin\nFollow\nyamini_ydv31\nयामिनी यादव✌🏻\nFollow\nfatima_kola26\n✨️فاطمہ کولا✨️\nFollow\n_pvtlifeof.sree_\nরীতশ্রী 🤍\nFollow\nsahil_sharma0909\nसाहिल शर्मा\nFollow\nonlyy.anki_\nA N K I T A\nFollow\n__musfika_mim__\nMusfika Jannat Mim\nFollow\nfurwaharif_274\nFurwah Arif\nFollow\nbaddy.women.99\n♡\nFollow\ntuhin_111_\nTuhin\nFollow\n_itx_afnan\nitx_afnan\nFollow\natiyan__rani_00\nAtiya Rani\nFollow",
+              "source": "metric_dialog"
+            },
+            "comments": {
+              "state": "measured",
+              "evidence": "No comments yet.",
+              "source": "metric_dialog"
+            },
+            "reshares": {
+              "state": "measured",
+              "evidence": "Repost"
+            },
+            "shares": {
+              "state": "not_captured",
+              "evidence": "Control located but no reliable numeric value parsed."
+            }
+          },
+          "likes_visibility": "not_shown",
+          "reshares": {
+            "raw": "2",
+            "source": "dom_action_control",
+            "label": "Repost"
+          },
+          "comments": {
+            "raw": "0",
+            "source": "dom_comments_panel",
+            "label": "No comments yet."
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "read_passes": 2,
+          "access_attempts": [],
+          "metric_panels": [
+            {
+              "field": "likes",
+              "stable": true,
+              "access_clear": true,
+              "evidence": "Likes\nmemeehubx69 can see the total number of people who liked this post.\nmanika_grg1\nManika 🎀ྀི\nFollow\n_.pantuaaaa.___\n🐼\nFollow\nanam.offcl\naنam.⭐\nFollow\ntaiyebamuskan\nTaiyeba Muskan\nFollow\nsaniya455727\nit's me.....sanu\nFollow\njasmineparveen308\nJasmin Parvin\nFollow\nyamini_ydv31\nयामिनी यादव✌🏻\nFollow\nfatima_kola26\n✨️فاطمہ کولا✨️\nFollow\n_pvtlifeof.sree_\nরীতশ্রী 🤍\nFollow\nsahil_sharma0909\nसाहिल शर्मा\nFollow\nonlyy.anki_\nA N K I T A\nFollow\n__musfika_mim__\nMusfika Jannat Mim\nFollow\nfurwaharif_274\nFurwah Arif\nFollow\nbaddy.women.99\n♡\nFollow\ntuhin_111_\nTuhin\nFollow\n_itx_afnan\nitx_afnan\nFollow\natiyan__rani_00\nAtiya Rani\nFollow"
+            },
+            {
+              "field": "comments",
+              "stable": true,
+              "access_clear": true,
+              "evidence": "Comments\nNo comments yet.\nStart the conversation."
+            }
+          ]
+        }
+      },
+      "fetch_errors": [],
+      "date": "2026-10-12",
+      "date_precision": "day",
+      "comments_count": 0,
+      "views_count": 43900,
+      "reposts_count": 2,
+      "grid_views_raw": "43.9K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeO6YXQtEGk/",
+      "shortcode": "DeO6YXQtEGk",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:14:42.702Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月8日、「いいね！」906件、コメント2件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n906\n2\n10\nitsgammaworld\n•\nFollow\n•\n•\n•\n•\n•\n•\n•\n#twentyonepilots #dragpath #tøp #musicreels #musicvibes\n76.9K\n181\n7,935",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nitsgammaworld reels\nitsgammaworld reels\nVerified\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-10-08",
+      "date_precision": "day",
+      "likes_count": 906,
+      "comments_count": 2,
+      "views_count": 28500,
+      "grid_views_raw": "28.5K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeMDoBotKml/",
+      "shortcode": "DeMDoBotKml",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:14:46.494Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月7日、「いいね！」395件、コメント7件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n395\n7\n6\nloganntannerr\n•\nFollow\nMac Miller · Cinderella (feat. Ty Dolla $ign)\nMac Miller · Cinderella (feat. Ty Dolla $ign)\nNah, God saw it. I’m good. 🤝\n\n#reels #explore #foryou #fyp\n39.9K\n91\n3,495",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nloganntannerr reels\nloganntannerr reels\nVerified\nAudio image\nExplicit\nExplicit\nAudio image\nExplicit\nExplicit\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-10-07",
+      "date_precision": "day",
+      "likes_count": 395,
+      "comments_count": 7,
+      "views_count": 62700,
+      "grid_views_raw": "62.7K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeKZpw7tQK1/",
+      "shortcode": "DeKZpw7tQK1",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:14:50.692Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月6日、「いいね！」5,353件、コメント34件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n5,353\n34\n28\nmaxcison\n•\nFollow\nD A N N Y · TAKE ME\nPractice. Presence.\n16.9K\n55\n251",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nmaxcison reels\nmaxcison reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-10-06",
+      "date_precision": "day",
+      "likes_count": 5353,
+      "comments_count": 34,
+      "views_count": 167000,
+      "grid_views_raw": "167K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeKIoBntfSR/",
+      "shortcode": "DeKIoBntfSR",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:14:54.607Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月6日、「いいね！」2,132件、コメント62件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n2,132\n62\n30\nbish.op\n•\nFollow\nCrystal Castles · Vanished\ndoes my work look like video games?\n-\n#creativephotography #photography #photographer #editorial #explore\n198K\n221\n4,306",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nbish.op reels\nbish.op reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-10-06",
+      "date_precision": "day",
+      "likes_count": 2132,
+      "comments_count": 62,
+      "views_count": 76900,
+      "grid_views_raw": "76.9K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeJNxc2vSpt/",
+      "shortcode": "DeJNxc2vSpt",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:14:58.446Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月6日、「いいね！」2,910件、コメント93件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n2,910\n93\n91\ngavin.ward_\n•\nFollow\nLove is in the air.. #obsessionmovie #guitartutorial\n12.6K\n19\n656",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\ngavin.ward_ reels\ngavin.ward_ reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-10-06",
+      "date_precision": "day",
+      "likes_count": 2910,
+      "comments_count": 93,
+      "views_count": 129000,
+      "grid_views_raw": "129K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeG48drNOZP/",
+      "shortcode": "DeG48drNOZP",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:02.263Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月5日、「いいね！」1,178件、コメント7件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n1,178\n7\n23\nsamromeugtr\n•\nFollow\nLondon, United Kingdom\nRadiohead moment\n\n#guitarcover\n105K\n172\n5,485",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nsamromeugtr reels\nsamromeugtr reels\nLocation\nLocation\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "likes_count": 1178,
+      "comments_count": 7,
+      "views_count": 24300,
+      "grid_views_raw": "24.3K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeFLQQyNeed/",
+      "shortcode": "DeFLQQyNeed",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:06.117Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月4日、「いいね！」69K件、コメント361件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n68.8K\n361\n2,267\nvladmikaelson\n•\nFollow\n@twentyonepilots performing Drag Path at @electriccastle was an outer body experience 😭😭😭\n58.6K\n176\n3,535",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nvladmikaelson reels\nvladmikaelson reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-10-04",
+      "date_precision": "day",
+      "likes_count": 69000,
+      "comments_count": 361,
+      "views_count": 1600000,
+      "grid_views_raw": "1.6M"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeESEtatqB0/",
+      "shortcode": "DeESEtatqB0",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:10.098Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月4日、「いいね！」7,039件、コメント11件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n7,039\n11\n36\ngavin.ward_\n•\nFollow\nLove is in the air.. #obsessionmovie #guitartutorial\n12.6K\n19\n656",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\ngavin.ward_ reels\ngavin.ward_ reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-10-04",
+      "date_precision": "day",
+      "likes_count": 7039,
+      "comments_count": 11,
+      "views_count": 114000,
+      "grid_views_raw": "114K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeCs9zwNNki/",
+      "shortcode": "DeCs9zwNNki",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:14.109Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月3日、「いいね！」42K件、コメント359件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\nSaad Lamjarred · Mal Hbibi\n#あらゆる追いかけっこを繰り広げる\n41.6K\n359\n800\nbish.op\n•\nFollow\nCrystal Castles · Vanished\ndoes my work look like video games?\n-\n#creativephotography #photography #photographer #editorial #explore\n198K\n221\n4,308",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nbish.op reels\nbish.op reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-10-03",
+      "date_precision": "day",
+      "likes_count": 42000,
+      "comments_count": 359,
+      "views_count": 1100000,
+      "grid_views_raw": "1.1M"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeAUw5ytJGl/",
+      "shortcode": "DeAUw5ytJGl",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:18.023Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月2日、「いいね！」17K件、コメント157件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n17K\n157\n134\ndang_richy\n•\nFollow\nNo caption today\n#animation #relatable #reels #artist #trending\n71.2K\n526\n3,387",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\ndang_richy reels\ndang_richy reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-10-02",
+      "date_precision": "day",
+      "likes_count": 17000,
+      "comments_count": 157,
+      "views_count": 961000,
+      "grid_views_raw": "961K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dd8Q0LPNLMF/",
+      "shortcode": "Dd8Q0LPNLMF",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:22.245Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月30日、「いいね！」5,125件、コメント67件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n5,125\n67\n36\ngregotero\n•\nFollow\nPrince & The Revolution · Purple Rain (2015 Paisley Park Remaster)\nPrince & The Revolution · Purple Rain (2015 Paisley Park Remaster)\nSteel is real. #cycling #cyclinglife #roadcycling #vintagebike\n964\n12\n23",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\ngregotero reels\ngregotero reels\nAudio image\nExplicit\nExplicit\nAudio image\nExplicit\nExplicit\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-30",
+      "date_precision": "day",
+      "likes_count": 5125,
+      "comments_count": 67,
+      "views_count": 148000,
+      "grid_views_raw": "148K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dd7KbI0NmtZ/",
+      "shortcode": "Dd7KbI0NmtZ",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:26.095Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月30日、「いいね！」17K件、コメント195件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n16.9K\n195\n199\nnatavvva\n•\nFollow\nASCEND · Under Your Spell (Slowed)\nASCEND · Under Your Spell (Slowed)\ngame over❤️‍🩹\n\n#cycling #cyclistgirl #pinarello #heels\n1,594\n11\n46",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nnatavvva reels\nnatavvva reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-30",
+      "date_precision": "day",
+      "likes_count": 17000,
+      "comments_count": 195,
+      "views_count": 197000,
+      "grid_views_raw": "197K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dd62PW_te4L/",
+      "shortcode": "Dd62PW_te4L",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:30.771Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月30日、「いいね！」121件、コメント0件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n121\n2\niamdaanschel\n•\nFollow\nJAŸ-Z · 03' Bonnie & Clyde (feat. Beyoncé Knowles)\nJAŸ-Z · 03' Bonnie & Clyde (feat. Beyoncé Knowles)\n28.6K\n79\n610",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\niamdaanschel reels\niamdaanschel reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-30",
+      "date_precision": "day",
+      "likes_count": 121,
+      "comments_count": 0,
+      "views_count": 13600,
+      "grid_views_raw": "13.6K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dd5u6asNMG6/",
+      "shortcode": "Dd5u6asNMG6",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:34.643Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月29日、「いいね！」1,246件、コメント53件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n1,246\n53\n47\niamdaanschel\n•\nFollow\nJAŸ-Z · 03' Bonnie & Clyde (feat. Beyoncé Knowles)\nJAŸ-Z · 03' Bonnie & Clyde (feat. Beyoncé Knowles)\n28.6K\n79\n610",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\niamdaanschel reels\niamdaanschel reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "likes_count": 1246,
+      "comments_count": 53,
+      "views_count": 39700,
+      "grid_views_raw": "39.7K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dd4qKGLNCFs/",
+      "shortcode": "Dd4qKGLNCFs",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:38.722Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月29日、「いいね！」5,266件、コメント119件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n5,266\n119\n103\nbish.op\n•\nFollow\nCrystal Castles · Vanished\ndoes my work look like video games?\n-\n#creativephotography #photography #photographer #editorial #explore\n198K\n221\n4,311",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nbish.op reels\nbish.op reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "likes_count": 5266,
+      "comments_count": 119,
+      "views_count": 139000,
+      "grid_views_raw": "139K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dd4AXETtGII/",
+      "shortcode": "Dd4AXETtGII",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": "#あらゆる追いかけっこを繰り広げる",
+      "last_fetched_at": "2026-11-05T15:15:43.146Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "388 likes, 1 comments - memeehubx69 on September 29, 2026: \"#あらゆる追いかけっこを繰り広げる\". ",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n388\n1\n9\nitsgammaworld\n•\nFollow\n•\n•\n•\n•\n•\n•\n•\n#twentyonepilots #dragpath #tøp #musicreels #musicvibes\n77K\n181\n7,942",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nitsgammaworld reels\nitsgammaworld reels\nVerified\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "likes_count": 388,
+      "comments_count": 1,
+      "views_count": 16300,
+      "grid_views_raw": "16.3K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dd3m63gNpJp/",
+      "shortcode": "Dd3m63gNpJp",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:46.955Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月29日、「いいね！」53K件、コメント169件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n53.2K\n169\n253\ngazi_screams\n•\nFollow\nFollow and DM for 1-on-1 Vocal Lessons\n#queen #freddie #bohemianrhapsody #freddiemercury #vocalcoach\n28.4K\n564\n1,257",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\ngazi_screams reels\ngazi_screams reels\nVerified\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "likes_count": 53000,
+      "comments_count": 169,
+      "views_count": 1100000,
+      "grid_views_raw": "1.1M"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dd2AgtXt-k3/",
+      "shortcode": "Dd2AgtXt-k3",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:50.831Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月28日、「いいね！」169K件、コメント2,178件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n168K\n2,178\n1,159\nbish.op\n•\nFollow\nCrystal Castles · Vanished\ndoes my work look like video games?\n-\n#creativephotography #photography #photographer #editorial #explore\n198K\n221\n4,312",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nbish.op reels\nbish.op reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "likes_count": 169000,
+      "comments_count": 2178,
+      "views_count": 4900000,
+      "grid_views_raw": "4.9M"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dd1sYGotp6p/",
+      "shortcode": "Dd1sYGotp6p",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": "#あらゆる追いかけっこを繰り広げる",
+      "last_fetched_at": "2026-11-05T15:15:54.650Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "73K likes, 589 comments - memeehubx69 on September 28, 2026: \"#あらゆる追いかけっこを繰り広げる\". ",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n73.3K\n589\n1,318\ndang_richy\n•\nFollow\nNo caption today\n#animation #relatable #reels #artist #trending\n71.6K\n527\n3,412",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\ndang_richy reels\ndang_richy reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "likes_count": 73000,
+      "comments_count": 589,
+      "views_count": 2900000,
+      "grid_views_raw": "2.9M"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dd0-K22tapk/",
+      "shortcode": "Dd0-K22tapk",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:15:58.776Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月28日、「いいね！」20K件、コメント1,010件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n20K\n1,010\n208\nyousukeyukimatsu\n•\nFollow\nHong Kong!! Thank you for celebrating Halloween with me last weekend ☺️✨\n\n📹: @yokoching\n🎵: @sandystrace\n34.1K\n308\n823",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nyousukeyukimatsu reels\nyousukeyukimatsu reels\nVerified\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "likes_count": 20000,
+      "comments_count": 1010,
+      "views_count": 1300000,
+      "grid_views_raw": "1.3M"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DdzZrXdNBB1/",
+      "shortcode": "DdzZrXdNBB1",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:02.636Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月27日、「いいね！」21K件、コメント222件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n20.8K\n222\n164\nvioletnotviolet\n•\nFollow\n6 people\nTWENTY ONE PILOTS - DOUBT DEMO - DRUM COVER\n.\n@twentyonepilots @tylerrjoseph @joshuadun\n#twentyonepilots #drumcover #drummergirl #drums #drummer\n317K\n661\n19.5K",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nvioletnotviolet reels\nvioletnotviolet reels\nVerified\nTagged users\nLocation\nTagged users\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-27",
+      "date_precision": "day",
+      "likes_count": 21000,
+      "comments_count": 222,
+      "views_count": 677000,
+      "grid_views_raw": "677K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DdzLxlQtO7P/",
+      "shortcode": "DdzLxlQtO7P",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:06.752Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月27日、「いいね！」5,423件、コメント307件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n5,423\n307\n239\nvioletnotviolet\n•\nFollow\n6 people\nTWENTY ONE PILOTS - DOUBT DEMO - DRUM COVER\n.\n@twentyonepilots @tylerrjoseph @joshuadun\n#twentyonepilots #drumcover #drummergirl #drums #drummer\n317K\n661\n19.5K",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nvioletnotviolet reels\nvioletnotviolet reels\nVerified\nTagged users\nLocation\nTagged users\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-27",
+      "date_precision": "day",
+      "likes_count": 5423,
+      "comments_count": 307,
+      "views_count": 239000,
+      "grid_views_raw": "239K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Ddy54I4tpL9/",
+      "shortcode": "Ddy54I4tpL9",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:11.254Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月27日、「いいね！」4,666件、コメント184件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n4,666\n184\n119\nitsgammaworld\n•\nFollow\n•\n•\n•\n•\n•\n•\n•\n#twentyonepilots #dragpath #tøp #musicreels #musicvibes\n77K\n181\n7,946",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nitsgammaworld reels\nitsgammaworld reels\nVerified\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-27",
+      "date_precision": "day",
+      "likes_count": 4666,
+      "comments_count": 184,
+      "views_count": 740000,
+      "grid_views_raw": "740K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Ddw2HR3tI_y/",
+      "shortcode": "Ddw2HR3tI_y",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:15.478Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月26日、「いいね！」138K件、コメント2,738件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n137K\n2,738\n1,007\nvladmikaelson\n•\nFollow\n@twentyonepilots performing Drag Path at @electriccastle was an outer body experience 😭😭😭\n58.6K\n176\n3,545",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nvladmikaelson reels\nvladmikaelson reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-26",
+      "date_precision": "day",
+      "likes_count": 138000,
+      "comments_count": 2738,
+      "views_count": 4500000,
+      "grid_views_raw": "4.5M"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DdwxFJjN-8x/",
+      "shortcode": "DdwxFJjN-8x",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:19.211Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月26日、「いいね！」35K件、コメント160件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n35.2K\n160\n464\ngazi_screams\n•\nFollow\nFollow and DM for 1-on-1 Vocal Lessons\n#queen #freddie #bohemianrhapsody #freddiemercury #vocalcoach\n28.5K\n564\n1,257",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\ngazi_screams reels\ngazi_screams reels\nVerified\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-26",
+      "date_precision": "day",
+      "likes_count": 35000,
+      "comments_count": 160,
+      "views_count": 539000,
+      "grid_views_raw": "539K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Ddv5ntQNCNz/",
+      "shortcode": "Ddv5ntQNCNz",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-14T09:54:11.451Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月26日、memeehubx69",
+        "article_text": "memeehubx69\nFollow\n#あらゆる追いかけっこを繰り広げる\nSee translation\nLikes\n2\n8\nsourabhparmar_17\nFollow\nSnxff, kito · focus (Ultra Slowed)\nTo chalie suru krte hai\n11.4K\n22\n100\n674",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nsourabhparmar_17 reels\nsourabhparmar_17 reels\nAudio image\nLocation\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {},
+        "engagement": {
+          "scope": "reel_action_controls",
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "memeehubx69 can see the total number of people who liked this post.",
+              "source": "metric_dialog"
+            },
+            "comments": {
+              "state": "measured",
+              "evidence": "Comment"
+            },
+            "reshares": {
+              "state": "measured",
+              "evidence": "Repost"
+            },
+            "shares": {
+              "state": "not_captured",
+              "evidence": "Control located but no reliable numeric value parsed."
+            }
+          },
+          "likes_visibility": "not_shown",
+          "comments": {
+            "raw": "2",
+            "source": "dom_action_control",
+            "label": "Comment"
+          },
+          "reshares": {
+            "raw": "8",
+            "source": "dom_action_control",
+            "label": "Repost"
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "read_passes": 2,
+          "access_attempts": [],
+          "metric_panels": [
+            {
+              "field": "likes",
+              "stable": true,
+              "access_clear": true,
+              "evidence": "memeehubx69 can see the total number of people who liked this post.",
+              "repeated_evidence": "memeehubx69 can see the total number of people who liked this post.",
+              "panel_changed": false,
+              "read_passes": 3
+            }
+          ]
+        }
+      },
+      "fetch_errors": [],
+      "date": "2026-09-26",
+      "date_precision": "day",
+      "comments_count": 2,
+      "views_count": 25500,
+      "reposts_count": 8,
+      "grid_views_raw": "25.5K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Ddvk0CQt20_/",
+      "shortcode": "Ddvk0CQt20_",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:27.352Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月26日、「いいね！」268件、コメント0件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n268\n5\nbrown_ahmad_\n•\nFollow\n62.4K\n159\n6,863",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nbrown_ahmad_ reels\nbrown_ahmad_ reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-26",
+      "date_precision": "day",
+      "likes_count": 268,
+      "comments_count": 0,
+      "views_count": 7553,
+      "grid_views_raw": "7,553"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DduPPO0NbvI/",
+      "shortcode": "DduPPO0NbvI",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:31.191Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月25日、「いいね！」102K件、コメント936件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n102K\n936\n1,355\nbenni_shootz\n•\nFollow\nJust gotta get out there #edit #colorgrading #hiking #natureedit #nature\n639K\n565\n43.4K",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nbenni_shootz reels\nbenni_shootz reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-25",
+      "date_precision": "day",
+      "likes_count": 102000,
+      "comments_count": 936,
+      "views_count": 3100000,
+      "grid_views_raw": "3.1M"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Ddto-UANEx3/",
+      "shortcode": "Ddto-UANEx3",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:35.003Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月25日、「いいね！」35K件、コメント607件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n34.7K\n607\n419\nbenni_shootz\n•\nFollow\nJust gotta get out there #edit #colorgrading #hiking #natureedit #nature\n639K\n565\n43.4K",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nbenni_shootz reels\nbenni_shootz reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-25",
+      "date_precision": "day",
+      "likes_count": 35000,
+      "comments_count": 607,
+      "views_count": 881000,
+      "grid_views_raw": "881K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dds0q2Ltpah/",
+      "shortcode": "Dds0q2Ltpah",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:39.084Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月24日、「いいね！」430件、コメント4件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n430\n4\n10\nbish.op\n•\nFollow\nCrystal Castles · Vanished\ndoes my work look like video games?\n-\n#creativephotography #photography #photographer #editorial #explore\n198K\n221\n4,319",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nbish.op reels\nbish.op reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-24",
+      "date_precision": "day",
+      "likes_count": 430,
+      "comments_count": 4,
+      "views_count": 29700,
+      "grid_views_raw": "29.7K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Ddq3SUEtWKe/",
+      "shortcode": "Ddq3SUEtWKe",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:42.953Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月24日、「いいね！」13K件、コメント94件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n12.9K\n94\n164\ndang_richy\n•\nFollow\nNo caption today\n#animation #relatable #reels #artist #trending\n72.1K\n528\n3,434",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\ndang_richy reels\ndang_richy reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-24",
+      "date_precision": "day",
+      "likes_count": 13000,
+      "comments_count": 94,
+      "views_count": 164000,
+      "grid_views_raw": "164K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DdqYtmMNbqT/",
+      "shortcode": "DdqYtmMNbqT",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:46.978Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月24日、「いいね！」7,881件、コメント300件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n7,881\n300\n151\noma.uk\n•\nFollow\nNujabes’ hardest song to play? #hiphop #oma #nujabes\n9,878\n34\n318",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\noma.uk reels\noma.uk reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-24",
+      "date_precision": "day",
+      "likes_count": 7881,
+      "comments_count": 300,
+      "views_count": 889000,
+      "grid_views_raw": "889K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DdpYBoNNiFZ/",
+      "shortcode": "DdpYBoNNiFZ",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:50.954Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月23日、「いいね！」12K件、コメント57件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n11.8K\n57\n302\nbish.op\n•\nFollow\nCrystal Castles · Vanished\ndoes my work look like video games?\n-\n#creativephotography #photography #photographer #editorial #explore\n198K\n221\n4,321",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nbish.op reels\nbish.op reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-23",
+      "date_precision": "day",
+      "likes_count": 12000,
+      "comments_count": 57,
+      "views_count": 190000,
+      "grid_views_raw": "190K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DdoS38tNZ2b/",
+      "shortcode": "DdoS38tNZ2b",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:16:54.866Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月23日、「いいね！」138件、コメント2件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n138\n2\ngavin.ward_\n•\nFollow\nLove is in the air.. #obsessionmovie #guitartutorial\n12.6K\n19\n656",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\ngavin.ward_ reels\ngavin.ward_ reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-23",
+      "date_precision": "day",
+      "likes_count": 138,
+      "comments_count": 2,
+      "views_count": 10400,
+      "grid_views_raw": "10.4K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Ddny2nmt2ji/",
+      "shortcode": "Ddny2nmt2ji",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": "#あらゆる追いかけっこを繰り広げる",
+      "last_fetched_at": "2026-11-05T15:16:59.057Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "241 likes, 0 comments - memeehubx69 on September 23, 2026: \"#あらゆる追いかけっこを繰り広げる\". ",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n241\n1\nbenni_shootz\n•\nFollow\nJust gotta get out there #edit #colorgrading #hiking #natureedit #nature\n639K\n565\n43.4K",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nbenni_shootz reels\nbenni_shootz reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-23",
+      "date_precision": "day",
+      "likes_count": 241,
+      "comments_count": 0,
+      "views_count": 28800,
+      "grid_views_raw": "28.8K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Ddnm7xWtlVQ/",
+      "shortcode": "Ddnm7xWtlVQ",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:17:03.034Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月22日、「いいね！」13K件、コメント71件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n12.7K\n71\n204\ngazi_screams\n•\nFollow\nFollow and DM for 1-on-1 Vocal Lessons\n#queen #freddie #bohemianrhapsody #freddiemercury #vocalcoach\n28.5K\n564\n1,257",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\ngazi_screams reels\ngazi_screams reels\nVerified\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-22",
+      "date_precision": "day",
+      "likes_count": 13000,
+      "comments_count": 71,
+      "views_count": 232000,
+      "grid_views_raw": "232K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DdmwuqrNyn-/",
+      "shortcode": "DdmwuqrNyn-",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-14T08:53:44.648Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月22日、memeehubx69",
+        "article_text": "memeehubx69\nFollow\n#あらゆる追いかけっこを繰り広げる\nSee translation\nLikes\n2\n3\nmaxefrt\nFollow\nAram Bajakian · The Poet's Inner World\nAram Bajakian · The Poet's Inner World\nSteadfast 🗡️\n25.8K\n191\n642\n2,741",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nmaxefrt reels\nmaxefrt reels\nVerified\nAudio image\nLocation\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {},
+        "engagement": {
+          "scope": "reel_action_controls",
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Likes\nmemeehubx69 can see the total number of people who liked this post.\n_miss_comrade_\nsofia💫\nFollow\nsn__.ia__.bl\n𝔖𝔬𝔫𝔞𝔦𝔥𝔞🥂✨\nFollow\nzestykashaf_kitchen\nZesty kashaf's cloud kitchen\nFollow\nprasanna78924\nPrasanna aadi\nFollow\n__byrezi.kazmi__\n𝐂𝐚𝐧'𝐭 𝐟𝐢𝐧𝐝 𝐌𝐞⚡🧛🏻\nFollow\n__alinakhanf4\nAlina khan F4\nFollow\nlizyshkh_130\nAleezayWaseem🚩\nFollow\nnotorious_x95\nNaked Wolf\nFollow\nvayebreaks\nVayeBreaks\nFollow\nofficial_vishu_1200\nFollow\n_.rida_ali\n리다🩷\nFollow\nhijabtouuqeer\n—MANO—\nFollow\njackonweed_\nㅤ\nFollow\nh1xd0_0\nH🥀.\nFollow\nahsanbuttt_\nAhsann\nFollow\naryanharivansh_\n࣪ ִֶָ☾.𑣲Aryan🪽་༘\nFollow\na_y_u_s_h___0001\nAyush 🛠️\nFollow",
+              "source": "metric_dialog"
+            },
+            "comments": {
+              "state": "measured",
+              "evidence": "Comment"
+            },
+            "reshares": {
+              "state": "measured",
+              "evidence": "Repost"
+            },
+            "shares": {
+              "state": "not_captured",
+              "evidence": "Control located but no reliable numeric value parsed."
+            }
+          },
+          "likes_visibility": "not_shown",
+          "comments": {
+            "raw": "2",
+            "source": "dom_action_control",
+            "label": "Comment"
+          },
+          "reshares": {
+            "raw": "3",
+            "source": "dom_action_control",
+            "label": "Repost"
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "read_passes": 2,
+          "access_attempts": [],
+          "metric_panels": [
+            {
+              "field": "likes",
+              "stable": true,
+              "access_clear": true,
+              "evidence": "Likes\nmemeehubx69 can see the total number of people who liked this post.\n_miss_comrade_\nsofia💫\nFollow\nsn__.ia__.bl\n𝔖𝔬𝔫𝔞𝔦𝔥𝔞🥂✨\nFollow\nzestykashaf_kitchen\nZesty kashaf's cloud kitchen\nFollow\nprasanna78924\nPrasanna aadi\nFollow\n__byrezi.kazmi__\n𝐂𝐚𝐧'𝐭 𝐟𝐢𝐧𝐝 𝐌𝐞⚡🧛🏻\nFollow\n__alinakhanf4\nAlina khan F4\nFollow\nlizyshkh_130\nAleezayWaseem🚩\nFollow\nnotorious_x95\nNaked Wolf\nFollow\nvayebreaks\nVayeBreaks\nFollow\nofficial_vishu_1200\nFollow\n_.rida_ali\n리다🩷\nFollow\nhijabtouuqeer\n—MANO—\nFollow\njackonweed_\nㅤ\nFollow\nh1xd0_0\nH🥀.\nFollow\nahsanbuttt_\nAhsann\nFollow\naryanharivansh_\n࣪ ִֶָ☾.𑣲Aryan🪽་༘\nFollow\na_y_u_s_h___0001\nAyush 🛠️\nFollow"
+            }
+          ]
+        }
+      },
+      "fetch_errors": [],
+      "date": "2026-09-22",
+      "date_precision": "day",
+      "comments_count": 2,
+      "views_count": 10200,
+      "reposts_count": 3,
+      "grid_views_raw": "10.2K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DdmsQajtosN/",
+      "shortcode": "DdmsQajtosN",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:17:11.602Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月22日、「いいね！」507件、コメント1件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n507\n1\n13\nbenni_shootz\n•\nFollow\nJust gotta get out there #edit #colorgrading #hiking #natureedit #nature\n639K\n565\n43.4K",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nbenni_shootz reels\nbenni_shootz reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-22",
+      "date_precision": "day",
+      "likes_count": 507,
+      "comments_count": 1,
+      "views_count": 45800,
+      "grid_views_raw": "45.8K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DdmrsLqhf2J/",
+      "shortcode": "DdmrsLqhf2J",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-05T15:17:15.968Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月22日、「いいね！」61K件、コメント216件 - memeehubx69",
+        "article_text": "memeehubx69\n•\nFollow\n#あらゆる追いかけっこを繰り広げる\n61.1K\n216\n627\nakelarebel\n•\nFollow\nIt’s time\n.\n#akelarebel\n10.7K\n112\n156",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nakelarebel reels\nakelarebel reels\nVerified\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {}
+      },
+      "fetch_errors": [],
+      "date": "2026-09-22",
+      "date_precision": "day",
+      "likes_count": 61000,
+      "comments_count": 216,
+      "views_count": 1300000,
+      "grid_views_raw": "1.3M"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DdmoSndNcXj/",
+      "shortcode": "DdmoSndNcXj",
+      "kind": "reel",
+      "account": "memeehubx69",
+      "caption": null,
+      "last_fetched_at": "2026-11-14T08:53:51.489Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年9月22日、memeehubx69",
+        "article_text": "memeehubx69\nFollow\nNusrat Fateh Ali Khan · Sanson Ki Mala Peh Simron Main Pee Ka Naam (Live Version)\nNusrat Fateh Ali Khan · Sanson Ki Mala Peh Simron Main Pee Ka Naam (Live Version)\n#あらゆる追いかけっこを繰り広げる\nSee translation\nLikes\n1\n13\nsamkamvisuals\nFollow\nAI content\n2 people\n“Captured with passion, created with Alpha. If this deserves a spot on @sonyalpha @sonyalphain #createwithsony , tag them and let’s make it happen!”\n.\n.\n.\n.\n.\n#samkamphotography #samkamvisuals #yakshagana\n8,220\n56\n118\n637",
+        "aria_text": "memeehubx69 reels\nmemeehubx69 reels\nAudio image\nAudio image\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nsamkamvisuals reels\nsamkamvisuals reels\nTagged users\nLocation\nTagged users\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+        "json_ld": {},
+        "engagement": {
+          "scope": "reel_action_controls",
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Likes\nmemeehubx69 can see the total number of people who liked this post.\n_inshizzz_\nih!\nFollow\nprajjwal_chopra_17\nਪ੍ਰਜਵਲ\nFollow\ntass.ie__\n🤍✨\nFollow\njust_me_tannu__07\n★j.m★\nFollow\n_a_devi_\nAnnu D Singh\nFollow\nsubhaanshetty\nShashank Shetty\nFollow\nareejhehee\n🕷️🕸️\nFollow\nafrinnbanuu___\nkhushi 🫶🏻\nFollow\nhumi.mohm\nحمي\nFollow\nalyssa._347\n𝕬𝖑𝖙𝖍𝖊𝖆....🎀❤️‍🩹\nFollow\nhaiderrr07___\nHaider Usman\nFollow\nminaahpriv\n𝓜.\nFollow\nkiraith.exe\n𓆩 𝐕Ø𝐈𝐃 𝐊𝐈𝐑𝐀 .Ⅱ 𓆪\nFollow\nfierce_flyer748\n🌑🦢\nFollow\nalish___hoz___\nMozo??\nFollow\n_justsundaze\nSun\nFollow\naawez_siddiqui7\nAawez🍁\nFollow",
+              "source": "metric_dialog"
+            },
+            "comments": {
+              "state": "measured",
+              "evidence": "Comment"
+            },
+            "reshares": {
+              "state": "measured",
+              "evidence": "Repost"
+            },
+            "shares": {
+              "state": "not_captured",
+              "evidence": "Control located but no reliable numeric value parsed."
+            }
+          },
+          "likes_visibility": "not_shown",
+          "comments": {
+            "raw": "1",
+            "source": "dom_action_control",
+            "label": "Comment"
+          },
+          "reshares": {
+            "raw": "13",
+            "source": "dom_action_control",
+            "label": "Repost"
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "read_passes": 2,
+          "access_attempts": [],
+          "metric_panels": [
+            {
+              "field": "likes",
+              "stable": true,
+              "access_clear": true,
+              "evidence": "Likes\nmemeehubx69 can see the total number of people who liked this post.\n_inshizzz_\nih!\nFollow\nprajjwal_chopra_17\nਪ੍ਰਜਵਲ\nFollow\ntass.ie__\n🤍✨\nFollow\njust_me_tannu__07\n★j.m★\nFollow\n_a_devi_\nAnnu D Singh\nFollow\nsubhaanshetty\nShashank Shetty\nFollow\nareejhehee\n🕷️🕸️\nFollow\nafrinnbanuu___\nkhushi 🫶🏻\nFollow\nhumi.mohm\nحمي\nFollow\nalyssa._347\n𝕬𝖑𝖙𝖍𝖊𝖆....🎀❤️‍🩹\nFollow\nhaiderrr07___\nHaider Usman\nFollow\nminaahpriv\n𝓜.\nFollow\nkiraith.exe\n𓆩 𝐕Ø𝐈𝐃 𝐊𝐈𝐑𝐀 .Ⅱ 𓆪\nFollow\nfierce_flyer748\n🌑🦢\nFollow\nalish___hoz___\nMozo??\nFollow\n_justsundaze\nSun\nFollow\naawez_siddiqui7\nAawez🍁\nFollow"
+            }
+          ]
+        }
+      },
+      "fetch_errors": [],
+      "date": "2026-09-22",
+      "date_precision": "day",
+      "comments_count": 1,
+      "views_count": 6214,
+      "reposts_count": 13,
+      "grid_views_raw": "6,214"
+    }
+  ]
 }

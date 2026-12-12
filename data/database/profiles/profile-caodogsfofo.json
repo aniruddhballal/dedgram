@@ -18,5 +18,15 @@
   "last_fetched_at": "2026-10-22T16:21:54.359Z",
   "profile_text": "Restricted profile\nYou must be 25 years old or over to see this profile",
   "about_text": "",
-  "catalog_first_seen_at": "2026-10-18T00:36:19.004Z"
+  "catalog_first_seen_at": "2026-10-18T00:36:19.004Z",
+  "collector_sync": {
+    "profile_fetched_at": null,
+    "reel_grid_count": 0,
+    "reel_grid_complete": null,
+    "reel_grid_error": null,
+    "reel_grid_attempted_at": null,
+    "run_status": "blocked",
+    "run_updated_at": "2026-10-24T08:37:57.530Z",
+    "run_error": "Instagram did not show the profile header."
+  }
 }
