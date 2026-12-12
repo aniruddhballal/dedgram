@@ -70,6 +70,7 @@ if (countryMetric) {
   const marks = [...document.querySelectorAll('.country-mark circle')];
   const rows = [...document.querySelectorAll('.country-rank')];
   const title = document.querySelector('#country-ranking-title');
+  const note = document.querySelector('.rank-count-note');
   const labels = { profiles: 'Profiles', comments: 'Average comments / profile', likes: 'Average likes / profile', views: 'Average views / profile', comments_total: 'Total comments', likes_total: 'Total likes', views_total: 'Total views / plays' };
   const format = (value) => new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 2 }).format(value);
   const update = () => {
@@ -87,11 +88,12 @@ if (countryMetric) {
       row.hidden = index >= 7;
       row.querySelector('.country-rank-number').textContent = format(value);
       const profileNote = row.querySelector('.country-rank-value small');
-      profileNote.textContent = `(${format(Number(row.dataset.profiles))} ${Number(row.dataset.profiles) === 1 ? 'profile' : 'profiles'})`;
+      profileNote.textContent = `(${format(Number(row.dataset.profiles))})`;
       profileNote.hidden = metric === 'profiles';
       row.querySelector('.bar-track span').style.width = `${Math.max(5, value / max * 100)}%`;
-      row.parentElement.appendChild(row);
+      row.parentElement.insertBefore(row, note);
     }
+    note.hidden = metric === 'profiles';
     title.textContent = labels[metric];
   };
   countryMetric.addEventListener('change', update);
