@@ -98,12 +98,61 @@ if (countryMetric) {
   update();
 }
 
+const compactLayout = window.matchMedia('(max-width: 760px)');
+const overviewStats = document.querySelector('.combined-stats');
+if (overviewStats) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'button mobile-stat-toggle';
+  overviewStats.id = 'overview-totals';
+  button.setAttribute('aria-controls', overviewStats.id);
+  const update = (expanded) => {
+    overviewStats.classList.toggle('is-preview', !expanded);
+    button.setAttribute('aria-expanded', String(expanded));
+    button.textContent = expanded ? 'Show fewer totals' : 'Show all totals';
+  };
+  button.addEventListener('click', () => update(overviewStats.classList.contains('is-preview')));
+  update(false);
+  overviewStats.append(button);
+}
+document.querySelectorAll('.table-wrap > table').forEach((table, index) => {
+  const headings = [...(table.tHead?.rows[0]?.cells || [])].map((cell) => cell.textContent.trim());
+  for (const row of table.rows) {
+    for (const cell of row.cells) {
+      if (cell.tagName === 'TD' && cell.colSpan === 1) cell.dataset.label = headings[cell.cellIndex] || '';
+    }
+  }
+  const rows = [...(table.tBodies[0]?.rows || [])];
+  const previewSize = 5;
+  if (rows.length <= previewSize) return;
+  const wrap = table.parentElement;
+  const body = table.tBodies[0];
+  body.id ||= `table-rows-${index}`;
+  rows.slice(previewSize).forEach((row) => row.classList.add('mobile-extra-row'));
+  wrap.classList.add('is-preview');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'button mobile-table-toggle';
+  button.setAttribute('aria-controls', body.id);
+  const update = (expanded) => {
+    wrap.classList.toggle('is-preview', !expanded);
+    button.setAttribute('aria-expanded', String(expanded));
+    button.textContent = expanded ? 'Show first 5 rows' : `Show all ${rows.length} rows`;
+  };
+  button.addEventListener('click', () => {
+    const expand = wrap.classList.contains('is-preview');
+    update(expand);
+    if (!expand) button.scrollIntoView({ block: 'nearest' });
+  });
+  update(false);
+  wrap.before(button);
+});
+
 const countryMap = document.querySelector('#country-map');
 const countryMapLayer = document.querySelector('#country-map-layer');
 if (countryMap && countryMapLayer) {
-  let scale = 1, offsetX = 0, offsetY = 0, dragging = false, startX = 0, startY = 0;
-  const mapViewBox = { x: 115, y: 12, width: 730, height: 356 };
-  const mapFrame = countryMap.closest('.world-map');
+  let scale = 1, offsetX = 0, offsetY = 0, pointer = null, moved = false;
+  const mapFrame = countryMap.closest('.map-viewport');
   const mapTooltip = document.createElement('div');
   mapTooltip.className = 'map-tooltip'; mapTooltip.hidden = true; mapFrame.append(mapTooltip);
   const metricLabels = { profiles: 'profiles', comments: 'avg comments/profile', likes: 'avg likes/profile', views: 'avg views/profile', comments_total: 'total comments', likes_total: 'total likes', views_total: 'total views/plays' };
@@ -112,6 +161,7 @@ if (countryMap && countryMapLayer) {
   const mapLabels = [...countryMapLayer.querySelectorAll('.map-country-label')];
   const updateMapLabels = () => {
     const metric = metricControl?.value || 'profiles';
+    const fontSize = compactLayout.matches ? 15 : 8;
     const max = Math.max(...mapCountries.map((country) => Number(country.dataset[metric] || 0)), 1);
     const rankedCountries = mapCountries
       .filter((country) => Number(country.dataset[metric] || 0) > 0)
@@ -130,14 +180,14 @@ if (countryMap && countryMapLayer) {
       const country = countryMapLayer.querySelector(`[data-country="${CSS.escape(label.dataset.labelFor)}"]`);
       const value = Number(country.dataset[metric] || 0);
       label.textContent = `#${ranks.get(country.dataset.country) || ''}`;
-      const width = Math.max(28, label.textContent.length * 4.7) * Math.min(scale, 1.8);
-      const height = 12 * Math.min(scale, 1.8);
+      const width = Math.max(28, label.textContent.length * fontSize * .6);
+      const height = fontSize * 1.5;
       const box = { left: x - width / 2, right: x + width / 2, top: y - height / 2, bottom: y + height / 2 };
       if (occupied.some((other) => box.left < other.right + 3 && box.right > other.left - 3 && box.top < other.bottom + 3 && box.bottom > other.top - 3)) continue;
       label.style.display = '';
       // Keep labels readable while the map is zoomed. The label lives inside
       // the zoomed group, so counter-scale its text and outline in user units.
-      label.style.fontSize = `${8 / scale}px`;
+      label.style.fontSize = `${fontSize / scale}px`;
       label.style.fill = value / max > 0.38 ? '#fff' : '#111';
       label.style.stroke = 'none';
       occupied.push(box);
@@ -153,6 +203,7 @@ if (countryMap && countryMapLayer) {
     updateMapLabels();
   };
   const showMapTooltip = (mark, event) => {
+    if (pointer && moved) return;
     const circle = mark.querySelector('circle');
     const metric = metricControl?.value || 'profiles';
     const source = circle || mark;
@@ -161,16 +212,19 @@ if (countryMap && countryMapLayer) {
     mapTooltip.textContent = `${mark.dataset.country}: ${new Intl.NumberFormat('en-IN', { notation: 'compact', maximumFractionDigits: 2 }).format(value)} ${metricLabels[metric]} · ${profiles} profile${profiles === 1 ? '' : 's'}`;
     const rect = mapFrame.getBoundingClientRect();
     const point = event?.clientX ? { x: event.clientX - rect.left, y: event.clientY - rect.top } : { x: rect.width / 2, y: rect.height / 2 };
-    mapTooltip.style.left = `${Math.min(Math.max(point.x, 10), rect.width - 230)}px`;
-    mapTooltip.style.top = `${Math.max(point.y, 48)}px`;
     mapTooltip.hidden = false;
+    const { offsetWidth: width, offsetHeight: height } = mapTooltip;
+    mapTooltip.style.left = `${Math.max(8, Math.min(point.x + 8, rect.width - width - 8))}px`;
+    const top = point.y >= height + 12 ? point.y - height - 8 : point.y + 12;
+    mapTooltip.style.top = `${Math.max(8, Math.min(top, countryMap.clientHeight - height - 8))}px`;
   };
   const hideMapTooltip = () => { mapTooltip.hidden = true; };
   countryMapLayer.querySelectorAll('.map-country, .country-mark').forEach((mark) => {
     mark.addEventListener('mouseenter', (event) => showMapTooltip(mark, event));
     mark.addEventListener('mousemove', (event) => showMapTooltip(mark, event));
     mark.addEventListener('focus', () => showMapTooltip(mark));
-    mark.addEventListener('click', (event) => showMapTooltip(mark, event));
+    mark.addEventListener('click', (event) => { if (!moved || event.detail === 0) showMapTooltip(mark, event); });
+    mark.addEventListener('blur', hideMapTooltip);
     mark.addEventListener('mouseleave', hideMapTooltip);
   });
   countryMapLayer.querySelectorAll('.map-country-label').forEach((label) => {
@@ -182,22 +236,51 @@ if (countryMap && countryMapLayer) {
     }
   });
   metricControl?.addEventListener('change', () => { hideMapTooltip(); shadeMap(); });
+  compactLayout.addEventListener('change', () => { hideMapTooltip(); updateMapLabels(); });
   shadeMap();
   const renderMap = () => { countryMapLayer.setAttribute('transform', `translate(${offsetX} ${offsetY}) scale(${scale})`); updateMapLabels(); };
   const zoom = (factor, centerX = 480, centerY = 190) => {
     const next = Math.min(25, Math.max(1, scale * factor));
     offsetX = centerX - (centerX - offsetX) * next / scale;
     offsetY = centerY - (centerY - offsetY) * next / scale;
-    scale = next; renderMap();
+    scale = next;
+    countryMap.classList.toggle('is-zoomed', scale > 1);
+    if (scale === 1) { offsetX = 0; offsetY = 0; }
+    hideMapTooltip(); renderMap();
   };
   document.querySelector('[data-map-zoom="in"]')?.addEventListener('click', () => zoom(1.35));
   document.querySelector('[data-map-zoom="out"]')?.addEventListener('click', () => zoom(1 / 1.35));
-  document.querySelector('[data-map-zoom="reset"]')?.addEventListener('click', () => { scale = 1; offsetX = 0; offsetY = 0; renderMap(); });
-  countryMap.addEventListener('wheel', (event) => { event.preventDefault(); const point = new DOMPoint(mapViewBox.x + event.offsetX * mapViewBox.width / countryMap.clientWidth, mapViewBox.y + event.offsetY * mapViewBox.height / countryMap.clientHeight); zoom(event.deltaY < 0 ? 1.15 : 1 / 1.15, point.x, point.y); }, { passive: false });
-  countryMap.addEventListener('pointerdown', (event) => { dragging = true; startX = event.clientX; startY = event.clientY; countryMap.setPointerCapture(event.pointerId); });
-  countryMap.addEventListener('pointermove', (event) => { if (!dragging) return; offsetX += (event.clientX - startX) * mapViewBox.width / countryMap.clientWidth; offsetY += (event.clientY - startY) * mapViewBox.height / countryMap.clientHeight; startX = event.clientX; startY = event.clientY; renderMap(); });
-  countryMap.addEventListener('pointerup', () => { dragging = false; });
-  countryMap.addEventListener('pointercancel', () => { dragging = false; });
+  document.querySelector('[data-map-zoom="reset"]')?.addEventListener('click', () => zoom(1 / scale));
+  const mapPoint = (event) => new DOMPoint(event.clientX, event.clientY).matrixTransform(countryMap.getScreenCTM().inverse());
+  countryMap.addEventListener('wheel', (event) => {
+    if (compactLayout.matches) return;
+    event.preventDefault();
+    const point = mapPoint(event);
+    zoom(event.deltaY < 0 ? 1.15 : 1 / 1.15, point.x, point.y);
+  }, { passive: false });
+  countryMap.addEventListener('pointerdown', (event) => {
+    if (!event.isPrimary || event.button !== 0) return;
+    moved = false;
+    if (scale > 1) pointer = { id: event.pointerId, x: event.clientX, y: event.clientY, point: mapPoint(event) };
+  });
+  countryMap.addEventListener('pointermove', (event) => {
+    if (pointer?.id !== event.pointerId) return;
+    if (!moved) {
+      if (Math.hypot(event.clientX - pointer.x, event.clientY - pointer.y) < 6) return;
+      moved = true;
+      countryMap.setPointerCapture(event.pointerId);
+      hideMapTooltip();
+    }
+    const point = mapPoint(event);
+    offsetX += point.x - pointer.point.x;
+    offsetY += point.y - pointer.point.y;
+    pointer.point = point;
+    renderMap();
+  });
+  const endPan = (event) => { if (pointer?.id === event.pointerId) pointer = null; };
+  countryMap.addEventListener('pointerup', endPan);
+  countryMap.addEventListener('pointercancel', endPan);
+  countryMap.addEventListener('pointerleave', (event) => { if (!moved) endPan(event); });
 }
 
 const timelineData = document.querySelector('#reel-timeline-data');
@@ -224,11 +307,8 @@ if (bioWordToggle) {
 
 if (timelineData) {
   const chart = document.querySelector('#reel-timeline-chart');
-  const timelineSection = document.querySelector('.timeline-section');
-  const overviewGrid = document.querySelector('.overview-grid');
-  const topReelsPanel = document.querySelector('.overview-reels-panel');
-  if (timelineSection && overviewGrid && topReelsPanel) overviewGrid.insertBefore(timelineSection, topReelsPanel);
   const line = document.querySelector('#timeline-line');
+  const timelineSvg = line.closest('svg');
   const pointsLayer = document.querySelector('#timeline-points');
   const labelsLayer = document.querySelector('#timeline-labels');
   const gridLayer = document.querySelector('#timeline-grid');
@@ -248,6 +328,14 @@ if (timelineData) {
   };
   const labelDate = formatHoverDate;
   const render = (range) => {
+    const compact = compactLayout.matches;
+    const width = compact ? 360 : 960;
+    const left = compact ? 42 : 60;
+    const right = width - (compact ? 28 : 60);
+    const bottom = compact ? 176 : 220;
+    const plotHeight = compact ? 152 : 170;
+    const xAt = (index, length) => left + index / Math.max(length - 1, 1) * (right - left);
+    timelineSvg.setAttribute('viewBox', `0 0 ${width} ${compact ? 210 : 300}`);
     const data = datasets[mode].map(([day, count]) => ({ day, count }));
     const end = data.at(-1).day;
     const filtered = range === 'all' ? data : data.filter((item) => item.day >= new Date(new Date(`${end}T00:00:00Z`).getTime() - Number(range) * 86400000).toISOString().slice(0, 10));
@@ -255,23 +343,24 @@ if (timelineData) {
     // Zero-value days are still part of the source data, but rendering every
     // one as a marker creates a heavy false baseline over long ranges.
     const visible = filtered.map((item, index) => ({ ...item, sourceIndex: index })).filter((item) => item.count > 0);
-    const points = visible.map((item) => ({ ...item, x: 60 + item.sourceIndex / Math.max(filtered.length - 1, 1) * 840, y: 220 - item.count / max * 170 }));
+    const points = visible.map((item) => ({ ...item, x: xAt(item.sourceIndex, filtered.length), y: bottom - item.count / max * plotHeight }));
     line.setAttribute('d', points.map((point, index) => `${index ? 'L' : 'M'}${point.x.toFixed(1)},${point.y.toFixed(1)}`).join(' '));
     pointsLayer.innerHTML = points.map((point) => `<circle class="timeline-point" cx="${point.x.toFixed(1)}" cy="${point.y.toFixed(1)}" r="${point.count ? 2 : 1.5}" tabindex="0" data-day="${point.day}" data-count="${point.count}"><title>${formatHoverDate(point.day)}: ${point.count}</title></circle>`).join('');
     const axisLabelDate = (day) => new Intl.DateTimeFormat('en-IN', { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${day}T00:00:00Z`));
-    const tickCount = range === '30' ? 5 : range === '90' ? 6 : range === '180' ? 6 : 8;
+    const tickCount = compact ? 4 : range === '30' ? 5 : range === '90' ? 6 : range === '180' ? 6 : 8;
     const tickPoints = Array.from({ length: Math.min(tickCount, filtered.length) }, (_, index) => {
       const sourceIndex = Math.round(index * (filtered.length - 1) / Math.max(Math.min(tickCount, filtered.length) - 1, 1));
       const point = filtered[sourceIndex];
-      return { ...point, x: 60 + sourceIndex / Math.max(filtered.length - 1, 1) * 840 };
+      return { ...point, x: xAt(sourceIndex, filtered.length) };
     });
-    labelsLayer.innerHTML = tickPoints.map((point) => `<text class="timeline-x-label" x="${point.x.toFixed(1)}" y="258">${axisLabelDate(point.day)}</text>`).join('');
-    gridLayer.innerHTML = [0, .5, 1].map((ratio) => `<line class="timeline-grid-line" x1="60" y1="${220 - ratio * 170}" x2="900" y2="${220 - ratio * 170}"></line><text class="timeline-y-label" x="45" y="${225 - ratio * 170}">${format(Math.round(max * ratio))}</text>`).join('');
+    labelsLayer.innerHTML = tickPoints.map((point) => `<text class="timeline-x-label" x="${point.x.toFixed(1)}" y="${compact ? 198 : 258}">${axisLabelDate(point.day)}</text>`).join('');
+    gridLayer.innerHTML = [0, .5, 1].map((ratio) => `<line class="timeline-grid-line" x1="${left}" y1="${bottom - ratio * plotHeight}" x2="${right}" y2="${bottom - ratio * plotHeight}"></line><text class="timeline-y-label" x="${compact ? 5 : 45}" y="${bottom + 5 - ratio * plotHeight}">${format(Math.round(max * ratio))}</text>`).join('');
     chart.querySelectorAll('.timeline-point').forEach((point) => {
       const show = () => { const unit = mode === 'profiles' ? 'profile' : mode === 'average' ? 'reels / profile' : 'reel'; tooltip.textContent = `${labelDate(point.dataset.day)} · ${format(Number(point.dataset.count))} ${unit}${mode === 'average' || Number(point.dataset.count) === 1 ? '' : 's'}${mode === 'reels' ? ' posted' : ''}`; };
       point.addEventListener('mouseenter', show); point.addEventListener('focus', show); point.addEventListener('click', show);
     });
   };
+  compactLayout.addEventListener('change', () => render(document.querySelector('[data-timeline-range][aria-pressed="true"]')?.dataset.timelineRange || 'all'));
   document.querySelectorAll('[data-timeline-range]').forEach((button) => button.addEventListener('click', () => {
     document.querySelectorAll('[data-timeline-range]').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
     render(button.dataset.timelineRange);

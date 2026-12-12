@@ -15,7 +15,8 @@ test('reel filters distinguish pending retries from failed or partial results', 
     '#reel-count': {}, '#reel-empty': {}
   };
   runInNewContext(await readFile(new URL('../src/site.js', import.meta.url), 'utf8'), {
-    document: { querySelector: (selector) => nodes[selector] || null }
+    document: { querySelector: (selector) => nodes[selector] || null, querySelectorAll: () => [] },
+    window: { matchMedia: () => ({ matches: false }) }
   });
   const visible = () => cards.filter((card) => !card.hidden).map((card) => card.dataset.status);
   assert.equal(visible().length, 5);
