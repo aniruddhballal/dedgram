@@ -1,5 +1,5 @@
-import { readdir, readFile, mkdir, cp } from 'node:fs/promises';
-import { resolve, join, relative } from 'node:path';
+import { readdir, readFile, mkdir, copyFile } from 'node:fs/promises';
+import { resolve, join, relative, dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { createHash } from 'node:crypto';
 import { paths, readJson, writeJson, writeSnapshot } from '../src/store.mjs';
@@ -15,6 +15,16 @@ async function sourceFiles(directory, prefix = '') {
     else throw new Error(`Unexpected source entry: ${name}`);
   }
   return result.sort();
+}
+async function archiveSourceFiles(source, archive, files, hashes) {
+  for (const file of files) {
+    const destination = join(archive, 'phone', file);
+    await mkdir(dirname(destination), { recursive: true });
+    await copyFile(join(source, file), destination);
+    const actual = createHash('sha256').update(await readFile(destination)).digest('hex');
+    const normalized = file.replaceAll('\\', '/');
+    if (actual !== hashes[normalized]) throw new Error(`Source changed during import: ${file}`);
+  }
 }
 function mirrorProfile(previous, profile, summary) {
   const next = { ...previous, username: profile.username, url: profile.url,
@@ -117,12 +127,13 @@ export async function importAndroidData({ repo, source, apply = false }) {
   // All identities, checkpoints, payloads and derived documents are validated before any writes.
   const archive = join(collector, 'data/imports/android', importedAt.replace(/[:.]/g, '-') + '-split');
   await mkdir(archive, { recursive: true });
-  await cp(source, join(archive, 'phone'), { recursive: true, errorOnExist: true, force: false });
-  // Check the copy before merging so the archive cannot silently differ from the validated input.
-  for (const file of allFiles) {
-    const actual = createHash('sha256').update(await readFile(join(archive, 'phone', file))).digest('hex');
-    if (actual !== hashes[file.replaceAll('\\', '/')]) throw new Error(`Source changed during import: ${file}`);
-  }
+  const changedNames = new Set(plans.filter(p => p.changed || p.profileMirrorChanged || p.reelMirrorChanged).map(p => p.username));
+  const archivedFiles = allFiles.filter(file => {
+    const normalized = file.replaceAll('\\', '/');
+    const profile = normalized.match(/^(?:profiles|reels)\/(?:profile|reels)-([a-z0-9._]+)\.json$/);
+    return !profile || changedNames.has(profile[1]);
+  });
+  await archiveSourceFiles(source, archive, archivedFiles, hashes);
   for (const plan of plans) {
     if (plan.changed) {
       await writeSnapshot(plan.path, { username: plan.username, phase: 'before-android-data-import', snapshotAt: importedAt, ...plan.before });
@@ -144,7 +155,8 @@ export async function importAndroidData({ repo, source, apply = false }) {
   const metaPath = join(repo, 'data/database/meta.json');
   await writeJson(metaPath, { ...await readJson(metaPath, {}), updated_at: importedAt, last_phone_import: receipt });
   await writeJson(manifestPath, { schema_version: 1, imported_at: importedAt, source_layout: 'android-split-v4',
-    sha256: hashes, summary, profiles: plans.map(p => ({ username: p.username, ...p.summary,
+    archive_mode: 'changed-profile-delta', archived_source_files: archivedFiles.map(file => file.replaceAll('\\', '/')), sha256: hashes, summary,
+    profiles: plans.map(p => ({ username: p.username, ...p.summary,
       changed: p.changed, new_captures: p.newCaptures, refreshed_records: p.updatedCaptures })) });
   return { ...summary, manifest: receipt.manifest };
 }

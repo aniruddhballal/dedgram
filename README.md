@@ -55,7 +55,7 @@ node collector/scripts/import-android-data.mjs --source=/path/to/dedgram
 node collector/scripts/import-android-data.mjs --source=/path/to/dedgram --apply
 ```
 
-The importer validates identities and checkpoints, archives original files and SHA-256 hashes under `collector/data/imports/android/`, and updates `data/dedgram-catalog.json`, `data/database/profiles/index.json`, database profile/reel mirrors, and collector records and reports. Before/after snapshots preserve changed collector records. Reimporting the same export is a no-op. Unlinked attempts stay in the source archive; failed caption/detail observations with verified URLs remain partial raw evidence rather than accepted captions or metrics.
+The importer validates identities and checkpoints, records SHA-256 hashes and retains only changed, deduplicated source files under `collector/data/imports/android/`, and updates `data/dedgram-catalog.json`, `data/database/profiles/index.json`, database profile/reel mirrors, and collector records and reports. Before/after snapshots preserve changed collector records. Reimporting the same export is a no-op. Unlinked attempts stay represented in the import manifest; failed caption/detail observations with verified URLs remain partial raw evidence rather than accepted captions or metrics.
 
 [`phone data record.md`](phone%20data%20record.md) records dated audits and imports. The December 1 import contains 244 indexed profiles and 614 URL-linked phone captures; 10 additional unlinked attempts remain archived. Saved captures and partial inventories are not assumed to be complete account totals. The website requires a separate snapshot refresh.
 
