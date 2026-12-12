@@ -2,12 +2,107 @@
   "username": "cw.nusrat",
   "url": "https://www.instagram.com/cw.nusrat/",
   "current_username": "cw.nusrat",
-  "fetched_at": null,
+  "fetched_at": "2026-12-12T03:52:50.398Z",
   "username_history": [
     {
       "username": "cw.nusrat",
       "role": "current username",
       "first_seen_at": "2026-12-03T09:49:01.960Z"
     }
-  ]
+  ],
+  "display_name": "Nusrat",
+  "bio": "毎日の暮らしに楽しいひとときと笑顔をお届けします！こちらはディズニー公式Instagramです！人気のアニメーション作品はディズニープラスで配信中。ディズニープラスでデジタル配信！ディズニー作品はデジタルブルーレイでもお楽しみいただけます。",
+  "posts_count": {
+    "value": 2,
+    "raw": "2",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-12T03:52:50.398Z",
+  "followers_count": {
+    "value": 1636,
+    "raw": "1,636",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 5,
+    "raw": "5",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 1636,
+        "raw": "1,636",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 1636,
+        "raw": "1,636",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1633,
+        "raw": "1,633",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 2,
+        "raw": "2",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 2,
+        "raw": "2",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Reel creator",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fixe1-1.fna.fbcdn.net/v/t51.82787-19/938503944_17897341929653575_5536281443029449697_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GAhv8DdHBSSkiZU-AOF7W9Sj0tRMbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=i1wnqZC0eWMQ7kNvwEwVZNR&_nc_oc=AdpolqojOpyAXyz2MY3y5bw8siOMSMjhTg2dlvNTPwCzTBvFN88jDiIwVqoDeF9GhjfJztX9ZMw_K9U0uldqkD-f&_nc_zt=24&_nc_ht=instagram.fixe1-1.fna&_nc_gid=XyCWiU87euOTQq8jTLO4Og&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVGURpsWfAbik5qUCuVZHNqZ7Nc-6e_UPtq3Z_8I7PAWQ&oe=6B2288EF",
+  "date_joined": "December 2025",
+  "account_based_in": "Uzbekistan",
+  "former_usernames_count": {
+    "value": 7,
+    "raw": "7",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "cw.nusrat\nNusrat\n2 posts\n1,636 followers\n5 following\nReel creator\n毎日の暮らしに楽しいひとときと笑顔をお届けします！こちらはディズニー公式Instagramです！人気のアニメーション作品はディズニープラスで配信中。ディズニープラスでデジタル配信！ディズニー作品はデジタルブルーレイでもお楽しみいただけます。\nFollow",
+    "about_text": "About this account\ncw.nusrat\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2025\nAccount based in\nUzbekistan\nFormer usernames\n7\nClose",
+    "description": "1,633 Followers, 5 Following, 2 Posts - Nusrat (@cw.nusrat) on Instagram: \"毎日の暮らしに楽しいひとときと笑顔をお届けします！こちらはディズニー公式Instagramです！人気のアニメーション作品はディズニープラスで配信中。ディズニープラスでデジタル配信！ディズニー作品はデジタルブルーレイでもお楽しみいただけます。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "1,636 followers",
+        "exact_title": "1,636"
+      },
+      "following": {
+        "label": "5 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

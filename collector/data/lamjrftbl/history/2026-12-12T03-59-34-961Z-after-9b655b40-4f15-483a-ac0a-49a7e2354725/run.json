@@ -1,0 +1,92 @@
+{
+  "status": "blocked",
+  "phase": "profile",
+  "current_url": null,
+  "updated_at": "2026-12-12T03:59:34.951Z",
+  "android_import": {
+    "imported_at": "2026-12-11T15:40:53.470Z",
+    "source": "Documents/dedgram",
+    "new_captures": 4,
+    "updated_captures": 0
+  },
+  "android_analysis": {
+    "status": "partial",
+    "phase": "stopped",
+    "username": "lamjrftbl",
+    "started_at_epoch_ms": 1796191109551,
+    "updated_at_epoch_ms": 1796191240099,
+    "saved_count": 32,
+    "reused_count": 1,
+    "fresh_capture_count": 4,
+    "captured_count": 5,
+    "reels_with_errors": 0,
+    "profile_complete": true,
+    "scan_complete": false,
+    "total_reels": null,
+    "detail": "Resume exit URL mismatch. Expected https://www.instagram.com/reel/DgVtLM9N1Nd/ but found https://www.instagram.com/reel/DgUNjGvNa-7/. Profile stopped; continuing the batch.",
+    "captured_shortcodes": [
+      "Dgau95Utedx",
+      "Dgau24hM8l9",
+      "DgauvbWsakk",
+      "DgaupX1MoxE",
+      "DgaIZO_tcv-"
+    ],
+    "visited_positions": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "url_verified_positions": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "boundary_skipped_positions": [],
+    "resume_blocks": [],
+    "resume_error": {
+      "kind": "exit_url_mismatch",
+      "entry_url": "https://www.instagram.com/reel/DgaIZO_tcv-/",
+      "saved_block_size": 16,
+      "failed_at_epoch_ms": 1796191240099,
+      "expected_exit_url": "https://www.instagram.com/reel/DgVtLM9N1Nd/",
+      "observed_exit_url": "https://www.instagram.com/reel/DgUNjGvNa-7/",
+      "entry_position": 4,
+      "exit_position": 19,
+      "observed_position": 19
+    },
+    "pending_resume": null,
+    "coverage_verification": "per_reel_url"
+  },
+  "android_summary": {
+    "saved_reels": 32,
+    "full_data": 22,
+    "partial": 10,
+    "scan_complete": false,
+    "total_reels": null,
+    "native_status": "partial",
+    "native_checkpoint_count": 5
+  },
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-12T03:59:34.951Z"
+  },
+  "started_at": "2026-12-12T03:59:32.080Z",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "error": "Instagram reports this page is unavailable.",
+  "browser_left_open": false
+}

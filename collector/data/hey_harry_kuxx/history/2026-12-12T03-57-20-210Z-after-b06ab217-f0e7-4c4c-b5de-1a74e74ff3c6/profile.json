@@ -1,0 +1,108 @@
+{
+  "username": "hey_harry_kuxx",
+  "url": "https://www.instagram.com/hey_harry_kuxx/",
+  "current_username": "hey_harry_kuxx",
+  "fetched_at": "2026-12-12T03:55:43.993Z",
+  "username_history": [
+    {
+      "username": "hey_harry_kuxx",
+      "role": "current username",
+      "first_seen_at": "2026-12-08T06:44:00.286Z"
+    }
+  ],
+  "display_name": "Andrew Tom",
+  "bio": "Creator\n有村架純さんは、俳優としてのキャリアを通じて自分自身\nを成長させてきました。今、彼女は「自分とは何者なのかという問いに向き合い、自分自身を深く理解しようとしているのでしょうか。",
+  "posts_count": {
+    "value": 324,
+    "raw": "324",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-12T03:55:43.993Z",
+  "followers_count": {
+    "value": 22944,
+    "raw": "22,944",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 22900,
+        "raw": "22.9K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 22944,
+        "raw": "22,944",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 22000,
+        "raw": "22K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 324,
+        "raw": "324",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 324,
+        "raw": "324",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-19/945454953_18137524621787435_4447529483422296602_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GGl-WjgrwS_I_29AABpqdkuAzLg9bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=HfyvGzW5my8Q7kNvwEzp-iL&_nc_oc=Adq08sOY-k5eGGx2h4z53YTVftu_YyQWUA7uboj9DA_BDbqcv1NR1KA5RQ3VbkVhP0QeeSKYJZK8nf6ytfZA7c-K&_nc_zt=24&_nc_ht=instagram.fixe1-3.fna&_nc_gid=a_QxfsZHul1PEEEmsWb6qw&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUH-NWjZkV3EJX1aSCcPPsa7KRaghIDAcCBqF8f02sbRw&oe=6B22A95E",
+  "date_joined": "October 2026",
+  "account_based_in": "India",
+  "former_usernames_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "hey_harry_kuxx\nAndrew Tom\n324 posts\n22.9K followers\n0 following\nCreator\n有村架純さんは、俳優としてのキャリアを通じて自分自身\nを成長させてきました。今、彼女は「自分とは何者なのかという問いに向き合い、自分自身を深く理解しようとしているのでしょうか。\nFollow\nMessage",
+    "about_text": "About this account\nhey_harry_kuxx\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2026\nAccount based in\nIndia\nFormer usernames\n1\nClose",
+    "description": "22K Followers, 0 Following, 324 Posts - Andrew Tom (@hey_harry_kuxx) on Instagram: \"有村架純さんは、俳優としてのキャリアを通じて自分自身\nを成長させてきました。今、彼女は「自分とは何者なのかという問いに向き合い、自分自身を深く理解しようとしているのでしょうか。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "22.9K followers",
+        "exact_title": "22,944"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "xcuse.fc",
+  "phase": "after",
+  "snapshot_at": "2026-12-12T04:08:17.208Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-12T04:08:17.201Z",
+  "profile_fetched_at": "2026-12-12T04:07:10.381Z",
+  "item_count": 2,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 215,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-12T04:08:17.194Z"
+    }
+  }
+}
