@@ -77,14 +77,14 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .country-map-panel .section-head { margin-bottom: 18px; }
 .metric-select { display: grid; gap: 6px; font-size: 10px; font-weight: 800; letter-spacing: .1em; }
 .metric-select select { min-width: 190px; padding: 10px 28px 10px 10px; border: 1px solid #000; border-radius: 0; background: #fff; font: inherit; letter-spacing: 0; }
-.world-map { position: relative; width: 100%; aspect-ratio: 960 / 380; overflow: hidden; background: #f4f4f0; border: 1px solid #000; }
+.world-map { --map-rail: clamp(300px, 27%, 380px); position: relative; width: 100%; aspect-ratio: 960 / 380; overflow: hidden; background: #f4f4f0; border: 1px solid #000; }
 .world-map svg { cursor: grab; touch-action: none; }
 .world-map svg:active { cursor: grabbing; }
 .map-toolbar { position: absolute; bottom: 10px; right: 10px; z-index: 2; display: flex; gap: 5px; }
 .map-metric { position: absolute; top: 10px; left: 10px; z-index: 3; padding: 7px 8px; background: #fff; border: 1px solid #000; }
 .map-toolbar button { min-width: 34px; min-height: 30px; padding: 5px 9px; border: 1px solid #000; background: #fff; font: inherit; cursor: pointer; }
 .map-toolbar button:hover, .map-toolbar button:focus-visible { background: #000; color: #fff; }
-.world-map svg { position: absolute; top: 0; right: 0; bottom: 0; left: 245px; display: block; width: calc(100% - 245px); height: 100%; }
+.world-map svg { position: absolute; top: 0; right: 0; bottom: 0; left: var(--map-rail); display: block; width: calc(100% - var(--map-rail)); height: 100%; }
 .world-country { fill: #d8d8d2; stroke: #fff; stroke-width: .7; vector-effect: non-scaling-stroke; }
 .map-country { cursor: pointer; transition: fill .2s ease; }
 .map-country-label { pointer-events: none; text-anchor: middle; dominant-baseline: middle; font-size: 8px; font-weight: 700; transition: fill .2s ease; }
@@ -95,7 +95,7 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .country-mark:focus circle { stroke: #d9f57a; stroke-width: 4; }
 .map-tooltip { position: absolute; z-index: 4; max-width: 220px; padding: 9px 11px; background: #111; color: #fff; font-size: 12px; line-height: 1.35; pointer-events: none; transform: translate(10px, -100%); }
 .country-ranking h2 { margin: 12px 0 22px; font-size: 30px; font-weight: 740; letter-spacing: -.04em; }
-.map-ranking { position: absolute; top: 95px; left: 10px; z-index: 2; width: 215px; padding-top: 0; }
+.map-ranking { position: absolute; top: 95px; left: 10px; z-index: 2; width: calc(var(--map-rail) - 20px); padding-top: 0; }
 .map-ranking h2 { margin: 8px 0 20px; font-size: 24px; }
 .map-ranking .country-rank { margin-bottom: 13px; }
 .map-ranking .country-rank > div:first-child { gap: 6px; font-size: 11px; }
