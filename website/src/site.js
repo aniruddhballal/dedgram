@@ -86,7 +86,9 @@ if (countryMetric) {
       const value = Number(row.dataset[metric] || 0);
       row.hidden = index >= 7;
       row.querySelector('.country-rank-number').textContent = format(value);
-      row.querySelector('.country-rank-value small').textContent = `(${format(Number(row.dataset.profiles))} ${Number(row.dataset.profiles) === 1 ? 'profile' : 'profiles'})`;
+      const profileNote = row.querySelector('.country-rank-value small');
+      profileNote.textContent = `(${format(Number(row.dataset.profiles))} ${Number(row.dataset.profiles) === 1 ? 'profile' : 'profiles'})`;
+      profileNote.hidden = metric === 'profiles';
       row.querySelector('.bar-track span').style.width = `${Math.max(5, value / max * 100)}%`;
       row.parentElement.appendChild(row);
     }
