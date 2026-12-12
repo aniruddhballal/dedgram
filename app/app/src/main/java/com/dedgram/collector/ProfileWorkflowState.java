@@ -1,7 +1,11 @@
 package com.dedgram.collector;
 
 import org.json.JSONArray;
+import org.json.JSONException;
 import org.json.JSONObject;
+
+import java.util.HashSet;
+import java.util.Set;
 
 /** A catalog projection. Unknown evidence is never treated as a completed stage. */
 public final class ProfileWorkflowState {
@@ -22,6 +26,7 @@ public final class ProfileWorkflowState {
         if (details == null) return false;
         String account = details.optString("account_status");
         return details.optBoolean("excluded_from_collection") || details.optBoolean("excluded_from_analysis")
+                || "blocked".equals(account) || "blocked".equals(details.optString("run_status"))
                 || "deleted".equals(account) || "renamed".equals(account) || "unavailable".equals(account)
                 || "deleted_or_username_changed".equals(account);
     }
@@ -48,6 +53,11 @@ public final class ProfileWorkflowState {
         else if(workflow!=null&&workflow.optBoolean("grid_complete"))count=workflow.optInt("reel_count",-1);
         JSONObject analysis=details.optJSONObject("complete_analysis");
         if(count<0&&analysis!=null&&analysis.optBoolean("scan_complete"))count=analysis.optInt("total_reels",-1);
+        String analysisStatus = analysis == null ? "" : analysis.optString("status");
+        Set<String> analyzedReels = new HashSet<>();
+        JSONArray analyzedCodes = "complete".equals(analysisStatus) ? analysis.optJSONArray("captured_shortcodes") : null;
+        if (analyzedCodes != null) for (int i = 0; i < analyzedCodes.length(); i++) analyzedReels.add(analyzedCodes.optString(i));
+        boolean analyzedReelNeedsRetry = false;
         int urls=0,good=0,partial=0,failed=0,deleted=0,review=0,pending=0;
         if(queue!=null)for(int i=0;i<queue.reels.length();i++){
             JSONObject item=queue.reels.optJSONObject(i);if(item==null)continue;
@@ -55,6 +65,11 @@ public final class ProfileWorkflowState {
             if(!profile.normalizedUsername.equals(owner))continue;
             urls++;
             String status=item.isNull("status")?"pending":item.optString("status","pending");
+            // Older checkpoints could report completion even when a visited reel was saved as partial.
+            if (!analyzedReels.isEmpty() && ("partial".equals(status) || "failed".equals(status))) {
+                try { analyzedReelNeedsRetry |= analyzedReels.contains(PendingReels.shortcode(item.getString("url"))); }
+                catch (JSONException ignored) { }
+            }
             switch(status){
                 case "collected":good++;break;
                 case "partial":partial++;break;
@@ -81,8 +96,15 @@ public final class ProfileWorkflowState {
         else if("failed".equals(details.optString("capture_status"))||details.has("batch_issue"))issue=Issue.PROFILE_FAILED;
         Stage stage;
         boolean profileDone="complete".equals(details.optString("capture_status"))||desktop!=null&&!desktop.isNull("fetched_at")||workflow!=null&&workflow.optBoolean("profile_complete");
+        boolean analysisComplete = "complete".equals(analysisStatus) && analysis.optBoolean("scan_complete")
+                && analysis.optBoolean("profile_complete") && analysis.optInt("reels_with_errors") == 0
+                && analysis.optInt("total_reels", -1) >= 0 && !analyzedReelNeedsRetry;
+        boolean analysisPending = "partial".equals(analysisStatus) || "running".equals(analysisStatus)
+                || ("complete".equals(analysisStatus) && !analysisComplete);
         if(excluded)stage=Stage.EXCLUDED;
         else if(resumeFailed)stage=Stage.REEL_DETAILS;
+        else if(analysisComplete)stage=Stage.COMPLETE;
+        else if(analysisPending)stage=profileDone?Stage.REEL_DETAILS:Stage.PROFILE;
         else if(desktopComplete(workflow))stage=Stage.COMPLETE;
         else if(!profileDone)stage=Stage.PROFILE;
         else if(count<0&&analysis==null&&urls==0)stage=Stage.GRID_COUNT;

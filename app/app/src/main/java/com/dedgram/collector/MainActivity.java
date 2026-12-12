@@ -24,9 +24,13 @@ import android.widget.CheckBox;
 import android.widget.ImageView;
 
 import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.Date;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.HashSet;
+import java.util.Map;
 import java.util.Set;
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -34,19 +38,15 @@ import org.json.JSONObject;
 public final class MainActivity extends Activity {
     private LinearLayout profileList;
     private LinearLayout reelList;
-    private LinearLayout profileModeContainer;
-    private LinearLayout reelModeContainer;
     private TextView headerCount;
     private TextView profileCount;
     private TextView reelCount;
-    private TextView pendingCount, pendingProgress, pendingStart;
-    private long pendingRefresh;
-    private boolean startAfterFolder;
-    private static final int PICK_PENDING_REELS = 901;
+    private static final int PICK_WORKSPACE = 901;
     private static final int IMPORT_DISCOVERED_REELS = 902;
     private static final int IMPORT_PROFILE_CATALOG = 903;
     private final Set<String> selectedProfiles = new HashSet<>();
     private TextView selectedCount;
+    private View runAnalysis;
     private LinearLayout savedReelsSection;
     private Switch captureToggle;
     private boolean updatingCaptureToggle;
@@ -62,12 +62,8 @@ public final class MainActivity extends Activity {
     private List<Profile> loadedProfiles = new ArrayList<>();
     private boolean keyboardVisible;
     private int scrollBeforeKeyboard;
-    private ProfileWorkflowState.Stage stageFilter;
-    private boolean workFilter=true;
-    private boolean analysisReadyFilter;
-    private boolean countNeededFilter;
-    private ProfileWorkflowState.Issue issueFilter;
-    private int orderMode=1;
+    private boolean incompleteOnly = true;
+    private boolean newestFirst = true;
     private PendingReels catalogQueue;
     private TextView filterSummary;
     private TextView storageStatus;
@@ -136,7 +132,6 @@ public final class MainActivity extends Activity {
             try { completion = work.call(); }
             catch (Exception error) {
                 completion = () -> {
-                    startAfterFolder = false;
                     android.widget.Toast.makeText(this, message + " failed: " + error.getMessage(),
                             android.widget.Toast.LENGTH_LONG).show();
                 };
@@ -225,10 +220,7 @@ public final class MainActivity extends Activity {
         content.addView(UiStyles.rule(this, Color.BLACK, 1));
         content.addView(buildCaptureSessionControls(), margin(0, 16, 0, 0));
         content.addView(buildImportControls(), margin(0, 16, 0, 0));
-        profileModeContainer = buildProfileMode();
-        reelModeContainer = buildReelMode();
-        content.addView(reelModeContainer);
-        content.addView(profileModeContainer);
+        content.addView(buildProfileMode());
         content.addView(buildSavedReelsSection());
         return scroll;
     }
@@ -238,7 +230,7 @@ public final class MainActivity extends Activity {
         controls.addView(UiStyles.utility(this,"YOUR WORKSPACE"));
         storageStatus=UiStyles.text(this,"Connect Documents/dedgram →",12,UiStyles.MUTED,false);
         storageStatus.setContentDescription("Choose Documents/dedgram folder");
-        storageStatus.setOnClickListener(v->choosePendingQueue());
+        storageStatus.setOnClickListener(v->chooseWorkspace());
         controls.addView(storageStatus,margin(0,8,0,8));
         LinearLayout row=new LinearLayout(this);row.setGravity(Gravity.CENTER_VERTICAL);
         row.addView(UiStyles.button(this,"IMPORT DATA",v->showImportChoices(),true),
@@ -272,43 +264,22 @@ public final class MainActivity extends Activity {
         container.addView(searchInput, searchParams);
         selectedCount=UiStyles.utility(this,"0 SELECTED");
         LinearLayout controls=new LinearLayout(this);controls.setOrientation(LinearLayout.HORIZONTAL);controls.setGravity(Gravity.CENTER_VERTICAL);
-        controls.addView(compactAction("✓","Results",v -> selectMatches()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
-        controls.addView(compactAction("×","Clear",v -> {selectedProfiles.clear();persistSelection();renderProfiles();}),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
-        controls.addView(compactAction("⇅","Filter",v -> showCatalogFilters()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
-        controls.addView(compactAction("▶","Run",v -> showProfileActions()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        controls.addView(compactAction("Results", R.drawable.lucide_list_checks, v -> selectMatches()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        controls.addView(compactAction("Clear", R.drawable.lucide_x, v -> {selectedProfiles.clear();persistSelection();renderProfiles();}),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
+        controls.addView(compactAction("Filter", R.drawable.lucide_sliders_horizontal, v -> showCatalogFilters()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
         container.addView(controls,margin(0,8,0,0));
-        container.addView(selectedCount,margin(0,4,0,0));
-        filterSummary=UiStyles.text(this,"All stages · All issues · Fewest reels first",11,0xFF555555,false);
+        filterSummary = UiStyles.text(this,filterSummaryText(),11,0xFF555555,false);
         container.addView(filterSummary,margin(0,4,0,0));
+        container.addView(selectedCount,margin(0,10,0,0));
+        runAnalysis = UiStyles.button(this, "Run analysis", v -> startSelectedAnalysis(), true);
+        container.addView(runAnalysis, margin(0,6,0,0));
+        refreshSelectionControls();
         profileList = new LinearLayout(this);
         profileList.setOrientation(LinearLayout.VERTICAL);
         container.addView(profileList, margin(0, 10, 0, 0));
         return container;
     }
 
-    private LinearLayout buildReelMode() {
-        LinearLayout container = new LinearLayout(this);
-        container.setOrientation(LinearLayout.VERTICAL);
-        container.addView(spacer(20));
-        container.addView(UiStyles.utility(this, "PENDING REELS"));
-        LinearLayout queueRow = new LinearLayout(this);queueRow.setGravity(Gravity.CENTER_VERTICAL);
-        pendingCount = UiStyles.text(this, "No queue", 15, Color.BLACK, true);
-        queueRow.addView(pendingCount,new LinearLayout.LayoutParams(0,-2,1));
-        pendingStart = UiStyles.button(this, "RUN", v -> startPendingQueue(), true);queueRow.addView(pendingStart);
-        container.addView(queueRow,margin(0,10,0,0));
-        LinearLayout reelTools=new LinearLayout(this);reelTools.setOrientation(LinearLayout.HORIZONTAL);
-        reelTools.addView(compactAction("▣","Folder",v -> choosePendingQueue()),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
-        reelTools.addView(compactAction("◎","All",v -> {
-            runLoading("Selecting all reel URLs…", () -> {
-                PendingReelStore.selectProfiles(this, null);
-                return this::refreshPendingQueue;
-            });
-        }),new LinearLayout.LayoutParams(0,UiStyles.dp(this,62),1));
-        container.addView(reelTools,margin(0,8,0,0));
-        pendingProgress = UiStyles.text(this,"",12,0xFF555555,false);
-        container.addView(pendingProgress,margin(0,8,0,0));
-        return container;
-    }
     private View buildSavedReelsSection(){
         LinearLayout container=new LinearLayout(this);container.setOrientation(LinearLayout.VERTICAL);
         container.addView(UiStyles.button(this,"SAVED REEL RECORDS",v->{
@@ -336,18 +307,8 @@ public final class MainActivity extends Activity {
         container.addView(savedReelsSection);
         return container;
     }
-    private View compactAction(String icon,String label,View.OnClickListener action){
+    private View compactAction(String label,int drawable,View.OnClickListener action){
         LinearLayout item=new LinearLayout(this);item.setOrientation(LinearLayout.VERTICAL);item.setGravity(Gravity.CENTER);
-        int drawable;
-        switch(label){
-            case "Add":drawable=R.drawable.lucide_plus;break;
-            case "Results":drawable=R.drawable.lucide_list_checks;break;
-            case "Clear":drawable=R.drawable.lucide_x;break;
-            case "Filter":drawable=R.drawable.lucide_sliders_horizontal;break;
-            case "Run":drawable=R.drawable.lucide_play;break;
-            case "Folder":drawable=R.drawable.lucide_folder_open;break;
-            default:drawable=R.drawable.lucide_list;break;
-        }
         ImageView symbol=new ImageView(this);symbol.setImageResource(drawable);
         symbol.setContentDescription(null);
         item.addView(symbol,new LinearLayout.LayoutParams(UiStyles.dp(this,22),UiStyles.dp(this,22)));
@@ -357,77 +318,20 @@ public final class MainActivity extends Activity {
         if(ripple.resourceId!=0)item.setBackgroundResource(ripple.resourceId);
         return item;
     }
-    private void showProfileActions(){
-        showChoiceSheet(selectedProfiles.size()+" selected profiles",
-                java.util.Arrays.asList("Run profile details","Count reel grids (optional)","Analyze selected accounts","Run reel URLs","Retry failed/partial URLs"),
-                java.util.Arrays.asList(this::startSelectedProfiles,this::startSelectedCounts,this::startSelectedAnalysis,this::startSelectedReels,this::retrySelectedReels));
-    }
-    private void retrySelectedReels(){
-        if(selectedProfiles.isEmpty()){android.widget.Toast.makeText(this,"Select profiles first",android.widget.Toast.LENGTH_LONG).show();return;}
-        List<String> selected = new ArrayList<>(selectedProfiles);
-        runLoading("Preparing failed URLs for retry…", () -> {
-            int reset = PendingReelStore.retrySelected(this, selected);
-            return () -> {
-                android.widget.Toast.makeText(this,reset+" reel URLs ready to retry; previous captures kept",android.widget.Toast.LENGTH_LONG).show();
-                refreshScreen();
-            };
-        });
-    }
-
-    private void refreshPendingQueue() {
-        final long request = ++pendingRefresh;
-        runLoading("Updating reel queue…", () -> {
-            PendingReels queue = null;
-            String error = null;
-            boolean runnable = false;
-            try {
-                queue = PendingReelStore.read(this);
-                runnable = PendingReelStore.nextRunnable(this, queue) != null;
-            } catch (Exception failure) { error = failure.getMessage(); }
-            final PendingReels result = queue;
-            final String problem = error;
-            final boolean canRun = runnable;
-            final String progress = PendingReelStore.progress(this);
-            final boolean connected = SharedReelDocuments.folder(this) != null;
-            return () -> {
-                if (!screenVisible || request != pendingRefresh || isDestroyed() || pendingCount == null) return;
-                if (result != null) {
-                    pendingCount.setText((result.reels.length() - result.done()) + " pending / " + result.reels.length() + " total" +
-                            (result.document.optJSONArray("active_profiles") == null ? "" : " - selected profiles only"));
-                    pendingStart.setEnabled(canRun);
-                    pendingProgress.setText(progress);
-                    reelModeContainer.setVisibility(result.reels.length() == 0 ? View.GONE : View.VISIBLE);
-                } else {
-                    pendingCount.setText(connected ? "Queue unavailable" : "No queue");
-                    pendingStart.setEnabled(false);
-                    pendingProgress.setText(connected ? problem : "");
-                }
-                pendingProgress.setVisibility(TextUtils.isEmpty(pendingProgress.getText()) ? View.GONE : View.VISIBLE);
-            };
-        });
-    }
-    private void choosePendingQueue() {
+    private void chooseWorkspace() {
         Intent intent=new Intent(Intent.ACTION_OPEN_DOCUMENT_TREE);
         intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION|Intent.FLAG_GRANT_WRITE_URI_PERMISSION|Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION);
         if(Build.VERSION.SDK_INT>=26)intent.putExtra("android.provider.extra.INITIAL_URI",android.net.Uri.parse("content://com.android.externalstorage.documents/document/primary%3ADocuments%2Fdedgram"));
-        startActivityForResult(intent,PICK_PENDING_REELS);
+        startActivityForResult(intent,PICK_WORKSPACE);
     }
     @Override protected void onActivityResult(int request,int result,Intent data) {
         super.onActivityResult(request,result,data);
-        if (result != RESULT_OK || data == null || data.getData() == null) {
-            if (request == PICK_PENDING_REELS) startAfterFolder = false;
-            return;
-        }
+        if (result != RESULT_OK || data == null || data.getData() == null) return;
         android.net.Uri uri = data.getData();
-        if (request == PICK_PENDING_REELS) {
+        if (request == PICK_WORKSPACE) {
             runLoading("Connecting your workspace…", () -> {
                 SharedReelDocuments.choose(this, uri);
-                return () -> {
-                    boolean start = startAfterFolder;
-                    startAfterFolder = false;
-                    refreshScreen();
-                    if (start) startPendingQueue();
-                };
+                return this::refreshScreen;
             });
         } else if (request == IMPORT_DISCOVERED_REELS || request == IMPORT_PROFILE_CATALOG) {
             runLoading(request == IMPORT_PROFILE_CATALOG ? "Importing profiles…" : "Importing reel URLs…", () -> {
@@ -455,17 +359,17 @@ public final class MainActivity extends Activity {
         }
     }
     private void chooseDiscoveredReels(){
-        if(SharedReelDocuments.folder(this)==null){choosePendingQueue();android.widget.Toast.makeText(this,"Connect the folder, then import again",android.widget.Toast.LENGTH_LONG).show();return;}
+        if(SharedReelDocuments.folder(this)==null){chooseWorkspace();android.widget.Toast.makeText(this,"Connect the folder, then import again",android.widget.Toast.LENGTH_LONG).show();return;}
         Intent intent=new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("application/json").addCategory(Intent.CATEGORY_OPENABLE);
         startActivityForResult(intent,IMPORT_DISCOVERED_REELS);
     }
     private void chooseProfileCatalog(){
-        if(SharedReelDocuments.folder(this)==null){choosePendingQueue();android.widget.Toast.makeText(this,"Connect the folder, then import again",android.widget.Toast.LENGTH_LONG).show();return;}
+        if(SharedReelDocuments.folder(this)==null){chooseWorkspace();android.widget.Toast.makeText(this,"Connect the folder, then import again",android.widget.Toast.LENGTH_LONG).show();return;}
         Intent intent=new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("application/json").addCategory(Intent.CATEGORY_OPENABLE);
         startActivityForResult(intent,IMPORT_PROFILE_CATALOG);
     }
     private void showAddProfiles(){
-        if(SharedReelDocuments.folder(this)==null){choosePendingQueue();android.widget.Toast.makeText(this,"Connect the folder, then add profiles",android.widget.Toast.LENGTH_LONG).show();return;}
+        if(SharedReelDocuments.folder(this)==null){chooseWorkspace();android.widget.Toast.makeText(this,"Connect the folder, then add profiles",android.widget.Toast.LENGTH_LONG).show();return;}
         android.app.Dialog dialog=new android.app.Dialog(this);
         LinearLayout sheet=new LinearLayout(this);sheet.setOrientation(LinearLayout.VERTICAL);
         sheet.setPadding(UiStyles.dp(this,24),UiStyles.dp(this,25),UiStyles.dp(this,24),UiStyles.dp(this,28));
@@ -572,7 +476,7 @@ public final class MainActivity extends Activity {
 
     private void showAddReelUrls(Profile profile) {
         if (SharedReelDocuments.folder(this) == null) {
-            choosePendingQueue();
+            chooseWorkspace();
             android.widget.Toast.makeText(this,"Connect the folder, then add reel URLs",android.widget.Toast.LENGTH_LONG).show();
             return;
         }
@@ -581,7 +485,7 @@ public final class MainActivity extends Activity {
         int padding = UiStyles.dp(this, 24);
         content.setPadding(padding, padding, padding, padding);
         content.addView(UiStyles.text(this,
-                "Paste reel links for @" + profile.username + ", one per line. Then select this profile and choose Run reel URLs from Run.",
+                "Paste reel links for @" + profile.username + ", one per line, to save them with this profile.",
                 14, UiStyles.MUTED, false));
         EditText input = new EditText(this);
         input.setHint("https://www.instagram.com/reel/…/");
@@ -657,19 +561,6 @@ public final class MainActivity extends Activity {
             window.setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);
         }
     }
-    private void startPendingQueue() {
-        if (SharedReelDocuments.folder(this) == null) { startAfterFolder = true; choosePendingQueue(); return; }
-        ProfileAccessibilityService.stopCapture();
-        runLoading("Preparing reel collection…", () -> {
-            if (PendingReelStore.nextRunnable(this, PendingReelStore.read(this)) == null)
-                return () -> android.widget.Toast.makeText(this,"No pending reel URLs to run",android.widget.Toast.LENGTH_LONG).show();
-            ProfileAccessibilityService.prepareCaptureSession(this);
-            PendingReelStore.arm(this);
-            PendingReelStore.progress(this,"Waiting for accessibility permission; Instagram will open the first pending URL automatically");
-            return () -> startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
-        });
-    }
-
     private void updateKeyboardState(ScrollView scroll, boolean nowVisible) {
         if (nowVisible == keyboardVisible) return;
         keyboardVisible = nowVisible;
@@ -781,7 +672,6 @@ public final class MainActivity extends Activity {
                 updateHeaderCount();
                 refreshCaptureStatus();
                 renderProfiles();
-                refreshPendingQueue();
                 if (savedReelsSection.getVisibility() == View.VISIBLE) renderReels(reels);
             };
         });
@@ -805,13 +695,10 @@ public final class MainActivity extends Activity {
         ScrollView scroll=new ScrollView(this);
         LinearLayout content=new LinearLayout(this);content.setOrientation(LinearLayout.VERTICAL);
         int padding=UiStyles.dp(this,20);content.setPadding(padding,padding,padding,padding);scroll.addView(content);
-        information(content,"Capture session","Choose a run from dedgram to prepare the selected profiles or reel URLs and open Android Accessibility settings. The Capture session switch also opens settings and lets you stop an active session. Enable dedgram there within 2 minutes, then return to Instagram within 60 seconds if it does not open automatically. The switch reflects Android's actual accessibility state; opening settings alone does not turn capture on. Turn the switch off to stop capture and disable access. If Android cannot stop it directly, the switch opens settings so you can disable it there.\n\nCapture stops when you leave Instagram, lock the phone, press Stop in the queue overlay, or reach 30 minutes. Return to dedgram to start another session. Payment apps such as Google Pay may block payments while accessibility is enabled. Stop capture and verify the switch is off before making payments.");
+        information(content,"Capture session","Choose Run analysis to prepare the selected profiles and open Android Accessibility settings. The Capture session switch also opens settings and lets you stop an active session. Enable dedgram there within 2 minutes, then return to Instagram within 60 seconds if it does not open automatically. The switch reflects Android's actual accessibility state; opening settings alone does not turn capture on. Turn the switch off to stop capture and disable access. If Android cannot stop it directly, the switch opens settings so you can disable it there.\n\nCapture stops when you leave Instagram, lock the phone, press Stop in the progress panel, or reach 30 minutes. Return to dedgram to start another session. Payment apps such as Google Pay may block payments while accessibility is enabled. Stop capture and verify the switch is off before making payments.");
 
-        information(content,"Profiles","Add profiles or import a profile catalog, select the profiles in dedgram, then choose Run → Run profile details. Enable accessibility when prompted. The app opens each profile, expands the bio, captures counts and the visible profile picture, opens About this account and, if needed, Former usernames, and saves the result automatically. Keep Instagram open until the run finishes. Usernames are deduplicated and existing records keep their first-saved time.");
-        information(content,"Complete analysis","Select profiles in dedgram and choose Run → Analyze selected accounts. Enable accessibility when prompted. The app opens each account, saves its profile details, opens the Reels tab and captures reel details and clean links automatically. Keep Instagram open; use the progress panel’s Stop button to pause. Saved reels and checkpoints survive interruption. A confirmed total requires a verified end of the account’s reels. Resume checks new reels from the top. Once a URL matches a successful saved capture, the app finds the remaining consecutive complete captures in saved order, scrolls past them without copying intermediate URLs and verifies the last skipped reel against the saved exit URL. Only after the exit matches is that whole block reused. New or incomplete reels receive full captures. A mismatched or unreadable exit stops that profile, saves a Resume verification failed issue and continues to the next account in the batch. The progress panel shows skipping and exit verification. A successful saved profile is reused after verifying the account header. Resume keeps the original saved observation times; use Run profile details when you want to refresh profile data. Leaving Instagram, locking the phone, an access gate, rate limit or the 30-minute session limit stops the run.");
-        information(content,"Reels","Expand a saved profile and choose Add reels to paste one or more reel URLs for that account. You can also import discovered reel URLs. Select the profile and choose Run → Run reel URLs, or use the reel queue’s Run button. Enable accessibility when prompted; the app opens the URLs and captures their caption, displayed posting date, likes, comments, reposts, shares, saves and plays automatically. Fields are recorded independently, and unavailable fields retain errors. Saved results include an Open reel action. Profile and reel capture actions are started inside dedgram; there is no floating action menu.");
+        information(content,"Complete analysis","Select profiles in dedgram and choose Run analysis. The app opens each eligible profile, captures profile details when needed, and scrolls through its Reels tab. It reuses complete saved captures after verifying their identity and retries incomplete reels. Saved observations and checkpoints survive interruption. A confirmed total requires a verified end of the reel list. An unreadable or mismatched resume checkpoint stops that profile and the batch continues with the next account. Press Stop in the progress panel to pause. Leaving Instagram, locking the phone, an access gate, rate limit or the 30-minute session limit stops the run.");
         information(content,"Reading saved results","Each profile and reel starts as a compact entry bar. Tap its bar to expand or collapse the full saved details. Entries work independently, and each choice is remembered across searches, tab changes and reopening the app. An exclamation mark keeps capture failures visible even when collapsed.\n\nNot shown means the verified Instagram UI did not expose the value; missing values are unknown, never zero. Failed fields show the actual extraction error. Rounded counts are labeled. Captured, finished and first-saved times use the phone's local timezone.\n\nShow saved header reveals the profile's original header text. A failed refresh can show the previous successful capture separately, so older values are not confused with the latest attempt. Capture and storage failures also appear in Instagram's status banner.");
-        information(content,"Pending reel queue","Import reel URLs from your laptop into the selected profiles, then run the saved URL queue. Each result is saved in its profile document before the next URL opens. Failed or partial results can be selected for retry; previous capture data is kept. A rate limit stops the batch without retry.");
         information(content,"Storage and privacy","Profile details are stored in Documents/dedgram/profiles/ and account reel URLs, captures and checkpoints in Documents/dedgram/reels/. Storage metadata is in system/, and captures without an account are in unattributed/. Writes are verified; older copies are not kept. These files remain visible after app uninstall. Profile capture saves the bio and a PNG crop of the visible avatar. The temporary full screenshot is discarded; the app does not collect other apps' text, screenshots or direct messages. Avatar capture requires Android 11 or newer. Catalog viewing needs no capture permission.");
         android.app.Dialog dialog=new android.app.Dialog(this);
         LinearLayout sheet=new LinearLayout(this);sheet.setOrientation(LinearLayout.VERTICAL);
@@ -874,18 +761,17 @@ public final class MainActivity extends Activity {
     private void renderProfiles() {
         if (profileList == null) return;
         profileList.removeAllViews();
+        refreshSelectionControls();
+        filterSummary.setText(filterSummaryText());
         if (loadedProfiles.isEmpty()) {
             if (profileCount != null) profileCount.setText("0 PROFILES");
             profileList.addView(buildEmptyState());
             return;
         }
 
-        String query=normalizeSearchQuery(searchInput==null?"":searchInput.getText().toString().trim().toLowerCase(Locale.ROOT));
-        List<Profile> matches=filteredProfiles();
-        if(filterSummary!=null)filterSummary.setText((workFilter?"Unfinished work":analysisReadyFilter?"Account analysis ready":countNeededFilter?"Reel count missing":stageFilter==null?"All work":stageLabel(stageFilter))+" · "+(issueFilter==null?"All issues":issueLabel(issueFilter))+" · "+orderLabel());
-
+        List<Profile> matches = filteredProfiles();
         if (profileCount != null) {
-            if (query.isEmpty()&&stageFilter==null&&!analysisReadyFilter&&!countNeededFilter&&issueFilter==null) {
+            if (!incompleteOnly && searchQuery().isEmpty()) {
                 profileCount.setText(loadedProfiles.size() + (loadedProfiles.size() == 1 ? " PROFILE" : " PROFILES"));
             } else {
                 profileCount.setText(matches.size() + (matches.size() == 1 ? " MATCH" : " MATCHES"));
@@ -895,12 +781,11 @@ public final class MainActivity extends Activity {
             profileList.addView(buildNoMatchesState());
             return;
         }
-        if(selectedCount!=null)selectedCount.setText(selectedProfiles.size()+" SELECTED");
         for (Profile profile : matches.subList(0, Math.min(matches.size(), visibleProfileLimit))) {
             LinearLayout line=new LinearLayout(this);line.setOrientation(LinearLayout.HORIZONTAL);line.setGravity(Gravity.TOP);
             CheckBox select=new CheckBox(this);select.setChecked(selectedProfiles.contains(profile.normalizedUsername));
             select.setContentDescription("Select @"+profile.username);
-            select.setOnCheckedChangeListener((button,checked)->{if(checked)selectedProfiles.add(profile.normalizedUsername);else selectedProfiles.remove(profile.normalizedUsername);persistSelection();selectedCount.setText(selectedProfiles.size()+" SELECTED");});
+            select.setOnCheckedChangeListener((button,checked)->{if(checked)selectedProfiles.add(profile.normalizedUsername);else selectedProfiles.remove(profile.normalizedUsername);persistSelection();refreshSelectionControls();});
             LinearLayout.LayoutParams checkParams=new LinearLayout.LayoutParams(-2,-2);
             checkParams.topMargin=UiStyles.dp(this,22);
             line.addView(select,checkParams);
@@ -926,96 +811,59 @@ public final class MainActivity extends Activity {
         persistSelection();
         renderProfiles();
     }
-    private List<Profile> filteredProfiles(){
-        String query=normalizeSearchQuery(searchInput==null?"":searchInput.getText().toString().trim().toLowerCase(Locale.ROOT));
-        List<Profile> result=new ArrayList<>();
-        for(Profile profile:loadedProfiles){
-            ProfileWorkflowState state=ProfileWorkflowState.of(profile,catalogQueue);
-            if(workFilter&&stageFilter==null&&(state.stage==ProfileWorkflowState.Stage.COMPLETE||state.stage==ProfileWorkflowState.Stage.EXCLUDED))continue;
-            if(stageFilter!=null&&state.stage!=stageFilter)continue;
-            if(stageFilter==null&&analysisReadyFilter&&(state.stage==ProfileWorkflowState.Stage.PROFILE||state.stage==ProfileWorkflowState.Stage.COMPLETE||state.stage==ProfileWorkflowState.Stage.EXCLUDED))continue;
-            if(countNeededFilter&&(state.reelCount>=0||state.stage==ProfileWorkflowState.Stage.PROFILE||!state.canRunInBatch()))continue;
-            if(issueFilter!=null&&state.issue!=issueFilter)continue;
-            String searchable=("@"+profile.username+" "+profile.normalizedUsername+" instagram.com/"+profile.normalizedUsername+"/").toLowerCase(Locale.ROOT);
-            if(query.isEmpty()||searchable.contains(query))result.add(profile);
-        }
-        result.sort((a,b)->{
-            if(orderMode==0)return a.normalizedUsername.compareTo(b.normalizedUsername);
-            int ac=savedReelCount(a),bc=savedReelCount(b);
-            if(ac==bc)return a.normalizedUsername.compareTo(b.normalizedUsername);
-            if(ac==Integer.MAX_VALUE)return 1;if(bc==Integer.MAX_VALUE)return -1;
-            return orderMode==2?Integer.compare(bc,ac):Integer.compare(ac,bc);
-        });
-        return result;
+    private void refreshSelectionControls() {
+        selectedCount.setText(selectedProfiles.size() + " SELECTED");
+        runAnalysis.setEnabled(!selectedProfiles.isEmpty());
     }
-    private String stageLabel(ProfileWorkflowState.Stage stage){
-        switch(stage){case PROFILE:return "Profile details pending";case GRID_COUNT:return "Ready for reel analysis";
-            case REEL_URLS:return "URL inventory incomplete";case REEL_DETAILS:return "Reel details pending";
-            case COMPLETE:return "Complete";default:return "Excluded";}
+
+    private List<Profile> filteredProfiles() {
+        String query = searchQuery();
+        List<Profile> matches = new ArrayList<>();
+        Map<Profile, Date> datesAdded = new HashMap<>();
+        for (Profile profile : loadedProfiles) {
+            String searchable = ("@" + profile.username + " " + profile.normalizedUsername
+                    + " instagram.com/" + profile.normalizedUsername + "/").toLowerCase(Locale.ROOT);
+            if (!searchable.contains(query)) continue;
+            if (incompleteOnly && !ProfileWorkflowState.of(profile, catalogQueue).canRunInBatch()) continue;
+            matches.add(profile);
+            datesAdded.put(profile, ProfileDetailsView.parseSavedDate(profile.firstSeenAt));
+        }
+        Comparator<Date> dateOrder = newestFirst ? Comparator.reverseOrder() : Comparator.naturalOrder();
+        matches.sort(Comparator.comparing((Profile profile) -> datesAdded.get(profile), Comparator.nullsLast(dateOrder))
+                .thenComparing(profile -> profile.normalizedUsername));
+        return matches;
     }
-    private String issueLabel(ProfileWorkflowState.Issue issue){
-        switch(issue){case PROFILE_FAILED:return "Profile failed";case GRID_FAILED:return "Grid failed";
-            case REEL_FAILED:return "Reel failed/partial";case RESUME_FAILED:return "Resume verification failed";case MANUAL_REVIEW:return "Manual review";
-            case ACCOUNT_UNAVAILABLE:return "Account unavailable";default:return "No issue";}
+
+    private String searchQuery() {
+        return normalizeSearchQuery(searchInput.getText().toString().toLowerCase(Locale.ROOT));
     }
-    private String orderLabel(){return orderMode==0?"Username A-Z":orderMode==2?"Most reels first":"Fewest reels first";}
-    private void showCatalogFilters(){
-        List<String> labels=new ArrayList<>();List<Runnable> actions=new ArrayList<>();
-        labels.add("Work · All ("+loadedProfiles.size()+")");actions.add(()->{stageFilter=null;analysisReadyFilter=false;countNeededFilter=false;});
-        actions.set(0,()->{workFilter=false;stageFilter=null;analysisReadyFilter=false;countNeededFilter=false;});
-        int ready=0,counts=0;
-        for(Profile profile:loadedProfiles){ProfileWorkflowState state=ProfileWorkflowState.of(profile,catalogQueue);
-            if(state.stage!=ProfileWorkflowState.Stage.PROFILE&&state.stage!=ProfileWorkflowState.Stage.COMPLETE&&state.stage!=ProfileWorkflowState.Stage.EXCLUDED)ready++;
-            if(state.reelCount<0&&state.stage!=ProfileWorkflowState.Stage.PROFILE&&state.canRunInBatch())counts++;
-        }
-        labels.add("Work · Ready for account reel analysis ("+ready+")");
-        actions.add(()->{stageFilter=null;analysisReadyFilter=true;countNeededFilter=false;});
-        labels.add("Work · Reel count missing ("+counts+")");
-        actions.add(()->{stageFilter=null;analysisReadyFilter=false;countNeededFilter=true;});
-        for(ProfileWorkflowState.Stage stage:ProfileWorkflowState.Stage.values()){
-            int count=0;for(Profile profile:loadedProfiles)if(ProfileWorkflowState.of(profile,catalogQueue).stage==stage)count++;
-            labels.add("Work · "+stageLabel(stage)+" ("+count+")");actions.add(()->{stageFilter=stage;analysisReadyFilter=false;countNeededFilter=false;});
-        }
-        labels.add("Issue · All");actions.add(()->issueFilter=null);
-        for(ProfileWorkflowState.Issue issue:ProfileWorkflowState.Issue.values()){
-            int count=0;for(Profile profile:loadedProfiles)if(ProfileWorkflowState.of(profile,catalogQueue).issue==issue)count++;
-            labels.add("Issue · "+issueLabel(issue)+" ("+count+")");actions.add(()->issueFilter=issue);
-        }
-        for(int mode=0;mode<3;mode++){
-            final int selected=mode;String name=mode==0?"Username A-Z":mode==1?"Fewest reels first":"Most reels first";
-            labels.add("Order · "+name);actions.add(()->orderMode=selected);
-        }
-        List<Runnable> wrapped=new ArrayList<>();
-        for(Runnable action:actions)wrapped.add(()->{action.run();renderProfiles();});
-        showChoiceSheet("Filter profiles",labels,wrapped);
+
+    private String filterSummaryText() {
+        return (incompleteOnly ? "Incomplete only" : "All profiles") + " · "
+                + (newestFirst ? "Newest added first" : "Oldest added first");
     }
+
+    private void showCatalogFilters() {
+        List<String> labels = java.util.Arrays.asList(
+                "All profiles", "Incomplete only", "Newest added first", "Oldest added first");
+        List<Runnable> actions = java.util.Arrays.asList(
+                () -> { incompleteOnly = false; applyCatalogFilters(); },
+                () -> { incompleteOnly = true; applyCatalogFilters(); },
+                () -> { newestFirst = true; applyCatalogFilters(); },
+                () -> { newestFirst = false; applyCatalogFilters(); });
+        showChoiceSheet("Filter profiles", labels, actions);
+    }
+
+    private void applyCatalogFilters() {
+        visibleProfileLimit = 80;
+        renderProfiles();
+    }
+
     private void persistSelection(){getSharedPreferences("catalog_selection",0).edit().putString("usernames",TextUtils.join(",",selectedProfiles)).apply();}
-    private void startSelectedReels(){
-        if(selectedProfiles.isEmpty()){android.widget.Toast.makeText(this,"Select profiles first",android.widget.Toast.LENGTH_LONG).show();return;}
-        List<Profile> sorted=new ArrayList<>();
-        for(Profile profile:loadedProfiles)if(isSelectedForBatch(profile))sorted.add(profile);
-        sorted.sort((a,b)->{int ca=savedReelCount(a),cb=savedReelCount(b);return ca==cb?a.normalizedUsername.compareTo(b.normalizedUsername):Integer.compare(ca,cb);});
-        List<String> owners=new ArrayList<>();for(Profile profile:sorted)owners.add(profile.normalizedUsername);
-        runLoading("Selecting reel URLs…", () -> {
-            PendingReelStore.selectProfiles(this, owners);
-            return this::startPendingQueue;
-        });
-    }
-    private void startSelectedProfiles(){
-        List<String> owners=new ArrayList<>();
-        for(Profile profile:loadedProfiles)if(isSelectedForBatch(profile))owners.add(profile.normalizedUsername);
-        if(owners.isEmpty()){android.widget.Toast.makeText(this,"Select active profiles first",android.widget.Toast.LENGTH_LONG).show();return;}
-        ProfileAccessibilityService.stopCapture();
-        runLoading("Preparing profile capture…", () -> {
-            ProfileAccessibilityService.prepareCaptureSession(this);
-            ProfileBatchRunner.arm(this,owners);
-            return () -> startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
-        });
-    }
     private void startSelectedAnalysis(){
         List<Profile> selected=new ArrayList<>();
         for(Profile profile:loadedProfiles)if(isSelectedForBatch(profile))selected.add(profile);
-        if(selected.isEmpty()){android.widget.Toast.makeText(this,"Select active profiles first",android.widget.Toast.LENGTH_LONG).show();return;}
+        if(selected.isEmpty()){android.widget.Toast.makeText(this,"Select incomplete profiles first",android.widget.Toast.LENGTH_LONG).show();return;}
         // Known counts are useful for scheduling, never a prerequisite for capture.
         selected.sort((a,b)->{
             int ca=savedReelCount(a),cb=savedReelCount(b);
@@ -1026,18 +874,6 @@ public final class MainActivity extends Activity {
         runLoading("Preparing account analysis…", () -> {
             ProfileAccessibilityService.prepareCaptureSession(this);
             DirectAnalysisBatchRunner.arm(this,owners);
-            return () -> startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
-        });
-    }
-    private void startSelectedCounts(){
-        List<String> owners=new ArrayList<>();
-        for(Profile profile:loadedProfiles)if(isSelectedForBatch(profile)&&
-                ("complete".equals(profile.details.optString("capture_status"))||profile.details.optJSONObject("desktop_profile")!=null))owners.add(profile.normalizedUsername);
-        if(owners.isEmpty()){android.widget.Toast.makeText(this,"Select profiles with saved profile details first",android.widget.Toast.LENGTH_LONG).show();return;}
-        ProfileAccessibilityService.stopCapture();
-        runLoading("Preparing reel counts…", () -> {
-            ProfileAccessibilityService.prepareCaptureSession(this);
-            GridCountBatchRunner.arm(this,owners);
             return () -> startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
         });
     }

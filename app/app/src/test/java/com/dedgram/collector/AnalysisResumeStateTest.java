@@ -43,6 +43,16 @@ public class AnalysisResumeStateTest {
         java.util.List<Reel> block=resume.blockFrom(first.url,"owner");
         assertEquals(Arrays.asList(first,second,third),block);
     }
+    @Test public void afterFailedBoundarySavedReelsAreReusedIndividually() throws Exception {
+        Profile profile = profile();
+        profile.details.put("complete_analysis", new JSONObject().put("resume_error",
+                new JSONObject().put("kind", "exit_url_mismatch")));
+        Reel first = reel("FIRST"), second = reel("SECOND");
+        AnalysisResumeState resume = new AnalysisResumeState("owner", profile, Arrays.asList(first,second));
+        assertTrue(resume.blockFrom(first.url,"owner").isEmpty());
+        assertSame(first, resume.reusable(first.url,"owner"));
+        assertSame(second, resume.reusable(second.url,"owner"));
+    }
     @Test public void onlyExactVerifiedUrlAndOwnerCanReuseCompleteRecord() {
         Reel saved = reel("ONE");
         AnalysisResumeState resume = new AnalysisResumeState("owner", profile(), Arrays.asList(saved));

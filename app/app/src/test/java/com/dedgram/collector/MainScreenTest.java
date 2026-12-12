@@ -38,7 +38,7 @@ public class MainScreenTest {
         assertSame(text(root,"BOT SCRAPER").getParent(),info.getParent());
         Dialog dialog=ShadowDialog.getLatestDialog();assertTrue(dialog.isShowing());
         assertNotNull(text(dialog.getWindow().getDecorView(),"Storage and privacy"));
-        assertNotNull(text(dialog.getWindow().getDecorView(),"Pending reel queue"));
+        assertNotNull(text(dialog.getWindow().getDecorView(),"Complete analysis"));
         assertNotNull(text(dialog.getWindow().getDecorView(),"Capture session"));
     }
     @Test public void enablingRequestsSettingsAndDoesNotPretendAccessIsAlreadyOn(){
@@ -70,16 +70,31 @@ public class MainScreenTest {
         android.widget.EditText search=ReflectionHelpers.getField(activity,"searchInput");search.setText("one");
         assertEquals("2 PROFILES / 3 REELS",header.getText().toString());
     }
-    @Test public void selectResultsUsesStageAndSearchTogether()throws Exception{
-        Profile pending=new Profile("pending","pending","1");
-        Profile details=new Profile("details","details","2",new org.json.JSONObject("{\"capture_status\":\"complete\"}"));
-        Profile other=new Profile("other","other","3");
-        ReflectionHelpers.setField(activity,"loadedProfiles",java.util.Arrays.asList(pending,details,other));
-        ReflectionHelpers.setField(activity,"stageFilter",ProfileWorkflowState.Stage.PROFILE);
-        android.widget.EditText search=ReflectionHelpers.getField(activity,"searchInput");search.setText("pending");
+    @Test public void selectResultsCombinesSearchAndIncompleteFilter() throws Exception {
+        Profile pending = new Profile("pending_one", "pending_one", "1");
+        Profile complete = new Profile("pending_two", "pending_two", "2",
+                new org.json.JSONObject("{\"capture_status\":\"complete\",\"reels_count\":0}"));
+        Profile excluded = new Profile("pending_three", "pending_three", "3",
+                new org.json.JSONObject("{\"excluded_from_collection\":true}"));
+        Profile other = new Profile("other", "other", "4");
+        ReflectionHelpers.setField(activity,"loadedProfiles",java.util.Arrays.asList(pending,complete,excluded,other));
+        android.widget.EditText search = ReflectionHelpers.getField(activity,"searchInput");
+        search.setText("HTTPS://WWW.INSTAGRAM.COM/pending");
         ReflectionHelpers.callInstanceMethod(activity,"selectMatches");
         java.util.Set<?> selected=ReflectionHelpers.getField(activity,"selectedProfiles");
-        assertEquals(1,selected.size());assertTrue(selected.contains("pending"));
+        assertEquals(java.util.Collections.singleton("pending_one"),selected);
+    }
+
+    @Test public void dateOrderUsesFirstSavedTimestampAcrossCatalogFormats() {
+        Profile older = new Profile("old_iso", "old_iso", "2026-10-17T12:23:18.464890Z");
+        Profile newer = new Profile("new_epoch", "new_epoch", "1792258317047");
+        Profile missing = new Profile("missing_date", "missing_date", "");
+        ReflectionHelpers.setField(activity, "loadedProfiles", java.util.Arrays.asList(older,missing,newer));
+        assertEquals(java.util.Arrays.asList(newer,older,missing), ReflectionHelpers.callInstanceMethod(activity,"filteredProfiles"));
+        description(activity.getWindow().getDecorView(), "Filter").performClick();
+        View sheet = ShadowDialog.getLatestDialog().getWindow().getDecorView();
+        ((View) text(sheet,"Oldest added first").getParent()).performClick();
+        assertEquals(java.util.Arrays.asList(older,newer,missing), ReflectionHelpers.callInstanceMethod(activity,"filteredProfiles"));
     }
     @Test public void infoIconDoesNotIncreaseHeaderHeightOrMoveVersionAndCounts(){
         View root=activity.getWindow().getDecorView();
@@ -94,12 +109,25 @@ public class MainScreenTest {
         header.measure(width,View.MeasureSpec.UNSPECIFIED);header.layout(0,0,header.getMeasuredWidth(),header.getMeasuredHeight());
         assertEquals(height,header.getMeasuredHeight());assertEquals(versionTop,header.getChildAt(1).getTop());
     }
-    @Test public void runMenuContainsAppDrivenProfileAnalysisAndReelActions() {
-        ReflectionHelpers.callInstanceMethod(activity,"showProfileActions");
-        View root = ShadowDialog.getLatestDialog().getWindow().getDecorView();
-        assertNotNull(text(root,"Run profile details"));
-        assertNotNull(text(root,"Analyze selected accounts"));
-        assertNotNull(text(root,"Run reel URLs"));
+    @Test public void runAnalysisStartsTheDirectBatchForEligibleSelectedProfiles() throws Exception {
+        Profile pending = new Profile("pending", "pending", "1");
+        Profile excluded = new Profile("excluded", "excluded", "2",
+                new org.json.JSONObject("{\"account_status\":\"unavailable\"}"));
+        ReflectionHelpers.setField(activity, "loadedProfiles", java.util.Arrays.asList(pending, excluded));
+        java.util.Set<String> selected = ReflectionHelpers.getField(activity, "selectedProfiles");
+        View root = activity.getWindow().getDecorView();
+        TextView run = text(root, "RUN ANALYSIS");
+        assertFalse(run.isEnabled());
+        assertNull(text(root, "RUN"));
+        selected.add("pending");
+        selected.add("excluded");
+        ReflectionHelpers.callInstanceMethod(activity,"renderProfiles");
+        assertTrue(run.performClick());
+        java.util.concurrent.ExecutorService executor = ReflectionHelpers.getField(activity, "catalogExecutor");
+        executor.submit(() -> {}).get(5, java.util.concurrent.TimeUnit.SECONDS);
+        shadowOf(android.os.Looper.getMainLooper()).idle();
+        assertEquals(Settings.ACTION_ACCESSIBILITY_SETTINGS, shadowOf(activity).getNextStartedActivity().getAction());
+        assertEquals("[\"pending\"]", activity.getSharedPreferences("direct_analysis_batch", 0).getString("selected", ""));
     }
     @Test public void profileDetailsProvideAddReelsAction() {
         Profile profile = new Profile("owner", "owner", "1");

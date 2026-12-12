@@ -32,7 +32,7 @@ The public showcase focuses on collected reel research. Profile post counts rema
 
 ## 1. Capture profiles on Android
 
-Connect the exact `Documents/dedgram` folder in the app, select profiles and choose a Run action for profile details, reel counts, account analysis, or imported reel URLs. Enable the temporary accessibility session when prompted. Capture stops when you leave Instagram, lock the phone, press Stop, or reach 30 minutes. Verify capture is OFF before using payment apps; see the [Google Pay compatibility issue](app/issues/2026-10-31-google-pay-payments-blocked/README.md).
+Connect the exact `Documents/dedgram` folder in the app, select profiles and choose **Run analysis** to capture missing profile details and resume reel collection from each profile’s Reels tab. Enable the temporary accessibility session when prompted. Capture stops when you leave Instagram, lock the phone, press Stop, or reach 30 minutes. Verify capture is OFF before using payment apps; see the [Google Pay compatibility issue](app/issues/2026-10-31-google-pay-payments-blocked/README.md).
 
 The phone's durable workspace uses one profile document and one reel document per account:
 

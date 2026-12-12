@@ -4,7 +4,7 @@ dedgram is a native Android companion for collecting Instagram profile details a
 
 ## Current workflow
 
-The app has one profile-centered workspace. Connect the exact `Documents/dedgram` folder, import a profile catalog or discovered reel URLs, or add profiles in the app. Filter profiles by collection state or issue, select the matching results, and run profile details, an optional reel-count scan, direct account reel analysis, or an imported-URL reel queue. The direct account scan can follow profile capture without a reel count or imported URLs; known counts only determine batch order. A failed or partial URL result can be selected for retry without deleting its previous capture. An Instagram rate limit ends the active batch without retry.
+Connect the existing `Documents/dedgram` folder, add profiles or import a catalog, and select the profiles you want to analyze. Search by username or profile URL, switch between all profiles and incomplete profiles, and sort by date added. **Run analysis** captures missing profile details, opens each profile’s Reels tab, reuses verified complete captures, and retries failed or partial reels during the scan. Complete, blocked and excluded profiles are skipped. An Instagram rate limit ends the active batch.
 
 Each account has a profile-details JSON under `Documents/dedgram/profiles/` and a reel-data JSON under `Documents/dedgram/reels/`. The app verifies writes and does not retain older copies. See [pipeline storage design](PIPELINE_STORAGE_DESIGN.md). The sections below document earlier 3.0.0 and 2.x behavior where they mention separate tabs or shared files.
 
@@ -16,7 +16,7 @@ Caption, metrics, Share/Copy link and pre-scroll steps now inspect visible acces
 
 Regression coverage includes fresh profiles, new reels around saved complete blocks, partial captures splitting reusable blocks, position changes, counter changes, growing loaded inventories and rate-limit batch termination. All 202 unit tests and an optimized build pass. The changes have not been verified in a new live phone run; the connected phone was left untouched during this work.
 
-## Current release: 3.1.12
+## 3.1.12 profile workspace and link capture
 
 The profile workspace defaults to unfinished work. Profiles explicitly reported unavailable by Instagram are excluded from subsequent collection while earlier data remains saved. Filters can expose excluded and completed accounts when needed.
 
@@ -26,20 +26,20 @@ Version 3.1.10's optimized preview APK passed all 194 unit tests and was install
 
 ## Resume interrupted account analysis
 
-Select an unfinished account and choose **Run → Analyze selected accounts** again. A successful saved profile is reused after checking the visible account header. New reels at the top are captured normally. When a copied URL matches a successful saved capture, the app finds the remaining consecutive complete captures in saved order, including that entry reel. It scrolls through the block without copying intermediate URLs, then copies the exit reel’s URL and compares it with the expected saved exit. After a match it resumes full capture at the next unsaved or incomplete reel.
+Select an unfinished account and choose **Run analysis** again. A successful saved profile is reused after checking the visible account header. New reels at the top are captured normally. When a copied URL matches a successful saved capture, the app finds the remaining consecutive complete captures in saved order, including that entry reel. It scrolls through the block without copying intermediate URLs, then copies the exit reel’s URL and compares it with the expected saved exit. After a match it resumes full capture at the next unsaved or incomplete reel.
 
 For example: one new reel followed by ten saved reels means URL copies at reels 1, 2 and 11, then normal collection from reel 12. A saved block of 100 reels needs only its entry and exit URL checks. Incomplete or missing saved captures break the block and require full capture. Saved order uses the previous checkpoint’s ordered shortcodes, then remaining records in capture-time order for older/partial checkpoints.
 
-An exit mismatch, unreadable exit or missing exit stops that account and records **Resume verification failed**, including expected/observed URLs where available. The batch continues to the next account. Saved reel payloads and their original observation times are preserved. Rate-limit and session safeguards still stop the overall run when required.
+An exit mismatch, unreadable exit or missing exit stops that account and records **Resume verification failed**, including expected/observed URLs where available. The batch continues to the next account. On the next run, each saved reel in that account is verified individually before reuse. Saved reel payloads and their original observation times are preserved. Rate-limit and session safeguards still stop the overall run when required.
 
-Intermediate coverage is accepted only after the exit matches. Stopping midway does not confirm those skipped positions. Checkpoints retain separate `url_verified_positions`, `boundary_skipped_positions`, `resume_blocks` and `resume_error` fields; `pending_resume` describes an unfinished skip. Matching endpoints assumes the saved order between them; intermediate URLs are intentionally not individually verified. A confirmed total still requires covered positions and stable terminal collection evidence. **Run profile details** remains available for fresh profile observations.
+Intermediate coverage is accepted only after the exit matches. Stopping midway does not confirm those skipped positions. Checkpoints retain separate `url_verified_positions`, `boundary_skipped_positions`, `resume_blocks` and `resume_error` fields; `pending_resume` describes an unfinished skip. Matching endpoints assumes the saved order between them; intermediate URLs are intentionally not individually verified. A confirmed total still requires covered positions and stable terminal collection evidence.
 
 ## Current features
 
 - The header identifies dedgram as **BOT SCRAPER** and shows total saved profiles and reels beneath the version number, independently of the selected catalog or search filter.
 - The **ⓘ** icon sits beside **BOT SCRAPER**. Profiles and reels start as compact, single-line bars; tap any bar to reveal or hide its complete details independently. Expansion choices persist across searches, tab changes and app restarts. Failed captures retain an exclamation indicator while collapsed. Detail views and avatar decoding are deferred until expansion.
 - The info glyph is sized to the subtitle, with an expanded touch area that does not increase the header height or move the version/count block.
-- The main screen contains a right-aligned **Capture session** switch, catalog tabs, collection actions and saved results. Tap the header's **ⓘ** icon once for all setup, collection, queue, availability, storage and privacy information.
+- The main screen has a **Capture session** switch, the profile workspace, and saved reel records. The header information button opens setup, capture, storage, and privacy guidance.
 - Turning the session switch on opens Android Accessibility settings for a fresh start request. Its checked state follows actual accessibility enablement. Turning it off stops capture and disables access; if the service cannot be reached, Android settings opens for manual disablement.
 
 - Capture is a temporary session: start it from dedgram, enable access within two minutes, then open Instagram within 60 seconds of enabling access; leaving Instagram, locking the phone, pressing Stop, or reaching 30 minutes disables accessibility completely.
@@ -51,14 +51,12 @@ Intermediate coverage is accepted only after the exit matches. Stopping midway d
 - Runs show progress, saved results, and explicit capture or save errors.
 - Profile capture refreshes existing records without duplicating their usernames.
 - Capture and save failures retain their toast/status messages.
-- The main app shows the actual Android accessibility enablement status and provides a complete Stop control in both catalog modes.
+- The main app shows the actual Android accessibility state. You can stop through the Capture session switch or the analysis progress panel.
 - The saved-profile catalog displays the username and its derived Instagram profile URL.
 - Search matches usernames, `@username`, and Instagram profile URLs. It shows match counts and a no-match state.
 - The search field has keyboard-aware insets: results stay above the keyboard, the catalog remains scrollable while the keyboard is open, and the previous scroll position is restored when it closes.
 - The catalog has a fixed-height search field with spacing from the section heading and no decorative empty-state bar.
-- Select profiles in the workspace and use Run for profile details, account analysis, reel counts or queued reel URLs.
-- The Profile action captures profile details, including About this account, independently of reel collection.
-- Expand a saved profile and choose Add reels to paste reel URLs, then select the profile and choose Run → Run reel URLs. Analyze selected accounts performs complete account analysis.
+- **Run analysis** starts a profile-based run for the selection. The app captures profile details including About this account when needed, then traverses the account’s Reels tab.
 - Reel capture reads likes, comments, reposts, shares, saves, posted date, and UTF-8 caption text from the active reel.
 - Reel capture uses Instagram's semantic likes-button action to open **Likes and plays** and reads the plays value there. If Instagram exposes no clickable control, it records an error instead of injecting a screen tap.
 - Reel fields are saved independently with a `value` and `error`, so an unreadable field is never silently omitted.
@@ -66,7 +64,7 @@ Intermediate coverage is accepted only after the exit matches. Stopping midway d
 ## Capture setup
 
 1. Open dedgram and connect `Documents/dedgram`. Add profiles or import a profile catalog.
-2. Select profiles and open **Run**. Choose **Run profile details** or **Analyze selected accounts**. For individual reels, expand a profile, choose **Add reels**, paste its URLs, then select that profile and choose **Run reel URLs**.
+2. Select profiles and tap **Run analysis**.
 3. Enable **dedgram profile and reel capture** in the Android accessibility settings opened by the run, within two minutes. Instagram opens automatically for the selected task.
 4. Keep Instagram open while the run collects data. Its progress panel provides a dedicated **Stop** button.
 5. When finished, leave Instagram or stop capture from dedgram. The **Capture session** switch reflects Android's actual accessibility state. Return to dedgram to prepare another run.
@@ -91,9 +89,9 @@ The service captures only when the active accessibility root belongs to Instagra
 
 Version 2.6.1 confines About-page scrolling to its visible content container. Instagram's outer navigation pager is never used to inspect account fields; short About pages need no scroll. Invisible screens cannot supply profile selectors or receive capture actions. The copied-link focus window allows six seconds for Android/Instagram animations while still requiring a fresh clipboard timestamp.
 
-Choose **Analyze selected accounts** from dedgram’s Run menu. The run opens the profile, captures its details, opens that account's Reels tab, returns a previously scrolled grid toward its beginning, opens the first reel, then repeatedly invokes the existing full reel capture and pages forward using Instagram's accessibility actions. Displayed ordering is retained, including pinned items. No production coordinate gestures are used.
+Choose **Run analysis**. The run opens the profile, captures its details when needed, opens that account’s Reels tab, returns a previously scrolled grid toward its beginning, and pages through the reels in their displayed order using Instagram’s accessibility actions.
 
-The progress panel shows the account, saved records and reused/fresh capture counts; its dedicated Stop button ends the capture session. Profile, individual-reel, pending-queue and complete-analysis workflows are serialized. A changed owner, ad interruption, access gate, save failure, unknown navigation state or unsupported next action stops the analysis with partial progress. Previous valid reel records remain saved and are updated by canonical shortcode on a later run. A later run starts at the first reel and reuses saved blocks after checking their entry and exit URLs, as described above.
+The progress panel shows the account, saved records and reused/fresh capture counts; its dedicated Stop button ends the capture session. A changed owner, ad interruption, access gate, save failure, unknown navigation state or unsupported next action stops the analysis with partial progress. Previous valid reel records remain saved and are updated by canonical shortcode on a later run. A later run starts at the first reel and reuses saved blocks after checking their entry and exit URLs, as described above.
 
 Each accepted reel is saved durably before incrementing the count. `profiles.json` stores `complete_analysis` checkpoints with `captured_count`, unique `captured_shortcodes`, `visited_positions`, field-error count, status, phase and timestamps. For example, stopping while reel 8 is being processed after seven successful saves retains seven records and a partial count of seven. The current unfinished reel is not counted. Closing Instagram, locking the phone, Stop and the existing 30-minute session deadline all preserve partial state.
 
@@ -179,7 +177,7 @@ Instagram can change its UI structure and accessibility labels. If the profile h
 
 The app cannot guarantee fields Instagram does not expose. In particular, some reels expose no share/repost/save count, and ordinary FYP accessibility nodes may expose no reel URL/shortcode. Those captures do not gain a fabricated link or count. Exact shortcode matching remains unavailable in that case; timestamp-based record identity prevents overwriting a different reel.
 
-## Pending reel queue (2.4.0)
+## Historical pending reel queue (2.4.0)
 
 Put a UTF-8 JSON document at `Documents/dedgram/pending_reels.json`. See [`pending_reels.example.json`](pending_reels.example.json). Use an object containing a `reels` array; each entry has an Instagram reel `url` and initially `status: null`. `expected_account` is recommended so a changed account or unrelated screen cannot silently supply a queued result. A top-level array is also accepted. Duplicate canonical URLs, invalid destinations and unsupported statuses are rejected before the run. Additional entry and document metadata is preserved.
 

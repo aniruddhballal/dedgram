@@ -151,17 +151,24 @@ public final class ProfileDetailsView {
     }
 
     static String dateTime(String value) {
-        if(value==null || value.isEmpty())return "Not captured";
+        if (value == null || value.isEmpty()) return "Not captured";
+        Date date = parseSavedDate(value);
+        return date == null ? value : DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.MEDIUM).format(date);
+    }
+
+    static Date parseSavedDate(String value) {
+        if (value == null || value.isEmpty()) return null;
         try {
-            Date date;
-            if(value.matches("[0-9]+"))date=new Date(Long.parseLong(value));
-            else {
-                String normalized=value.replaceFirst("(\\.[0-9]{3})[0-9]+Z$","$1Z");
-                SimpleDateFormat parser=new SimpleDateFormat(normalized.contains(".")?"yyyy-MM-dd'T'HH:mm:ss.SSS'Z'":"yyyy-MM-dd'T'HH:mm:ss'Z'",Locale.US);
-                parser.setTimeZone(TimeZone.getTimeZone("UTC"));parser.setLenient(false);date=parser.parse(normalized);
-            }
-            return DateFormat.getDateTimeInstance(DateFormat.MEDIUM,DateFormat.MEDIUM).format(date);
-        }catch(Exception error){return value;}
+            if (value.matches("[0-9]+")) return new Date(Long.parseLong(value));
+            String normalized = value.replaceFirst("(\\.[0-9]{3})[0-9]+Z$", "$1Z");
+            SimpleDateFormat parser = new SimpleDateFormat(normalized.contains(".")
+                    ? "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'" : "yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.US);
+            parser.setTimeZone(TimeZone.getTimeZone("UTC"));
+            parser.setLenient(false);
+            return parser.parse(normalized);
+        } catch (java.text.ParseException | NumberFormatException error) {
+            return null;
+        }
     }
 
     private static void expandable(Context context,LinearLayout content,String label,String value) {

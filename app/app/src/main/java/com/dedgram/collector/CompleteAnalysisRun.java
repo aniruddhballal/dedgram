@@ -32,7 +32,10 @@ public final class CompleteAnalysisRun {
             positions.add(position);
             if(urlVerified)urlVerifiedPositions.add(position);else boundarySkippedPositions.add(position);
         }
-        boolean added=codes.add(code);savedCodes.add(code);if(added && reel.hasErrors())fieldErrors++;return added;
+        boolean added = codes.add(code);
+        savedCodes.add(code);
+        if (added && !"collected".equals(PendingReels.outcome(reel))) fieldErrors++;
+        return added;
     }
     public boolean covers(int count,int last){
         if(count<=0 || last!=count-1 || positions.size()!=count)return false;

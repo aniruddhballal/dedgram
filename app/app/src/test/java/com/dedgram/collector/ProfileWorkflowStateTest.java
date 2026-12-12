@@ -56,4 +56,26 @@ public class ProfileWorkflowStateTest {
         assertEquals(-1,ProfileWorkflowState.of(captured,queue("collected",null)).reelCount);
         assertTrue(ProfileWorkflowState.of(captured,null).canRunInBatch());
     }
+
+    @Test public void aVerifiedTotalWithIncompleteCaptureStillNeedsAnalysis() throws Exception {
+        Profile partial = profile("{\"capture_status\":\"complete\",\"reels_count\":2,"
+                + "\"complete_analysis\":{\"status\":\"partial\",\"scan_complete\":true,\"total_reels\":2,\"reels_with_errors\":1}}");
+        assertTrue(ProfileWorkflowState.of(partial,queue("collected","collected")).canRunInBatch());
+        assertTrue(ProfileWorkflowState.of(partial,null).canRunInBatch());
+    }
+
+    @Test public void completedDirectAnalysisAndBlockedProfilesAreIneligible() throws Exception {
+        Profile complete = profile("{\"complete_analysis\":{\"status\":\"complete\",\"scan_complete\":true,"
+                + "\"profile_complete\":true,\"total_reels\":2,\"reels_with_errors\":0}}");
+        assertEquals(ProfileWorkflowState.Stage.COMPLETE, ProfileWorkflowState.of(complete,null).stage);
+        Profile blocked = profile("{\"desktop_workflow\":{\"run_status\":\"blocked\"}}");
+        assertEquals(ProfileWorkflowState.Stage.EXCLUDED, ProfileWorkflowState.of(blocked,null).stage);
+    }
+
+    @Test public void oldCompletionWithAPartialVisitedReelCanRetry() throws Exception {
+        Profile old = profile("{\"capture_status\":\"complete\",\"complete_analysis\":{\"status\":\"complete\","
+                + "\"scan_complete\":true,\"profile_complete\":true,\"total_reels\":1,\"captured_shortcodes\":[\"CODE0\"]}}");
+        assertTrue(ProfileWorkflowState.of(old,queue("partial")).canRunInBatch());
+        assertFalse(ProfileWorkflowState.of(old,queue("collected","partial")).canRunInBatch());
+    }
 }

@@ -18,6 +18,7 @@ final class AnalysisResumeState {
     final Set<String> savedCodes = new LinkedHashSet<>();
     private final Map<String, Reel> saved = new LinkedHashMap<>();
     private final List<String> orderedUrls = new ArrayList<>();
+    private final boolean verifySavedReelsIndividually;
 
     AnalysisResumeState(String username, Profile profile, List<Reel> reels) {
         this.username = ProfileStore.normalizeUsername(username);
@@ -35,6 +36,7 @@ final class AnalysisResumeState {
         // The last traversal order takes precedence over insertion order in imported inventories.
         Set<String> ordered = new LinkedHashSet<>();
         JSONObject checkpoint = profile == null ? null : profile.details.optJSONObject("complete_analysis");
+        verifySavedReelsIndividually = checkpoint != null && checkpoint.optJSONObject("resume_error") != null;
         JSONArray codes = checkpoint == null ? null : checkpoint.optJSONArray("captured_shortcodes");
         if (codes != null) for (int i = 0; i < codes.length(); i++) {
             String code = codes.optString(i);
@@ -59,7 +61,8 @@ final class AnalysisResumeState {
     /** Includes the entry reel; never crosses a missing or incomplete saved capture. */
     List<Reel> blockFrom(String entryUrl, String owner) {
         List<Reel> result = new ArrayList<>();
-        if (!username.equals(ProfileStore.normalizeUsername(owner))) return result;
+        // A failed boundary check makes the saved order unreliable on the next run.
+        if (verifySavedReelsIndividually || !username.equals(ProfileStore.normalizeUsername(owner))) return result;
         int start = orderedUrls.indexOf(entryUrl);
         if (start < 0) return result;
         for (int i = start; i < orderedUrls.size(); i++) {
