@@ -71,13 +71,12 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .availability-stat-strip, .metric-note { display: none; }
 .combined-stats { display: grid; }
 .summary-face { display: flex; flex-direction: column; align-items: start; }
-.summary-face .summary-ratio { font: inherit; font-size: clamp(19px, 2.15vw, 30px); letter-spacing: inherit; white-space: nowrap; }
 .summary-card-control, .summary-card-hint { display: none; }
 .combined-stats-heading { grid-column: 1 / -1; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 2px; }
 .combined-stats-heading h2 { margin: 7px 0 2px; font-size: 22px; font-weight: 740; letter-spacing: -.03em; }
 .combined-stats-heading p { margin: 0; color: var(--muted); font-size: 12px; }
 .country-explorer { display: block; margin: 68px 0 40px; scroll-margin-top: 90px; }
-.overview-jump, .mobile-table-toggle, .mobile-stat-toggle { display: none; }
+.overview-jump, .mobile-table-toggle { display: none; }
 .overview-grid .overview-reels-panel { grid-column: 1 / -1; }
 .country-map-panel { min-width: 0; border-top: 2px solid #000; padding-top: 16px; }
 .country-map-panel .section-head { margin-bottom: 18px; }
@@ -375,9 +374,7 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
     border: 1px solid var(--line);
     background: #f6f6f3;
   }
-  .combined-stats.has-card-controls.is-preview > .summary-card:nth-child(n+8) { display: none; }
   .summary-card > .summary-face, .summary-card > .summary-description { grid-area: 1 / 1; }
-  .summary-face .summary-ratio { font-size: clamp(19px, 5.9vw, 29px); }
   .has-card-controls .summary-card:not(.is-revealed) > .summary-description,
   .has-card-controls .summary-card.is-revealed > .summary-face { visibility: hidden; }
   .combined-stats.has-card-controls > .summary-card.is-revealed { background: #fff; }
@@ -392,7 +389,6 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
     background: transparent;
     cursor: pointer;
   }
-  .mobile-stat-toggle { display: flex; grid-column: 1 / -1; margin: 0 0 10px; background: #fff; cursor: pointer; }
   .secondary-stats > div { flex-basis: 50%; }
   .availability-stat-strip > div { flex-basis: 50%; }
   .overview-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; margin: 30px 0; }

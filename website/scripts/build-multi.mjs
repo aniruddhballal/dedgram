@@ -653,7 +653,7 @@ const collectedMetricsHtml = `<section class="stat-strip overview-stat-strip sec
   collectedMetricCard('COMPLETED ANALYSIS', `${fmt(availableAnalyzedProfiles)}/${fmt(overview.availableProfiles)}`, 'Available profiles with complete reel coverage', 'profiles'),
   collectedMetricCard('AVAILABLE PROFILES', `${fmt(overview.availableProfiles)}/${fmt(overview.publicRecords)}`, 'Active profiles; excluded and historical records omitted'),
   collectedMetricCard('REELS DISCOVERED', fmt(overview.reelUrls), `${fmt(overview.reelDiscoveryProfileCount)} profiles with saved reel URL inventories`),
-  collectedMetricCard('REELS ANALYZED', `<span class="summary-ratio">${fmt(overview.reelDetails)}/${fmt(overview.reelUrls)}</span>`, 'Analyzed or resolved reels out of all discovered reels'),
+  collectedMetricCard('REELS ANALYZED', fmt(overview.reelDetails), 'Reels with complete analysis or a resolved status'),
   collectedMetricCard('COUNTRIES REPRESENTED', fmt(tableTotals.countries), `${fmt(tableTotals.countryCoverage)} profiles with a shared country`),
   collectedMetricCard('INSTAGRAM POSTS', fmt(tableTotals.posts.value), `${fmt(tableTotals.posts.covered)} profiles with saved counts`),
   collectedMetricCard('TOTAL FOLLOWERS', profileTotalMetric(tableTotals.followers, 'Total followers'), `Sum of ${fmt(tableTotals.followers.covered)} saved follower counts`),

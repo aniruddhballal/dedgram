@@ -127,19 +127,6 @@ if (overviewStats) {
   hint.className = 'summary-card-hint';
   hint.textContent = 'Tap a card for details.';
   overviewStats.querySelector('.combined-stats-heading').append(hint);
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.className = 'button mobile-stat-toggle';
-  overviewStats.id = 'overview-totals';
-  button.setAttribute('aria-controls', overviewStats.id);
-  const update = (expanded) => {
-    overviewStats.classList.toggle('is-preview', !expanded);
-    button.setAttribute('aria-expanded', String(expanded));
-    button.textContent = expanded ? 'Show fewer totals' : 'Show all totals';
-  };
-  button.addEventListener('click', () => update(overviewStats.classList.contains('is-preview')));
-  update(false);
-  overviewStats.append(button);
 }
 document.querySelectorAll('.table-wrap > table').forEach((table, index) => {
   const headings = [...(table.tHead?.rows[0]?.cells || [])].map((cell) => cell.textContent.trim());
