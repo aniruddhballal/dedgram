@@ -558,17 +558,16 @@ const publicCatalogHtml = catalogHtmlForOutput
 
 const overviewBars = rows => rows.length ? rows.slice(0, 9).map(([name, count], index, visibleRows) => `<div class="bar-row"><div><span>${esc(name)}</span><strong>${fmt(count)}</strong></div><div class="bar-track"><span style="width:${Math.max(5, Math.round(count / Math.max(visibleRows[0][1], 1) * 100))}%"></span></div></div>`).join('') : '<p class="muted">No completed data yet.</p>';
 const bioStopWords = new Set('a an and are as at be been being but by can could did do does doing for from had has have he her here hers him his how i if in into is it its just me more most my no not of on or our ours she so some than that the their theirs them then there these they this those through to too us very was we were what when where which who will with you your yours all about account bio com contact dm follow followers http https instagram link official page www'.split(' '));
-const bioWordPattern = /[\p{L}\p{M}\p{N}]+(?:['’.-][\p{L}\p{M}\p{N}]+)*/gu;
-const bioWordsFor = bio => String(bio || '')
-  .replace(/https?:\/\/\S+|www\.\S+/gi, ' ')
-  .replace(/[@#][\p{L}\p{N}_.-]+/gu, ' ')
-  .match(bioWordPattern)?.map(word => word.toLocaleLowerCase())
-  .filter(word => word.length >= 3 && !bioStopWords.has(word) && !/^\d+$/.test(word)) || [];
-const bioWordRows = countValues(profileTableData.flatMap(({ profile }) => bioWordsFor(profile.bio))).slice(0, 20);
+const bioWordPattern = /https?:\/\/\S+|www\.\S+|[@#][\p{L}\p{N}_.-]+|[\p{L}\p{M}\p{N}]+(?:['’.-][\p{L}\p{M}\p{N}]+)*/gu;
+const bioWordsFor = (bio, omitCommon) => (String(bio || '').match(bioWordPattern) || [])
+  .map(word => word.toLocaleLowerCase())
+  .filter(word => !omitCommon || (!/^(?:https?:\/\/|www\.|[@#])/.test(word) && word.length >= 3 && !bioStopWords.has(word) && !/^\d+$/.test(word)));
+const bioWordRows = countValues(profileTableData.flatMap(({ profile }) => bioWordsFor(profile.bio, true))).slice(0, 20);
+const bioWordRowsAll = countValues(profileTableData.flatMap(({ profile }) => bioWordsFor(profile.bio, false))).slice(0, 20);
 const bioCount = profileTableData.filter(({ profile }) => typeof profile.bio === 'string' && profile.bio.trim()).length;
-const bioWordMax = bioWordRows[0]?.[1] || 1;
-const bioWordColumn = (rows, start) => rows.length ? rows.map(([word, count], index) => `<div class="bio-word-row"><span class="bio-word-rank">${String(index + 1 + start).padStart(2, '0')}</span><strong>${esc(word)}</strong><span class="bio-word-count">${fmt(count)}</span><div class="bar-track"><span style="width:${Math.max(5, Math.round(count / bioWordMax * 100))}%"></span></div></div>`).join('') : '<p class="muted">No saved bio words yet.</p>';
-const bioWordSection = `<section class="bio-word-section"><div class="section-head"><div><span class="overline">BIO LANGUAGE / TOP 20</span><h2>Most common words in profile bios</h2><p>Frequency across ${fmt(bioCount)} profiles with saved bios. Common filler words, links, mentions, and hashtags are omitted.</p></div></div><div class="bio-word-grid"><div class="bio-word-column">${bioWordColumn(bioWordRows.slice(0, 10), 0)}</div><div class="bio-word-column">${bioWordColumn(bioWordRows.slice(10, 20), 10)}</div></div></section>`;
+const bioWordColumn = (rows, start, maximum) => rows.length ? rows.map(([word, count], index) => `<div class="bio-word-row"><span class="bio-word-rank">${String(index + 1 + start).padStart(2, '0')}</span><strong>${esc(word)}</strong><span class="bio-word-count">${fmt(count)}</span><div class="bar-track"><span style="width:${Math.max(5, Math.round(count / Math.max(maximum, 1) * 100))}%"></span></div></div>`).join('') : '<p class="muted">No saved bio words yet.</p>';
+const bioWordGrid = rows => `<div class="bio-word-grid"><div class="bio-word-column">${bioWordColumn(rows.slice(0, 10), 0, rows[0]?.[1])}</div><div class="bio-word-column">${bioWordColumn(rows.slice(10, 20), 10, rows[0]?.[1])}</div></div>`;
+const bioWordSection = `<section class="bio-word-section"><div class="section-head"><div><span class="overline">BIO LANGUAGE / TOP 20</span><h2>Most common words in profile bios</h2><p data-bio-word-note>All words are included across ${fmt(bioCount)} profiles with saved bios, including common filler, links, mentions, and hashtags.</p><button class="bio-word-toggle" type="button" data-bio-word-toggle aria-pressed="false">Omit common filler, links, mentions &amp; hashtags</button></div></div><div data-bio-word-view="all">${bioWordGrid(bioWordRowsAll)}</div><div data-bio-word-view="filtered" hidden>${bioWordGrid(bioWordRows)}</div></section>`;
 const metricLabels = { profiles: 'Profiles', comments: 'Average comments / profile', likes: 'Average likes / profile', views: 'Average views / profile', comments_total: 'Total comments', likes_total: 'Total likes', views_total: 'Total views / plays' };
 const countryValue = (row, metric) => metric === 'profiles' ? row.profiles : metric.endsWith('_total') ? row[metric.replace('_total', '')] : row[metric] / Math.max(row.profiles, 1);
 const countryMapMarks = countryMetricRows.map((row) => {
