@@ -103,6 +103,30 @@ if (countryMetric) {
 const compactLayout = window.matchMedia('(max-width: 760px)');
 const overviewStats = document.querySelector('.combined-stats');
 if (overviewStats) {
+  overviewStats.querySelectorAll('.summary-card').forEach((card, index) => {
+    const title = card.querySelector('.summary-face span').textContent;
+    const value = card.querySelector('strong').textContent;
+    const description = card.querySelector('.summary-description');
+    const control = document.createElement('button');
+    control.type = 'button';
+    control.className = 'summary-card-control';
+    control.setAttribute('aria-label', `${title}, ${value}`);
+    description.id = `summary-description-${index}`;
+    control.setAttribute('aria-controls', description.id);
+    control.setAttribute('aria-expanded', 'false');
+    control.addEventListener('click', () => {
+      const revealed = card.classList.toggle('is-revealed');
+      control.setAttribute('aria-expanded', String(revealed));
+      if (revealed) control.setAttribute('aria-describedby', description.id);
+      else control.removeAttribute('aria-describedby');
+    });
+    card.append(control);
+  });
+  overviewStats.classList.add('has-card-controls');
+  const hint = document.createElement('p');
+  hint.className = 'summary-card-hint';
+  hint.textContent = 'Tap a card for details.';
+  overviewStats.querySelector('.combined-stats-heading').append(hint);
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'button mobile-stat-toggle';

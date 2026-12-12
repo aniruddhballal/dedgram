@@ -70,6 +70,8 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .overview-grid > .bio-word-section { grid-column: 1 / -1; }
 .availability-stat-strip, .metric-note { display: none; }
 .combined-stats { display: grid; }
+.summary-face { display: flex; flex-direction: column; align-items: start; }
+.summary-card-control, .summary-card-hint { display: none; }
 .combined-stats-heading { grid-column: 1 / -1; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 2px; }
 .combined-stats-heading h2 { margin: 7px 0 2px; font-size: 22px; font-weight: 740; letter-spacing: -.03em; }
 .combined-stats-heading p { margin: 0; color: var(--muted); font-size: 12px; }
@@ -360,7 +362,33 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
   .profile-context { grid-template-columns: minmax(0, 1fr); gap: 24px; margin-top: 28px; }
   .overview-stat-strip { grid-template-columns: 1fr 1fr; }
   .combined-stats > div:nth-child(even) { border-left: 0; padding-left: 0; }
-  .combined-stats.is-preview > div:nth-child(n+8) { display: none; }
+  .combined-stats.has-card-controls { gap: 8px; }
+  .combined-stats-heading .summary-card-hint { display: block; margin-top: 4px; }
+  .combined-stats.has-card-controls > .summary-card {
+    position: relative;
+    display: grid;
+    align-items: center;
+    min-height: 88px;
+    padding: 10px;
+    border: 1px solid var(--line);
+    background: #f6f6f3;
+  }
+  .combined-stats.has-card-controls.is-preview > .summary-card:nth-child(n+8) { display: none; }
+  .summary-card > .summary-face, .summary-card > .summary-description { grid-area: 1 / 1; }
+  .has-card-controls .summary-card:not(.is-revealed) > .summary-description,
+  .has-card-controls .summary-card.is-revealed > .summary-face { visibility: hidden; }
+  .combined-stats.has-card-controls > .summary-card.is-revealed { background: #fff; }
+  .summary-card-control {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
   .mobile-stat-toggle { display: flex; grid-column: 1 / -1; margin: 0 0 10px; background: #fff; cursor: pointer; }
   .secondary-stats > div { flex-basis: 50%; }
   .availability-stat-strip > div { flex-basis: 50%; }
