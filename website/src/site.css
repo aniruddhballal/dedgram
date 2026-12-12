@@ -67,6 +67,7 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .overview-grid { display: grid; grid-template-columns: minmax(250px, .35fr) minmax(0, .65fr); gap: 40px; margin: 68px 0 90px; }
 .overview-grid > .hashtag-panel { grid-column: 1; grid-row: 1; }
 .overview-grid > .timeline-section { grid-column: 2; grid-row: 1; margin: 0 0 90px; }
+.overview-grid > .bio-word-section { grid-column: 1 / -1; }
 .availability-stat-strip, .metric-note { display: none; }
 .combined-stats { display: grid; }
 .combined-stats-heading { grid-column: 1 / -1; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 2px; }
