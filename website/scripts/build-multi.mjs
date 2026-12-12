@@ -449,13 +449,19 @@ const knownCountry = (value) => typeof value === 'string' && Boolean(value.trim(
   && !/^(?:not shared|not shown|not available|unavailable|unknown|n\/?a|none|[-–—])$/i.test(value.trim());
 const countryRows = countValues(publishedSnapshotProfiles.map((username) => snapshotData.get(username).profile.account_based_in));
 const countryCentroids = { India:[77,22], 'United States':[-100,38], Canada:[-106,57], Mexico:[-102,23], Brazil:[-52,-10], Argentina:[-64,-34], Colombia:[-74,4], Peru:[-76,-10], Russia:[90,60], China:[104,35], Japan:[138,36], Uzbekistan:[64,41], Pakistan:[69,30], Bangladesh:[90,24], Indonesia:[117,-2], Australia:[134,-25], 'United Kingdom':[-3,55], France:[2,46], Germany:[10,51], Spain:[-4,40], Italy:[12,42], Turkey:[35,39], Egypt:[30,27], Nigeria:[8,9], 'South Africa':[24,-30], Kenya:[37,0], Ukraine:[32,49] };
+const countryMetricFields = ['comments', 'likes', 'views'];
 const countryMetricMap = new Map();
 for (const { profile, observations } of profileTableData) {
   const country = profile.account_based_in;
   if (!knownCountry(country)) continue;
-  const row = countryMetricMap.get(country) || { name: country, profiles: 0, comments: 0, likes: 0, views: 0 };
+  const row = countryMetricMap.get(country) || { name: country, profiles: 0, comments: 0, likes: 0, views: 0, coverage: { comments: 0, likes: 0, views: 0 } };
   row.profiles += 1;
-  for (const field of ['comments', 'likes', 'views']) row[field] += totalMetric(observations, field);
+  for (const field of countryMetricFields) {
+    const measured = measuredMetric(observations, field);
+    if (!measured.length) continue;
+    row.coverage[field] += 1;
+    row[field] += totalMetric(measured, field);
+  }
   countryMetricMap.set(country, row);
 }
 const countryMetricRows = [...countryMetricMap.values()].sort((a, b) => b.profiles - a.profiles || a.name.localeCompare(b.name));
@@ -464,12 +470,19 @@ const countryProfileRanks = new Map(countryMetricRows.map((row, index) => [row.n
 // aliases in the direction used by the map geometry (map name -> data name).
 const countryAliases = { 'united states of america': 'united states' };
 const countryMetricByName = new Map(countryMetricRows.map((row) => [row.name.toLowerCase(), row]));
-const countryMetricValue = (row, metric) => metric === 'profiles' ? row.profiles : metric.endsWith('_total') ? row[metric.replace('_total', '')] : row[metric] / Math.max(row.profiles, 1);
+const countryCoverage = Object.fromEntries(['profiles', ...countryMetricFields].map((metric) => [
+  metric, countryMetricRows.reduce((sum, row) => sum + (metric === 'profiles' ? row.profiles : row.coverage[metric]), 0)
+]));
+const countryCoverageAttrs = (coverage) => Object.entries(coverage)
+  .map(([metric, count]) => `data-${metric}-count="${count}"`).join(' ');
+const countryMetricAttrs = (row) => `data-profiles="${row.profiles}" ${countryCoverageAttrs(row.coverage)} ${countryMetricFields.map((field) =>
+  `data-${field}="${row[field] / Math.max(row.coverage[field], 1)}" data-${field}_total="${row[field]}"`
+).join(' ')}`;
 const countryLabelAnchors = { 'United States of America': [-100, 38] };
 const worldMapCountryPaths = worldFeatures.map((country) => {
   const name = country.properties?.name || '';
   const row = countryMetricByName.get(name.toLowerCase()) || countryMetricByName.get(countryAliases[name.toLowerCase()]);
-  const attrs = row ? `data-profiles="${row.profiles}" data-comments="${countryMetricValue(row, 'comments')}" data-likes="${countryMetricValue(row, 'likes')}" data-views="${countryMetricValue(row, 'views')}" data-comments_total="${countryMetricValue(row, 'comments_total')}" data-likes_total="${countryMetricValue(row, 'likes_total')}" data-views_total="${countryMetricValue(row, 'views_total')}"` : '';
+  const attrs = row ? countryMetricAttrs(row) : '';
   const [x, y] = countryLabelAnchors[name] ? worldProjection(countryLabelAnchors[name]) : worldPath.centroid(country);
   return `<path class="world-country${row ? ' map-country' : ''}" data-country="${esc(name)}" ${attrs} d="${worldPath(country)}"></path>${row ? `<text class="map-country-label" data-label-for="${esc(name)}" data-area="${worldPath.area(country).toFixed(1)}" x="${x.toFixed(1)}" y="${y.toFixed(1)}">#${countryProfileRanks.get(row.name) || ''}</text>` : ''}`;
 }).join('');
@@ -569,14 +582,13 @@ const bioWordColumn = (rows, start, maximum) => rows.length ? rows.map(([word, c
 const bioWordGrid = rows => `<div class="bio-word-grid"><div class="bio-word-column">${bioWordColumn(rows.slice(0, 10), 0, rows[0]?.[1])}</div><div class="bio-word-column">${bioWordColumn(rows.slice(10, 20), 10, rows[0]?.[1])}</div></div>`;
 const bioWordSection = `<section class="bio-word-section"><div class="section-head"><div><span class="overline">BIO LANGUAGE / TOP 20</span><h2>Most common words in profile bios</h2><p data-bio-word-note>All words are included across ${fmt(bioCount)} profiles with saved bios, including common filler, links, mentions, and hashtags.</p><button class="bio-word-toggle" type="button" data-bio-word-toggle aria-pressed="false">Omit common filler, links, mentions &amp; hashtags</button></div></div><div data-bio-word-view="all">${bioWordGrid(bioWordRowsAll)}</div><div data-bio-word-view="filtered" hidden>${bioWordGrid(bioWordRows)}</div></section>`;
 const metricLabels = { profiles: 'Profiles', comments: 'Average comments / profile', likes: 'Average likes / profile', views: 'Average views / profile', comments_total: 'Total comments', likes_total: 'Total likes', views_total: 'Total views / plays' };
-const countryValue = (row, metric) => metric === 'profiles' ? row.profiles : metric.endsWith('_total') ? row[metric.replace('_total', '')] : row[metric] / Math.max(row.profiles, 1);
 const countryMapMarks = countryMetricRows.map((row) => {
   const point = countryCentroids[row.name]; if (!point) return '';
   const x = 480 + point[0] * 2.05, y = 188 - point[1] * 1.65;
-  return `<g class="country-mark" data-country="${esc(row.name)}" tabindex="0" role="img" aria-label="${esc(row.name)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" data-profiles="${row.profiles}" data-comments="${countryValue(row, 'comments')}" data-likes="${countryValue(row, 'likes')}" data-views="${countryValue(row, 'views')}" data-comments_total="${countryValue(row, 'comments_total')}" data-likes_total="${countryValue(row, 'likes_total')}" data-views_total="${countryValue(row, 'views_total')}"></circle><text x="${x.toFixed(1)}" y="${(y - 11).toFixed(1)}">${esc(row.name)}</text></g>`;
+  return `<g class="country-mark" data-country="${esc(row.name)}" tabindex="0" role="img" aria-label="${esc(row.name)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" ${countryMetricAttrs(row)}></circle><text x="${x.toFixed(1)}" y="${(y - 11).toFixed(1)}">${esc(row.name)}</text></g>`;
 }).join('');
-const countryRankingRows = countryMetricRows.map((row, index) => `<div class="country-rank"${index >= 7 ? ' hidden' : ''} data-profiles="${row.profiles}" data-comments="${countryValue(row, 'comments')}" data-likes="${countryValue(row, 'likes')}" data-views="${countryValue(row, 'views')}" data-comments_total="${countryValue(row, 'comments_total')}" data-likes_total="${countryValue(row, 'likes_total')}" data-views_total="${countryValue(row, 'views_total')}"><div><span>${esc(row.name)}</span><strong class="country-rank-value"><span class="country-rank-number">${fmt(row.profiles)}</span> <small hidden>(${fmt(row.profiles)} ${row.profiles === 1 ? 'profile' : 'profiles'})</small></strong></div><div class="bar-track"><span></span></div></div>`).join('');
-const countryExplorer = `<section class="country-explorer" id="geography"><div class="country-map-panel"><div class="section-head"><div><span class="overline">PROFILE ORIGINS</span><h2>Where the profiles come from</h2></div></div><div class="world-map"><div class="map-sidebar"><label class="metric-select map-metric" for="country-metric">SHADE BY<select id="country-metric">${Object.entries(metricLabels).map(([value, label]) => `<option value="${value}">${label}</option>`).join('')}</select></label><aside class="country-ranking map-ranking"><span class="overline">PROFILE COMPARISON / TOP 7</span><h2 id="country-ranking-title">Profiles</h2>${countryRankingRows}<p class="rank-count-note" hidden>Numbers in parentheses are profile counts.</p></aside></div><div class="map-viewport"><svg id="country-map" viewBox="115 12 730 356" role="img" aria-label="World map showing profile origins"><g id="country-map-layer">${worldMapCountryPaths}${countryMapMarks}</g></svg><div class="map-toolbar" aria-label="Map controls"><button type="button" data-map-zoom="out" aria-label="Zoom out">−</button><button type="button" data-map-zoom="reset" aria-label="Reset map zoom">Reset</button><button type="button" data-map-zoom="in" aria-label="Zoom in">+</button></div></div></div><p class="panel-foot">Country fill intensity uses the selected metric. Hover or tap a country for its value. Locations without a stated origin are excluded.</p></div></section>`;
+const countryRankingRows = countryMetricRows.map((row, index) => `<div class="country-rank"${index >= 7 ? ' hidden' : ''} ${countryMetricAttrs(row)}><div><span>${esc(row.name)}</span><strong class="country-rank-value"><span class="country-rank-number">${fmt(row.profiles)}</span> <small hidden>(${fmt(row.profiles)} ${row.profiles === 1 ? 'profile' : 'profiles'})</small></strong></div><div class="bar-track"><span></span></div></div>`).join('');
+const countryExplorer = `<section class="country-explorer" id="geography"><div class="country-map-panel"><div class="section-head"><div><span class="overline">PROFILE ORIGINS</span><h2>Where the profiles come from</h2></div></div><div class="world-map"><div class="map-sidebar"><label class="metric-select map-metric" for="country-metric">SHADE BY<select id="country-metric">${Object.entries(metricLabels).map(([value, label]) => `<option value="${value}">${label}</option>`).join('')}</select></label><aside class="country-ranking map-ranking"><span class="overline">PROFILE COMPARISON / TOP 7</span><h2 id="country-ranking-title"><span>Profiles</span> <small id="country-ranking-coverage" ${countryCoverageAttrs(countryCoverage)}>${fmt(countryCoverage.profiles)} profiles</small></h2>${countryRankingRows}<p class="rank-count-note" hidden>Numbers in parentheses are profile counts for the selected metric.</p></aside></div><div class="map-viewport"><svg id="country-map" viewBox="115 12 730 356" role="img" aria-label="World map showing profile origins"><g id="country-map-layer">${worldMapCountryPaths}${countryMapMarks}</g></svg><div class="map-toolbar" aria-label="Map controls"><button type="button" data-map-zoom="out" aria-label="Zoom out">−</button><button type="button" data-map-zoom="reset" aria-label="Reset map zoom">Reset</button><button type="button" data-map-zoom="in" aria-label="Zoom in">+</button></div></div></div><p class="panel-foot">Country fill intensity uses the selected metric. Hover or tap a country for its value. Coverage includes profiles with a stated country and a saved value for the selected metric.</p></div></section>`;
 const overviewAccountRows = profileTableData.map(({ username, profile, discovery, items, observations }) => {
   const reels = discovery.reel.items || [];
   const details = items.filter((item) => item.kind === 'reel');

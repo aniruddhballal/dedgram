@@ -66,10 +66,14 @@ if (reelGrid) {
 }
 
 const countryMetric = document.querySelector('#country-metric');
+const countryProfileCount = (node, metric) => Number(metric === 'profiles'
+  ? node.dataset.profiles
+  : node.dataset[`${metric.replace(/_total$/, '')}Count`]) || 0;
 if (countryMetric) {
   const marks = [...document.querySelectorAll('.country-mark circle')];
   const rows = [...document.querySelectorAll('.country-rank')];
-  const title = document.querySelector('#country-ranking-title');
+  const title = document.querySelector('#country-ranking-title > span');
+  const coverage = document.querySelector('#country-ranking-coverage');
   const note = document.querySelector('.rank-count-note');
   const labels = { profiles: 'Profiles', comments: 'Average comments / profile', likes: 'Average likes / profile', views: 'Average views / profile', comments_total: 'Total comments', likes_total: 'Total likes', views_total: 'Total views / plays' };
   const format = (value) => new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 2 }).format(value);
@@ -82,19 +86,23 @@ if (countryMetric) {
       mark.setAttribute('r', String(5 + Math.sqrt(value / max) * 27));
       mark.parentElement.setAttribute('aria-label', `${mark.parentElement.dataset.country}: ${format(value)} ${labels[metric]}`);
     }
-    const ordered = [...rows].sort((a, b) => Number(b.dataset[metric]) - Number(a.dataset[metric]));
+    const ordered = rows.filter((row) => countryProfileCount(row, metric) > 0)
+      .sort((a, b) => Number(b.dataset[metric]) - Number(a.dataset[metric]));
+    for (const row of rows) row.hidden = true;
     for (const [index, row] of ordered.entries()) {
       const value = Number(row.dataset[metric] || 0);
       row.hidden = index >= 7;
       row.querySelector('.country-rank-number').textContent = format(value);
       const profileNote = row.querySelector('.country-rank-value small');
-      profileNote.textContent = `(${format(Number(row.dataset.profiles))})`;
+      profileNote.textContent = `(${countryProfileCount(row, metric).toLocaleString('en-IN')})`;
       profileNote.hidden = metric === 'profiles';
-      row.querySelector('.bar-track span').style.width = `${Math.max(5, value / max * 100)}%`;
+      row.querySelector('.bar-track span').style.width = `${value / max * 100}%`;
       row.parentElement.insertBefore(row, note);
     }
     note.hidden = metric === 'profiles';
     title.textContent = labels[metric];
+    const count = metric === 'profiles' ? Number(coverage.dataset.profilesCount) : countryProfileCount(coverage, metric);
+    coverage.textContent = `${count.toLocaleString('en-IN')} profile${count === 1 ? '' : 's'}`;
   };
   countryMetric.addEventListener('change', update);
   update();
@@ -221,8 +229,8 @@ if (countryMap && countryMapLayer) {
     const metric = metricControl?.value || 'profiles';
     const source = circle || mark;
     const value = Number(source.dataset[metric] || 0);
-    const profiles = Number(source.dataset.profiles || 0);
-    mapTooltip.textContent = `${mark.dataset.country}: ${new Intl.NumberFormat('en-IN', { notation: 'compact', maximumFractionDigits: 2 }).format(value)} ${metricLabels[metric]} · ${profiles} profile${profiles === 1 ? '' : 's'}`;
+    const profiles = countryProfileCount(source, metric);
+    mapTooltip.textContent = profiles === 0 ? `${mark.dataset.country}: No saved value for this metric` : `${mark.dataset.country}: ${new Intl.NumberFormat('en-IN', { notation: 'compact', maximumFractionDigits: 2 }).format(value)} ${metricLabels[metric]} · ${profiles} profile${profiles === 1 ? '' : 's'}`;
     const rect = mapFrame.getBoundingClientRect();
     const point = event?.clientX ? { x: event.clientX - rect.left, y: event.clientY - rect.top } : { x: rect.width / 2, y: rect.height / 2 };
     mapTooltip.hidden = false;

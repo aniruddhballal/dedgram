@@ -110,7 +110,9 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .map-tooltip { position: absolute; z-index: 4; max-width: min(220px, calc(100% - 16px)); padding: 9px 11px; background: #111; color: #fff; font-size: 12px; line-height: 1.35; pointer-events: none; }
 .country-ranking h2 { margin: 12px 0 22px; font-size: 30px; font-weight: 740; letter-spacing: -.04em; }
 .map-ranking { margin-top: 12px; }
-.map-ranking h2 { margin: 8px 0 20px; font-size: 24px; }
+.map-ranking h2 { display: flex; align-items: baseline; gap: 8px; margin: 8px 0 20px; font-size: 24px; }
+.map-ranking h2 small { flex: none; color: var(--muted); font-size: 11px; font-weight: 600; letter-spacing: 0; }
+.map-ranking .bar-track span { min-width: 0; }
 .map-ranking .country-rank { margin-bottom: 13px; }
 .map-ranking .country-rank:last-child { margin-bottom: 0; }
 .map-ranking .country-rank > div:first-child { gap: 6px; font-size: 11px; }
