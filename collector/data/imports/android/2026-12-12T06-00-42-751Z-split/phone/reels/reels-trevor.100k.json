@@ -1,0 +1,210 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgX-1_TpYV5\/",
+      "expected_account": "trevor.100k",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgX-1_TpYV5",
+        "url": "https:\/\/www.instagram.com\/reel\/DgX-1_TpYV5\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1796104369466,
+          "verified_at_epoch_ms": 1796104372007,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "trevor.100k",
+        "captured_at": "1796104367881",
+        "likes": {
+          "value": 95,
+          "error": null
+        },
+        "comments": {
+          "value": 3,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "The Likes and plays panel loaded, but its plays value was unreadable."
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 5,
+          "error": null
+        },
+        "date_posted": {
+          "value": "12 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "天上天下唯我独尊😈🔥\n\n俺が最強だからじゃない。最強だから俺なんだ💥\n\n目隠しを外した時、戦いはもう終わってる😤\n\n無下限の前では、誰も俺に触れることすら出来ない👁️\n\n教師？それも俺の強さの一部だ👑\n\nお前らが天井だと思ってる場所が、俺のスタートライン🔥\n\n六眼は伊達じゃない。見えるものが違うんだ💬\n\n#五条悟 #呪術廻戦 #最強 #天上天下唯我独尊 #無下限",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "12 hours ago",
+          "observed_at": "2026-12-01T05:52:55.114Z",
+          "observed_at_epoch_ms": 1796104375114,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1796104367881",
+      "updated_at": 1796104381654
+    }
+  ],
+  "unlinked_captures": [
+    {
+      "shortcode": "",
+      "url": "",
+      "url_error": "The visible Copy link control could not be activated.",
+      "url_observation": null,
+      "identity_source": "accessibility",
+      "retained_observations": null,
+      "metric_availability": {
+        "shares": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1796101148691,
+          "confirmed_at": 1796101155935,
+          "control_evidence": "visible_share_control_without_count_before_save",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "trevor.100k",
+      "captured_at": "1796101148648",
+      "likes": {
+        "value": 89,
+        "error": null
+      },
+      "comments": {
+        "value": 3,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 2846,
+        "error": null
+      },
+      "shares": {
+        "value": null,
+        "error": null
+      },
+      "reposts": {
+        "value": 3,
+        "error": null
+      },
+      "saves": {
+        "value": 5,
+        "error": null
+      },
+      "date_posted": {
+        "value": "11 hours ago",
+        "error": null
+      },
+      "caption": {
+        "value": "天上天下唯我独尊😈🔥\n\n俺が最強だからじゃない。最強だから俺なんだ💥\n\n目隠しを外した時、戦いはもう終わってる😤\n\n無下限の前では、誰も俺に触れることすら出来ない👁️\n\n教師？それも俺の強さの一部だ👑\n\nお前らが天井だと思ってる場所が、俺のスタートライン🔥\n\n六眼は伊達じゃない。見えるものが違うんだ💬\n\n#五条悟 #呪術廻戦 #最強 #天上天下唯我独尊 #無下限",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "11 hours ago",
+        "observed_at": "2026-12-01T04:59:15.266Z",
+        "observed_at_epoch_ms": 1796101155267,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    },
+    {
+      "shortcode": "",
+      "url": "",
+      "url_error": "The visible Copy link control could not be activated.",
+      "url_observation": null,
+      "identity_source": "accessibility",
+      "retained_observations": null,
+      "metric_availability": {
+        "shares": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1796101249557,
+          "confirmed_at": 1796101257233,
+          "control_evidence": "visible_share_control_without_count_before_save",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "trevor.100k",
+      "captured_at": "1796101249544",
+      "likes": {
+        "value": 89,
+        "error": null
+      },
+      "comments": {
+        "value": 3,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 2857,
+        "error": null
+      },
+      "shares": {
+        "value": null,
+        "error": null
+      },
+      "reposts": {
+        "value": 3,
+        "error": null
+      },
+      "saves": {
+        "value": 5,
+        "error": null
+      },
+      "date_posted": {
+        "value": "11 hours ago",
+        "error": null
+      },
+      "caption": {
+        "value": "天上天下唯我独尊😈🔥\n\n俺が最強だからじゃない。最強だから俺なんだ💥\n\n目隠しを外した時、戦いはもう終わってる😤\n\n無下限の前では、誰も俺に触れることすら出来ない👁️\n\n教師？それも俺の強さの一部だ👑\n\nお前らが天井だと思ってる場所が、俺のスタートライン🔥\n\n六眼は伊達じゃない。見えるものが違うんだ💬\n\n#五条悟 #呪術廻戦 #最強 #天上天下唯我独尊 #無下限",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "11 hours ago",
+        "observed_at": "2026-12-01T05:00:56.311Z",
+        "observed_at_epoch_ms": 1796101256311,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "unknown"
+    }
+  ]
+}
