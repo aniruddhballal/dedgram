@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.2.0 - One profile analysis action
+
+The Android catalog has one **Run analysis** action for selected profiles. It captures missing profile details, scrolls through the profile's Reels tab, reuses verified complete captures, and retries incomplete reels. The catalog supports username and URL search, date-added order in either direction, and an incomplete-only view. Partial analysis stays runnable even when the reel count is already verified.
+
+Validation passed for 207 Android unit tests, lint, and optimized preview assembly. The preview APK upgraded the connected phone from 3.1.18 to 3.2.0 in place. The shared workspace checksum matched before installation and after launch.
+
 ## 3.1.18 - Instant workspace resume
 
 Dedgram now restores a validated app-private workspace snapshot before touching the Documents provider. The full no-action loading state remains in place until profiles, reels, and queue data are ready, while subsequent launches avoid reopening hundreds of individual JSON documents. The snapshot is refreshed whenever Dedgram writes workspace data and is rejected when the connected workspace file layout changes.
