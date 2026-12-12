@@ -98,14 +98,6 @@ if (countryMetric) {
 
 const countryMap = document.querySelector('#country-map');
 const countryMapLayer = document.querySelector('#country-map-layer');
-const countryExplorer = document.querySelector('.country-explorer');
-const countryRanking = document.querySelector('.country-ranking');
-const overviewGrid = document.querySelector('.overview-grid');
-if (countryExplorer && countryRanking && overviewGrid) {
-  overviewGrid.prepend(countryRanking);
-  countryExplorer.classList.add('map-only');
-  countryRanking.classList.add('overview-panel');
-}
 if (countryMap && countryMapLayer) {
   let scale = 1, offsetX = 0, offsetY = 0, dragging = false, startX = 0, startY = 0;
   const mapFrame = countryMap.closest('.world-map');
@@ -118,6 +110,11 @@ if (countryMap && countryMapLayer) {
   const updateMapLabels = () => {
     const metric = metricControl?.value || 'profiles';
     const max = Math.max(...mapCountries.map((country) => Number(country.dataset[metric] || 0)), 1);
+    const rankedCountries = mapCountries
+      .filter((country) => Number(country.dataset[metric] || 0) > 0)
+      .sort((a, b) => Number(b.dataset[metric] || 0) - Number(a.dataset[metric] || 0)
+        || a.dataset.country.localeCompare(b.dataset.country));
+    const ranks = new Map(rankedCountries.map((country, index) => [country.dataset.country, index + 1]));
     const candidates = mapLabels.filter((label) => {
       const country = countryMapLayer.querySelector(`[data-country="${CSS.escape(label.dataset.labelFor)}"]`);
       return country && Number(country.dataset[metric] || 0) > 0 && Number(label.dataset.area || 0) * scale >= 700;
@@ -127,12 +124,13 @@ if (countryMap && countryMapLayer) {
     for (const label of candidates) {
       const x = Number(label.getAttribute('x')) * scale + offsetX;
       const y = Number(label.getAttribute('y')) * scale + offsetY;
+      const country = countryMapLayer.querySelector(`[data-country="${CSS.escape(label.dataset.labelFor)}"]`);
+      const value = Number(country.dataset[metric] || 0);
+      label.textContent = `#${ranks.get(country.dataset.country) || ''}`;
       const width = Math.max(28, label.textContent.length * 4.7) * Math.min(scale, 1.8);
       const height = 12 * Math.min(scale, 1.8);
       const box = { left: x - width / 2, right: x + width / 2, top: y - height / 2, bottom: y + height / 2 };
       if (occupied.some((other) => box.left < other.right + 3 && box.right > other.left - 3 && box.top < other.bottom + 3 && box.bottom > other.top - 3)) continue;
-      const country = countryMapLayer.querySelector(`[data-country="${CSS.escape(label.dataset.labelFor)}"]`);
-      const value = Number(country.dataset[metric] || 0);
       label.style.display = '';
       // Keep labels readable while the map is zoomed. The label lives inside
       // the zoomed group, so counter-scale its text and outline in user units.
