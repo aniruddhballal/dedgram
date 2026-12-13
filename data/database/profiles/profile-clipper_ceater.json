@@ -28,12 +28,12 @@
   "about_text": "clipper_ceater\nTo help keep our community authentic, we're showing information about profiles on Instagram. See why this information is important.\nSee why this information is important.\nDate joined September 2026\nDate joined\nSeptember 2026\nAccount based in\nAccount based in\nIndia\nFormer usernames 2\nFormer usernames\n2\nBack\nAbout this account",
   "collector_sync": {
     "profile_fetched_at": "2026-12-12T07:02:31.563Z",
-    "reel_grid_count": 84,
+    "reel_grid_count": 107,
     "reel_grid_complete": true,
-    "reel_grid_error": null,
+    "reel_grid_error": "",
     "reel_grid_attempted_at": "2026-12-12T07:02:59.174Z",
     "run_status": "complete",
-    "run_updated_at": "2026-12-12T07:02:59.185Z",
+    "run_updated_at": "2026-12-13T14:01:14.612Z",
     "run_error": null
   },
   "android_capture": {
@@ -497,5 +497,16 @@
     "total_reels": 103,
     "native_status": "partial",
     "native_checkpoint_count": 103
+  },
+  "inventory_reconciliation": {
+    "recorded_at": "2026-12-13T14:01:14.612Z",
+    "verified_current_reels": 103,
+    "archived_reels": 4,
+    "archived_shortcodes": [
+      "DgQLDQghQj5",
+      "DgQGo30hanG",
+      "Dgo8SnUvzM4",
+      "DgSpRFQBu6G"
+    ]
   }
 }

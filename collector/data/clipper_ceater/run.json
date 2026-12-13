@@ -1,7 +1,7 @@
 {
   "started_at": "2026-12-12T07:02:26.837Z",
-  "updated_at": "2026-12-13T13:55:11.991Z",
-  "status": "partial",
+  "updated_at": "2026-12-13T14:01:14.612Z",
+  "status": "complete",
   "phase": "done",
   "scope": [
     "profile",
@@ -14,8 +14,8 @@
     "label": "Imported saved phone observations",
     "completed": 103,
     "total": 103,
-    "detail": "All 103 reels in the verified phone scan are complete or resolved after a manual likes check. Four older collector URLs are outside that scan.",
-    "updated_at": "2026-12-13T13:55:11.991Z"
+    "detail": "Verified 103 current reels; four older URLs archived after user confirmation.",
+    "updated_at": "2026-12-13T14:01:14.612Z"
   },
   "android_import": {
     "imported_at": "2026-12-13T13:43:46.417Z",
@@ -376,5 +376,16 @@
     "resolved_reel_records": 19,
     "reel_shortcode": "DgwCMNCS0lR",
     "collector_only_urls": 4
+  },
+  "inventory_reconciliation": {
+    "recorded_at": "2026-12-13T14:01:14.612Z",
+    "verified_current_reels": 103,
+    "archived_reels": 4,
+    "archived_shortcodes": [
+      "DgQLDQghQj5",
+      "DgQGo30hanG",
+      "Dgo8SnUvzM4",
+      "DgSpRFQBu6G"
+    ]
   }
 }
