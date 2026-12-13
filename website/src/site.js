@@ -342,12 +342,60 @@ if (timelineData) {
   if (totalLabel) chart.prepend(totalLabel);
   const datasets = JSON.parse(timelineData.textContent);
   let mode = 'reels';
+  let points = [], selectedIndex = -1;
+  const instruction = 'Move across the chart, tap, or use the arrow keys to inspect a value.';
+  const indicator = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+  indicator.setAttribute('class', 'timeline-indicator');
+  indicator.setAttribute('aria-hidden', 'true');
+  indicator.innerHTML = '<path></path><circle r="5"></circle>';
+  timelineSvg.append(indicator);
+  const guide = indicator.querySelector('path');
+  const marker = indicator.querySelector('circle');
+  timelineSvg.setAttribute('tabindex', '0');
+  timelineSvg.setAttribute('aria-describedby', tooltip.id);
+  let guideTop = 0, guideBottom = 0;
   const format = (value) => new Intl.NumberFormat('en-IN').format(value);
   const formatHoverDate = (day) => {
     const [year, month, date = '01'] = day.split('-');
     return `${date.padStart(2, '0')}-${month.padStart(2, '0')}-${year}`;
   };
-  const labelDate = formatHoverDate;
+  const selectPoint = (index) => {
+    if (index === selectedIndex || !points[index]) return;
+    selectedIndex = index;
+    const { x, y, day, count } = points[index];
+    guide.setAttribute('d', `M${x},${guideTop}V${guideBottom}`);
+    marker.setAttribute('cx', x);
+    marker.setAttribute('cy', y);
+    indicator.removeAttribute('visibility');
+    const unit = mode === 'average' ? 'reels / profile'
+      : mode === 'profiles' ? (count === 1 ? 'profile created' : 'profiles created')
+        : (count === 1 ? 'reel posted' : 'reels posted');
+    tooltip.textContent = `${formatHoverDate(day)} · ${format(count)} ${unit}`;
+  };
+  const selectNearest = (event) => {
+    if (!points.length) return;
+    const matrix = timelineSvg.getScreenCTM();
+    if (!matrix) return;
+    const { x } = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
+    let low = 0, high = points.length - 1;
+    while (low < high) {
+      const mid = Math.floor((low + high) / 2);
+      if (points[mid].x < x) low = mid + 1;
+      else high = mid;
+    }
+    if (low > 0 && x - points[low - 1].x <= points[low].x - x) low--;
+    selectPoint(low);
+  };
+  timelineSvg.addEventListener('pointermove', selectNearest);
+  timelineSvg.addEventListener('pointerdown', selectNearest);
+  timelineSvg.addEventListener('keydown', (event) => {
+    const { key } = event;
+    if (!points.length || !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(key)) return;
+    event.preventDefault();
+    const last = points.length - 1;
+    const index = key === 'Home' ? 0 : key === 'End' ? last : selectedIndex + (key === 'ArrowLeft' ? -1 : 1);
+    selectPoint(Math.max(0, Math.min(last, index)));
+  });
   const render = (range) => {
     const compact = compactLayout.matches;
     const width = compact ? 360 : 960;
@@ -355,6 +403,8 @@ if (timelineData) {
     const right = width - (compact ? 28 : 60);
     const bottom = compact ? 176 : 220;
     const plotHeight = compact ? 152 : 170;
+    guideTop = bottom - plotHeight;
+    guideBottom = bottom;
     const xAt = (index, length) => left + index / Math.max(length - 1, 1) * (right - left);
     timelineSvg.setAttribute('viewBox', `0 0 ${width} ${compact ? 210 : 300}`);
     const data = datasets[mode].map(([day, count]) => ({ day, count }));
@@ -364,9 +414,12 @@ if (timelineData) {
     // Zero-value days are still part of the source data, but rendering every
     // one as a marker creates a heavy false baseline over long ranges.
     const visible = filtered.map((item, index) => ({ ...item, sourceIndex: index })).filter((item) => item.count > 0);
-    const points = visible.map((item) => ({ ...item, x: xAt(item.sourceIndex, filtered.length), y: bottom - item.count / max * plotHeight }));
+    points = visible.map((item) => ({ ...item, x: xAt(item.sourceIndex, filtered.length), y: bottom - item.count / max * plotHeight }));
+    selectedIndex = -1;
+    indicator.setAttribute('visibility', 'hidden');
+    tooltip.textContent = points.length ? instruction : 'No plotted values in this range.';
     line.setAttribute('d', points.map((point, index) => `${index ? 'L' : 'M'}${point.x.toFixed(1)},${point.y.toFixed(1)}`).join(' '));
-    pointsLayer.innerHTML = points.map((point) => `<circle class="timeline-point" cx="${point.x.toFixed(1)}" cy="${point.y.toFixed(1)}" r="${point.count ? 2 : 1.5}" tabindex="0" data-day="${point.day}" data-count="${point.count}"><title>${formatHoverDate(point.day)}: ${point.count}</title></circle>`).join('');
+    pointsLayer.innerHTML = points.map((point) => `<circle class="timeline-point" cx="${point.x.toFixed(1)}" cy="${point.y.toFixed(1)}" r="2"></circle>`).join('');
     const axisLabelDate = (day) => new Intl.DateTimeFormat('en-IN', { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${day}T00:00:00Z`));
     const tickCount = compact ? 4 : range === '30' ? 5 : range === '90' ? 6 : range === '180' ? 6 : 8;
     const tickPoints = Array.from({ length: Math.min(tickCount, filtered.length) }, (_, index) => {
@@ -376,10 +429,6 @@ if (timelineData) {
     });
     labelsLayer.innerHTML = tickPoints.map((point) => `<text class="timeline-x-label" x="${point.x.toFixed(1)}" y="${compact ? 198 : 258}">${axisLabelDate(point.day)}</text>`).join('');
     gridLayer.innerHTML = [0, .5, 1].map((ratio) => `<line class="timeline-grid-line" x1="${left}" y1="${bottom - ratio * plotHeight}" x2="${right}" y2="${bottom - ratio * plotHeight}"></line><text class="timeline-y-label" x="${compact ? 5 : 45}" y="${bottom + 5 - ratio * plotHeight}">${format(Math.round(max * ratio))}</text>`).join('');
-    chart.querySelectorAll('.timeline-point').forEach((point) => {
-      const show = () => { const unit = mode === 'profiles' ? 'profile' : mode === 'average' ? 'reels / profile' : 'reel'; tooltip.textContent = `${labelDate(point.dataset.day)} · ${format(Number(point.dataset.count))} ${unit}${mode === 'average' || Number(point.dataset.count) === 1 ? '' : 's'}${mode === 'reels' ? ' posted' : ''}`; };
-      point.addEventListener('mouseenter', show); point.addEventListener('focus', show); point.addEventListener('click', show);
-    });
   };
   compactLayout.addEventListener('change', () => render(document.querySelector('[data-timeline-range][aria-pressed="true"]')?.dataset.timelineRange || 'all'));
   document.querySelectorAll('[data-timeline-range]').forEach((button) => button.addEventListener('click', () => {
