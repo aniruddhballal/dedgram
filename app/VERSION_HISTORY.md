@@ -2,6 +2,12 @@
 
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
+## 3.2.1 - Continue past sensitive reel warnings
+
+Profile analysis recognizes Instagram's **See reel** action in either warning layout. It resumes normal capture once the reel loads and stops with a clear message if the warning persists.
+
+Android unit tests, lint, and optimized preview assembly passed. The signed APK upgraded the connected phone from 3.2.0 in place, and the shared workspace checksum matched before and after installation.
+
 ## 3.2.0 - One profile analysis action
 
 The Android catalog has one **Run analysis** action for selected profiles. It captures missing profile details, scrolls through the profile's Reels tab, reuses verified complete captures, and retries incomplete reels. The catalog supports username and URL search, date-added order in either direction, and an incomplete-only view. Partial analysis stays runnable even when the reel count is already verified.
