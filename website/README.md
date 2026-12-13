@@ -36,6 +36,6 @@ The Overview's saved-total cards and Profile performance footer summarize the sa
 
 ## Temporal and geographic coverage
 
-The temporal chart counts each reel once when it has a saved calendar date or an interpretable date label. Relative labels are estimated from when they were observed, and day-and-month labels use the observation year. Estimates are used only for day-level chart buckets. The source records preserve their original labels and date precision. The reels-per-profile series divides posting volume by profiles created in the same month and does not follow a cohort of those profiles.
+The temporal chart counts each reel once when it has a saved calendar date or an interpretable date label. Relative labels are estimated from when they were observed, and day-and-month labels use the observation year. Estimates are used only for day-level chart buckets. The source records preserve their original labels and date precision.
 
 The country map groups published profile observations by their saved account country and sums the available reel engagement for each group, including saved grid view evidence. Unknown country labels are excluded. Country totals are saved observations, not live geolocation. Historical reel URL inventories remain visible even when a newer phone export captures only part of them; missing detail rows appear as pending on full reel pages.

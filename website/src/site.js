@@ -381,9 +381,8 @@ if (timelineData) {
     tagBox.setAttribute('width', tagWidth);
     tagBox.setAttribute('height', tagHeight);
     tag.setAttribute('transform', `translate(${tagX} ${tagY})`);
-    const unit = mode === 'average' ? 'reels / profile'
-      : mode === 'profiles' ? (count === 1 ? 'profile created' : 'profiles created')
-        : (count === 1 ? 'reel posted' : 'reels posted');
+    const unit = mode === 'profiles' ? (count === 1 ? 'profile created' : 'profiles created')
+      : (count === 1 ? 'reel posted' : 'reels posted');
     tooltip.textContent = `${formatHoverDate(day)} · ${format(count)} ${unit}`;
   };
   const selectNearest = (event) => {
@@ -422,6 +421,12 @@ if (timelineData) {
     const xAt = (index, length) => left + index / Math.max(length - 1, 1) * (right - left);
     timelineSvg.setAttribute('viewBox', `0 0 ${width} ${compact ? 210 : 300}`);
     const data = datasets[mode].map(([day, count]) => ({ day, count }));
+    if (totalLabel) {
+      const total = data.reduce((sum, item) => sum + item.count, 0);
+      const label = mode === 'profiles' ? (total === 1 ? 'profile with a join date' : 'profiles with join dates')
+        : (total === 1 ? 'dated reel' : 'dated reels');
+      totalLabel.textContent = `${format(total)} ${label}`;
+    }
     const end = data.at(-1).day;
     const filtered = range === 'all' ? data : data.filter((item) => item.day >= new Date(new Date(`${end}T00:00:00Z`).getTime() - Number(range) * 86400000).toISOString().slice(0, 10));
     const max = Math.max(...filtered.map((item) => item.count), 1);
