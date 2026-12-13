@@ -12566,8 +12566,14 @@
     "kind": "reel",
     "shortcode": "DgwCMNCS0lR",
     "url": "https://www.instagram.com/reel/DgwCMNCS0lR/",
-    "status": "partial",
-    "likes": null,
+    "status": "complete",
+    "likes": {
+      "value": 52,
+      "raw": "52",
+      "approximate": false,
+      "source": "user_manual_check",
+      "observed_at": "2026-12-13T13:55:11.991Z"
+    },
     "comments": {
       "value": 2,
       "raw": "2",
@@ -12713,13 +12719,18 @@
         "caption_expanded": true
       }
     },
-    "missing": [
-      "likes"
-    ],
-    "missing_reasons": {
-      "likes": "No readable like count was found on the content page or in its metadata."
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": false,
+    "manual_verification": {
+      "likes": {
+        "value": 52,
+        "observed_at": "2026-12-13T13:55:11.991Z",
+        "source": "user_manual_check",
+        "evidence": "Visible count below the heart in the Instagram reel viewer; confirmed on the connected phone screenshot."
+      }
     },
-    "android_capture_complete": false
+    "likes_visibility": "visible"
   },
   {
     "kind": "reel",
