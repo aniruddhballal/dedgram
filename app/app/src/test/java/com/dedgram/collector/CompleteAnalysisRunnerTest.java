@@ -41,6 +41,8 @@ public class CompleteAnalysisRunnerTest {
         long captureDelay;
         boolean changingCounts,identicalCaptions,growingCollection,rateAfterCapture;
         int stallAfter=Integer.MAX_VALUE;
+        int sensitiveConfirmations;
+        boolean sensitiveReels,stuckWarning;
         final List<JSONObject> states=new ArrayList<>();
         final List<String> progress=new ArrayList<>();
         public AccessibilityNodeInfo root(){
@@ -69,6 +71,25 @@ public class CompleteAnalysisRunnerTest {
             shadowOf(root).addChild(pager);AccessibilityNodeInfo item=node(null,"");
             if(!noMetadata)item.setCollectionItemInfo(AccessibilityNodeInfo.CollectionItemInfo.obtain(index,1,0,1,false));
             shadowOf(pager).addChild(item);
+            if(sensitiveReels && (stuckWarning || sensitiveConfirmations<=index) && index<2){
+                shadowOf(item).addChild(node(null,"Sensitive content"));
+                shadowOf(item).addChild(node(null,"This video contains content that some people may find upsetting."));
+                AccessibilityNodeInfo why=node(null,"See why");
+                why.setClickable(true);
+                shadowOf(why).setOnPerformActionListener((a,b)->{throw new AssertionError("Clicked See why");});
+                shadowOf(item).addChild(why);
+                AccessibilityNodeInfo see=node(null,index==0?"See reel":"");
+                if(index==1)see.setContentDescription("See reel");
+                see.setBoundsInScreen(index==0?new Rect(72,1960,1008,2110):new Rect(568,1258,825,1354));
+                see.setClickable(true);
+                shadowOf(see).setOnPerformActionListener((a,b)->{
+                    assertEquals(AccessibilityNodeInfo.ACTION_CLICK,a);
+                    sensitiveConfirmations++;
+                    return true;
+                });
+                shadowOf(item).addChild(see);
+                return root;
+            }
             shadowOf(item).addChild(node("clips_author_username",wrongOwner&&index>0?"other":accountOwner));
             shadowOf(item).addChild(node("clips_caption","Original caption "+(identicalCaptions?0:index)));
             if(changingCounts){shadowOf(item).addChild(node(null,"Like"));shadowOf(item).addChild(node(null,Integer.toString(10+captures)));}
@@ -113,6 +134,20 @@ public class CompleteAnalysisRunnerTest {
         List<Reel> records=new ArrayList<>();
         for(int i=0;i<count;i++)records.add(AnalysisResumeStateTest.reel("CODE"+i));
         return new AnalysisResumeState("owner",AnalysisResumeStateTest.profile(),records);
+    }
+    @Test public void confirmsBothSensitiveLayoutsAndContinuesToTheNextReel()throws Exception{
+        Host host=new Host();host.count=3;host.sensitiveReels=true;host.start();host.idle(30);
+        assertEquals(2,host.sensitiveConfirmations);
+        assertEquals(java.util.Arrays.asList(0,1,2),host.urlPositions);
+        assertEquals(3,host.durableCaptures.size());
+        assertEquals("complete",host.last().getString("status"));
+    }
+    @Test public void persistentSensitiveWarningIsNotClickedAgainOrCaptured(){
+        Host host=new Host();host.sensitiveReels=true;host.stuckWarning=true;host.start();host.idle(30);
+        assertEquals(1,host.sensitiveConfirmations);
+        assertEquals(0,host.captures);
+        assertEquals(0,host.actions);
+        assertTrue(host.finished.contains("Sensitive-content reel did not open"));
     }
     @Test public void hundredSavedOfOneHundredTwentyOnlyCapturesTwentyAndReusesProfile()throws Exception{
         Host host=new Host();host.count=120;host.resume=resumeWith(100);host.start();host.idle(600);

@@ -115,16 +115,22 @@ public final class ReelAccessibilityExtractor {
             return null;
         }
 
-        /** Only the verified, dismissible sensitive-content interstitial. Never age/login gates. */
-        public boolean continueSensitiveReel() {
+        boolean isDismissibleSensitiveWarning() {
             boolean sensitive = false;
             for (Entry e : entries) {
                 String text = e.display().trim().toLowerCase(Locale.ROOT);
-                if (text.matches(".*(?:confirm your age|verify your age|age.restricted|log in|security checkpoint|too many requests|http\\s*429).*")) return false;
-                if (text.equals("sensitive content")) sensitive = true;
+                if (text.matches(".*(?:confirm your age|verify your age|age.restricted|log in|login required|security checkpoint|checkpoint_required|too many requests|http\\s*429).*")) return false;
+                if (text.equals("sensitive content") || text.equals("sensitive content warning")) sensitive = true;
             }
-            if (!sensitive || !"needs_review".equals(queueIssue())) return false;
-            for (Entry e : entries) if (e.display().trim().equalsIgnoreCase("See reel") && click(e)) return true;
+            return sensitive && "needs_review".equals(queueIssue());
+        }
+
+        /** Confirms the interstitial through Instagram's labeled action in either layout. */
+        public boolean continueSensitiveReel() {
+            if (!isDismissibleSensitiveWarning()) return false;
+            for (Entry e : entries) {
+                if ((e.text.trim().equalsIgnoreCase("See reel") || e.description.trim().equalsIgnoreCase("See reel")) && click(e)) return true;
+            }
             return false;
         }
 

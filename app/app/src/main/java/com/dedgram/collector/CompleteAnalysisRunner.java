@@ -23,6 +23,7 @@ public final class CompleteAnalysisRunner {
     private boolean running,capturing;
     private String phase="",stable="",lastSignature="",lastContentIdentity="";
     private int attempts,logicalPosition,activePosition=-1,lastCount=-1,eventCount=-1,eventIndex=-1,terminalChecks,duplicates,captureGeneration,rewinds,recoveredPanels;
+    private int sensitiveConfirmationPosition=-1;
     private long lastTerminalAt;
     public CompleteAnalysisRunner(Handler handler,Host host){this.handler=handler;this.host=host;}
     public boolean isRunning(){return running;}
@@ -32,7 +33,7 @@ public final class CompleteAnalysisRunner {
     public void start(){start(null);}
     void start(AnalysisResumeState resume){
         if(running)return;
-        this.resume=resume;running=true;phase="profile";
+        this.resume=resume;running=true;phase="profile";sensitiveConfirmationPosition=-1;
         if(resume!=null && resume.hasCompleteProfile()){
             AccessibilityNodeInfo root=host.root();
             boolean verified=root!=null && ProfileAccessibilityExtractor.snapshot(root).isHeader(resume.username);
@@ -93,6 +94,19 @@ public final class CompleteAnalysisRunner {
         if(root==null){retry(this::viewer,"Reel viewer did not become readable.");return;}
         CompleteAnalysisExtractor.Viewer view=CompleteAnalysisExtractor.viewer(root,analyzedUsername());
         android.util.Log.i("dedgramAnalysis","viewer owner="+view.owner+" index="+view.index+" count="+view.count+" event="+eventIndex+"/"+eventCount+" forward="+view.forward+" loading="+view.loading);
+        if("needs_review".equals(view.issue)){
+            ReelAccessibilityExtractor.Snapshot warning=ReelAccessibilityExtractor.snapshot(root);
+            if(warning.isDismissibleSensitiveWarning()){
+                if(sensitiveConfirmationPosition!=logicalPosition && warning.continueSensitiveReel()){
+                    sensitiveConfirmationPosition=logicalPosition;
+                    reset();
+                    progress("Opening sensitive-content reel "+(logicalPosition+1));
+                }
+                root.recycle();
+                retry(this::viewer,"Sensitive-content reel did not open; Instagram requires attention.");
+                return;
+            }
+        }
         if(view.issue!=null){root.recycle();stop("Instagram requires attention: "+view.issue);return;}
         if(phase.equals("viewer") && run.username.equals(view.owner) && view.count>0 && view.index>=0){
             ReelAccessibilityExtractor.Snapshot restored=ReelAccessibilityExtractor.snapshot(root);
