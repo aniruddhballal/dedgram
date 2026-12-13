@@ -359,9 +359,12 @@ if (timelineData) {
   let guideTop = 0, guideBottom = 0;
   const format = (value) => new Intl.NumberFormat('en-IN').format(value);
   const shortDate = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const shortMonth = new Intl.DateTimeFormat('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  const fullMonth = new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const calendarDate = (period) => new Date(`${period.length === 7 ? `${period}-01` : period}T00:00:00Z`);
   const formatHoverDate = (day) => {
-    const [year, month, date = '01'] = day.split('-');
-    return `${date.padStart(2, '0')}-${month.padStart(2, '0')}-${year}`;
+    const [year, month, date] = day.split('-');
+    return `${date}-${month}-${year}`;
   };
   const selectPoint = (index) => {
     if (index === selectedIndex || !points[index]) return;
@@ -371,8 +374,8 @@ if (timelineData) {
     marker.setAttribute('cx', x);
     marker.setAttribute('cy', y);
     indicator.removeAttribute('visibility');
-    const calendarDate = day.length === 7 ? `${day}-01` : day;
-    tagText.textContent = `${shortDate.format(new Date(`${calendarDate}T00:00:00Z`))} · ${format(count)}`;
+    const compactDate = mode === 'profiles' ? shortMonth : shortDate;
+    tagText.textContent = `${compactDate.format(calendarDate(day))} · ${format(count)}`;
     const tagWidth = Math.ceil(tagText.getComputedTextLength()) + 16;
     const tagHeight = 24;
     const chartWidth = timelineSvg.viewBox.baseVal.width;
@@ -383,7 +386,8 @@ if (timelineData) {
     tag.setAttribute('transform', `translate(${tagX} ${tagY})`);
     const unit = mode === 'profiles' ? (count === 1 ? 'profile created' : 'profiles created')
       : (count === 1 ? 'reel posted' : 'reels posted');
-    tooltip.textContent = `${formatHoverDate(day)} · ${format(count)} ${unit}`;
+    const periodLabel = mode === 'profiles' ? fullMonth.format(calendarDate(day)) : formatHoverDate(day);
+    tooltip.textContent = `${periodLabel} · ${format(count)} ${unit}`;
   };
   const selectNearest = (event) => {
     if (!points.length) return;
@@ -427,8 +431,18 @@ if (timelineData) {
         : (total === 1 ? 'dated reel' : 'dated reels');
       totalLabel.textContent = `${format(total)} ${label}`;
     }
-    const end = data.at(-1).day;
-    const filtered = range === 'all' ? data : data.filter((item) => item.day >= new Date(new Date(`${end}T00:00:00Z`).getTime() - Number(range) * 86400000).toISOString().slice(0, 10));
+    let filtered = data;
+    if (range !== 'all' && data.length) {
+      const cutoff = calendarDate(data.at(-1).day);
+      if (mode === 'profiles') {
+        const months = { 30: 1, 90: 3, 180: 6, 365: 12 }[range];
+        cutoff.setUTCMonth(cutoff.getUTCMonth() - months + 1);
+      } else {
+        cutoff.setUTCDate(cutoff.getUTCDate() - Number(range));
+      }
+      const start = cutoff.toISOString().slice(0, mode === 'profiles' ? 7 : 10);
+      filtered = data.filter((item) => item.day >= start);
+    }
     const max = Math.max(...filtered.map((item) => item.count), 1);
     // Zero-value days are still part of the source data, but rendering every
     // one as a marker creates a heavy false baseline over long ranges.
@@ -439,7 +453,7 @@ if (timelineData) {
     tooltip.textContent = points.length ? instruction : 'No plotted values in this range.';
     line.setAttribute('d', points.map((point, index) => `${index ? 'L' : 'M'}${point.x.toFixed(1)},${point.y.toFixed(1)}`).join(' '));
     pointsLayer.innerHTML = points.map((point) => `<circle class="timeline-point" cx="${point.x.toFixed(1)}" cy="${point.y.toFixed(1)}" r="2"></circle>`).join('');
-    const axisLabelDate = (day) => new Intl.DateTimeFormat('en-IN', { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${day}T00:00:00Z`));
+    const axisLabelDate = (day) => shortMonth.format(calendarDate(day));
     const tickCount = compact ? 4 : range === '30' ? 5 : range === '90' ? 6 : range === '180' ? 6 : 8;
     const tickPoints = Array.from({ length: Math.min(tickCount, filtered.length) }, (_, index) => {
       const sourceIndex = Math.round(index * (filtered.length - 1) / Math.max(Math.min(tickCount, filtered.length) - 1, 1));
