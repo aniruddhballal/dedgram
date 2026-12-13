@@ -379,19 +379,25 @@ for (const reel of publishedReelRows) {
   const key = reel.shortcode || reel.url;
   const date = reelTimelineDay(reel);
   const saved = timelineDaysByReel.get(key);
-  if (key && date && (!saved || (saved.estimated && !date.estimated))) timelineDaysByReel.set(key, date);
+  if (key && date && (!saved || (saved.estimated && !date.estimated))) {
+    timelineDaysByReel.set(key, { ...date, username: reel.username });
+  }
 }
-const reelDateCounts = new Map();
-for (const { day } of timelineDaysByReel.values()) {
-  reelDateCounts.set(day, (reelDateCounts.get(day) || 0) + 1);
+const reelDayBuckets = new Map();
+for (const { day, username } of timelineDaysByReel.values()) {
+  const bucket = reelDayBuckets.get(day) || { reels: 0, profiles: new Set() };
+  bucket.reels++;
+  if (username) bucket.profiles.add(username);
+  reelDayBuckets.set(day, bucket);
 }
-const datedTimelineDays = [...reelDateCounts.keys()].sort();
+const datedTimelineDays = [...reelDayBuckets.keys()].sort();
 const reelTimelineRows = [];
 if (datedTimelineDays.length) {
   const start = new Date(`${datedTimelineDays[0]}T00:00:00Z`), end = new Date(`${datedTimelineDays.at(-1)}T00:00:00Z`);
   for (const cursor = new Date(start); cursor <= end; cursor.setUTCDate(cursor.getUTCDate() + 1)) {
     const day = cursor.toISOString().slice(0, 10);
-    reelTimelineRows.push([day, reelDateCounts.get(day) || 0]);
+    const bucket = reelDayBuckets.get(day);
+    reelTimelineRows.push([day, bucket?.reels || 0, bucket?.profiles.size || 0]);
   }
 }
 const monthKey = (value) => {

@@ -369,7 +369,7 @@ if (timelineData) {
   const selectPoint = (index) => {
     if (index === selectedIndex || !points[index]) return;
     selectedIndex = index;
-    const { x, y, day, count } = points[index];
+    const { x, y, day, count, profileCount } = points[index];
     guide.setAttribute('d', `M${x},${guideTop}V${guideBottom}`);
     marker.setAttribute('cx', x);
     marker.setAttribute('cy', y);
@@ -387,7 +387,8 @@ if (timelineData) {
     const unit = mode === 'profiles' ? (count === 1 ? 'profile created' : 'profiles created')
       : (count === 1 ? 'reel posted' : 'reels posted');
     const periodLabel = mode === 'profiles' ? fullMonth.format(calendarDate(day)) : formatHoverDate(day);
-    tooltip.textContent = `${periodLabel} · ${format(count)} ${unit}`;
+    const profileLabel = mode === 'reels' ? ` (${format(profileCount)} ${profileCount === 1 ? 'profile' : 'profiles'})` : '';
+    tooltip.textContent = `${periodLabel} · ${format(count)} ${unit}${profileLabel}`;
   };
   const selectNearest = (event) => {
     if (!points.length) return;
@@ -424,7 +425,7 @@ if (timelineData) {
     guideBottom = bottom;
     const xAt = (index, length) => left + index / Math.max(length - 1, 1) * (right - left);
     timelineSvg.setAttribute('viewBox', `0 0 ${width} ${compact ? 210 : 300}`);
-    const data = datasets[mode].map(([day, count]) => ({ day, count }));
+    const data = datasets[mode].map(([day, count, profileCount]) => ({ day, count, profileCount }));
     if (totalLabel) {
       const total = data.reduce((sum, item) => sum + item.count, 0);
       const label = mode === 'profiles' ? (total === 1 ? 'profile with a join date' : 'profiles with join dates')
