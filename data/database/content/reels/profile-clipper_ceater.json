@@ -5847,7 +5847,7 @@
       "kind": "reel",
       "account": "clipper_ceater",
       "last_fetched_at": "2026-12-13T13:32:05.512Z",
-      "fetch_status": "Collected",
+      "fetch_status": "Incomplete",
       "status": "complete",
       "grid_views_raw": "492",
       "grid_views_issue": null,
@@ -5937,7 +5937,12 @@
           "caption_expanded": true
         }
       },
-      "fetch_errors": [],
+      "fetch_errors": [
+        {
+          "field": "likes",
+          "message": "Could not read the likes count from the reel UI."
+        }
+      ],
       "comments_count": 2,
       "views_count": 548,
       "reposts_count": 5,
@@ -7938,7 +7943,7 @@
       "kind": "reel",
       "account": "clipper_ceater",
       "last_fetched_at": "2026-12-12T07:02:31.563Z",
-      "fetch_status": "Archived",
+      "fetch_status": "Collected",
       "status": "archived",
       "grid_views_raw": "277",
       "grid_views_issue": null,
@@ -7951,7 +7956,11 @@
         "evidence": "Previously recorded desktop URL, absent from the verified Android scan; user confirmed removal.",
         "page_url": "https://www.instagram.com/reel/Dgo8SnUvzM4/"
       },
-      "views_count": 277
+      "views_count": 277,
+      "caption": null,
+      "publication_observation": null,
+      "raw": null,
+      "fetch_errors": []
     },
     {
       "url": "https://www.instagram.com/reel/Dgo7pa7vCuH/",
@@ -8290,7 +8299,7 @@
       "kind": "reel",
       "account": "clipper_ceater",
       "last_fetched_at": "2026-12-12T07:02:31.563Z",
-      "fetch_status": "Archived",
+      "fetch_status": "Collected",
       "status": "archived",
       "grid_views_raw": "294",
       "grid_views_issue": null,
@@ -8303,7 +8312,11 @@
         "evidence": "Previously recorded desktop URL, absent from the verified Android scan; user confirmed removal.",
         "page_url": "https://www.instagram.com/reel/DgSpRFQBu6G/"
       },
-      "views_count": 294
+      "views_count": 294,
+      "caption": null,
+      "publication_observation": null,
+      "raw": null,
+      "fetch_errors": []
     },
     {
       "url": "https://www.instagram.com/reel/DgSRDjXhVmZ/",
@@ -8812,7 +8825,7 @@
       "kind": "reel",
       "account": "clipper_ceater",
       "last_fetched_at": "2026-12-12T07:02:31.563Z",
-      "fetch_status": "Archived",
+      "fetch_status": "Collected",
       "status": "archived",
       "grid_views_raw": "190",
       "grid_views_issue": null,
@@ -8825,7 +8838,11 @@
         "evidence": "Previously recorded desktop URL, absent from the verified Android scan; user confirmed removal.",
         "page_url": "https://www.instagram.com/reel/DgQLDQghQj5/"
       },
-      "views_count": 190
+      "views_count": 190,
+      "caption": null,
+      "publication_observation": null,
+      "raw": null,
+      "fetch_errors": []
     },
     {
       "url": "https://www.instagram.com/reel/DgQGo30hanG/",
@@ -8833,7 +8850,7 @@
       "kind": "reel",
       "account": "clipper_ceater",
       "last_fetched_at": "2026-12-12T07:02:31.563Z",
-      "fetch_status": "Archived",
+      "fetch_status": "Collected",
       "status": "archived",
       "grid_views_raw": "234",
       "grid_views_issue": null,
@@ -8846,7 +8863,11 @@
         "evidence": "Previously recorded desktop URL, absent from the verified Android scan; user confirmed removal.",
         "page_url": "https://www.instagram.com/reel/DgQGo30hanG/"
       },
-      "views_count": 234
+      "views_count": 234,
+      "caption": null,
+      "publication_observation": null,
+      "raw": null,
+      "fetch_errors": []
     },
     {
       "url": "https://www.instagram.com/reel/DgQCN2dh-H0/",
