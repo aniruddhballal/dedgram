@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "imported_at": "2026-12-13T13:43:46.417Z",
+  "source_layout": "android-split-v4",
+  "archive_mode": "changed-profile-delta",
+  "archived_source_files": [
+    "profiles/profile-clipper_ceater.json",
+    "reels/reels-clipper_ceater.json"
+  ],
+  "sha256": {
+    "profiles/profile-clipper_ceater.json": "5c12840e369f38a20038b03a3087dc9be49daaee5f0200177140972a44d23f7c",
+    "reels/reels-clipper_ceater.json": "6388c0fcb0a394a2776147e22fb4b53ae34184ebe82a6f21b5fc2f2eed92eacb"
+  },
+  "summary": {
+    "mode": "apply",
+    "source_profiles": 1,
+    "source_reels": 103,
+    "known_profiles_before": 308,
+    "known_profiles_after": 308,
+    "new_profiles": [],
+    "native_profile_captures": 1,
+    "new_reel_captures": 103,
+    "refreshed_reel_records": 0,
+    "changed_collector_profiles": [
+      "clipper_ceater"
+    ],
+    "changed_profile_mirrors": 1,
+    "changed_reel_mirrors": 1,
+    "phone_full_data": 102,
+    "phone_partial": 1,
+    "verified_phone_scans": [
+      "clipper_ceater"
+    ],
+    "catalog_changed": true,
+    "index_changed": false
+  },
+  "profiles": [
+    {
+      "username": "clipper_ceater",
+      "saved_reels": 103,
+      "full_data": 102,
+      "partial": 1,
+      "scan_complete": true,
+      "total_reels": 103,
+      "native_status": "partial",
+      "native_checkpoint_count": 103,
+      "changed": true,
+      "new_captures": 103,
+      "refreshed_records": 0
+    }
+  ]
+}
