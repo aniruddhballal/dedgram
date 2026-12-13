@@ -32,7 +32,7 @@ The public showcase focuses on collected reel research. Profile post counts rema
 
 ## 1. Capture profiles on Android
 
-Connect the exact `Documents/dedgram` folder in the app, select profiles and choose **Run analysis** to capture missing profile details and resume reel collection from each profile’s Reels tab. Enable the temporary accessibility session when prompted. Capture stops when you leave Instagram, lock the phone, press Stop, or reach 30 minutes. Verify capture is OFF before using payment apps; see the [Google Pay compatibility issue](app/issues/2026-10-31-google-pay-payments-blocked/README.md).
+In Android 3.2.0, connect the exact `Documents/dedgram` folder, use username or profile URL search and date-added sorting, then select profiles and choose **Run analysis**. The default list shows incomplete profiles newest first. Each run captures missing profile details and resumes reel collection from the selected profile’s Reels tab. Enable the temporary accessibility session when prompted. Capture stops when you leave Instagram, lock the phone, press Stop, or reach 30 minutes. Verify capture is OFF before using payment apps; see the [Google Pay compatibility issue](app/issues/2026-10-31-google-pay-payments-blocked/README.md).
 
 The phone's durable workspace uses one profile document and one reel document per account:
 
@@ -44,20 +44,20 @@ Documents/dedgram/
   unattributed/reels.json             # when unattributed captures exist
 ```
 
-Records preserve profile fields, embedded avatars, reel captions and metrics, source observations, errors, and unfinished checkpoints. Account analysis can discover reel URLs directly through Share → Copy link without a desktop URL inventory. Successful records are retained on retries; failed fields remain explicit. See [`app/README.md`](app/README.md) for current actions, resume verification and historical formats.
+Records preserve profile fields, embedded avatars, reel captions and metrics, source observations, errors, and unfinished checkpoints. Account analysis can discover reel URLs directly through Share → Copy link without a desktop URL inventory. A rerun reuses verified complete reel captures and retries missing or partial ones. After a saved-block verification mismatch, the next run verifies saved reels one URL at a time. See [`app/README.md`](app/README.md) for current actions, resume verification and historical formats.
 
 ## 2. Bring phone data into the repository
 
-There is no automatic phone-to-computer sync. Copy the entire `Documents/dedgram` folder, then run these commands from the repository root:
+Phone imports are explicit. Copy the full `Documents/dedgram` workspace, or copy only the matching profile and reel files for the accounts you want to import into their original subfolders. Preview and apply from the repository root.
 
 ```sh
 node collector/scripts/import-android-data.mjs --source=/path/to/dedgram
 node collector/scripts/import-android-data.mjs --source=/path/to/dedgram --apply
 ```
 
-The importer validates identities and checkpoints, records SHA-256 hashes and retains only changed, deduplicated source files under `collector/data/imports/android/`, and updates `data/dedgram-catalog.json`, `data/database/profiles/index.json`, database profile/reel mirrors, and collector records and reports. Before/after snapshots preserve changed collector records. Reimporting the same export is a no-op. Unlinked attempts stay represented in the import manifest; failed caption/detail observations with verified URLs remain partial raw evidence rather than accepted captions or metrics.
+The importer validates identities and checkpoints, records SHA-256 hashes and retains only changed, deduplicated source files under `collector/data/imports/android/`, and updates `data/dedgram-catalog.json`, `data/database/profiles/index.json`, database profile/reel mirrors, and collector records and reports. Before/after snapshots preserve changed collector records. Reimporting the same export is a no-op. Unlinked attempts stay represented in the import manifest. Failed caption and detail captures with verified URLs are preserved as partial raw evidence.
 
-[`phone data record.md`](phone%20data%20record.md) records dated audits and imports. The December 1 import contains 244 indexed profiles and 614 URL-linked phone captures; 10 additional unlinked attempts remain archived. Saved captures and partial inventories are not assumed to be complete account totals. The website requires a separate snapshot refresh.
+[`phone data record.md`](phone%20data%20record.md) records dated audits and imports. The December 13 `clipper_ceater` import added 103 reel captures from a verified phone scan. The collector subsequently confirmed the missing like count and archived four older URLs after the user confirmed they were unavailable. The merged inventory keeps both the verified current reels and the historical records. The website requires a separate snapshot refresh.
 
 ## 3. Use the collector locally
 
@@ -135,9 +135,9 @@ Current routes:
 - `/profiles/<username>/` — individual published profile record.
 - `/overview/` — compatibility alias for the Overview.
 
-The public Overview includes profile performance, profile country and join information, reel counts, analyzed reel counts, total reel likes/comments/views, most-viewed reels, local reel cover images, and records excluded after initial collection because they were unavailable-or-renamed, age-restricted, or falsely identified. Geography uses saved account-country observations and engagement from the published records. Temporal charts use complete reels with accepted calendar dates for posting volume and saved join months for profile creation; yearless or relative phone labels are retained without inventing dates.
+The Overview leads with published profiles and shows completed analysis among available accounts, reel and engagement totals, profile performance, and the ten most-viewed reels. Geography reports how many profiles contributed to each selected metric. Activity shows daily reel counts, monthly profile creation, and daily reels per posting profile. The reel timeline uses saved calendar dates and day-level estimates from relative or yearless posting labels. The original labels remain in the source records.
 
-Engagement totals are displayed compactly with hover text containing the full stored value. The public site hides uncollected candidates from its first view.
+Engagement totals display compact values with full numbers in their tooltips. On mobile, summary cards reveal their descriptions on tap. The Profiles page puts future candidates behind a disclosure.
 
 To refresh and build the showcase after new collector outputs are ready:
 
@@ -161,7 +161,7 @@ The former React/Vite dashboard and Firefox extension have been removed. Current
 
 ## Privacy and operational boundaries
 
-- Android captures Instagram data after an explicit tap and also reads the active Instagram tree for saved-profile highlighting during a bounded capture session.
+- Android reads the visible Instagram accessibility tree during a bounded, user-started capture session.
 - The collector reads visible Instagram pages through a local browser session and does not use undocumented Instagram endpoints or bypass login, checkpoints, consent screens, rate limits, or age restrictions.
 - Browser credentials, authentication profiles, and temporary screenshots are ignored and must not be committed.
 - Public Vercel files are static snapshots. They contain only the records intentionally copied into `website/snapshot/`.

@@ -2,7 +2,7 @@
 
 ## Import the current phone data layout
 
-Copy `Documents/dedgram` from the phone, then preview and apply the import from the repository root:
+Copy `Documents/dedgram` from the phone. For a single-account import, copy its matching files into `profiles/` and `reels/` inside a temporary export folder. Preview and apply from the repository root.
 
 ```sh
 node collector/scripts/import-android-data.mjs --source=/path/to/dedgram
@@ -15,7 +15,7 @@ Newer observations replace older ones without discarding valid existing fields o
 
 Verified-URL captures can still have failed caption or navigation/detail extraction. For split-layout partial records, matching Share/Copy link evidence permits preserving the record under `raw.android_capture`, while leaving its status partial. Uncertain text such as "Create a reel" and metrics from an unverified detail panel are not promoted; valid previous captions and metrics remain. Missing or invalid URL-verification evidence still rejects that partial record. Unlinked capture attempts are archived without assigning a reel URL.
 
-The December 1 import added four profiles and 119 captures, bringing the shared index to 244 profiles and the saved phone captures to 614. Raw extraction, database import and website refresh are separate steps; consult [`phone data record.md`](../phone%20data%20record.md) and `data/database/meta.json` for receipts. Historical URL inventories remain intact: a phone scan of 38 reels does not erase an earlier 67-URL inventory or prove that merged inventory complete.
+See [phone data audits](../phone%20data%20record.md), [database import metadata](../data/database/meta.json), and the individual import manifests for dated receipts. Extraction, repository import, and website refresh are separate steps. A verified phone scan can contain fewer reels than the merged desktop and phone inventory. Preserve older URLs and their metrics, and archive individual records when removal has been confirmed. The December 13 `clipper_ceater` import is an example with 103 current reels and four subsequently archived URLs.
 
 ## Import legacy combined Android reel files
 
@@ -28,7 +28,7 @@ node collector/scripts/import-android-reels.mjs --source="C:\path\to\phone-expor
 
 The importer requires a unique saved shortcode match in reel records or the confirmed grid, matching phone checkpoint/time and verified account/caption evidence. For profiles with only a grid, it initializes pending records before attaching the captures. Failed queue attempts import their diagnostic without attributing the unrelated screen's metrics. Uncheckpointed/unlinked phone records remain in the archived export without attribution. It updates the active `collector/data/<profile>/items.json` records, refreshes run status and reports, and saves original phone documents plus a manifest under `collector/data/imports/android/`. Before/after profile snapshots preserve the previous data. Reimporting identical captures makes no changes. No Instagram requests are made and website publication files are not updated.
 
-Native metric-availability evidence can resolve missing counts without inventing zeroes. Valid older observations remain when a phone field fails, with metric observation times retained. Established dates remain canonical; yearless or relative phone labels, observation time and timezone are kept separately. A verified expanded-caption posting label counts as captured date evidence even when an exact calendar day cannot be established; no year or exact publication timestamp is invented. CSV/report exports show that observed label and retain its observation metadata. A changed displayed owner is recorded on the matching reel without moving or renaming the entire profile catalog.
+Native metric-availability evidence can resolve missing counts without inventing zeroes. Valid older observations remain when a phone field fails, with metric observation times retained. Established dates remain canonical; yearless or relative phone labels, observation time and timezone are kept separately. A verified expanded-caption posting label counts as captured date evidence even when the source leaves the calendar day unknown. The website can use it to estimate a day for its timeline while the collector retains the original label and precision. CSV/report exports show that observed label and retain its observation metadata. A changed displayed owner is recorded on the matching reel without moving or renaming the entire profile catalog.
 
 This is an independent collector. `targets.json` supplies `edlt.shox` as the default candidate. Pass `--username=NAME` to collect another account from `../data/database/profiles/index.json`. It reads the shared catalog, writes active analysis records under `collector/data/`, and mirrors confirmed username migrations into the shared data store.
 
@@ -51,7 +51,7 @@ npm run import-firefox
 
 This reads **only Instagram cookies** from the single Firefox `default-release` profile and imports them into the ignored `.auth/browser/` directory. The command prints the number of cookies, never their values. If there are multiple Firefox profiles, run `node src/cli.mjs import-firefox --profile="C:\path\to\Firefox\Profiles\your.default-release"`. Python 3 is needed for this optional import; the collector checks `DEDGRAM_PYTHON`, the repository `.venv`, `python3`, and `python` in that order.
 
-Alternatively, use `npm run login`, sign in in the opened Chromium window, and close it. Session files in `.auth/` contain credentials and are gitignored.
+The Firefox import clears stale Instagram cookies from the collector’s Chromium session before installing the imported cookies. It checks an authenticated Instagram account page and reports failure if redirected to login or a security checkpoint. If the import fails, run `npm run login`, sign in in the opened Chromium window, and close it. Session files in `.auth/` contain credentials and are gitignored.
 
 ## Collect and review
 

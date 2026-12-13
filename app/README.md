@@ -2,27 +2,21 @@
 
 dedgram is a native Android companion for collecting Instagram profile details and reel metrics. Collection actions start inside dedgram and read the active Instagram accessibility tree during a temporary capture session. Automatic runs show progress and Stop controls over Instagram.
 
-## Current workflow
+## Current workflow in 3.2.0
 
-Connect the existing `Documents/dedgram` folder, add profiles or import a catalog, and select the profiles you want to analyze. Search by username or profile URL, switch between all profiles and incomplete profiles, and sort by date added. **Run analysis** captures missing profile details, opens each profile’s Reels tab, reuses verified complete captures, and retries failed or partial reels during the scan. Complete, blocked and excluded profiles are skipped. An Instagram rate limit ends the active batch.
+Connect the existing `Documents/dedgram` folder, add profiles or import a catalog, and select the profiles you want to analyze. The workspace defaults to **Incomplete only** and **Newest added first**. Search by username or profile URL, switch to **All profiles** to see archived and completed records, and change the date-added order in **Filter**. **Run analysis** captures missing profile details, opens each profile’s Reels tab, reuses verified complete captures, and retries failed or partial reels during the scan. Complete, blocked and excluded profiles are skipped. An Instagram rate limit ends the active batch.
 
-Each account has a profile-details JSON under `Documents/dedgram/profiles/` and a reel-data JSON under `Documents/dedgram/reels/`. The app verifies writes and does not retain older copies. See [pipeline storage design](PIPELINE_STORAGE_DESIGN.md). The sections below document earlier 3.0.0 and 2.x behavior where they mention separate tabs or shared files.
+Each account has a profile-details JSON under `Documents/dedgram/profiles/` and a reel-data JSON under `Documents/dedgram/reels/`. The app verifies writes and caches a validated workspace snapshot privately to speed up reopening. The shared files are the durable records. See the [storage design](PIPELINE_STORAGE_DESIGN.md) and [version history](VERSION_HISTORY.md). Legacy formats and workflows are labeled below.
 
-## 3.1.11 capture and rate-limit corrections
+## Capture verification and rate limits
 
 Copy-link return verification uses unchanged owner, caption and accessibility collection position when position evidence is available, allowing live like/comment counters and the loaded collection size to change. Missing position evidence keeps the strict signature check; a different owner, caption or position still rejects the copied URL. A transient unavailable/loading viewer gets bounded settling retries before failure.
 
 Caption, metrics, Share/Copy link and pre-scroll steps now inspect visible access gates. A rate-limit warning preserves progress and its `rate_limited` reason, stops the selected-account batch and ends the capture session without dismissing the warning or automatically retrying another account. This handles Instagram's restriction; it does not remove the restriction or establish a cooldown duration.
 
-Regression coverage includes fresh profiles, new reels around saved complete blocks, partial captures splitting reusable blocks, position changes, counter changes, growing loaded inventories and rate-limit batch termination. All 202 unit tests and an optimized build pass. The changes have not been verified in a new live phone run; the connected phone was left untouched during this work.
-
-## 3.1.12 profile workspace and link capture
-
-The profile workspace defaults to unfinished work. Profiles explicitly reported unavailable by Instagram are excluded from subsequent collection while earlier data remains saved. Filters can expose excluded and completed accounts when needed.
+Tests cover fresh profiles, partial captures that split reusable blocks, position and counter changes, growing loaded inventories, and rate-limit termination. Version 3.2.0 passed 207 unit tests and lint, and the signed preview upgraded the connected phone in place with matching workspace checksums.
 
 Share → Copy link searches the horizontal external-action row in both directions. If the labeled icon cannot receive an accessibility click, the app may activate a visible clickable container inside that row only when it contains Copy link and no other labeled action. It does not climb arbitrary ancestors in the reel viewer; the safeguards against opening Create a reel or the audio page remain in place. A fresh clipboard observation and matching reel before/after copying are still required. Failed URL verification retains its specific error in the analysis checkpoint. Batch-end feedback reports complete, failed and excluded counts and the last account failure.
-
-Version 3.1.10's optimized preview APK passed all 194 unit tests and was installed on the connected phone. Reconnecting the existing workspace restored 244 profiles and 624 capture records: 614 URL-linked captures plus 10 unlinked attempts. This verifies build and restoration; a new live account run is still needed to confirm Copy link behavior end to end on the installed version.
 
 ## Resume interrupted account analysis
 
@@ -43,7 +37,7 @@ Intermediate coverage is accepted only after the exit matches. Stopping midway d
 - Turning the session switch on opens Android Accessibility settings for a fresh start request. Its checked state follows actual accessibility enablement. Turning it off stops capture and disables access; if the service cannot be reached, Android settings opens for manual disablement.
 
 - Capture is a temporary session: start it from dedgram, enable access within two minutes, then open Instagram within 60 seconds of enabling access; leaving Instagram, locking the phone, pressing Stop, or reaching 30 minutes disables accessibility completely.
-- Queued captures are canceled when the session ends. The service never searches background Instagram windows or injects coordinate gestures/global Back actions.
+- Ending the session cancels pending capture work. The service reads the active Instagram window and uses Instagram's accessibility controls, with a guarded Back action for verified panels.
 - Profile capture retries briefly when Instagram has not finished rendering the profile header.
 - Username extraction accepts profile-shaped accessibility labels, profile descriptions, and Instagram profile URLs.
 - Candidate validation rejects common UI labels and metric values such as `posts`, `followers`, and `1.2K followers` instead of treating them as usernames.
@@ -58,7 +52,7 @@ Intermediate coverage is accepted only after the exit matches. Stopping midway d
 - The catalog has a fixed-height search field with spacing from the section heading and no decorative empty-state bar.
 - **Run analysis** starts a profile-based run for the selection. The app captures profile details including About this account when needed, then traverses the account’s Reels tab.
 - Reel capture reads likes, comments, reposts, shares, saves, posted date, and UTF-8 caption text from the active reel.
-- Reel capture uses Instagram's semantic likes-button action to open **Likes and plays** and reads the plays value there. If Instagram exposes no clickable control, it records an error instead of injecting a screen tap.
+- Reel capture first reads likes from the reel viewer. It opens **Likes and plays** to collect plays and can use the drawer as a fallback for likes. Explicit hidden-like evidence resolves that field; an unreadable count without that evidence remains partial.
 - Reel fields are saved independently with a `value` and `error`, so an unreadable field is never silently omitted.
 
 ## Capture setup
@@ -71,11 +65,7 @@ Intermediate coverage is accepted only after the exit matches. Stopping midway d
 
 Google Pay can block payments when it detects unknown apps with active accessibility access. A [reported payment-blocking issue with the original screenshot](issues/2026-10-31-google-pay-payments-blocked/README.md) prompted this change; the [investigation](issues/2026-10-31-google-pay-payments-blocked/INVESTIGATION.md) records evidence and verification limits. Disabling capture reduces this exposure, but does not guarantee that a previously triggered block is cleared. Follow [Google Pay's guidance](https://support.google.com/pay/india/answer/17165523?hl=en) for an existing block.
 
-Reel records are stored at:
-
-```text
-Documents/dedgram/reels.json
-```
+Reel records are stored in `Documents/dedgram/reels/reels-<username>.json`. The app captures the profile avatar and reel fields. Reel cover images and cover URLs come from the desktop collection and website snapshot workflow.
 
 The repository sample format for reel records is [`reel_capture.json`](reel_capture.json).
 
@@ -85,7 +75,7 @@ The service captures only when the active accessibility root belongs to Instagra
 
 ## Catalog storage
 
-### Complete analysis (2.6.0)
+### Complete analysis and checkpoints
 
 Version 2.6.1 confines About-page scrolling to its visible content container. Instagram's outer navigation pager is never used to inspect account fields; short About pages need no scroll. Invisible screens cannot supply profile selectors or receive capture actions. The copied-link focus window allows six seconds for Android/Instagram animations while still requiring a fresh clipboard timestamp.
 
@@ -93,25 +83,25 @@ Choose **Run analysis**. The run opens the profile, captures its details when ne
 
 The progress panel shows the account, saved records and reused/fresh capture counts; its dedicated Stop button ends the capture session. A changed owner, ad interruption, access gate, save failure, unknown navigation state or unsupported next action stops the analysis with partial progress. Previous valid reel records remain saved and are updated by canonical shortcode on a later run. A later run starts at the first reel and reuses saved blocks after checking their entry and exit URLs, as described above.
 
-Each accepted reel is saved durably before incrementing the count. `profiles.json` stores `complete_analysis` checkpoints with `captured_count`, unique `captured_shortcodes`, `visited_positions`, field-error count, status, phase and timestamps. For example, stopping while reel 8 is being processed after seven successful saves retains seven records and a partial count of seven. The current unfinished reel is not counted. Closing Instagram, locking the phone, Stop and the existing 30-minute session deadline all preserve partial state.
+Each accepted reel is saved durably before incrementing the count. The per-account profile document stores `complete_analysis` checkpoints with `captured_count`, unique `captured_shortcodes`, `visited_positions`, field-error count, status, phase and timestamps. For example, stopping while reel 8 is being processed after seven successful saves retains seven records and a partial count of seven. The current unfinished reel is not counted. Closing Instagram, locking the phone, Stop and the existing 30-minute session deadline all preserve partial state.
 
-`complete_analysis.total_reels` and profile `reels_count` stay null until the end is verified. End verification requires the known terminal position in the viewer's accessibility collection, every position covered by saved canonical reel identities, unchanged account/reel observations, no visible loading state, and repeated observations with no next action. A false-returning next action alone cannot prove completion. Instagram may report an action accepted even at the end, so its return value is never used alone. An explicit empty Reels grid is verified on separate observations before saving zero. Missing proof leaves the total unknown.
+`complete_analysis.total_reels` is set when the run verifies the end. A previously verified profile `reels_count` can survive an interrupted rerun. End verification requires the known terminal position in the viewer's accessibility collection, every position covered by saved canonical reel identities, unchanged account/reel observations, no visible loading state, and repeated observations with no next action. A false-returning next action alone cannot prove completion. Instagram may report an action accepted even at the end, so its return value is never used alone. An explicit empty Reels grid is verified on separate observations before saving zero. Missing proof leaves the total unknown.
 
 A verified inventory total and capture completeness are separate: `scan_complete: true` can retain a confirmed total while `status: partial` reports profile or reel field errors. Only a verified end plus successful requested captures earns `status: complete`. Collapsed profile rows show either the verified total or a clearly labeled captured count; expanded rows show analysis state, partial/total count, errors and observation time. A process interruption leaves unfinished metadata rather than claiming a completed scan.
 
 The controller keeps only shortcodes and positions in memory; large reel payloads remain in the existing reel store. Reopening a reel after Stop can restore an old Share, caption or metrics panel. A matching account and collection position are verified before dismissing such a known panel; unknown panels stop the run. Research and phone validation are recorded in `research/complete-analysis-2026-11-15.md`.
 
-### Automatic reel URLs (2.5.4)
+### Reel URL evidence and older formats
 
-Ordinary reel-icon captures now open Instagram's Share → Copy link controls automatically before collecting caption and metrics. The app reads only a fresh copied link, normalizes it to `https://www.instagram.com/reel/<shortcode>/`, discards query parameters/fragments, and verifies the original author/caption/count observations before continuing. No manual copy or additional user tap is needed. Expanded reel entries show the canonical URL and an **Open reel** action.
+Account analysis opens Instagram's Share and Copy link controls to verify the active reel before collecting caption and metrics. The app reads only a fresh copied link, normalizes it to `https://www.instagram.com/reel/<shortcode>/`, discards query parameters/fragments, and verifies the original author/caption/count observations before continuing. No manual copy or additional user tap is needed. Expanded reel entries show the canonical URL and an **Open reel** action.
 
-Ordinary icon captures skip reels explicitly identified by Instagram as sponsored ads. Ad-specific caption/metrics layouts are outside this feature.
+A sponsored ad interrupting the verified reel traversal can stop the current profile with a partial checkpoint.
 
 Android restricts clipboard reads to focused apps. A short-lived accessibility overlay requests focus solely to read the freshly copied link, then returns focus to Instagram. Only this owned overlay and its bounded focus-restoration transition are exempted from the foreground stop check; foreign-app content is not read. The clipboard read requires Android 8 or newer to verify its timestamp. The copied link replaces the clipboard's prior content, as Instagram's Copy link action normally does. Share recipients and unrelated clipboard text are never saved.
 
 Reel JSON retains `url` and `shortcode` and now includes nullable `url_error` and `url_observation` with the copy/verification times and source. Missing controls, stale clipboard content, invalid or ambiguous destinations and changed reel identity remain explicit errors. Failed verification never attaches a copied URL to another reel. Existing legacy records remain readable; they do not acquire invented URLs. Queued captures retain their already-canonical requested URLs and do not open Share. Canonical shortcodes also let later captures update the same known reel.
 
-The Android catalog is stored at the user-visible shared path:
+Older Android builds stored the combined catalog at this shared path. The current app uses per-account documents.
 
 ```text
 Documents/dedgram/profiles.json
@@ -119,11 +109,11 @@ Documents/dedgram/profiles.json
 
 Each saved entry preserves the captured username, its normalized username, and the first-seen timestamp. Version 2 captures also contain profile details and field availability. Existing username-only records remain readable and can be upgraded with another profile tap. The app derives the displayed `instagram.com/<username>/` URL from the normalized username. The file is outside private app storage, so it remains user-visible and normally survives an app uninstall.
 
-### Profile details capture (2.5.0)
+### Profile details and field evidence
 
 In 2.5.1, the profile catalog displays the captured avatar and each saved field directly below its username, with capture/finish/first-saved times in the device's local timezone. Verified unavailable fields say **Not shown**; extraction failures show **Failed** and their reason in red. Counts keep zero values and label rounded displays. **Show saved header** expands the original header text. Failed refreshes offer **Show previous successful capture**, keeping earlier observations separate from the latest failed attempt. Older username-only entries keep their existing prompt to capture details.
 
-Open a profile at its header and tap the alien control once. Leave Instagram open until the status banner finishes; no other user taps are needed. The app verifies two stable header observations, expands a truncated bio, captures the avatar, opens Options then About this account, reads the stable account details, and returns using Instagram's Back control. If the Former usernames row has no readable count, it automatically opens that detail screen, verifies the matching account's count, then returns through About to the profile. Only a verified Options menu without About uses one guarded global Back. Reel URLs and reel details are outside this action.
+Run analysis opens the selected profile when its saved details need capture. The app verifies two stable header observations, expands a truncated bio, captures the avatar, opens Options then About this account, reads the stable account details, and returns using Instagram's Back control. If the Former usernames row has no readable count, it automatically opens that detail screen, verifies the matching account's count, then returns through About to the profile. Only a verified Options menu without About uses one guarded global Back. Reel URLs and reel details are outside this action.
 
 Saved fields are `posts_count`, `followers_count`, `following_count`, `profile_header_text`, `fetched_at`, `bio`, `display_name`, `category`, `account_based_in`, `date_joined`, `profile_picture`, and `former_usernames_count`. `about_text` preserves the account panel evidence. The avatar is a PNG crop encoded as base64 inside `profile_picture`, with dimensions and `source: visible_header_crop`; it is not an original-resolution download or a guessed URL. Avatar capture requires Android 11 or newer. Profile-header identity and avatar bounds are checked before and after the screenshot.
 
@@ -139,10 +129,9 @@ Profile capture and reel capture cannot run simultaneously. Leaving Instagram or
 
 ## Build and test
 
-Requirements: JDK 17, Android SDK platform 36, and Build Tools 36.
+Requirements are JDK 17, Android SDK platform 36, and Build Tools 36. Run the commands below from the repository’s `app/` directory. Gradle reads the release version from [the root version file](../VERSION).
 
 ```powershell
-cd app
 .\gradlew.bat :app:testDebugUnitTest
 .\gradlew.bat :app:assembleDebug
 .\gradlew.bat :app:assemblePreview
@@ -158,10 +147,10 @@ app/build/outputs/apk/
 Optimized APKs are the default delivery format for Android apps in this repository. The preview build enables R8 code shrinking and resource shrinking, is non-debuggable, and uses the persistent project-local `app/debug.keystore`, matching mp3fy's release workflow. The keystore is intentionally ignored by Git; keep a secure backup and copy that same file when building on another machine. Gradle fails if it is missing instead of silently generating a different signing key. A successful preview build also refreshes the repository artifact at `app/dedgram.apk`. Debug builds are reserved for development and tests. To install the optimized preview build on a connected device:
 
 ```powershell
-adb install -r -d app\build\outputs\apk\preview\app-preview.apk
+adb install -r app\build\outputs\apk\preview\app-preview.apk
 ```
 
-On Linux/macOS, use `bash gradlew` instead of `.\gradlew.bat`; the equivalent install command from `app/` is `adb install -r -d app/build/outputs/apk/preview/app-preview.apk`.
+On Linux/macOS, use `bash gradlew` instead of `.\gradlew.bat`; the equivalent install command from `app/` is `adb install -r app/build/outputs/apk/preview/app-preview.apk`.
 
 If signing certificates differ, first copy and verify the whole phone workspace before uninstalling. `Documents/dedgram` survives app removal, but app settings and its persisted folder grant do not. Reinstall, reconnect that exact folder in the document picker, and verify the restored profile/reel counts. Reinstalling an APK can cause Android to reset the accessibility-service toggle. Upgrades remove the general overlay permission; the current app does not use a previous overlay grant. If a prepared run does not start after reinstalling, check dedgram in Accessibility settings again.
 
@@ -178,6 +167,8 @@ Instagram can change its UI structure and accessibility labels. If the profile h
 The app cannot guarantee fields Instagram does not expose. In particular, some reels expose no share/repost/save count, and ordinary FYP accessibility nodes may expose no reel URL/shortcode. Those captures do not gain a fabricated link or count. Exact shortcode matching remains unavailable in that case; timestamp-based record identity prevents overwriting a different reel.
 
 ## Historical pending reel queue (2.4.0)
+
+This section documents the legacy queue format and its original controls. Android 3.2.0 starts collection with **Run analysis** on selected profiles.
 
 Put a UTF-8 JSON document at `Documents/dedgram/pending_reels.json`. See [`pending_reels.example.json`](pending_reels.example.json). Use an object containing a `reels` array; each entry has an Instagram reel `url` and initially `status: null`. `expected_account` is recommended so a changed account or unrelated screen cannot silently supply a queued result. A top-level array is also accepted. Duplicate canonical URLs, invalid destinations and unsupported statuses are rejected before the run. Additional entry and document metadata is preserved.
 
