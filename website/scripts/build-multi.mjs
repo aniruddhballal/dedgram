@@ -629,7 +629,8 @@ const overviewFalseIdentificationRows = falseIdentificationProfiles.map((usernam
 const overviewReelRows = (await Promise.all(topReels.map(async (item) => {
   const thumb = await localImage(`${item.shortcode}.jpg`);
   const image = thumb ? `<img class="overview-reel-thumb" src="../media/${esc(thumb)}" alt="Cover image for reel ${esc(item.shortcode)}" loading="lazy">` : '<span class="overview-thumb-fallback" aria-hidden="true">REEL</span>';
-  return `<tr><td><div class="content-cell">${image}<a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(item.shortcode)} ↗</a></div></td><td><a href="../profiles/${item.username}/">@${esc(item.username)}</a></td><td>${esc(date(item.date, item.date_precision))}</td><td><strong>${esc(metric(item.views))}</strong></td><td>${esc(metric(item.likes))}</td><td>${esc(metric(item.comments))}</td></tr>`;
+  const detailNote = item.detail_check?.status === 'unavailable' ? '<small class="cell-note">Reel unavailable on Instagram</small>' : '';
+  return `<tr><td><div class="content-cell">${image}<div><a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(item.shortcode)} ↗</a>${detailNote}</div></div></td><td><a href="../profiles/${item.username}/">@${esc(item.username)}</a></td><td>${esc(date(item.date, item.date_precision))}</td><td><strong>${esc(metric(item.views))}</strong></td><td>${esc(metric(item.likes))}</td><td>${esc(metric(item.comments))}</td></tr>`;
 }))).join('');
 const hasReelDetailAttempt = (items) => items.some((item) => item.kind === 'reel'
   && (item.fetched_at || item.last_attempt_at || ['complete', 'partial', 'failed', 'needs_review', 'age_restricted', 'archived', 'metrics_unavailable'].includes(item.status)));

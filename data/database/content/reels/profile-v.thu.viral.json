@@ -2350,7 +2350,12 @@
       "status": "grid_only",
       "grid_views_raw": "40.4M",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-11-13T02:52:48.095Z"
+      "discovery_observed_at": "2026-11-13T02:52:48.095Z",
+      "detail_check": {
+        "status": "unavailable",
+        "source": "instagram_reel_page",
+        "checked_at": "2026-12-13T15:06:13.360Z"
+      }
     },
     {
       "url": "https://www.instagram.com/reel/Dfd85eChSbH/",
@@ -3310,7 +3315,12 @@
       "status": "grid_only",
       "grid_views_raw": "84.4M",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-11-13T02:52:48.095Z"
+      "discovery_observed_at": "2026-11-13T02:52:48.095Z",
+      "detail_check": {
+        "status": "unavailable",
+        "source": "instagram_reel_page",
+        "checked_at": "2026-12-13T15:06:13.360Z"
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DfcUb9rt5sP/",
