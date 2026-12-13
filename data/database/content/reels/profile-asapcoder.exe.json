@@ -12218,7 +12218,13 @@
       "detail_check": {
         "status": "unavailable",
         "source": "instagram_reel_page",
-        "checked_at": "2026-12-13T15:06:13.360Z"
+        "checked_at": "2026-12-13T15:06:13.360Z",
+        "profile_observation": {
+          "status": "unavailable_at_original_username",
+          "source": "user_manual_check",
+          "checked_at": "2026-12-13T15:13:32.478Z",
+          "profile_url": "https://www.instagram.com/asapcoder.exe/"
+        }
       }
     },
     {
