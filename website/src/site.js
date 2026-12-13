@@ -358,6 +358,7 @@ if (timelineData) {
   timelineSvg.setAttribute('aria-describedby', tooltip.id);
   let guideTop = 0, guideBottom = 0;
   const format = (value) => new Intl.NumberFormat('en-IN').format(value);
+  const formatRatio = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 2 });
   const shortDate = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
   const shortMonth = new Intl.DateTimeFormat('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
   const fullMonth = new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -369,13 +370,14 @@ if (timelineData) {
   const selectPoint = (index) => {
     if (index === selectedIndex || !points[index]) return;
     selectedIndex = index;
-    const { x, y, day, count, profileCount } = points[index];
+    const { x, y, day, count, profileCount, reelCount } = points[index];
+    const displayValue = mode === 'per-profile' ? formatRatio.format(count) : format(count);
     guide.setAttribute('d', `M${x},${guideTop}V${guideBottom}`);
     marker.setAttribute('cx', x);
     marker.setAttribute('cy', y);
     indicator.removeAttribute('visibility');
     const compactDate = mode === 'profiles' ? shortMonth : shortDate;
-    tagText.textContent = `${compactDate.format(calendarDate(day))} · ${format(count)}`;
+    tagText.textContent = `${compactDate.format(calendarDate(day))} · ${displayValue}`;
     const tagWidth = Math.ceil(tagText.getComputedTextLength()) + 16;
     const tagHeight = 24;
     const chartWidth = timelineSvg.viewBox.baseVal.width;
@@ -384,11 +386,14 @@ if (timelineData) {
     tagBox.setAttribute('width', tagWidth);
     tagBox.setAttribute('height', tagHeight);
     tag.setAttribute('transform', `translate(${tagX} ${tagY})`);
-    const unit = mode === 'profiles' ? (count === 1 ? 'profile created' : 'profiles created')
+    const unit = mode === 'per-profile' ? (count === 1 ? 'reel per posting profile' : 'reels per posting profile')
+      : mode === 'profiles' ? (count === 1 ? 'profile created' : 'profiles created')
       : (count === 1 ? 'reel posted' : 'reels posted');
     const periodLabel = mode === 'profiles' ? fullMonth.format(calendarDate(day)) : formatHoverDate(day);
-    const profileLabel = mode === 'reels' ? ` (${format(profileCount)} ${profileCount === 1 ? 'profile' : 'profiles'})` : '';
-    tooltip.textContent = `${periodLabel} · ${format(count)} ${unit}${profileLabel}`;
+    const profiles = `${format(profileCount)} ${profileCount === 1 ? 'profile' : 'profiles'}`;
+    const context = mode === 'per-profile' ? ` (${format(reelCount)} ${reelCount === 1 ? 'reel' : 'reels'} across ${profiles})`
+      : mode === 'reels' ? ` (${profiles})` : '';
+    tooltip.textContent = `${periodLabel} · ${displayValue} ${unit}${context}`;
   };
   const selectNearest = (event) => {
     if (!points.length) return;
@@ -425,10 +430,15 @@ if (timelineData) {
     guideBottom = bottom;
     const xAt = (index, length) => left + index / Math.max(length - 1, 1) * (right - left);
     timelineSvg.setAttribute('viewBox', `0 0 ${width} ${compact ? 210 : 300}`);
-    const data = datasets[mode].map(([day, count, profileCount]) => ({ day, count, profileCount }));
+    const data = datasets[mode === 'profiles' ? 'profiles' : 'reels'].map(([day, reelCount, profileCount]) => ({
+      day, reelCount, profileCount,
+      count: mode === 'per-profile' ? (profileCount ? reelCount / profileCount : 0) : reelCount
+    }));
     if (totalLabel) {
-      const total = data.reduce((sum, item) => sum + item.count, 0);
-      const label = mode === 'profiles' ? (total === 1 ? 'profile with a join date' : 'profiles with join dates')
+      const total = mode === 'per-profile' ? data.filter((item) => item.profileCount > 0).length
+        : data.reduce((sum, item) => sum + item.count, 0);
+      const label = mode === 'per-profile' ? (total === 1 ? 'day with posts' : 'days with posts')
+        : mode === 'profiles' ? (total === 1 ? 'profile with a join date' : 'profiles with join dates')
         : (total === 1 ? 'dated reel' : 'dated reels');
       totalLabel.textContent = `${format(total)} ${label}`;
     }
@@ -462,7 +472,8 @@ if (timelineData) {
       return { ...point, x: xAt(sourceIndex, filtered.length) };
     });
     labelsLayer.innerHTML = tickPoints.map((point) => `<text class="timeline-x-label" x="${point.x.toFixed(1)}" y="${compact ? 198 : 258}">${axisLabelDate(point.day)}</text>`).join('');
-    gridLayer.innerHTML = [0, .5, 1].map((ratio) => `<line class="timeline-grid-line" x1="${left}" y1="${bottom - ratio * plotHeight}" x2="${right}" y2="${bottom - ratio * plotHeight}"></line><text class="timeline-y-label" x="${compact ? 5 : 45}" y="${bottom + 5 - ratio * plotHeight}">${format(Math.round(max * ratio))}</text>`).join('');
+    const formatTick = (value) => mode === 'per-profile' ? formatRatio.format(value) : format(Math.round(value));
+    gridLayer.innerHTML = [0, .5, 1].map((ratio) => `<line class="timeline-grid-line" x1="${left}" y1="${bottom - ratio * plotHeight}" x2="${right}" y2="${bottom - ratio * plotHeight}"></line><text class="timeline-y-label" x="${compact ? 5 : 45}" y="${bottom + 5 - ratio * plotHeight}">${formatTick(max * ratio)}</text>`).join('');
   };
   compactLayout.addEventListener('change', () => render(document.querySelector('[data-timeline-range][aria-pressed="true"]')?.dataset.timelineRange || 'all'));
   document.querySelectorAll('[data-timeline-range]').forEach((button) => button.addEventListener('click', () => {
