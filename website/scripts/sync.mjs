@@ -82,6 +82,7 @@ const fullProfiles = [
   'new.top100k',
   'panther.63621715',
   'sukuna.avi',
+  'clipper_ceater',
 ];
 const profileLevelProfiles = [
   'dexter.aep8',
@@ -290,7 +291,6 @@ const profileLevelProfiles = [
   'akiora1_',
   'altrom.yt',
   'chipmunk.34344272',
-  'clipper_ceater',
   'clipsbyig',
   'danebaev010',
   'gojo.edith',
