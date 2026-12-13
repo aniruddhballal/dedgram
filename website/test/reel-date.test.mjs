@@ -1,6 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { dayFromDescription, normalizeReelDate, resolveReelDate } from '../lib/reel-date.mjs';
+import { dayFromDescription, normalizeReelDate, reelTimelineDay, resolveReelDate } from '../lib/reel-date.mjs';
+
+test('timeline buckets relative and yearless labels without changing the stored date', () => {
+  const observation = { observed_at: '2026-12-12T19:00:00Z', timezone: 'Asia/Kolkata' };
+  const get = (raw_text) => reelTimelineDay({ publication_observation: { ...observation, raw_text } });
+  assert.deepEqual(get('1 hour ago'), { day: '2026-12-12', estimated: true });
+  assert.deepEqual(get('3 days ago'), { day: '2026-12-10', estimated: true });
+  assert.deepEqual(get('27 November'), { day: '2026-11-27', estimated: true });
+  assert.equal(get('30 February'), null);
+  assert.equal(reelTimelineDay({ date: '3 days ago' }), null);
+  assert.deepEqual(reelTimelineDay({ date: '2025-07-01', publication_observation: observation }),
+    { day: '2025-07-01', estimated: false });
+});
 
 test('metadata calendar dates do not require a trailing colon', () => {
   assert.equal(dayFromDescription('Caption - @positive.mpire on August 8, 2026'), '2026-08-08');

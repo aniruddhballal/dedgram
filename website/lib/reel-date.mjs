@@ -72,6 +72,41 @@ export function resolveReelDate(record) {
   return ownDate(record) || ownDate(sameReelObservation(record) || {});
 }
 
+// Estimates are for day-level timeline buckets only. Leave the source record intact.
+export function reelTimelineDay(record) {
+  if (typeof record.date === 'string' && /^\d{4}-\d{2}-\d{2}/.test(record.date)) {
+    const [year, month, day] = record.date.slice(0, 10).split('-').map(Number);
+    const date = calendarDay(year, month, day);
+    if (date) return { day: date, estimated: false };
+  }
+  const capture = record.raw?.android_capture;
+  const observation = record.publication_observation || capture?.publication_observation;
+  const label = (observation?.raw_text || capture?.date_posted?.value || record.date || '').trim();
+  const relative = label.match(/^(\d+)\s+(minute|hour|day|week)s?\s+ago$/i);
+  const yearless = label.match(/^(\d{1,2})\s+([a-z]+)$/i);
+  if (!relative && !yearless) return null;
+  const observed = observation?.observed_at_epoch_ms ?? observation?.observed_at ?? capture?.captured_at ?? record.fetched_at;
+  const time = typeof observed === 'number' || /^\d+$/.test(observed) ? Number(observed) : Date.parse(observed);
+  if (!Number.isFinite(time)) return null;
+  const localDay = (instant) => {
+    const formatter = (timeZone) => new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit' });
+    try { return formatter(observation?.timezone || 'Asia/Kolkata').format(instant); }
+    catch (error) { if (!(error instanceof RangeError)) throw error; return formatter('Asia/Kolkata').format(instant); }
+  };
+  if (relative) {
+    const [, amount, labelUnit] = relative;
+    const unit = labelUnit.toLowerCase();
+    if (unit === 'minute' || unit === 'hour') {
+      return { day: localDay(time - Number(amount) * (unit === 'hour' ? 3600000 : 60000)), estimated: true };
+    }
+    const day = new Date(`${localDay(time)}T00:00:00Z`);
+    day.setUTCDate(day.getUTCDate() - Number(amount) * (unit === 'week' ? 7 : 1));
+    return { day: day.toISOString().slice(0, 10), estimated: true };
+  }
+  const day = calendarDay(Number(localDay(time).slice(0, 4)), months.indexOf(yearless[2].slice(0, 3).toLowerCase()) + 1, Number(yearless[1]));
+  return day ? { day, estimated: true } : null;
+}
+
 export function normalizeReelDate(record) {
   const date = resolveReelDate(record);
   if (!date) return record;
