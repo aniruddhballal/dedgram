@@ -153,6 +153,8 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .timeline-indicator { pointer-events: none; }
 .timeline-indicator path { fill: none; stroke: #777; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
 .timeline-indicator circle { fill: #111; stroke: #fff; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.timeline-value-tag rect { fill: #fff; stroke: #aaa; vector-effect: non-scaling-stroke; }
+.timeline-value-tag text { fill: var(--ink); font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .timeline-x-label, .timeline-y-label { fill: #555; font-size: 10px; }
 .timeline-x-label { text-anchor: middle; }
 .timeline-tooltip { min-height: 18px; padding: 9px 12px; font-size: 12px; font-weight: 650; background: #fff; border-top: 1px solid #000; }

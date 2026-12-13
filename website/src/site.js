@@ -347,14 +347,18 @@ if (timelineData) {
   const indicator = document.createElementNS('http://www.w3.org/2000/svg', 'g');
   indicator.setAttribute('class', 'timeline-indicator');
   indicator.setAttribute('aria-hidden', 'true');
-  indicator.innerHTML = '<path></path><circle r="5"></circle>';
+  indicator.innerHTML = '<path></path><circle r="5"></circle><g class="timeline-value-tag"><rect rx="3"></rect><text x="8" y="16"></text></g>';
   timelineSvg.append(indicator);
   const guide = indicator.querySelector('path');
   const marker = indicator.querySelector('circle');
+  const tag = indicator.querySelector('.timeline-value-tag');
+  const tagBox = tag.querySelector('rect');
+  const tagText = tag.querySelector('text');
   timelineSvg.setAttribute('tabindex', '0');
   timelineSvg.setAttribute('aria-describedby', tooltip.id);
   let guideTop = 0, guideBottom = 0;
   const format = (value) => new Intl.NumberFormat('en-IN').format(value);
+  const shortDate = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
   const formatHoverDate = (day) => {
     const [year, month, date = '01'] = day.split('-');
     return `${date.padStart(2, '0')}-${month.padStart(2, '0')}-${year}`;
@@ -367,6 +371,16 @@ if (timelineData) {
     marker.setAttribute('cx', x);
     marker.setAttribute('cy', y);
     indicator.removeAttribute('visibility');
+    const calendarDate = day.length === 7 ? `${day}-01` : day;
+    tagText.textContent = `${shortDate.format(new Date(`${calendarDate}T00:00:00Z`))} · ${format(count)}`;
+    const tagWidth = Math.ceil(tagText.getComputedTextLength()) + 16;
+    const tagHeight = 24;
+    const chartWidth = timelineSvg.viewBox.baseVal.width;
+    const tagX = x + 9 + tagWidth <= chartWidth - 4 ? x + 9 : Math.max(4, x - 9 - tagWidth);
+    const tagY = Math.max(4, Math.min(y - tagHeight / 2, guideBottom - tagHeight));
+    tagBox.setAttribute('width', tagWidth);
+    tagBox.setAttribute('height', tagHeight);
+    tag.setAttribute('transform', `translate(${tagX} ${tagY})`);
     const unit = mode === 'average' ? 'reels / profile'
       : mode === 'profiles' ? (count === 1 ? 'profile created' : 'profiles created')
         : (count === 1 ? 'reel posted' : 'reels posted');
