@@ -2,12 +2,103 @@
   "username": "shadow22025",
   "url": "https://www.instagram.com/shadow22025/",
   "current_username": "shadow22025",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T09:39:09.162Z",
   "username_history": [
     {
       "username": "shadow22025",
       "role": "current username",
       "first_seen_at": "2026-12-14T07:00:04.385Z"
     }
-  ]
+  ],
+  "display_name": "SHADOW",
+  "bio": "映画「マスク」のユニークな世界と驚きの冒険を存分に楽しもう！愉快なシーンや忘れられない物語が満載。デジタル配信サービスでも視聴可能。Blu-ray & DVDも好評発売中。",
+  "posts_count": {
+    "value": 233,
+    "raw": "233",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T09:39:09.162Z",
+  "followers_count": {
+    "value": 19588,
+    "raw": "19,588",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 5,
+    "raw": "5",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 19500,
+        "raw": "19.5K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 19588,
+        "raw": "19,588",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 18000,
+        "raw": "18K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 233,
+        "raw": "233",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 233,
+        "raw": "233",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr24-2.fna.fbcdn.net/v/t51.82787-19/796439040_17922338748423286_2092265691319782017_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GACyeC923KSqRaw-AIFK2pqPOAkdbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=yP9U3gWBB-IQ7kNvwEBdzyV&_nc_oc=AdqjiSzGZQ2_Lmu-UMnL_rLB_mB06UHMiz62oj23OIxOG84uEmehEVwEbYubU2-wPr8&_nc_zt=24&_nc_ht=instagram.fblr24-2.fna&_nc_gid=jpkCCLXjrwHWXNB0lXi0mQ&_nc_ss=7fbaf&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXmEr06LtlGQzYJwH3lRJ0odl-zydWVpTxpXC9rCGA5Yw&oe=6B25845B",
+  "date_joined": "February 2025",
+  "account_based_in": "Iran",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "shadow22025\nSHADOW\n233 posts\n19.5K followers\n5 following\n映画「マスク」のユニークな世界と驚きの冒険を存分に楽しもう！愉快なシーンや忘れられない物語が満載。デジタル配信サービスでも視聴可能。Blu-ray & DVDも好評発売中。\nFollow",
+    "about_text": "About this account\nshadow22025\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nFebruary 2025\nAccount based in\nIran\nClose",
+    "description": "18K Followers, 5 Following, 233 Posts - SHADOW (@shadow22025) on Instagram: \"映画「マスク」のユニークな世界と驚きの冒険を存分に楽しもう！愉快なシーンや忘れられない物語が満載。デジタル配信サービスでも視聴可能。Blu-ray & DVDも好評発売中。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "19.5K followers",
+        "exact_title": "19,588"
+      },
+      "following": {
+        "label": "5 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

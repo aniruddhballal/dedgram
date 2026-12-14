@@ -1,0 +1,108 @@
+{
+  "username": "la_zuzoo_23",
+  "url": "https://www.instagram.com/la_zuzoo_23/",
+  "fetched_at": "2026-12-14T10:53:13.751Z",
+  "display_name": "la_zuzoo_23",
+  "bio": "@usmannaba_off 🇦🇹\n942♾️",
+  "posts_count": {
+    "value": 8,
+    "raw": "8",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T10:53:13.751Z",
+  "followers_count": {
+    "value": 9483,
+    "raw": "9,483",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 7,
+    "raw": "7",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 9483,
+        "raw": "9,483",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 9483,
+        "raw": "9,483",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 9064,
+        "raw": "9,064",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 7,
+        "raw": "7",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 9,
+        "raw": "9",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 8,
+        "raw": "8",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 8,
+        "raw": "8",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Reel creator",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/893894673_18072282848521074_3591720274530383911_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GBHARzVya3c-pTRAACe481ePWtgxbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=NTNHn6YKfVAQ7kNvwEcmxta&_nc_oc=AdrEXets9GwBYZGqPYwSRAZZBt5x7MMGWeSCxXjbOPzx6mj_ZEWmdpb2W0-naaadGQ1Bk-O5OADuxmZZjMoV10RG&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=LYv7WZdva8tSGs1rxZLXAg&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWteCHK1DA-EOfQk38OfWrV4K59xXN1s9shsrWkhslgWw&oe=6B25A7AF",
+  "date_joined": "November 2026",
+  "account_based_in": "Algeria",
+  "former_usernames_count": {
+    "value": 3,
+    "raw": "3",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "la_zuzoo_23\nla_zuzoo_23\n8 posts\n9,483 followers\n7 following\nReel creator\n@usmannaba_off 🇦🇹\n942♾️\nFollow\nMessage",
+    "about_text": "About this account\nla_zuzoo_23\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nAlgeria\nFormer usernames\n3\nClose",
+    "description": "9,064 Followers, 9 Following, 8 Posts - @la_zuzoo_23 on Instagram: \"@usmannaba_off 🇦🇹\n942♾️\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "9,483 followers",
+        "exact_title": "9,483"
+      },
+      "following": {
+        "label": "7 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "la_zuzoo_23",
+  "username_history": [
+    {
+      "username": "la_zuzoo_23",
+      "role": "current username",
+      "first_seen_at": "2026-12-14T10:53:13.746Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

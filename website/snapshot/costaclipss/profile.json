@@ -2,12 +2,103 @@
   "username": "costaclipss",
   "url": "https://www.instagram.com/costaclipss/",
   "current_username": "costaclipss",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T09:00:37.998Z",
   "username_history": [
     {
       "username": "costaclipss",
       "role": "current username",
       "first_seen_at": "2026-12-14T06:56:48.787Z"
     }
-  ]
+  ],
+  "display_name": "CostaClips",
+  "bio": "⚔️闇の軍勢に立ち向かう新たな冒険が始まる! 『星詠みの戦士」公式Instagramへようこそ✨TVアニメ 新シーズン放送中! 最新PV&限定グッズ情報をお届け 中🎬",
+  "posts_count": {
+    "value": 122,
+    "raw": "122",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T09:00:37.998Z",
+  "followers_count": {
+    "value": 1749,
+    "raw": "1,749",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 1749,
+        "raw": "1,749",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 1749,
+        "raw": "1,749",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1502,
+        "raw": "1,502",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 122,
+        "raw": "122",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 122,
+        "raw": "122",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/887040316_17868408045679831_4740140307448104236_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GDwp3zTXtEPyOHs-ACyF9Mp_XMhBbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDAuQzMifQ%3D%3D&_nc_ohc=Y1wFZCKq49IQ7kNvwFd2LLD&_nc_oc=AdrJq7Y-LQC0ZvFUv0n_hT25wrza1Lgpt03WO99z5fMDg2LNwpvTLFz72IsthBPk7mbTx_PYMU-Cs52sk2byfhCe&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=LYOQe413MNJld4DcF-UnuQ&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX9BEy09idkCxef1BDwOMGDL9Hrgnpr65JKyWJ37JAe-A&oe=6B257573",
+  "date_joined": "November 2026",
+  "account_based_in": "Philippines",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "costaclipss\nCostaClips\n122 posts\n1,749 followers\n0 following\n⚔️闇の軍勢に立ち向かう新たな冒険が始まる! 『星詠みの戦士」公式Instagramへようこそ✨TVアニメ 新シーズン放送中! 最新PV&限定グッズ情報をお届け 中🎬\nFollow\nMessage",
+    "about_text": "About this account\ncostaclipss\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nPhilippines\nClose",
+    "description": "1,502 Followers, 0 Following, 122 Posts - CostaClips (@costaclipss) on Instagram: \"⚔️闇の軍勢に立ち向かう新たな冒険が始まる! 『星詠みの戦士」公式Instagramへようこそ✨TVアニメ 新シーズン放送中! 最新PV&限定グッズ情報をお届け 中🎬\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "1,749 followers",
+        "exact_title": "1,749"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

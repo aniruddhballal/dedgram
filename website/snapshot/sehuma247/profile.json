@@ -2,12 +2,103 @@
   "username": "sehuma247",
   "url": "https://www.instagram.com/sehuma247/",
   "current_username": "sehuma247",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T08:56:58.012Z",
   "username_history": [
     {
       "username": "sehuma247",
       "role": "current username",
       "first_seen_at": "2026-12-14T03:57:29.688Z"
     }
-  ]
+  ],
+  "display_name": "sehuma247",
+  "bio": "日本のウェブ映画『オレンジマンション 永遠の猫の家』の 最新版（PV）が公開されました！紫禁城の猫たちと共に、 新たな物語が幕を開けます。屋敷に隠された秘密とは？ 10月10日より配信開始",
+  "posts_count": {
+    "value": 233,
+    "raw": "233",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T08:56:58.012Z",
+  "followers_count": {
+    "value": 5824,
+    "raw": "5,824",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 5824,
+        "raw": "5,824",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 5824,
+        "raw": "5,824",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1853,
+        "raw": "1,853",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 233,
+        "raw": "233",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 233,
+        "raw": "233",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/952287748_17906541504674544_2550663281921241637_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GATCwjjwuoqV550-ACUyjKy9xmUjbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=dQwUP3hZb1QQ7kNvwEG_vcG&_nc_oc=AdpN7otRYWhlUrmstNjJVt_U5udWs-pOLPQ6gBoSRHKIU-OhCcCg5MGgOTwPAyCCAUWP7W--3JA4CQzPR0jxAoWS&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=3XVtjamWWMcMRKiNMR5Xyw&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUl-QNiMzZximNSoysAt3-H-DB5jXeRKJisvgah_ilGNQ&oe=6B257599",
+  "date_joined": "January 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "sehuma247\nsehuma247\n233 posts\n5,824 followers\n1 following\n日本のウェブ映画『オレンジマンション 永遠の猫の家』の 最新版（PV）が公開されました！紫禁城の猫たちと共に、 新たな物語が幕を開けます。屋敷に隠された秘密とは？ 10月10日より配信開始\nFollow",
+    "about_text": "About this account\nsehuma247\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nJanuary 2026\nAccount based in\nIndia\nClose",
+    "description": "1,853 Followers, 1 Following, 233 Posts - @sehuma247 on Instagram: \"日本のウェブ映画『オレンジマンション 永遠の猫の家』の 最新版（PV）が公開されました！紫禁城の猫たちと共に、 新たな物語が幕を開けます。屋敷に隠された秘密とは？ 10月10日より配信開始\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "5,824 followers",
+        "exact_title": "5,824"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

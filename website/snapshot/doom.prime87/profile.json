@@ -2,12 +2,107 @@
   "username": "doom.prime87",
   "url": "https://www.instagram.com/doom.prime87/",
   "current_username": "doom.prime87",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T09:59:15.732Z",
   "username_history": [
     {
       "username": "doom.prime87",
       "role": "current username",
       "first_seen_at": "2026-12-14T07:38:46.085Z"
     }
-  ]
+  ],
+  "display_name": "DOOM",
+  "bio": "#SPRINKLES✨ 話題のトッピング最新情報がつい に解禁\n🌊 Unintentionally captivating moments of Kufur are now revealed all at once\nlink.amazon/B01mAXUxH",
+  "posts_count": {
+    "value": 226,
+    "raw": "226",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T09:59:15.732Z",
+  "followers_count": {
+    "value": 9883,
+    "raw": "9,883",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 9883,
+        "raw": "9,883",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 9883,
+        "raw": "9,883",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 4092,
+        "raw": "4,092",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 226,
+        "raw": "226",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 226,
+        "raw": "226",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Digital creator",
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/957892773_18011049083809281_4077447833298931413_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GKVIGDkBLqwm9Pw-ANUO_H0zAZY4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=hww6uvi87okQ7kNvwHVh18i&_nc_oc=Adq3l2CH-xzPEX3mdt-cNODmDIXoXEDyN96M8rEWB-lI6Vgc1IQMVTXmI5Zp7GDorCPpUq0rxbwPEHYYOlTQkb-T&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=6TQJ8AGJO7KpeYzt5_sIGw&_nc_ss=7e7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUMlnMhe-c1ba9pE4P-K3DbazKzQdFhZL7fvFnpNTFNZQ&oe=6B25AAC3",
+  "date_joined": "December 2026",
+  "account_based_in": "Nepal",
+  "former_usernames_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "doom.prime87\nDOOM\n226 posts\n9,883 followers\n1 following\nDigital creator • \nAI-generated profile\n#SPRINKLES✨ 話題のトッピング最新情報がつい に解禁\n🌊 Unintentionally captivating moments of Kufur are now revealed all at once\nlink.amazon/B01mAXUxH",
+    "about_text": "About this account\ndoom.prime87\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nAccount based in\nNepal\nFormer usernames\n1\nClose",
+    "description": "4,092 Followers, 1 Following, 226 Posts - DOOM (@doom.prime87) on Instagram: \"#SPRINKLES✨ 話題のトッピング最新情報がつい に解禁 \n🌊 Unintentionally captivating moments of Kufur are now revealed all at once\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "9,883 followers",
+        "exact_title": "9,883"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

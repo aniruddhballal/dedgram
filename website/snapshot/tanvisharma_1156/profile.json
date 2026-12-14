@@ -2,12 +2,107 @@
   "username": "tanvisharma_1156",
   "url": "https://www.instagram.com/tanvisharma_1156/",
   "current_username": "tanvisharma_1156",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T09:42:15.896Z",
   "username_history": [
     {
       "username": "tanvisharma_1156",
       "role": "current username",
       "first_seen_at": "2026-12-14T07:02:02.016Z"
     }
-  ]
+  ],
+  "display_name": "Tanvi",
+  "bio": "JioHotstar is India's largest premium streaming platform more than 100000 hours of drama and movies in 17 languages, & coverage of every major global",
+  "posts_count": {
+    "value": 33,
+    "raw": "33",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T09:42:15.896Z",
+  "followers_count": {
+    "value": 5137,
+    "raw": "5,137",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 10,
+    "raw": "10",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 5137,
+        "raw": "5,137",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 5137,
+        "raw": "5,137",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 3482,
+        "raw": "3,482",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 10,
+        "raw": "10",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 17,
+        "raw": "17",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 33,
+        "raw": "33",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 33,
+        "raw": "33",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr24-2.fna.fbcdn.net/v/t51.82787-19/941691018_18112615910306938_6470275707575289737_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GIoQITh6dEkFVFlAAIlH3Zx5CctZbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41OTIuQzMifQ%3D%3D&_nc_ohc=iXmNcIRjIGkQ7kNvwG8r766&_nc_oc=AdqUFM1tQ782Ql8iahtnzkls5zZ1-mYbyjuhBYZnkDMWu3Bc1GYs9x63I9JDON77Dp8&_nc_zt=24&_nc_ht=instagram.fblr24-2.fna&_nc_gid=qI0fd5g3mv91oPXsyRwNKQ&_nc_ss=7ebaf&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW6jXHEXJ5Q_Z9aV-RkyvVE6gY9Gbu_Ycy3GYDB6ebMdA&oe=6B257C65",
+  "date_joined": "March 2026",
+  "account_based_in": "India",
+  "former_usernames_count": {
+    "value": 2,
+    "raw": "2",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "tanvisharma_1156\nTanvi\n33 posts\n5,137 followers\n10 following\nMovie\nJioHotstar is India's largest premium streaming platform more than 100000 hours of drama and movies in 17 languages, &... \nmore",
+    "about_text": "About this account\ntanvisharma_1156\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nMarch 2026\nAccount based in\nIndia\nFormer usernames\n2\nVerified\nDecember 2026\nThe verified badge means an account has been verified based on their activity across our products and information or documents they provide. Some verified accounts are owned by a notable person, brand or entity, while others subscribe to Meta Verified.\n \nWith a Meta Verified subscription, you get a verified badge, proactive account protection, access to direct account support and more. Learn more\nGet a verified badge\nClose",
+    "description": "3,482 Followers, 17 Following, 33 Posts - Tanvi (@tanvisharma_1156) on Instagram: \"JioHotstar is India's largest premium streaming platform more than 100000 hours of drama and movies in 17 languages, & coverage of every major global\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "5,137 followers",
+        "exact_title": "5,137"
+      },
+      "following": {
+        "label": "10 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

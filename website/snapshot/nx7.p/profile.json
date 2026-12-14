@@ -2,12 +2,107 @@
   "username": "nx7.p",
   "url": "https://www.instagram.com/nx7.p/",
   "current_username": "nx7.p",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T09:36:26.409Z",
   "username_history": [
     {
       "username": "nx7.p",
       "role": "current username",
       "first_seen_at": "2026-12-14T06:58:20.874Z"
     }
-  ]
+  ],
+  "display_name": "محمد أزان خان",
+  "bio": "Elite expert in legitimate account recovery, Removals, and resolution strategies\nPHD In Copyright ©️\nt.me/azzyfw",
+  "posts_count": {
+    "value": 34,
+    "raw": "34",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T09:36:26.409Z",
+  "followers_count": {
+    "value": 3323,
+    "raw": "3,323",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 3323,
+        "raw": "3,323",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 3323,
+        "raw": "3,323",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 3318,
+        "raw": "3,318",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 30,
+        "raw": "30",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 34,
+        "raw": "34",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 34,
+        "raw": "34",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.89012-19/573323465_1219825463302212_7278921664109726296_n.png?stp=dst-jpg_tt6&_nc_cat=1&ig_cache_key=YW5vbnltb3VzX3Byb2ZpbGVfcGlj.3-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=EjTtyHMXJd0Q7kNvwFc73Y4&_nc_oc=AdoFV02rTmT_IIJwRgfk2oKM0MtxFVSya52bZGJ7GK8c7s9_zVLzCig6Ph22j6rWTlwrz-MPSMbySMVnzPJjPCQF&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=rvwuvfGe5bbSQz8ecgxNEw&_nc_ss=7e7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUc2YCgSI_1we9ABJoUs5qhTWglbiZdnuioW49LjFKUkw&oe=6B257259",
+  "date_joined": "August 2026",
+  "account_based_in": "Pakistan",
+  "former_usernames_count": {
+    "value": 6,
+    "raw": "6",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "nx7.p\nمحمد أزان خان\n34 posts\n3,323 followers\n0 following\nElite expert in legitimate account recovery, Removals, and resolution strategies\nPHD In Copyright ©️\nt.me/azzyfw\nFollow",
+    "about_text": "About this account\nnx7.p\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nAugust 2026\nAccount based in\nPakistan\nFormer usernames\n6\nClose",
+    "description": "3,318 Followers, 30 Following, 34 Posts - ‎محمد أزان خان (@nx7.p)‎ on Instagram: \"Elite expert in legitimate account recovery, Removals, and resolution strategies\nPHD In Copyright ©️\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "3,323 followers",
+        "exact_title": "3,323"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

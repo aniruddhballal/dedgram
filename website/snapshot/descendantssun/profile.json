@@ -2,12 +2,103 @@
   "username": "descendantssun",
   "url": "https://www.instagram.com/descendantssun/",
   "current_username": "descendantssun",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T09:02:40.489Z",
   "username_history": [
     {
       "username": "descendantssun",
       "role": "current username",
       "first_seen_at": "2026-12-14T07:20:00.941Z"
     }
-  ]
+  ],
+  "display_name": "�",
+  "bio": "🌟\n#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに解禁!!🍬 思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました!!◆今回の注目ポイント：",
+  "posts_count": {
+    "value": 590,
+    "raw": "590",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T09:02:40.489Z",
+  "followers_count": {
+    "value": 10765,
+    "raw": "10,765",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 10700,
+        "raw": "10.7K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 10765,
+        "raw": "10,765",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 9946,
+        "raw": "9,946",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 590,
+        "raw": "590",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 590,
+        "raw": "590",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/888740533_17934334677200524_6777037498166804028_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GLUa_TSMrrevLrc-ADz_u8Oy3wxebmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=rOhWFHA6qikQ7kNvwHDyJZE&_nc_oc=AdotlgH53Wep13ZhQlwi0h69bnFkt7shEs_JKo4wEshWr3P_pL-Ako_-Yn5kL8lnwMr78NPY3dO7oyeixqXjBLFC&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=3s6xptxarfDUoB13QsthVA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU7sS6_AHzM7JWDa_MHx8EWMeKjxQu0EQk0gGfzzYxxBw&oe=6B259D17",
+  "date_joined": "November 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "descendantssun\n�\n590 posts\n10.7K followers\n0 following\n🌟\n#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに解禁!!🍬... \nmore\nFollow\nMessage",
+    "about_text": "About this account\ndescendantssun\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nIndia\nClose",
+    "description": "9,946 Followers, 0 Following, 590 Posts - � (@descendantssun) on Instagram: \"🌟\n#TVアニメ『SPRINKLES』話題のトッピング最新情報がついに解禁!!🍬 思わず目を奪われてしまうカラフルな瞬間を一挙公開！さらに、予想外の組み合わせや華やかな仕上がりに加え、誰も予想できなかった最高の「珍事件」まで飛び出しました!!◆今回の注目ポイント：\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "10.7K followers",
+        "exact_title": "10,765"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }
