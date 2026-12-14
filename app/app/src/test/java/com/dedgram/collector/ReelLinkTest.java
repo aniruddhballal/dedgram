@@ -65,6 +65,12 @@ public class ReelLinkTest {
     @Test public void selectorDoesNotTreatOtherShareActionsAsCopy()throws Exception{
         AccessibilityNodeInfo root=fixture("share","Copy link","Send");assertFalse(ReelLink.hasCopy(root));assertFalse(ReelLink.copy(root));
     }
+    @Test public void acceptsSensitiveShareConfirmationAndClicksOnlyShareAnyway()throws Exception{
+        final int[] clicks={0};
+        nodeActions=(node,action)->{if(action==AccessibilityNodeInfo.ACTION_CLICK)clicks[0]++;return true;};
+        AccessibilityNodeInfo root=fixture("share","Copy link","Share Anyway");
+        assertTrue(ReelLink.hasShareAnyway(root));assertTrue(ReelLink.shareAnyway(root));assertEquals(1,clicks[0]);
+    }
     @Test public void clicksOnlyTheTightlyBoundedCopyTileContainerWhenLabelCannotClick()throws Exception{
         final int[] clicks={0};
         nodeActions=(node,action)->{if(node.getChildCount()>0){clicks[0]++;return true;}return false;};

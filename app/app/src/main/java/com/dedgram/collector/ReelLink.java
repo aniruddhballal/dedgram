@@ -93,6 +93,9 @@ public final class ReelLink {
         return false;
     }
     public static boolean share(AccessibilityNodeInfo root){return control(root,"direct_share_button","Share",true);}
+    /** Instagram may gate sharing a sensitive reel behind a confirmation sheet. */
+    public static boolean hasShareAnyway(AccessibilityNodeInfo root){return textControl(root,"Share Anyway",false);}
+    public static boolean shareAnyway(AccessibilityNodeInfo root){return textControl(root,"Share Anyway",true);}
     public static boolean dismiss(AccessibilityNodeInfo root){return control(root,"background_dimmer","Dismiss",true);}
     public static boolean hasShareSheet(AccessibilityNodeInfo root){return control(root,"background_dimmer","Dismiss",false);}
     private static boolean control(AccessibilityNodeInfo root,String id,String label,boolean click){
@@ -104,6 +107,17 @@ public final class ReelLink {
         for(int i=0;i<root.getChildCount();i++){
             AccessibilityNodeInfo child=root.getChild(i);
             if(child!=null){boolean result=control(child,id,label,click);child.recycle();if(result)return true;}
+        }
+        return false;
+    }
+    private static boolean textControl(AccessibilityNodeInfo root,String label,boolean click){
+        if(root.isVisibleToUser() && root.isClickable()
+                && (label.equalsIgnoreCase(String.valueOf(root.getText()))
+                || label.equalsIgnoreCase(String.valueOf(root.getContentDescription()))))
+            return !click || root.performAction(AccessibilityNodeInfo.ACTION_CLICK);
+        for(int i=0;i<root.getChildCount();i++){
+            AccessibilityNodeInfo child=root.getChild(i);
+            if(child!=null){boolean result=textControl(child,label,click);child.recycle();if(result)return true;}
         }
         return false;
     }

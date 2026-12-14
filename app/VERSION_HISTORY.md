@@ -1,5 +1,10 @@
 # Android app version history
 
+## 3.2.2 - Continue through sensitive share confirmation
+
+Reel link capture recognizes Instagram's sensitive-content sharing confirmation and activates **Share Anyway** before looking for the normal **Copy link** action.
+
+
 The Android app uses semantic versioning. The canonical current version is stored in the repository-root `VERSION` file; Gradle reads that file for both `versionName` and the monotonically increasing `versionCode`.
 
 ## 3.2.1 - Continue past sensitive reel warnings
