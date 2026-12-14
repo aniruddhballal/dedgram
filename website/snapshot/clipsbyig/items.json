@@ -13872,7 +13872,7 @@
     "kind": "reel",
     "shortcode": "Dgu8DkZoGlk",
     "url": "https://www.instagram.com/reel/Dgu8DkZoGlk/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -13902,18 +13902,8 @@
     "last_attempt_at": "2026-12-14T02:02:37.122Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -13934,9 +13924,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:02:37.122Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -14022,13 +14012,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -14036,7 +14024,7 @@
     "kind": "reel",
     "shortcode": "Dgu7n1jo_RO",
     "url": "https://www.instagram.com/reel/Dgu7n1jo_RO/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -14066,18 +14054,8 @@
     "last_attempt_at": "2026-12-14T02:03:02.223Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -14098,9 +14076,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T03:17:31.198Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:03:02.223Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -14188,13 +14166,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -14241,12 +14217,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:03:25.930Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -14269,9 +14244,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:03:25.930Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -14356,12 +14331,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -14408,12 +14381,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:03:50.350Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -14436,9 +14408,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:03:50.350Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -14523,12 +14495,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -14575,12 +14545,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:04:14.802Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -14603,9 +14572,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:04:14.802Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -14690,12 +14659,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -14742,12 +14709,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:04:39.604Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -14770,9 +14736,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:04:39.604Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -14857,12 +14823,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -14909,12 +14873,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:05:01.436Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -14937,9 +14900,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:05:01.436Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -15024,12 +14987,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -15037,7 +14998,7 @@
     "kind": "reel",
     "shortcode": "Dguahz4ohoY",
     "url": "https://www.instagram.com/reel/Dguahz4ohoY/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -15067,18 +15028,8 @@
     "last_attempt_at": "2026-12-14T02:05:25.491Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -15099,9 +15050,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:05:25.491Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -15187,13 +15138,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -15201,7 +15150,7 @@
     "kind": "reel",
     "shortcode": "DguUtO_oErJ",
     "url": "https://www.instagram.com/reel/DguUtO_oErJ/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -15231,18 +15180,8 @@
     "last_attempt_at": "2026-12-14T02:05:47.646Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -15263,9 +15202,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:05:47.646Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -15351,13 +15290,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -15365,7 +15302,7 @@
     "kind": "reel",
     "shortcode": "DguM0wDIP6w",
     "url": "https://www.instagram.com/reel/DguM0wDIP6w/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -15395,18 +15332,8 @@
     "last_attempt_at": "2026-12-14T02:06:09.621Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -15427,9 +15354,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:06:09.621Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -15515,13 +15442,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -15529,7 +15454,7 @@
     "kind": "reel",
     "shortcode": "Dgt_oUAo23n",
     "url": "https://www.instagram.com/reel/Dgt_oUAo23n/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -15559,18 +15484,8 @@
     "last_attempt_at": "2026-12-14T02:06:29.925Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -15591,9 +15506,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:06:29.925Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -15679,13 +15594,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -15693,7 +15606,7 @@
     "kind": "reel",
     "shortcode": "DgtlTosx6h6",
     "url": "https://www.instagram.com/reel/DgtlTosx6h6/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -15723,18 +15636,8 @@
     "last_attempt_at": "2026-12-14T02:06:50.436Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -15755,9 +15658,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:06:50.436Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -15843,13 +15746,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -15896,12 +15797,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:07:13.827Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -15924,9 +15824,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:07:13.827Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -16011,12 +15911,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -16024,7 +15922,7 @@
     "kind": "reel",
     "shortcode": "Dgr9lphIjTy",
     "url": "https://www.instagram.com/reel/Dgr9lphIjTy/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -16054,18 +15952,8 @@
     "last_attempt_at": "2026-12-14T02:07:38.559Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -16086,9 +15974,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:07:38.559Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -16174,13 +16062,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -16188,7 +16074,7 @@
     "kind": "reel",
     "shortcode": "Dgr9MK_I3lt",
     "url": "https://www.instagram.com/reel/Dgr9MK_I3lt/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -16218,18 +16104,8 @@
     "last_attempt_at": "2026-12-14T02:08:03.402Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -16250,9 +16126,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:08:03.402Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -16338,13 +16214,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -16391,12 +16265,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:08:27.543Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -16419,9 +16292,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:08:27.543Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -16506,12 +16379,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -16558,12 +16429,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:08:52.917Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -16586,9 +16456,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:08:52.917Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -16673,12 +16543,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -16725,12 +16593,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:09:18.622Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -16753,9 +16620,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:09:18.622Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -16840,12 +16707,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -16892,12 +16757,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:09:42.650Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -16920,9 +16784,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:09:42.650Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -17007,12 +16871,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -17059,12 +16921,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:10:06.779Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -17087,9 +16948,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:10:06.779Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -17174,12 +17035,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -17226,12 +17085,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:10:30.643Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -17254,9 +17112,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:10:30.643Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -17341,12 +17199,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -17354,7 +17210,7 @@
     "kind": "reel",
     "shortcode": "Dgq_FhuISrS",
     "url": "https://www.instagram.com/reel/Dgq_FhuISrS/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -17384,18 +17240,8 @@
     "last_attempt_at": "2026-12-14T02:10:56.216Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -17416,9 +17262,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:10:56.216Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -17504,13 +17350,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -17557,12 +17401,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:11:20.458Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -17585,9 +17428,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:11:20.458Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -17672,12 +17515,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -17724,12 +17565,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:11:44.456Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -17752,9 +17592,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:11:44.456Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -17839,12 +17679,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -17891,12 +17729,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:12:09.062Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -17919,9 +17756,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:12:09.062Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -18006,12 +17843,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -18058,12 +17893,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:12:34.189Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -18086,9 +17920,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:12:34.189Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -18173,12 +18007,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -18186,7 +18018,7 @@
     "kind": "reel",
     "shortcode": "Dgq3Yq2oUBu",
     "url": "https://www.instagram.com/reel/Dgq3Yq2oUBu/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -18216,18 +18048,8 @@
     "last_attempt_at": "2026-12-14T02:12:58.431Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -18248,9 +18070,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:12:58.431Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -18336,13 +18158,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -18389,12 +18209,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:13:22.770Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -18417,9 +18236,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:13:22.770Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -18504,12 +18323,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -18556,12 +18373,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:13:47.583Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -18584,9 +18400,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:13:47.583Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -18671,12 +18487,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -18723,12 +18537,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:14:12.660Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -18751,9 +18564,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:14:12.660Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -18838,12 +18651,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -18851,7 +18662,7 @@
     "kind": "reel",
     "shortcode": "DgqDql3Brih",
     "url": "https://www.instagram.com/reel/DgqDql3Brih/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -18881,18 +18692,8 @@
     "last_attempt_at": "2026-12-14T02:14:37.564Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -18913,9 +18714,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:14:37.564Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -19001,13 +18802,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -19054,12 +18853,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:15:01.313Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -19082,9 +18880,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:15:01.313Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -19169,12 +18967,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -19221,12 +19017,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:15:25.319Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -19249,9 +19044,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:15:25.319Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -19336,12 +19131,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -19349,7 +19142,7 @@
     "kind": "reel",
     "shortcode": "DgpuklQoy2l",
     "url": "https://www.instagram.com/reel/DgpuklQoy2l/",
-    "status": "metrics_unavailable",
+    "status": "partial",
     "likes": null,
     "comments": null,
     "views": {
@@ -19379,18 +19172,8 @@
     "last_attempt_at": "2026-12-14T02:15:50.114Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": null,
-    "analysis_resolution": {
-      "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
-      "unavailable_fields": [
-        "likes",
-        "comments",
-        "shares"
-      ]
-    },
+    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "analysis_resolution": null,
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -19411,9 +19194,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:15:50.114Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -19499,13 +19282,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -19552,12 +19333,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:16:14.778Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -19580,9 +19360,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:16:14.778Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -19667,12 +19447,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -19719,12 +19497,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:16:39.135Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -19747,9 +19524,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:16:39.135Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -19834,12 +19611,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -19886,12 +19661,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:17:04.885Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -19914,9 +19688,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:17:04.885Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -20001,12 +19775,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -20053,12 +19825,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:17:28.791Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -20081,9 +19852,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:17:28.791Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -20168,12 +19939,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -20220,12 +19989,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:17:53.301Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -20248,9 +20016,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:17:53.301Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -20335,12 +20103,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },
@@ -20387,12 +20153,11 @@
     "extraction_review": null,
     "analysis_resolution": {
       "status": "resolved",
-      "source": "user_assessment",
-      "recorded_at": "2026-12-14T08:00:00+05:30",
-      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-14T02:18:18.123Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
-        "likes",
-        "shares"
+        "likes"
       ]
     },
     "hashtags": [],
@@ -20415,9 +20180,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-14T02:22:23.420Z",
+      "imported_at": "2026-12-14T04:41:31.075Z",
       "captured_at": "2026-12-14T02:18:18.123Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipsbyig.json",
       "capture_method": "android_queue"
     },
@@ -20502,12 +20267,10 @@
       }
     },
     "missing": [
-      "likes",
-      "shares"
+      "likes"
     ],
     "missing_reasons": {
-      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
-      "shares": "Confirmed unavailable by user assessment for this capture pattern."
+      "likes": "No readable like count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   }

@@ -727,7 +727,7 @@
     "error": "",
     "attempted_at": "2026-12-14T02:18:43.928Z",
     "android_analysis": {
-      "status": "partial",
+      "status": "complete",
       "phase": "finished",
       "username": "clipsbyig",
       "started_at_epoch_ms": 1797213663596,
@@ -736,11 +736,11 @@
       "reused_count": 71,
       "fresh_capture_count": 40,
       "captured_count": 111,
-      "reels_with_errors": 40,
+      "reels_with_errors": 0,
       "profile_complete": true,
       "scan_complete": true,
       "total_reels": 111,
-      "detail": "Terminal collection position 110 of 111; every position covered by captures or matched resume boundaries; next action unavailable on repeated stable observations.",
+      "detail": "All 111 reel positions covered; unavailable engagement metrics resolved by user assessment.",
       "captured_shortcodes": [
         "Dg42fUqTTlz",
         "Dg42OoxRaEY",
