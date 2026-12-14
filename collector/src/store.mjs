@@ -10,6 +10,14 @@ export async function readJson(path, fallback = null) {
   catch (error) { if (error.code === 'ENOENT') return fallback; throw error; }
 }
 
+export async function readProfileList(path) {
+  const input = await readFile(path, 'utf8');
+  return [...new Set(input.split(/\r?\n/).flatMap(line => {
+    const match = line.trim().match(/^https:\/\/(?:www\.)?instagram\.com\/([a-z0-9_](?:[a-z0-9._]{0,28}[a-z0-9_])?)\/?$/i);
+    return match ? [match[1].toLowerCase()] : [];
+  }))];
+}
+
 export async function writeJson(path, value) {
   await mkdir(dirname(path), { recursive: true });
   const temporary = `${path}.${randomUUID()}.tmp`;

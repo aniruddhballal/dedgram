@@ -1,6 +1,7 @@
-import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
-import { join, resolve } from 'node:path';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readProfileList } from '../src/store.mjs';
 
 const repo = resolve(process.argv[2] || fileURLToPath(new URL('../..', import.meta.url)));
 const collectorDir = join(repo, 'collector', 'data');
@@ -21,7 +22,8 @@ async function writeIfChanged(file, value) {
     if (error.code === 'ENOENT') return null;
     throw error;
   });
-  if (previous === next) return false;
+  if (previous?.replaceAll('\r\n', '\n') === next) return false;
+  await mkdir(dirname(file), { recursive: true });
   await writeFile(file, next, 'utf8');
   return true;
 }
@@ -128,23 +130,21 @@ function mergeReels(previous, items, discovery, username, observedAt) {
 }
 
 const importedAt = new Date().toISOString();
-await mkdir(profilesDir, { recursive: true });
-await mkdir(reelsDir, { recursive: true });
+const usernames = await readProfileList(join(repo, 'more bots.md'));
 
 const catalog = await readJson(catalogPath, { version: 1, profiles: [] });
 const index = await readJson(indexPath, { profile_keys: [] });
 const catalogEntries = new Map((catalog.profiles || []).map(entry => [entry.normalized_username || entry.username, entry]));
 const profileKeys = new Set(index.profile_keys || []);
-const usernames = (await readdir(collectorDir, { withFileTypes: true }))
-  .filter(entry => entry.isDirectory() && !entry.name.startsWith('imports'))
-  .map(entry => entry.name)
-  .sort();
 let changedProfiles = 0, changedReels = 0, discoveredReels = 0, detailedReels = 0;
+let sourceProfiles = 0;
+const skippedProfiles = [];
 
 for (const username of usernames) {
   const source = join(collectorDir, username);
   const profile = await readJson(join(source, 'profile.json'), null);
-  if (!profile) continue;
+  if (!profile) { skippedProfiles.push(username); continue; }
+  sourceProfiles++;
   const discovery = await readJson(join(source, 'discovery.json'), {});
   const items = await readJson(join(source, 'items.json'), []);
   const run = await readJson(join(source, 'run.json'), {});
@@ -163,16 +163,23 @@ for (const username of usernames) {
   if (!catalogEntries.has(username)) catalogEntries.set(username, { username, normalized_username: username, first_seen_at: profile.fetched_at || null });
 }
 
-const nextCatalog = { ...catalog, profiles: [...catalogEntries.values()] };
-const nextIndex = { ...index, profile_keys: [...profileKeys] };
-const catalogChanged = await writeIfChanged(catalogPath, nextCatalog);
-const indexChanged = await writeIfChanged(indexPath, nextIndex);
-const meta = await readJson(metaPath, {});
-meta.updated_at = importedAt;
-meta.last_collector_sync = { synced_at: importedAt, source_profiles: usernames.length,
-  changed_profile_mirrors: changedProfiles, changed_reel_mirrors: changedReels,
-  discovered_reel_urls: discoveredReels, detailed_reel_records: detailedReels };
-await writeIfChanged(metaPath, meta);
+if (!sourceProfiles) {
+  console.log(JSON.stringify({ source_profiles: 0, skipped_profiles: skippedProfiles }, null, 2));
+} else {
+  const nextCatalog = { ...catalog, profiles: [...catalogEntries.values()] };
+  const nextIndex = { ...index, profile_keys: [...profileKeys] };
+  const catalogChanged = await writeIfChanged(catalogPath, nextCatalog);
+  const indexChanged = await writeIfChanged(indexPath, nextIndex);
+  const changed = changedProfiles > 0 || changedReels > 0 || catalogChanged || indexChanged;
+  if (changed) {
+    const meta = await readJson(metaPath, {});
+    meta.updated_at = importedAt;
+    meta.last_collector_sync = { synced_at: importedAt, source_profiles: sourceProfiles,
+      changed_profile_mirrors: changedProfiles, changed_reel_mirrors: changedReels,
+      discovered_reel_urls: discoveredReels, detailed_reel_records: detailedReels };
+    await writeIfChanged(metaPath, meta);
+  }
 
-console.log(JSON.stringify({ source_profiles: usernames.length, changedProfiles, changedReels,
-  discoveredReels, detailedReels, catalogChanged, indexChanged, syncedAt: importedAt }, null, 2));
+  console.log(JSON.stringify({ source_profiles: sourceProfiles, skipped_profiles: skippedProfiles, changedProfiles, changedReels,
+    discoveredReels, detailedReels, catalogChanged, indexChanged, syncedAt: changed ? importedAt : null }, null, 2));
+}

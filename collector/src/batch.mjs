@@ -1,8 +1,7 @@
 import { spawnSync } from 'node:child_process';
-import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { paths, readJson, writeJson } from './store.mjs';
+import { paths, readJson, readProfileList, writeJson } from './store.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const repo = join(root, '..');
@@ -72,11 +71,7 @@ async function registerProfiles(usernames) {
 async function collectBatch() {
   const previous = await readJson(jobPath);
   if (previous && isRunning(previous.pid)) throw new Error('A profile batch is already running.');
-  const input = await readFile(join(repo, 'more bots.md'), 'utf8');
-  const profiles = [...new Set(input.split(/\r?\n/).flatMap(line => {
-    const match = line.trim().match(/^https:\/\/(?:www\.)?instagram\.com\/([a-z0-9_](?:[a-z0-9._]{0,28}[a-z0-9_])?)\/?$/i);
-    return match ? [match[1].toLowerCase()] : [];
-  }))];
+  const profiles = await readProfileList(join(repo, 'more bots.md'));
   if (!profiles.length) throw new Error('No Instagram profile links found in more bots.md.');
   const job = { profiles, started_at: new Date().toISOString(), pid: process.pid, status: 'running' };
   await writeJson(jobPath, job);
