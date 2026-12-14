@@ -1,5 +1,9 @@
 # Android app version history
 
+## 3.2.3 - Accept usernames starting with underscores
+
+The Android collector accepts Instagram usernames that start with underscores when adding or importing profiles.
+
 ## 3.2.2 - Continue through sensitive share confirmation
 
 Reel link capture recognizes Instagram's sensitive-content sharing confirmation and activates **Share Anyway** before looking for the normal **Copy link** action.
