@@ -159,7 +159,8 @@ async function collect() {
   let context;
   let profileStageComplete = skipProfile;
   try {
-    const needsReelGrid = discoveryKinds.includes('reel') && (refresh || gridCount(discovery.reel) === null);
+    const needsReelGrid = discoveryKinds.includes('reel') && (refresh || gridCount(discovery.reel) === null
+      || (profileOnly && discovery.reel?.engagement_scan_complete !== true));
     const strictHeadless = process.env.DEDGRAM_STRICT_HEADLESS === '1';
     if (headless && needsReelGrid && !strictHeadless) log('Opening a visible browser so a rate-limited reel grid can remain available for manual inspection.');
     const launched = await launch(root, { headless: headless && (!needsReelGrid || strictHeadless) });
@@ -204,7 +205,9 @@ async function collect() {
       run = { ...run, phase: `${kind} discovery`, updated_at: now() };
       await saveProgress({ task: `${kind}_grid`, label: `${kind === 'reel' ? 'Reel' : 'Post'} URL discovery`, action: `Finding every ${kind} URL in the profile grid`, total: 1,
         detail: 'Preparing grid scan' });
-      if (gridCount(discovery[kind]) !== null && !refresh) {
+      const gridEngagement = profileOnly && kind === 'reel';
+      if (gridCount(discovery[kind]) !== null && !refresh
+        && (!gridEngagement || discovery[kind].engagement_scan_complete === true)) {
         await saveProgress({ task: `${kind}_grid`, label: `${kind === 'reel' ? 'Reel' : 'Post'} URL discovery`, action: `Finding every ${kind} URL in the profile grid`, completed: 1, total: 1,
           detail: `Using saved grid with ${discovery[kind].items.length} URLs` });
         log(`Using saved ${kind} grid`); continue;
@@ -218,13 +221,22 @@ async function collect() {
         continue;
       }
       log(`Scanning ${kind} grid`);
+      const previousGrid = discovery[kind];
+      const verifiedUrls = new Set(previousGrid?.complete ? previousGrid.items.map(item => item.url) : []);
       const result = await discover(page, profile?.url || username, kind, async (found, complete, error = '', scan = {}) => {
-        discovery[kind] = { items: mergeDiscoveryItems(discovery[kind]?.items || [], found, complete),
-          complete, error, attempted_at: now() };
+        const preserveVerifiedGrid = gridEngagement && !refresh && !complete && previousGrid?.complete
+          && found.every(item => verifiedUrls.has(item.url));
+        discovery[kind] = {
+          items: mergeDiscoveryItems(discovery[kind]?.items || [], found, complete),
+          complete: preserveVerifiedGrid || complete,
+          error: preserveVerifiedGrid ? previousGrid.error : error,
+          attempted_at: preserveVerifiedGrid ? previousGrid.attempted_at : now(),
+          ...(gridEngagement ? { engagement_scan_complete: complete, engagement_scan_error: error || null } : {})
+        };
         await writeJson(path.discovery, discovery);
         await saveProgress({ task: `${kind}_grid`, label: `${kind === 'reel' ? 'Reel' : 'Post'} URL discovery`, action: `Finding every ${kind} URL in the profile grid`,
           completed: found.length, total: null, detail: error || (scan.phase === 'seeking_bottom' ? `Seeking bottom: scroll ${Math.round(scan.scroll_y)}/${Math.round(scan.scroll_height)}; URL collection deferred` : `${found.length} ${kind} URLs found so far`) });
-      }, { bottomUp, ...(bottomUp ? { pauseMs: 1000 } : {}) });
+      }, { bottomUp, gridEngagement, ...(bottomUp ? { pauseMs: 1000 } : {}) });
       await saveProgress({ task: `${kind}_grid`, label: `${kind === 'reel' ? 'Reel' : 'Post'} URL discovery`, action: `Finding every ${kind} URL in the profile grid`, completed: 1, total: 1,
         detail: result.complete ? `Grid scan complete — ${result.items.length} ${kind} URLs found` : `${result.items.length} ${kind} URLs saved; scan incomplete` });
       log(result.complete ? `${kind}: ${result.items.length} confirmed` : `${kind} count unavailable: ${result.error}`);
@@ -279,9 +291,13 @@ async function collect() {
       await new Promise((done) => setTimeout(done, 1600));
     }
     const complete = (reelGridOnly || profileStageComplete) && discoveryKinds.every((kind) => gridCount(discovery[kind]) !== null)
+      && (!profileOnly || discovery.reel?.engagement_scan_complete === true)
       && [...queued.keys()].every((url) => itemAnalysisHandled(existing.get(url)));
     const gridErrors = discoveryKinds.filter((kind) => gridCount(discovery[kind]) === null)
       .map((kind) => `${kind} grid: ${gridCountError(discovery[kind])}`);
+    if (profileOnly && discovery.reel?.complete && discovery.reel.engagement_scan_error) {
+      gridErrors.push(`reel grid engagement: ${discovery.reel.engagement_scan_error}`);
+    }
     run = { ...run, phase: 'done', current_url: null, updated_at: now(), status: complete ? 'complete' : 'partial',
     error: gridErrors.join(' | ') || (!reelGridOnly && !profileStageComplete
         ? postCountError(profile) || 'Profile header counts are incomplete.' : null) };

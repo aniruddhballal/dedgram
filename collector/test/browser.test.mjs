@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { captureProfile, captureItemOwner, discover, captureItem } from '../src/browser.mjs';
 import { profileFromSnapshot, itemFromSnapshot } from '../src/model.mjs';
+import { mergeDiscoveryItems } from '../src/store.mjs';
+import { savedReelRows } from '../../website/lib/saved-observations.mjs';
 
 test('bottom-up discovery defers URLs until the bottom and finishes at the top', async () => {
   const browser = await chromium.launch({ headless: true });
@@ -23,6 +25,48 @@ test('bottom-up discovery defers URLs until the bottom and finishes at the top',
     assert(seekingUpdates > 0);
     assert.deepEqual(result.items.map(item => item.shortcode), ['OLD', 'NEW']);
     assert.equal(await page.evaluate(() => window.scrollY), 0);
+  } finally { await browser.close(); }
+});
+
+test('grid engagement reads mounted hover labels without hovering or opening reels', async () => {
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage();
+    const requests = [];
+    await page.route('https://www.instagram.com/**', route => {
+      requests.push(new URL(route.request().url()).pathname);
+      return route.fulfill({ contentType: 'text/html', body: `<main>
+        <a href="/example/reel/REEL1/"><div><svg aria-label="View Count Icon"></svg>1.2M</div>
+          <ul hidden><li>103K<span class="xhvdbge"></span></li><li>0<span class="x100pdo0"></span></li></ul>
+        </a>
+        <a href="/example/reel/REEL2/">42 views<ul hidden><li>671<span class="x100pdo0"></span></li></ul></a>
+        <a href="/example/reel/REEL3/">13 views</a>
+      </main><script>window.tileHovers = 0;
+        document.querySelectorAll('a').forEach(a => a.addEventListener('mouseenter', () => window.tileHovers++));
+      </script>` });
+    });
+    const result = await discover(page, 'example', 'reel', async () => {}, { gridEngagement: true, pauseMs: 0 });
+    assert.equal(result.complete, true);
+    const [first, second, third] = result.items;
+    assert.equal(first.url, 'https://www.instagram.com/reel/REEL1/');
+    assert.equal(first.grid_views_raw, '1.2M');
+    assert.equal(first.grid_engagement.likes.raw, '103K');
+    assert.equal(first.grid_engagement.likes.approximate, true);
+    assert.equal(first.grid_engagement.comments.value, 0);
+    assert.equal(second.grid_engagement.likes, undefined);
+    assert.equal(second.grid_engagement.comments.value, 671);
+    assert.equal(third.grid_engagement, undefined);
+    const [merged] = mergeDiscoveryItems([first], [{ url: first.url, grid_engagement: {
+      likes: { value: 104000, raw: '104K', approximate: true }
+    } }], true);
+    const [gridRow, existingRow] = savedReelRows({ reel: { items: [merged, second] } },
+      [{ url: second.url, kind: 'reel', comments: { value: 672, source: 'dom_action_control' } }]);
+    assert.equal(gridRow.likes.raw, '104K');
+    assert.equal(gridRow.comments.value, 0);
+    assert.equal(gridRow.status, 'pending');
+    assert.equal(existingRow.comments.value, 672);
+    assert.equal(await page.evaluate(() => window.tileHovers), 0);
+    assert.deepEqual(requests, ['/example/reels/']);
   } finally { await browser.close(); }
 });
 

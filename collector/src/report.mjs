@@ -1,6 +1,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { normalizeReelDate } from '../../website/lib/reel-date.mjs';
 import { exactPostCount, gridCount, gridCountError, postCountError } from './model.mjs';
+import { retainReelObservations } from '../../website/lib/saved-observations.mjs';
 
 const esc = (value) => String(value ?? '').replace(/[&<>"'\r\n]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;', '\r': '&#13;', '\n': '&#10;' })[char]);
 const csv = (value) => {
@@ -18,6 +19,15 @@ const reviewText = (item) => item.excluded_from_analysis || item.excluded_from_c
 
 export async function writeReport(paths, profile, discovery, items, run) {
   items = items.map(normalizeReelDate);
+  const gridMetrics = (discovery?.reel?.items || []).filter(item => item.grid_engagement);
+  if (gridMetrics.length) {
+    const rows = new Map(items.map(item => [item.url, item]));
+    for (const gridItem of gridMetrics) {
+      const row = rows.get(gridItem.url) || { ...gridItem, status: 'pending' };
+      rows.set(gridItem.url, retainReelObservations(row, [], gridItem, discovery.reel.attempted_at));
+    }
+    items = [...rows.values()];
+  }
   await mkdir(paths.base, { recursive: true });
   const rows = [['kind', 'shortcode', 'url', 'date', 'date_precision', 'caption', 'hashtags', 'likes', 'comments', 'views', 'views_displayed', 'views_approximate', 'views_source', 'views_observed_at', 'status', 'missing', 'last_error', 'fetched_at', 'likes_displayed', 'likes_approximate', 'likes_source', 'manual_review_reason', 'deletion_check_status', 'deletion_checked_at', 'deletion_check_reason', 'deletion_check_evidence', 'deletion_observed_at', 'deletion_poster_username', 'deletion_observed_date', 'deletion_observed_date_precision', 'deletion_observed_caption', 'deletion_observed_likes', 'deletion_observed_comments', 'deletion_observed_views', 'deletion_observed_thumbnail_url', 'deletion_observed_media_url', 'deletion_observed_fields', 'deletion_observed_page_url']];
   for (const item of items) rows.push([

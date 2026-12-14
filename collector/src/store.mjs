@@ -137,6 +137,13 @@ export function mergeProfile(previous, current) {
 
 export function mergeDiscoveryItems(previous, found, complete) {
   const saved = new Map(previous.map((item) => [item.url, item]));
-  const observed = new Map(found.map((item) => [item.url, { ...saved.get(item.url), ...item }]));
+  const observed = new Map(found.map((item) => {
+    const previous = saved.get(item.url);
+    const next = { ...previous, ...item };
+    if (previous?.grid_engagement && item.grid_engagement) {
+      next.grid_engagement = { ...previous.grid_engagement, ...item.grid_engagement };
+    }
+    return [item.url, next];
+  }));
   return [...(complete ? observed : new Map([...saved, ...observed])).values()];
 }

@@ -70,6 +70,12 @@ export function retainReelObservations(current, candidates = [], grid = null, gr
     if (metric) result.views = { ...metric, source: 'profile_grid',
       observed_at: grid?.grid_views_observed_at || gridObservedAt || result.grid_views_observed_at || null };
   }
+  for (const field of ['likes', 'comments']) {
+    const gridMetric = grid?.grid_engagement?.[field];
+    if (!hasValue(field, result[field]) && !invalidated(result, field) && Number.isFinite(gridMetric?.value)) {
+      result[field] = { ...gridMetric };
+    }
+  }
   // Existing status/missing fields describe collection work; display fallbacks do not promote it.
   return normalizeReelDate(result);
 }

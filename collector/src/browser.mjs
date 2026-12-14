@@ -1,7 +1,7 @@
 import { join } from 'node:path';
 import { writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
-import { canonicalItemUrl, clean } from './model.mjs';
+import { canonicalItemUrl, clean, count } from './model.mjs';
 import { engagementFromDocument } from './reel-engagement.mjs';
 import { contentBarrier, metricPanelEvidence } from './content-access.mjs';
 
@@ -153,7 +153,7 @@ export async function discover(page, username, kind, onProgress,
 }
 
 async function discoverGrid(page, username, kind, onProgress,
-  { maxPasses = Infinity, maxIdleMs = 60_000, pauseMs = 850, bottomUp = false,
+  { maxPasses = Infinity, maxIdleMs = 60_000, pauseMs = 850, bottomUp = false, gridEngagement = false,
     rateLimitWaitMs = () => 5000 + Math.floor(Math.random() * 5001), wait = pause } = {}, recovery) {
   const target = profileTarget(username);
   const url = `${target.url}${kind === 'reel' ? 'reels/' : ''}`;
@@ -172,14 +172,34 @@ async function discoverGrid(page, username, kind, onProgress,
     else window.scrollBy(0, (bottomUp ? -1 : 1) * Math.max(500, Math.floor(window.innerHeight * .8)));
   }, { seekingBottom, bottomUp: bottomUp && kind === 'reel' });
   for (let pass = 0; pass < maxPasses; pass++) {
-    const raw = seekingBottom ? [] : await page.evaluate(() => [...document.querySelectorAll('main a[href]')].map((anchor) => ({
-      href: anchor.href,
-      label: anchor.getAttribute('aria-label') || '',
-      text: anchor.innerText || '',
-      sensitive_overlay: !!anchor.querySelector('[aria-label*="sensitive content" i]')
-    })));
+    const raw = seekingBottom ? [] : await page.evaluate((readEngagement) => [...document.querySelectorAll('main a[href]')].map((anchor) => {
+      const tile = {
+        href: anchor.href,
+        label: anchor.getAttribute('aria-label') || '',
+        text: anchor.innerText || '',
+        sensitive_overlay: !!anchor.querySelector('[aria-label*="sensitive content" i]')
+      };
+      if (!readEngagement || !/\/(?:reels?)\/[\w-]+\/?$/.test(anchor.pathname)) return tile;
+      // Instagram mounts the hover overlay before it becomes visible. Read the
+      // icon-specific list entries directly so there is no hover or navigation.
+      for (const [field, icon] of [['likes', '.xhvdbge'], ['comments', '.x100pdo0']]) {
+        const markers = anchor.querySelectorAll(`ul li ${icon}`);
+        if (markers.length === 1) tile[field] = markers[0].closest('li').textContent.trim();
+      }
+      let view = anchor.querySelector('[aria-label="View Count Icon"]')?.parentElement;
+      for (let depth = 0; view && view !== anchor && depth < 5; depth++, view = view.parentElement) {
+        const label = view.innerText?.trim();
+        if (/^[\d,.]+\s*[KMB]?$/i.test(label || '')) {
+          tile.views = label;
+          break;
+        }
+      }
+      return tile;
+    }), gridEngagement && kind === 'reel');
     if (bottomUp) raw.reverse();
     const sizeBefore = found.size;
+    const observedAt = new Date().toISOString();
+    let engagementChanged = false;
     for (const anchor of raw) {
       const pathname = new URL(anchor.href).pathname;
       const owner = pathname.match(/^\/([^/]+)\/(?:p|reel|reels)\//)?.[1];
@@ -187,14 +207,23 @@ async function discoverGrid(page, username, kind, onProgress,
       const item = canonicalItemUrl(anchor.href);
       if (item?.kind !== kind) continue;
       const tileText = clean(anchor.label || anchor.text);
-      const views = kind === 'reel' ? (tileText.match(/([\d,.]+\s*[KMB]?)\s*(?:views?|plays?)/i)?.[1]
-        || (/^[\d,.]+\s*[KMB]?$/i.test(tileText) ? tileText : null)) : null;
-      const gridViews = views || found.get(item.url)?.grid_views_raw || null;
-      found.set(item.url, { ...found.get(item.url), ...item, grid_views_raw: gridViews,
+      const views = kind === 'reel' ? (anchor.views || tileText.match(/([\d,.]+\s*[KMB]?)\s*(?:views?|plays?)/i)?.[1]
+        || (!anchor.likes && !anchor.comments && /^[\d,.]+\s*[KMB]?$/i.test(tileText) ? tileText : null)) : null;
+      const previous = found.get(item.url);
+      const gridViews = views || previous?.grid_views_raw || null;
+      const next = { ...previous, ...item, grid_views_raw: gridViews,
         grid_views_issue: !gridViews && anchor.sensitive_overlay
-          ? 'Sensitive Content overlay hides the profile grid view label; the reel page showed no readable view count.' : null });
+          ? 'Sensitive Content overlay hides the profile grid view label; the reel page showed no readable view count.' : null };
+      if (!anchor.sensitive_overlay) for (const field of ['likes', 'comments']) {
+        if (!anchor[field] || anchor[field] === previous?.grid_engagement?.[field]?.raw) continue;
+        const metric = count(anchor[field]);
+        if (!metric) continue;
+        next.grid_engagement = { ...next.grid_engagement, [field]: { ...metric, source: 'profile_grid', observed_at: observedAt } };
+        engagementChanged = true;
+      }
+      found.set(item.url, next);
     }
-    if (found.size !== sizeBefore) await onProgress([...found.values()], false);
+    if (found.size !== sizeBefore || engagementChanged) await onProgress([...found.values()], false);
     const state = await page.evaluate(() => ({
       y: window.scrollY,
       height: Math.max(document.body.scrollHeight, document.documentElement.scrollHeight),

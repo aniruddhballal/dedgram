@@ -75,7 +75,12 @@ function reelRecordFromItem(old, item, username) {
   if (item.date != null) { record.date = item.date; record.date_precision = item.date_precision; }
   for (const [field, target] of Object.entries({ likes: 'likes_count', comments: 'comments_count', views: 'views_count',
     reshares: 'reposts_count', shares: 'shares_count', saves: 'saves_count' })) {
-    if (item[field]?.value != null) record[target] = item[field].value;
+    if (item[field]?.value != null) {
+      record[target] = item[field].value;
+      if (['likes', 'comments'].includes(field) && record[`${field}_source`] === 'profile_grid') {
+        delete record[`${field}_source`];
+      }
+    }
   }
   for (const field of ['grid_views_raw', 'grid_views_issue']) if (item[field] != null) record[field] = item[field];
   return record;
@@ -95,15 +100,27 @@ function mergeReels(previous, items, discovery, username, observedAt) {
   for (const item of discovery?.reel?.items || []) {
     if (!item?.url) continue;
     const old = records.get(item.url);
+    const gridCounts = {};
+    for (const field of ['likes', 'comments']) {
+      const metric = item.grid_engagement?.[field];
+      if (Number.isFinite(metric?.value) && (old?.[`${field}_count`] == null || old[`${field}_source`] === 'profile_grid')) {
+        gridCounts[`${field}_count`] = metric.value;
+        gridCounts[`${field}_source`] = metric.source;
+      }
+    }
     if (old) {
       if (item.grid_views_raw != null) old.grid_views_raw = item.grid_views_raw;
       if (item.grid_views_issue != null) old.grid_views_issue = item.grid_views_issue;
+      Object.assign(old, gridCounts);
+      if (item.grid_engagement) old.grid_engagement = { ...old.grid_engagement, ...item.grid_engagement };
       continue;
     }
     records.set(item.url, {
       url: item.url, shortcode: item.shortcode, kind: item.kind || 'reel', account: username,
       last_fetched_at: observedAt || null, fetch_status: 'Discovered', status: 'grid_only',
       grid_views_raw: item.grid_views_raw ?? null, grid_views_issue: item.grid_views_issue ?? null,
+      ...gridCounts,
+      ...(item.grid_engagement ? { grid_engagement: item.grid_engagement } : {}),
       discovery_observed_at: discovery.reel.attempted_at || null
     });
   }
