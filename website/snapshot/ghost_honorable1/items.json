@@ -1728,8 +1728,8 @@
       "value": 2,
       "raw": "2",
       "approximate": false,
-      "source": "user_assessment",
-      "observed_at": "2026-12-14T06:00:00+05:30"
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-14T00:45:50.844Z"
     },
     "shares": null,
     "saves": {
@@ -1752,8 +1752,7 @@
       "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
       "unavailable_fields": [
         "likes",
-        "comments",
-        "shares"
+        "comments"
       ]
     },
     "hashtags": [],
@@ -1794,18 +1793,12 @@
         "confirmed_at": 1797209157137,
         "control_evidence": "visible_share_control_without_count_before_save",
         "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
-      },
-      "reposts": {
-        "status": "user_assessed",
-        "source": "user_assessment",
-        "value": 2,
-        "observed_at": "2026-12-14T06:00:00+05:30"
       }
     },
     "android_import": {
-      "imported_at": "2026-12-14T00:57:16.732Z",
+      "imported_at": "2026-12-14T03:17:31.198Z",
       "captured_at": "2026-12-14T00:45:50.844Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-ghost_honorable1.json",
       "capture_method": "android_queue"
     },
@@ -1865,9 +1858,7 @@
         },
         "reposts": {
           "value": 2,
-          "error": null,
-          "source": "user_assessment",
-          "observed_at": "2026-12-14T06:00:00+05:30"
+          "error": null
         },
         "saves": {
           "value": 3,
@@ -1914,13 +1905,11 @@
     },
     "missing": [
       "likes",
-      "comments",
-      "shares"
+      "comments"
     ],
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata.",
-      "comments": "No readable comment count was found on the content page or in its metadata.",
-      "shares": "No share count was available; user confirmed it is unavailable."
+      "comments": "No readable comment count was found on the content page or in its metadata."
     },
     "android_capture_complete": true
   },

@@ -126,7 +126,7 @@
     "capture_status": "complete",
     "capture_finished_at": "2026-12-13T16:06:24.781Z",
     "complete_analysis": {
-      "status": "partial",
+      "status": "complete",
       "phase": "finished",
       "username": "ghost_honorable1",
       "started_at_epoch_ms": 1797209108002,
@@ -135,11 +135,11 @@
       "reused_count": 14,
       "fresh_capture_count": 11,
       "captured_count": 25,
-      "reels_with_errors": 1,
+      "reels_with_errors": 0,
       "profile_complete": true,
       "scan_complete": true,
       "total_reels": 25,
-      "detail": "Terminal collection position 24 of 25; every position covered by captures or matched resume boundaries; next action unavailable on repeated stable observations.",
+      "detail": "All 25 reel positions covered; the previously unavailable repost count was resolved by user assessment.",
       "captured_shortcodes": [
         "DgBjKIsI30U",
         "DgBjEgIoRMZ",
