@@ -176,4 +176,7 @@ https://www.instagram.com/xbox.monkey/
 https://www.instagram.com/starkediting34211/
 https://www.instagram.com/crimson_editz._/
 https://www.instagram.com/spideyyyy_baby_/
-https://www.instagram.com/eshquvvatov_uz
+https://www.instagram.com/eshquvvatov_uz/
+https://www.instagram.com/doom_editzzz_/
+https://www.instagram.com/emegraofficial/
+https://www.instagram.com/afterframe_69/
