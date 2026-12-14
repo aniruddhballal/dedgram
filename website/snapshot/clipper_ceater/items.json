@@ -12614,7 +12614,7 @@
     "last_attempt_at": "2026-12-13T13:32:05.512Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
+    "extraction_review": null,
     "analysis_resolution": null,
     "hashtags": [
       "#VisionQuest",
@@ -12639,9 +12639,9 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-13T13:43:46.417Z",
+      "imported_at": "2026-12-14T00:14:38.740Z",
       "captured_at": "2026-12-13T13:32:05.512Z",
-      "phone_status": "partial",
+      "phone_status": "collected",
       "source": "Documents/dedgram/reels/reels-clipper_ceater.json",
       "capture_method": "android_queue"
     },
@@ -12663,8 +12663,8 @@
         "account": "clipper_ceater",
         "captured_at": "1797168725512",
         "likes": {
-          "value": null,
-          "error": "Could not read the likes count from the reel UI."
+          "value": 52,
+          "error": null
         },
         "comments": {
           "value": 2,
@@ -12706,7 +12706,19 @@
         "caption_expanded": true,
         "navigation_error": null,
         "capture_stage": "finished",
-        "likes_availability": "unknown"
+        "likes_availability": "visible",
+        "manual_verification": {
+          "likes": {
+            "value": 52,
+            "observed_at": "2026-12-13T13:55:11.991Z",
+            "source": "user_manual_check",
+            "evidence": "Visible count below the heart in the Instagram reel viewer; confirmed on the connected phone screenshot.",
+            "previous_capture": {
+              "value": null,
+              "error": "Could not read the likes count from the reel UI."
+            }
+          }
+        }
       },
       "article_text": "Android reel capture by clipper_ceater\nLike mother, like sons.\n\nStream Marvel Television’s #VisionQuest and the rest of the #MCU on Disney+.\n3 days ago",
       "engagement": {
@@ -12721,7 +12733,7 @@
     },
     "missing": [],
     "missing_reasons": {},
-    "android_capture_complete": false,
+    "android_capture_complete": true,
     "manual_verification": {
       "likes": {
         "value": 52,
