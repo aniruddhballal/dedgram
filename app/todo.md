@@ -26,3 +26,14 @@ wait, what are the actions that the app allows the user to perform once the set 
 The collector must distinguish between data that is genuinely unavailable in Instagram's visible UI and data that the app failed to read or capture. If likes, comments, shares, reposts, saves or another field is not exposed to the user at all, that is not a capture failure: record it as unavailable, preserve the evidence, and continue. Do not mark the reel as pending/incomplete or escalate the profile to pending/incomplete solely because an unexposed metric is missing. Only actual navigation, identity, URL-verification, access, or capture errors should keep a reel or profile incomplete.
 
 Examples: the 40 partial `clipsbyig` reels were not missing because the app failed to capture visible values; likes were hidden and comments/shares were not exposed in the Instagram UI. They should be resolved as metrics-unavailable records rather than left pending. For `ghost_honorable1` reel `DfjAtcep-2s`, views, saves and the URL were captured, likes/comments/shares were unavailable, and the user confirmed reposts as 2; that reel and the profile should be treated as complete after recording the assessment.
+
+
+The build is blocked before APK generation because the project’s persistent signing keystore is missing:
+
+```text
+app/app/debug.keystore
+```
+
+I did not generate a new key, because that could prevent an in-place install and risk the app’s data-preserving upgrade path.
+
+The connected phone is detected, and the version is bumped from `3.2.2` to `3.2.3`, but no APK was built or installed. Please restore the original `app/app/debug.keystore` backup, then I can build and install safely with `adb install -r`.
