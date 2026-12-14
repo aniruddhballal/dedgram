@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "seeeeeenpaai",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-14T04:41:31.075Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-14T04:41:31.075Z",
+  "profile_fetched_at": "2026-12-14T03:58:53.513Z",
+  "item_count": 28,
+  "complete_item_count": 17,
+  "discovery": {
+    "reel": {
+      "count": 28,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-14T04:11:34.888Z"
+    }
+  }
+}

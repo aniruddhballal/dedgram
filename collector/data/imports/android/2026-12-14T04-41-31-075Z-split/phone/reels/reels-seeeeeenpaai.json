@@ -1,0 +1,2186 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dgy8wBpBzdK\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dgy8wBpBzdK",
+        "url": "https:\/\/www.instagram.com\/reel\/Dgy8wBpBzdK\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797220821216,
+          "verified_at_epoch_ms": 1797220823182,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220818888,
+            "confirmed_at": 1797220826592,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "seeeeeenpaai",
+        "captured_at": "1797220818867",
+        "likes": {
+          "value": 124498,
+          "error": null
+        },
+        "comments": {
+          "value": 164,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1904022,
+          "error": null
+        },
+        "shares": {
+          "value": 3647,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 4977,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Go to seeeeeenpaai's profile",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:00:25.779Z",
+          "observed_at_epoch_ms": 1797220825779,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797220818867",
+      "updated_at": 1797220829841
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgypIzJh9If\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgypIzJh9If",
+        "url": "https:\/\/www.instagram.com\/reel\/DgypIzJh9If\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797220847701,
+          "verified_at_epoch_ms": 1797220849689,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220845479,
+            "confirmed_at": 1797220852401,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "seeeeeenpaai",
+        "captured_at": "1797220845463",
+        "likes": {
+          "value": 22071,
+          "error": null
+        },
+        "comments": {
+          "value": 70,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 222091,
+          "error": null
+        },
+        "shares": {
+          "value": 1480,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1684,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Go to seeeeeenpaai's profile",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:00:51.653Z",
+          "observed_at_epoch_ms": 1797220851653,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797220845463",
+      "updated_at": 1797220854244
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzWWhQhf29\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzWWhQhf29",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzWWhQhf29\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797220872210,
+          "verified_at_epoch_ms": 1797220874004,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220869916,
+            "confirmed_at": 1797220876840,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "seeeeeenpaai",
+        "captured_at": "1797220869899",
+        "likes": {
+          "value": 8708,
+          "error": null
+        },
+        "comments": {
+          "value": 10,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 173250,
+          "error": null
+        },
+        "shares": {
+          "value": 457,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 686,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "yousu.fkhan7860 said It's victor",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:01:16.172Z",
+          "observed_at_epoch_ms": 1797220876172,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797220869899",
+      "updated_at": 1797220879191
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg6bj1YhNTZ\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg6bj1YhNTZ",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg6bj1YhNTZ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797220895797,
+          "verified_at_epoch_ms": 1797220897923,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220893632,
+            "confirmed_at": 1797220899787,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220893632,
+            "confirmed_at": 1797220899787,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220893632,
+            "confirmed_at": 1797220899787,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220893632,
+            "confirmed_at": 1797220899787,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "seeeeeenpaai",
+        "captured_at": "1797220893608",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 18,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 hour ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Film kodi 368\n#オギーとコギブリたち #オギー #ogg",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 hour ago",
+          "observed_at": "2026-12-14T04:01:39.188Z",
+          "observed_at_epoch_ms": 1797220899188,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797220893608",
+      "updated_at": 1797220901514
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg6bLBbhWf6\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg6bLBbhWf6",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg6bLBbhWf6\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797220918981,
+          "verified_at_epoch_ms": 1797220920820,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220916831,
+            "confirmed_at": 1797220922653,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220916831,
+            "confirmed_at": 1797220922653,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220916831,
+            "confirmed_at": 1797220922653,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220916831,
+            "confirmed_at": 1797220922653,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "seeeeeenpaai",
+        "captured_at": "1797220916814",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 7,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 hour ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#オギーとコギブリたち #オギー #ogg",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 hour ago",
+          "observed_at": "2026-12-14T04:02:02.055Z",
+          "observed_at_epoch_ms": 1797220922055,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797220916814",
+      "updated_at": 1797220923956
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg6a-1khULc\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg6a-1khULc",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg6a-1khULc\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797220940999,
+          "verified_at_epoch_ms": 1797220942969,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220938786,
+            "confirmed_at": 1797220944830,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220938786,
+            "confirmed_at": 1797220944830,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220938786,
+            "confirmed_at": 1797220944830,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220938786,
+            "confirmed_at": 1797220944830,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "seeeeeenpaai",
+        "captured_at": "1797220938774",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 11,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 hour ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#オギーとコギブリたち #オギー #ogg",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 hour ago",
+          "observed_at": "2026-12-14T04:02:24.221Z",
+          "observed_at_epoch_ms": 1797220944222,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797220938774",
+      "updated_at": 1797220946490
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg6awDNhmgQ\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg6awDNhmgQ",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg6awDNhmgQ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797220963281,
+          "verified_at_epoch_ms": 1797220965464,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220961201,
+            "confirmed_at": 1797220967367,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220961201,
+            "confirmed_at": 1797220967367,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220961201,
+            "confirmed_at": 1797220967367,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220961201,
+            "confirmed_at": 1797220967367,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "seeeeeenpaai",
+        "captured_at": "1797220961191",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 24,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 hour ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#オギーとコギブリたち #オギー #ogg",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 hour ago",
+          "observed_at": "2026-12-14T04:02:46.755Z",
+          "observed_at_epoch_ms": 1797220966755,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797220961191",
+      "updated_at": 1797220968744
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg6aZ3UhsCv\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg6aZ3UhsCv",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg6aZ3UhsCv\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797220985275,
+          "verified_at_epoch_ms": 1797220987112,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220983090,
+            "confirmed_at": 1797220988930,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220983090,
+            "confirmed_at": 1797220988930,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220983090,
+            "confirmed_at": 1797220988930,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797220983090,
+            "confirmed_at": 1797220988930,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "seeeeeenpaai",
+        "captured_at": "1797220983060",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 16,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 hour ago",
+          "error": null
+        },
+        "caption": {
+          "value": "#オギーとコギブリたち #オギー #ogg",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 hour ago",
+          "observed_at": "2026-12-14T04:03:08.286Z",
+          "observed_at_epoch_ms": 1797220988286,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797220983060",
+      "updated_at": 1797220990305
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg6ZNSyhQv0\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "partial",
+      "capture": {
+        "shortcode": "Dg6ZNSyhQv0",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg6ZNSyhQv0\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221007192,
+          "verified_at_epoch_ms": 1797221008984,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221005041",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "The Likes and plays panel loaded, but its plays value was unreadable."
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": "Could not read the saves count from the reel UI."
+        },
+        "date_posted": {
+          "value": "1 hour ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あけましておめでとうございます!今年も幸せっぽいの\n一年になりますように🥺!\n#オギーとコキプリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 hour ago",
+          "observed_at": "2026-12-14T04:03:30.250Z",
+          "observed_at_epoch_ms": 1797221010250,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797221005041",
+      "updated_at": 1797221016152
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg6Y84YBPol\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "partial",
+      "capture": {
+        "shortcode": "Dg6Y84YBPol",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg6Y84YBPol\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221034018,
+          "verified_at_epoch_ms": 1797221035879,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221031788",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "The Likes and plays panel loaded, but its plays value was unreadable."
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": "Could not read the saves count from the reel UI."
+        },
+        "date_posted": {
+          "value": "1 hour ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あけましておめでとうございます!今年も幸せっぽいの\n一年になりますように🥺!\n#オギーとコキプリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 hour ago",
+          "observed_at": "2026-12-14T04:03:57.204Z",
+          "observed_at_epoch_ms": 1797221037204,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797221031788",
+      "updated_at": 1797221042995
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzhEfhzOee\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzhEfhzOee",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzhEfhzOee\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221060979,
+          "verified_at_epoch_ms": 1797221062954,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221058749",
+        "likes": {
+          "value": 1472,
+          "error": null
+        },
+        "comments": {
+          "value": 13,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 11714,
+          "error": null
+        },
+        "shares": {
+          "value": 76,
+          "error": null
+        },
+        "reposts": {
+          "value": 115,
+          "error": null
+        },
+        "saves": {
+          "value": 118,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:04:24.209Z",
+          "observed_at_epoch_ms": 1797221064211,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221058749",
+      "updated_at": 1797221066967
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzZZTtTKWv\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzZZTtTKWv",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzZZTtTKWv\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221084178,
+          "verified_at_epoch_ms": 1797221086157,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221081974",
+        "likes": {
+          "value": 8636,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 293450,
+          "error": null
+        },
+        "shares": {
+          "value": 189,
+          "error": null
+        },
+        "reposts": {
+          "value": 91,
+          "error": null
+        },
+        "saves": {
+          "value": 175,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:04:47.362Z",
+          "observed_at_epoch_ms": 1797221087362,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221081974",
+      "updated_at": 1797221089865
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzVrCPzcaM\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzVrCPzcaM",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzVrCPzcaM\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221107003,
+          "verified_at_epoch_ms": 1797221108968,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221104758",
+        "likes": {
+          "value": 1798,
+          "error": null
+        },
+        "comments": {
+          "value": 10,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 27010,
+          "error": null
+        },
+        "shares": {
+          "value": 336,
+          "error": null
+        },
+        "reposts": {
+          "value": 57,
+          "error": null
+        },
+        "saves": {
+          "value": 69,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:05:10.387Z",
+          "observed_at_epoch_ms": 1797221110387,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221104758",
+      "updated_at": 1797221113062
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzIrhyhROM\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzIrhyhROM",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzIrhyhROM\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221130612,
+          "verified_at_epoch_ms": 1797221132584,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221128365",
+        "likes": {
+          "value": 2499,
+          "error": null
+        },
+        "comments": {
+          "value": 10,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 40100,
+          "error": null
+        },
+        "shares": {
+          "value": 187,
+          "error": null
+        },
+        "reposts": {
+          "value": 50,
+          "error": null
+        },
+        "saves": {
+          "value": 122,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:05:34.152Z",
+          "observed_at_epoch_ms": 1797221134152,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221128365",
+      "updated_at": 1797221137556
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzIZ9FB9C6\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzIZ9FB9C6",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzIZ9FB9C6\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221154810,
+          "verified_at_epoch_ms": 1797221156602,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221152619",
+        "likes": {
+          "value": 10862,
+          "error": null
+        },
+        "comments": {
+          "value": 20,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 114278,
+          "error": null
+        },
+        "shares": {
+          "value": 330,
+          "error": null
+        },
+        "reposts": {
+          "value": 297,
+          "error": null
+        },
+        "saves": {
+          "value": 1033,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:05:57.991Z",
+          "observed_at_epoch_ms": 1797221157991,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221152619",
+      "updated_at": 1797221160538
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzD1e7hUHn\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzD1e7hUHn",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzD1e7hUHn\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221177440,
+          "verified_at_epoch_ms": 1797221179373,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221175201",
+        "likes": {
+          "value": 16211,
+          "error": null
+        },
+        "comments": {
+          "value": 40,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 162940,
+          "error": null
+        },
+        "shares": {
+          "value": 609,
+          "error": null
+        },
+        "reposts": {
+          "value": 945,
+          "error": null
+        },
+        "saves": {
+          "value": 1056,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:06:20.805Z",
+          "observed_at_epoch_ms": 1797221180805,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221175201",
+      "updated_at": 1797221185412
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzDafdBhSD\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DgzDafdBhSD",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzDafdBhSD\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221202799,
+          "verified_at_epoch_ms": 1797221204746,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221200628",
+        "likes": {
+          "value": 1344,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "The Likes and plays panel loaded, but its plays value was unreadable."
+        },
+        "shares": {
+          "value": 18,
+          "error": null
+        },
+        "reposts": {
+          "value": 21,
+          "error": null
+        },
+        "saves": {
+          "value": 54,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:06:46.140Z",
+          "observed_at_epoch_ms": 1797221206140,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221200628",
+      "updated_at": 1797221212233
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzCukKhCE1\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzCukKhCE1",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzCukKhCE1\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221230320,
+          "verified_at_epoch_ms": 1797221232282,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221228122",
+        "likes": {
+          "value": 1276,
+          "error": null
+        },
+        "comments": {
+          "value": 3,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 17422,
+          "error": null
+        },
+        "shares": {
+          "value": 69,
+          "error": null
+        },
+        "reposts": {
+          "value": 26,
+          "error": null
+        },
+        "saves": {
+          "value": 97,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:07:13.609Z",
+          "observed_at_epoch_ms": 1797221233609,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221228122",
+      "updated_at": 1797221236905
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzCmziBaLz\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzCmziBaLz",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzCmziBaLz\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221254241,
+          "verified_at_epoch_ms": 1797221256204,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797221252104,
+            "confirmed_at": 1797221257971,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221252090",
+        "likes": {
+          "value": 235,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 16929,
+          "error": null
+        },
+        "shares": {
+          "value": 6,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 15,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:07:37.377Z",
+          "observed_at_epoch_ms": 1797221257377,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221252090",
+      "updated_at": 1797221259901
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzBzheB2hl\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzBzheB2hl",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzBzheB2hl\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221277241,
+          "verified_at_epoch_ms": 1797221279232,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221275103",
+        "likes": {
+          "value": 23141,
+          "error": null
+        },
+        "comments": {
+          "value": 70,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 340039,
+          "error": null
+        },
+        "shares": {
+          "value": 2040,
+          "error": null
+        },
+        "reposts": {
+          "value": 1029,
+          "error": null
+        },
+        "saves": {
+          "value": 1200,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Join the conversation…",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:08:00.663Z",
+          "observed_at_epoch_ms": 1797221280663,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221275103",
+      "updated_at": 1797221283799
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzBtb5hgpA\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzBtb5hgpA",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzBtb5hgpA\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221300901,
+          "verified_at_epoch_ms": 1797221302724,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221298781",
+        "likes": {
+          "value": 5028,
+          "error": null
+        },
+        "comments": {
+          "value": 10,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 81311,
+          "error": null
+        },
+        "shares": {
+          "value": 186,
+          "error": null
+        },
+        "reposts": {
+          "value": 66,
+          "error": null
+        },
+        "saves": {
+          "value": 214,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:08:23.945Z",
+          "observed_at_epoch_ms": 1797221303945,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221298781",
+      "updated_at": 1797221308487
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgzBJbGBAdF\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgzBJbGBAdF",
+        "url": "https:\/\/www.instagram.com\/reel\/DgzBJbGBAdF\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221325752,
+          "verified_at_epoch_ms": 1797221327740,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221323585",
+        "likes": {
+          "value": 3718,
+          "error": null
+        },
+        "comments": {
+          "value": 5,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 109565,
+          "error": null
+        },
+        "shares": {
+          "value": 54,
+          "error": null
+        },
+        "reposts": {
+          "value": 88,
+          "error": null
+        },
+        "saves": {
+          "value": 149,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:08:48.921Z",
+          "observed_at_epoch_ms": 1797221328921,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221323585",
+      "updated_at": 1797221333869
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dgy_0g2Buva\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "partial",
+      "capture": {
+        "shortcode": "Dgy_0g2Buva",
+        "url": "https:\/\/www.instagram.com\/reel\/Dgy_0g2Buva\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221351609,
+          "verified_at_epoch_ms": 1797221353454,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221349425",
+        "likes": {
+          "value": 2545,
+          "error": null
+        },
+        "comments": {
+          "value": 11,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "The Likes and plays panel loaded, but its plays value was unreadable."
+        },
+        "shares": {
+          "value": 381,
+          "error": null
+        },
+        "reposts": {
+          "value": 84,
+          "error": null
+        },
+        "saves": {
+          "value": 441,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:09:14.609Z",
+          "observed_at_epoch_ms": 1797221354609,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221349425",
+      "updated_at": 1797221360835
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dgy_MDLhIa-\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dgy_MDLhIa-",
+        "url": "https:\/\/www.instagram.com\/reel\/Dgy_MDLhIa-\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221377940,
+          "verified_at_epoch_ms": 1797221379822,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221375747",
+        "likes": {
+          "value": 6090,
+          "error": null
+        },
+        "comments": {
+          "value": 17,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 134804,
+          "error": null
+        },
+        "shares": {
+          "value": 328,
+          "error": null
+        },
+        "reposts": {
+          "value": 80,
+          "error": null
+        },
+        "saves": {
+          "value": 319,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:09:40.965Z",
+          "observed_at_epoch_ms": 1797221380965,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221375747",
+      "updated_at": 1797221384162
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dgy85h0h0BK\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dgy85h0h0BK",
+        "url": "https:\/\/www.instagram.com\/reel\/Dgy85h0h0BK\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221400437,
+          "verified_at_epoch_ms": 1797221402407,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221398319",
+        "likes": {
+          "value": 6560,
+          "error": null
+        },
+        "comments": {
+          "value": 9,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 262293,
+          "error": null
+        },
+        "shares": {
+          "value": 85,
+          "error": null
+        },
+        "reposts": {
+          "value": 91,
+          "error": null
+        },
+        "saves": {
+          "value": 182,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:10:03.723Z",
+          "observed_at_epoch_ms": 1797221403723,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221398319",
+      "updated_at": 1797221407778
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dgy80srhA59\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "partial",
+      "capture": {
+        "shortcode": "Dgy80srhA59",
+        "url": "https:\/\/www.instagram.com\/reel\/Dgy80srhA59\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221424223,
+          "verified_at_epoch_ms": 1797221426238,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221421987",
+        "likes": {
+          "value": 13852,
+          "error": null
+        },
+        "comments": {
+          "value": 67,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "The Likes and plays panel loaded, but its plays value was unreadable."
+        },
+        "shares": {
+          "value": 1391,
+          "error": null
+        },
+        "reposts": {
+          "value": 176,
+          "error": null
+        },
+        "saves": {
+          "value": 526,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:10:27.683Z",
+          "observed_at_epoch_ms": 1797221427683,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221421987",
+      "updated_at": 1797221434028
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgyyHG2hxVB\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgyyHG2hxVB",
+        "url": "https:\/\/www.instagram.com\/reel\/DgyyHG2hxVB\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221449719,
+          "verified_at_epoch_ms": 1797221451764,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221447655",
+        "likes": {
+          "value": 3350,
+          "error": null
+        },
+        "comments": {
+          "value": 11,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 36283,
+          "error": null
+        },
+        "shares": {
+          "value": 427,
+          "error": null
+        },
+        "reposts": {
+          "value": 103,
+          "error": null
+        },
+        "saves": {
+          "value": 287,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:10:52.923Z",
+          "observed_at_epoch_ms": 1797221452923,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221447655",
+      "updated_at": 1797221455921
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgypalyhE0C\/",
+      "expected_account": "seeeeeenpaai",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgypalyhE0C",
+        "url": "https:\/\/www.instagram.com\/reel\/DgypalyhE0C\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797221471658,
+          "verified_at_epoch_ms": 1797221473491,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "seeeeeenpaai",
+        "captured_at": "1797221469541",
+        "likes": {
+          "value": 14753,
+          "error": null
+        },
+        "comments": {
+          "value": 103,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 132434,
+          "error": null
+        },
+        "shares": {
+          "value": 6463,
+          "error": null
+        },
+        "reposts": {
+          "value": 744,
+          "error": null
+        },
+        "saves": {
+          "value": 948,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ランプート大逃走! チーズを盗んで大パニック #lamput",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 days ago",
+          "observed_at": "2026-12-14T04:11:14.660Z",
+          "observed_at_epoch_ms": 1797221474660,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797221469541",
+      "updated_at": 1797221479595
+    }
+  ]
+}

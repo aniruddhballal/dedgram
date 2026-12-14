@@ -18,7 +18,7 @@
   },
   "profile_picture_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-19/946192604_17973137924979713_3738975381356670009_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GNzAZTgBfIRFedo-ADnssaVMguMzbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=OxAQWjJ51SoQ7kNvwHZ-cBY&_nc_oc=Adp9gMp1Gb1TO1ag5fXSRV_jSxuNCKJNCIzikxUs8246AHT2Sm1Tj703jbAHEip-K_ghNqaiUxcUD3makSWZ2uiC&_nc_zt=24&_nc_ht=instagram.fixe1-3.fna&_nc_gid=-UVKOVUCAGuavmHER89x-g&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXOg0xekaCGPVmIZDTGsu80CWPYF3fv3U0rBqFu5T3dsA&oe=6B22CCA7",
   "posts_count": "112",
-  "last_fetched_at": "2026-12-13T15:24:40.087Z",
+  "last_fetched_at": "2026-12-14T03:30:36.006Z",
   "profile_text": "clipsbyig\nProfile picture\nNew\nclips on ig �\n112posts\n112\nposts\n16.4Kfollowers\n16.4K\nfollowers\n7following\n7\nfollowing\n公式 instagram 「クレヨンしんちゃん」のすけと仲間たち\nの \nドタバタな毎日をお届けします!\n テレビ朝日にて「クレヨンしんちゃん」絶賛放送中! デ\nジ\nタル配信でも\nSee translation",
   "about_text": "clipsbyig\nTo help keep our community authentic, we're showing information about profiles on Instagram. See why this information is important.\nSee why this information is important.\nDate joined December 2026\nDate joined\nDecember 2026\nAccount based in\nAccount based in\nIndia\nBack\nAbout this account",
   "collector_sync": {
@@ -145,9 +145,9 @@
     },
     "former_usernames_count": null,
     "capture_status": "complete",
-    "capture_finished_at": "2026-12-13T15:24:40.087Z",
+    "capture_finished_at": "2026-12-14T03:30:36.006Z",
     "complete_analysis": {
-      "status": "partial",
+      "status": "complete",
       "phase": "finished",
       "username": "clipsbyig",
       "started_at_epoch_ms": 1797213663596,
@@ -156,11 +156,11 @@
       "reused_count": 71,
       "fresh_capture_count": 40,
       "captured_count": 111,
-      "reels_with_errors": 40,
+      "reels_with_errors": 0,
       "profile_complete": true,
       "scan_complete": true,
       "total_reels": 111,
-      "detail": "Terminal collection position 110 of 111; every position covered by captures or matched resume boundaries; next action unavailable on repeated stable observations.",
+      "detail": "All 111 reel positions covered; unavailable engagement metrics resolved by user assessment.",
       "captured_shortcodes": [
         "Dg42fUqTTlz",
         "Dg42OoxRaEY",
@@ -521,11 +521,11 @@
   },
   "android_summary": {
     "saved_reels": 111,
-    "full_data": 71,
-    "partial": 40,
+    "full_data": 111,
+    "partial": 0,
     "scan_complete": true,
     "total_reels": 111,
-    "native_status": "partial",
+    "native_status": "complete",
     "native_checkpoint_count": 111
   }
 }
