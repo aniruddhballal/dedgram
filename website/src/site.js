@@ -305,26 +305,18 @@ if (countryMap && countryMapLayer) {
 }
 
 const timelineData = document.querySelector('#reel-timeline-data');
-const bioWordToggle = document.querySelector('[data-bio-word-toggle]');
-if (bioWordToggle) {
-  const bioWordNote = document.querySelector('[data-bio-word-note]');
-  const allBioWords = document.querySelector('[data-bio-word-view="all"]');
-  const filteredBioWords = document.querySelector('[data-bio-word-view="filtered"]');
-  const updateBioWords = () => {
-    const omitCommon = bioWordToggle.getAttribute('aria-pressed') === 'true';
-    allBioWords.hidden = omitCommon;
-    filteredBioWords.hidden = !omitCommon;
-    bioWordToggle.textContent = omitCommon ? 'Show all words' : 'Omit common filler, links, mentions & hashtags';
-    if (bioWordNote) bioWordNote.textContent = omitCommon
-      ? 'Common filler words, links, mentions, and hashtags are omitted.'
-      : 'All words are included, including common filler, links, mentions, and hashtags.';
-  };
-  bioWordToggle.addEventListener('click', () => {
-    bioWordToggle.setAttribute('aria-pressed', String(bioWordToggle.getAttribute('aria-pressed') !== 'true'));
-    updateBioWords();
+document.querySelectorAll('[data-word-section]').forEach(section => {
+  const toggle = section.querySelector('[data-word-toggle]');
+  const allWords = section.querySelector('[data-word-view="all"]');
+  const filteredWords = section.querySelector('[data-word-view="filtered"]');
+
+  toggle.addEventListener('click', () => {
+    const omitCommon = toggle.getAttribute('aria-pressed') !== 'true';
+    toggle.setAttribute('aria-pressed', String(omitCommon));
+    allWords.hidden = omitCommon;
+    filteredWords.hidden = !omitCommon;
   });
-  updateBioWords();
-}
+});
 
 if (timelineData) {
   const chart = document.querySelector('#reel-timeline-chart');
