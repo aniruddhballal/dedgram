@@ -2,12 +2,107 @@
   "username": "wxxwxx.editer",
   "url": "https://www.instagram.com/wxxwxx.editer/",
   "current_username": "wxxwxx.editer",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T15:02:00.130Z",
   "username_history": [
     {
       "username": "wxxwxx.editer",
       "role": "current username",
       "first_seen_at": "2026-12-13T16:39:28.386Z"
     }
-  ]
+  ],
+  "display_name": null,
+  "bio": "有村架純が自分自身と向き合い、得た気づき。俳優業を通じて「自分とは何なんだろう」と向き合ってきた彼女が、自分自身を知ることの大切さや、最新作『さとこはいつも』 について語る。",
+  "posts_count": {
+    "value": 182,
+    "raw": "182",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T15:02:00.130Z",
+  "followers_count": {
+    "value": 72997,
+    "raw": "72,997",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 4,
+    "raw": "4",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 72900,
+        "raw": "72.9K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 72997,
+        "raw": "72,997",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 72000,
+        "raw": "72K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 4,
+        "raw": "4",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 182,
+        "raw": "182",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 182,
+        "raw": "182",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Digital creator",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/958103902_17915745297594997_465597613955079184_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GF6BGzl1elmCRqY-ABDcDySQInYGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=261JDWR82yAQ7kNvwGl_Wa0&_nc_oc=AdrviWBDkXwttpfPGC-x2SGRjUOcoWQP0cjivvYqmq41GiIAnYNrBLyh5Xi87sdSA_2fPJvo1phN1neZYILuppCW&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=neJ_8V-130x96kIBQZMkmg&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUoTgbVVvmUcRMDxw_T3NGMNNnPFDpjTQg4L7zzOvR3Ww&oe=6B25D437",
+  "date_joined": "October 2025",
+  "account_based_in": "India",
+  "former_usernames_count": {
+    "value": 5,
+    "raw": "5",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "wxxwxx.editer\n182 posts\n72.9K followers\n4 following\nDigital creator\n有村架純が自分自身と向き合い、得た気づき。俳優業を通じて「自分とは何なんだろう」と向き合ってきた彼女が、自分自身を知ることの大切さや、最新作『さとこはいつも』 について語る。\nFollow\nMessage",
+    "about_text": "About this account\nwxxwxx.editer\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2025\nAccount based in\nIndia\nFormer usernames\n5\nClose",
+    "description": "72K Followers, 5 Following, 182 Posts - @wxxwxx.editer on Instagram: \"有村架純が自分自身と向き合い、得た気づき。俳優業を通じて「自分とは何なんだろう」と向き合ってきた彼女が、自分自身を知ることの大切さや、最新作『さとこはいつも』 について語る。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "72.9K followers",
+        "exact_title": "72,997"
+      },
+      "following": {
+        "label": "4 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }
