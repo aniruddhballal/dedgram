@@ -2,33 +2,23 @@
   "format": "dedgram-bot-account-info",
   "version": 1,
   "generated_at": "2026-10-23T07:45:04.869Z",
-  "updated_at": "2026-12-14T00:26:27.929Z",
+  "updated_at": "2026-12-14T01:02:17.858Z",
   "last_phone_import": {
-    "imported_at": "2026-12-14T00:14:38.740Z",
-    "manifest": "collector/data/imports/android/2026-12-14T00-14-38-740Z-split/manifest.json",
-    "phone_profiles": 319,
-    "phone_captures": 793,
-    "full_data": 770,
-    "partial": 23,
-    "new_profiles": [
-      "cini.clickz",
-      "culturedmusicreels4u",
-      "ghost_honorable1",
-      "hayes.edts",
-      "jarvis.ai_84k",
-      "magic.prankss",
-      "mcuueditsx",
-      "moviesverseeee",
-      "wxxwxx.editer"
-    ],
-    "new_reel_captures": 54
+    "imported_at": "2026-12-14T00:57:16.732Z",
+    "manifest": "collector/data/imports/android/2026-12-14T00-57-16-732Z-split/manifest.json",
+    "phone_profiles": 1,
+    "phone_captures": 25,
+    "full_data": 24,
+    "partial": 1,
+    "new_profiles": [],
+    "new_reel_captures": 10
   },
   "last_collector_sync": {
-    "synced_at": "2026-12-14T00:26:27.929Z",
+    "synced_at": "2026-12-14T01:02:17.858Z",
     "source_profiles": 320,
-    "changed_profile_mirrors": 11,
-    "changed_reel_mirrors": 7,
-    "discovered_reel_urls": 76917,
-    "detailed_reel_records": 6664
+    "changed_profile_mirrors": 1,
+    "changed_reel_mirrors": 0,
+    "discovered_reel_urls": 76927,
+    "detailed_reel_records": 6674
   }
 }

@@ -1068,14 +1068,14 @@
       "kind": "reel",
       "account": "ghost_honorable1",
       "caption": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
-      "last_fetched_at": "2026-12-13T16:10:00.741Z",
-      "fetch_status": "Incomplete",
-      "status": "partial",
-      "android_capture_complete": false,
+      "last_fetched_at": "2026-12-14T00:45:50.844Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
       "publication_observation": {
         "raw_text": "10 November",
-        "observed_at": "2026-12-13T16:10:05.544Z",
-        "observed_at_epoch_ms": 1797178205544,
+        "observed_at": "2026-12-14T00:45:56.407Z",
+        "observed_at_epoch_ms": 1797209156408,
         "timezone": "Asia/Kolkata",
         "locale": "en-GB",
         "source": "instagram_android_expanded_caption_footer",
@@ -1088,8 +1088,8 @@
           "url_error": null,
           "url_observation": {
             "source": "instagram_android_share_copy_link",
-            "copied_at_epoch_ms": 1797178202353,
-            "verified_at_epoch_ms": 1797178204310,
+            "copied_at_epoch_ms": 1797209153020,
+            "verified_at_epoch_ms": 1797209155045,
             "verification": "matching_reel_before_and_after_copy",
             "tracking_parameters_removed": true
           },
@@ -1101,8 +1101,8 @@
               "source": "verified_reel_controls",
               "samples": 2,
               "details_capture_verified": true,
-              "first_observed_at": 1797178200758,
-              "confirmed_at": 1797178206148,
+              "first_observed_at": 1797209150858,
+              "confirmed_at": 1797209157137,
               "control_evidence": "visible_comment_control_without_count_before_repost",
               "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
             },
@@ -1111,14 +1111,14 @@
               "source": "verified_reel_controls",
               "samples": 2,
               "details_capture_verified": true,
-              "first_observed_at": 1797178200758,
-              "confirmed_at": 1797178206148,
+              "first_observed_at": 1797209150858,
+              "confirmed_at": 1797209157137,
               "control_evidence": "visible_share_control_without_count_before_save",
               "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
             }
           },
           "account": "ghost_honorable1",
-          "captured_at": "1797178200741",
+          "captured_at": "1797209150844",
           "likes": {
             "value": null,
             "error": null
@@ -1128,7 +1128,7 @@
             "error": null
           },
           "views_or_plays": {
-            "value": 2894,
+            "value": 2916,
             "error": null
           },
           "shares": {
@@ -1136,8 +1136,10 @@
             "error": null
           },
           "reposts": {
-            "value": null,
-            "error": "Could not read the repost count from the reel UI."
+            "value": 2,
+            "error": null,
+            "source": "user_assessment",
+            "observed_at": "2026-12-14T06:00:00+05:30"
           },
           "saves": {
             "value": 3,
@@ -1153,8 +1155,8 @@
           },
           "publication_observation": {
             "raw_text": "10 November",
-            "observed_at": "2026-12-13T16:10:05.544Z",
-            "observed_at_epoch_ms": 1797178205544,
+            "observed_at": "2026-12-14T00:45:56.407Z",
+            "observed_at_epoch_ms": 1797209156408,
             "timezone": "Asia/Kolkata",
             "locale": "en-GB",
             "source": "instagram_android_expanded_caption_footer",
@@ -1182,14 +1184,10 @@
           "caption_expanded": true
         }
       },
-      "fetch_errors": [
-        {
-          "field": "reposts",
-          "message": "Could not read the repost count from the reel UI."
-        }
-      ],
-      "views_count": 2894,
-      "saves_count": 3
+      "fetch_errors": [],
+      "views_count": 2916,
+      "saves_count": 3,
+      "reposts_count": 2
     },
     {
       "url": "https://www.instagram.com/reel/DfikcYsoRBk/",
@@ -1782,6 +1780,1112 @@
       "views_count": 402279,
       "reposts_count": 369,
       "saves_count": 1294
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dfhqvtkz-cn/",
+      "shortcode": "Dfhqvtkz-cn",
+      "kind": "reel",
+      "account": "ghost_honorable1",
+      "caption": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+      "last_fetched_at": "2026-12-14T00:46:47.441Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "9 November",
+        "observed_at": "2026-12-14T00:46:52.749Z",
+        "observed_at_epoch_ms": 1797209212749,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dfhqvtkz-cn",
+          "url": "https://www.instagram.com/reel/Dfhqvtkz-cn/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797209209588,
+            "verified_at_epoch_ms": 1797209211593,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "comments": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797209207455,
+              "confirmed_at": 1797209213388,
+              "control_evidence": "visible_comment_control_without_count_before_repost",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            },
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797209207455,
+              "confirmed_at": 1797209213388,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            },
+            "shares": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797209207455,
+              "confirmed_at": 1797209213388,
+              "control_evidence": "visible_share_control_without_count_before_save",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "ghost_honorable1",
+          "captured_at": "1797209207441",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": null,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 1749,
+            "error": null
+          },
+          "shares": {
+            "value": null,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 8,
+            "error": null
+          },
+          "date_posted": {
+            "value": "9 November",
+            "error": null
+          },
+          "caption": {
+            "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "9 November",
+            "observed_at": "2026-12-14T00:46:52.749Z",
+            "observed_at_epoch_ms": 1797209212749,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by ghost_honorable1\n夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。\n9 November",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 1749,
+      "saves_count": 8
+    },
+    {
+      "url": "https://www.instagram.com/reel/DfhqpJeIQp1/",
+      "shortcode": "DfhqpJeIQp1",
+      "kind": "reel",
+      "account": "ghost_honorable1",
+      "caption": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+      "last_fetched_at": "2026-12-14T00:47:11.974Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "9 November",
+        "observed_at": "2026-12-14T00:47:17.781Z",
+        "observed_at_epoch_ms": 1797209237781,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DfhqpJeIQp1",
+          "url": "https://www.instagram.com/reel/DfhqpJeIQp1/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797209234295,
+            "verified_at_epoch_ms": 1797209236281,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "ghost_honorable1",
+          "captured_at": "1797209231974",
+          "likes": {
+            "value": 1810,
+            "error": null
+          },
+          "comments": {
+            "value": 2,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 19513,
+            "error": null
+          },
+          "shares": {
+            "value": 115,
+            "error": null
+          },
+          "reposts": {
+            "value": 43,
+            "error": null
+          },
+          "saves": {
+            "value": 127,
+            "error": null
+          },
+          "date_posted": {
+            "value": "9 November",
+            "error": null
+          },
+          "caption": {
+            "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "9 November",
+            "observed_at": "2026-12-14T00:47:17.781Z",
+            "observed_at_epoch_ms": 1797209237781,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by ghost_honorable1\n夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。\n9 November",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "likes_count": 1810,
+      "comments_count": 2,
+      "views_count": 19513,
+      "reposts_count": 43,
+      "shares_count": 115,
+      "saves_count": 127
+    },
+    {
+      "url": "https://www.instagram.com/reel/DfhqgRRT_r1/",
+      "shortcode": "DfhqgRRT_r1",
+      "kind": "reel",
+      "account": "ghost_honorable1",
+      "caption": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+      "last_fetched_at": "2026-12-14T00:47:37.351Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "9 November",
+        "observed_at": "2026-12-14T00:47:43.169Z",
+        "observed_at_epoch_ms": 1797209263169,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DfhqgRRT_r1",
+          "url": "https://www.instagram.com/reel/DfhqgRRT_r1/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797209259562,
+            "verified_at_epoch_ms": 1797209261563,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "ghost_honorable1",
+          "captured_at": "1797209257351",
+          "likes": {
+            "value": 2632,
+            "error": null
+          },
+          "comments": {
+            "value": 5,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 47024,
+            "error": null
+          },
+          "shares": {
+            "value": 274,
+            "error": null
+          },
+          "reposts": {
+            "value": 90,
+            "error": null
+          },
+          "saves": {
+            "value": 247,
+            "error": null
+          },
+          "date_posted": {
+            "value": "9 November",
+            "error": null
+          },
+          "caption": {
+            "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "9 November",
+            "observed_at": "2026-12-14T00:47:43.169Z",
+            "observed_at_epoch_ms": 1797209263169,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by ghost_honorable1\n夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。\n9 November",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "likes_count": 2632,
+      "comments_count": 5,
+      "views_count": 47024,
+      "reposts_count": 90,
+      "shares_count": 274,
+      "saves_count": 247
+    },
+    {
+      "url": "https://www.instagram.com/reel/DfhinlopLNF/",
+      "shortcode": "DfhinlopLNF",
+      "kind": "reel",
+      "account": "ghost_honorable1",
+      "caption": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+      "last_fetched_at": "2026-12-14T00:48:02.629Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "9 November",
+        "observed_at": "2026-12-14T00:48:08.440Z",
+        "observed_at_epoch_ms": 1797209288441,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DfhinlopLNF",
+          "url": "https://www.instagram.com/reel/DfhinlopLNF/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797209284824,
+            "verified_at_epoch_ms": 1797209286748,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "shares": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797209282645,
+              "confirmed_at": 1797209289145,
+              "control_evidence": "visible_share_control_without_count_before_save",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "ghost_honorable1",
+          "captured_at": "1797209282629",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": 6,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 8761,
+            "error": null
+          },
+          "shares": {
+            "value": null,
+            "error": null
+          },
+          "reposts": {
+            "value": 15,
+            "error": null
+          },
+          "saves": {
+            "value": 46,
+            "error": null
+          },
+          "date_posted": {
+            "value": "9 November",
+            "error": null
+          },
+          "caption": {
+            "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "9 November",
+            "observed_at": "2026-12-14T00:48:08.440Z",
+            "observed_at_epoch_ms": 1797209288441,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by ghost_honorable1\n夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。\n9 November",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "comments_count": 6,
+      "views_count": 8761,
+      "reposts_count": 15,
+      "saves_count": 46
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dfhid9DoWV8/",
+      "shortcode": "Dfhid9DoWV8",
+      "kind": "reel",
+      "account": "ghost_honorable1",
+      "caption": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+      "last_fetched_at": "2026-12-14T00:48:28.204Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "9 November",
+        "observed_at": "2026-12-14T00:48:33.659Z",
+        "observed_at_epoch_ms": 1797209313660,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dfhid9DoWV8",
+          "url": "https://www.instagram.com/reel/Dfhid9DoWV8/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797209310406,
+            "verified_at_epoch_ms": 1797209312259,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "ghost_honorable1",
+          "captured_at": "1797209308204",
+          "likes": {
+            "value": 3676,
+            "error": null
+          },
+          "comments": {
+            "value": 11,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 41003,
+            "error": null
+          },
+          "shares": {
+            "value": 130,
+            "error": null
+          },
+          "reposts": {
+            "value": 112,
+            "error": null
+          },
+          "saves": {
+            "value": 297,
+            "error": null
+          },
+          "date_posted": {
+            "value": "9 November",
+            "error": null
+          },
+          "caption": {
+            "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "9 November",
+            "observed_at": "2026-12-14T00:48:33.659Z",
+            "observed_at_epoch_ms": 1797209313660,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by ghost_honorable1\n夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。\n9 November",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "likes_count": 3676,
+      "comments_count": 11,
+      "views_count": 41003,
+      "reposts_count": 112,
+      "shares_count": 130,
+      "saves_count": 297
+    },
+    {
+      "url": "https://www.instagram.com/reel/DfhiPFkJV_v/",
+      "shortcode": "DfhiPFkJV_v",
+      "kind": "reel",
+      "account": "ghost_honorable1",
+      "caption": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+      "last_fetched_at": "2026-12-14T00:48:52.916Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "9 November",
+        "observed_at": "2026-12-14T00:48:58.706Z",
+        "observed_at_epoch_ms": 1797209338707,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DfhiPFkJV_v",
+          "url": "https://www.instagram.com/reel/DfhiPFkJV_v/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797209335146,
+            "verified_at_epoch_ms": 1797209337358,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "ghost_honorable1",
+          "captured_at": "1797209332916",
+          "likes": {
+            "value": 8674,
+            "error": null
+          },
+          "comments": {
+            "value": 21,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 280044,
+            "error": null
+          },
+          "shares": {
+            "value": 153,
+            "error": null
+          },
+          "reposts": {
+            "value": 85,
+            "error": null
+          },
+          "saves": {
+            "value": 254,
+            "error": null
+          },
+          "date_posted": {
+            "value": "9 November",
+            "error": null
+          },
+          "caption": {
+            "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "9 November",
+            "observed_at": "2026-12-14T00:48:58.706Z",
+            "observed_at_epoch_ms": 1797209338707,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by ghost_honorable1\n夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。\n9 November",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "likes_count": 8674,
+      "comments_count": 21,
+      "views_count": 280044,
+      "reposts_count": 85,
+      "shares_count": 153,
+      "saves_count": 254
+    },
+    {
+      "url": "https://www.instagram.com/reel/DfhhuvPIaWu/",
+      "shortcode": "DfhhuvPIaWu",
+      "kind": "reel",
+      "account": "ghost_honorable1",
+      "caption": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+      "last_fetched_at": "2026-12-14T00:49:17.828Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "9 November",
+        "observed_at": "2026-12-14T00:49:23.500Z",
+        "observed_at_epoch_ms": 1797209363501,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DfhhuvPIaWu",
+          "url": "https://www.instagram.com/reel/DfhhuvPIaWu/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797209359990,
+            "verified_at_epoch_ms": 1797209361965,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "ghost_honorable1",
+          "captured_at": "1797209357828",
+          "likes": {
+            "value": 4551,
+            "error": null
+          },
+          "comments": {
+            "value": 11,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 119243,
+            "error": null
+          },
+          "shares": {
+            "value": 201,
+            "error": null
+          },
+          "reposts": {
+            "value": 94,
+            "error": null
+          },
+          "saves": {
+            "value": 286,
+            "error": null
+          },
+          "date_posted": {
+            "value": "9 November",
+            "error": null
+          },
+          "caption": {
+            "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "9 November",
+            "observed_at": "2026-12-14T00:49:23.500Z",
+            "observed_at_epoch_ms": 1797209363501,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by ghost_honorable1\n夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。\n9 November",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "likes_count": 4551,
+      "comments_count": 11,
+      "views_count": 119243,
+      "reposts_count": 94,
+      "shares_count": 201,
+      "saves_count": 286
+    },
+    {
+      "url": "https://www.instagram.com/reel/DfhhW7pJsMJ/",
+      "shortcode": "DfhhW7pJsMJ",
+      "kind": "reel",
+      "account": "ghost_honorable1",
+      "caption": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+      "last_fetched_at": "2026-12-14T00:49:42.494Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "9 November",
+        "observed_at": "2026-12-14T00:49:47.840Z",
+        "observed_at_epoch_ms": 1797209387840,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DfhhW7pJsMJ",
+          "url": "https://www.instagram.com/reel/DfhhW7pJsMJ/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797209384663,
+            "verified_at_epoch_ms": 1797209386700,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "comments": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797209382516,
+              "confirmed_at": 1797209388501,
+              "control_evidence": "visible_comment_control_without_count_before_repost",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            },
+            "shares": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797209382516,
+              "confirmed_at": 1797209388501,
+              "control_evidence": "visible_share_control_without_count_before_save",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "ghost_honorable1",
+          "captured_at": "1797209382494",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": null,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 1880,
+            "error": null
+          },
+          "shares": {
+            "value": null,
+            "error": null
+          },
+          "reposts": {
+            "value": 10,
+            "error": null
+          },
+          "saves": {
+            "value": 13,
+            "error": null
+          },
+          "date_posted": {
+            "value": "9 November",
+            "error": null
+          },
+          "caption": {
+            "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "9 November",
+            "observed_at": "2026-12-14T00:49:47.840Z",
+            "observed_at_epoch_ms": 1797209387840,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by ghost_honorable1\n夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。\n9 November",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 1880,
+      "reposts_count": 10,
+      "saves_count": 13
+    },
+    {
+      "url": "https://www.instagram.com/reel/DfhPFFYJC0n/",
+      "shortcode": "DfhPFFYJC0n",
+      "kind": "reel",
+      "account": "ghost_honorable1",
+      "caption": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+      "last_fetched_at": "2026-12-14T00:50:05.858Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "9 November",
+        "observed_at": "2026-12-14T00:50:11.502Z",
+        "observed_at_epoch_ms": 1797209411502,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DfhPFFYJC0n",
+          "url": "https://www.instagram.com/reel/DfhPFFYJC0n/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797209407987,
+            "verified_at_epoch_ms": 1797209410045,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "comments": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797209405878,
+              "confirmed_at": 1797209412124,
+              "control_evidence": "visible_comment_control_without_count_before_repost",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            },
+            "shares": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797209405878,
+              "confirmed_at": 1797209412124,
+              "control_evidence": "visible_share_control_without_count_before_save",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "ghost_honorable1",
+          "captured_at": "1797209405858",
+          "likes": {
+            "value": null,
+            "error": null
+          },
+          "comments": {
+            "value": null,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 3387,
+            "error": null
+          },
+          "shares": {
+            "value": null,
+            "error": null
+          },
+          "reposts": {
+            "value": 3,
+            "error": null
+          },
+          "saves": {
+            "value": 10,
+            "error": null
+          },
+          "date_posted": {
+            "value": "9 November",
+            "error": null
+          },
+          "caption": {
+            "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "9 November",
+            "observed_at": "2026-12-14T00:50:11.502Z",
+            "observed_at_epoch_ms": 1797209411502,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "owner_only"
+        },
+        "article_text": "Android reel capture by ghost_honorable1\n夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。\n9 November",
+        "engagement": {
+          "availability": {
+            "likes": {
+              "state": "explicitly_hidden",
+              "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+              "source": "instagram_android_ui"
+            }
+          }
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 3387,
+      "reposts_count": 3,
+      "saves_count": 10
+    },
+    {
+      "url": "https://www.instagram.com/reel/DfhO4ROpDaH/",
+      "shortcode": "DfhO4ROpDaH",
+      "kind": "reel",
+      "account": "ghost_honorable1",
+      "caption": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+      "last_fetched_at": "2026-12-14T00:50:31.182Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "android_capture_complete": true,
+      "publication_observation": {
+        "raw_text": "9 November",
+        "observed_at": "2026-12-14T00:50:36.642Z",
+        "observed_at_epoch_ms": 1797209436642,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DfhO4ROpDaH",
+          "url": "https://www.instagram.com/reel/DfhO4ROpDaH/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797209433398,
+            "verified_at_epoch_ms": 1797209435246,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "ghost_honorable1",
+          "captured_at": "1797209431182",
+          "likes": {
+            "value": 156446,
+            "error": null
+          },
+          "comments": {
+            "value": 265,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 1273235,
+            "error": null
+          },
+          "shares": {
+            "value": 14780,
+            "error": null
+          },
+          "reposts": {
+            "value": 6371,
+            "error": null
+          },
+          "saves": {
+            "value": 7994,
+            "error": null
+          },
+          "date_posted": {
+            "value": "9 November",
+            "error": null
+          },
+          "caption": {
+            "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "9 November",
+            "observed_at": "2026-12-14T00:50:36.642Z",
+            "observed_at_epoch_ms": 1797209436642,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by ghost_honorable1\n夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。\n9 November",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "likes_count": 156446,
+      "comments_count": 265,
+      "views_count": 1273235,
+      "reposts_count": 6371,
+      "shares_count": 14780,
+      "saves_count": 7994
     }
   ]
 }

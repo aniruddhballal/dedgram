@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "ghost_honorable1",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-14T00:57:16.732Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-14T00:57:16.732Z",
+  "profile_fetched_at": "2026-12-13T16:06:24.781Z",
+  "item_count": 25,
+  "complete_item_count": 10,
+  "discovery": {
+    "reel": {
+      "count": 25,
+      "complete": true,
+      "error": "Reel URL was not verified; traversal stopped. Copied reel URL could not be verified.",
+      "attempted_at": "2026-12-14T00:50:56.258Z"
+    }
+  }
+}

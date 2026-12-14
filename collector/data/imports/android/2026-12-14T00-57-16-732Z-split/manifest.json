@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "imported_at": "2026-12-14T00:57:16.732Z",
+  "source_layout": "android-split-v4",
+  "archive_mode": "changed-profile-delta",
+  "archived_source_files": [
+    "profiles/profile-ghost_honorable1.json",
+    "reels/reels-ghost_honorable1.json"
+  ],
+  "sha256": {
+    "profiles/profile-ghost_honorable1.json": "abfc13c338142188f7b53c3e387e4d8baa12410d68bf2b2b483281a9fdaae3b8",
+    "reels/reels-ghost_honorable1.json": "bd8ea0e09e6fbde8f5d466b8771d459cb7662a3c1cbf6d154af3bf1d36123955"
+  },
+  "summary": {
+    "mode": "apply",
+    "source_profiles": 1,
+    "source_reels": 25,
+    "known_profiles_before": 319,
+    "known_profiles_after": 319,
+    "new_profiles": [],
+    "native_profile_captures": 1,
+    "new_reel_captures": 10,
+    "refreshed_reel_records": 1,
+    "changed_collector_profiles": [
+      "ghost_honorable1"
+    ],
+    "changed_profile_mirrors": 1,
+    "changed_reel_mirrors": 1,
+    "phone_full_data": 24,
+    "phone_partial": 1,
+    "verified_phone_scans": [
+      "ghost_honorable1"
+    ],
+    "catalog_changed": true,
+    "index_changed": false
+  },
+  "profiles": [
+    {
+      "username": "ghost_honorable1",
+      "saved_reels": 25,
+      "full_data": 24,
+      "partial": 1,
+      "scan_complete": true,
+      "total_reels": 25,
+      "native_status": "partial",
+      "native_checkpoint_count": 25,
+      "changed": true,
+      "new_captures": 10,
+      "refreshed_records": 1
+    }
+  ]
+}
