@@ -90,6 +90,8 @@ npm run status
 npm run report
 ```
 
+Run `npm run batch` from `collector/` to scan the profiles listed in the repository's `more bots.md`. In another terminal, run `npm run batch-progress` to see the saved batch counts and current profile. From the repository root, use `npm --prefix collector run batch-progress`.
+
 `collect` opens a visible browser. Use `node src/cli.mjs collect --headless` to run in the background. Add `--username=NAME` for another catalog account. `--profile-only` saves account fields and Instagram's exact post count, then reads reel URLs, views, likes and comments from the grid as they are available. The scan verifies the total at the end of the grid and does not open individual reels. It keeps Instagram's displayed precision and makes one engagement scan of previously completed grids when they lack that scan record. `--reels-only --skip-profile` uses saved profile fields and the reel grid to scan reels only. `--reels-only` alone refreshes the profile as well. A normal rerun skips grids marked complete and items with complete details, while retrying partial or failed items. Use `--refresh` to rescan grids and refresh items. `--limit=N` limits item detail attempts for a small test; discovery still runs.
 
 Outputs are under tracked `data/edlt.shox/`:

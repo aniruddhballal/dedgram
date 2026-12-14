@@ -6,6 +6,8 @@
     "login": "node src/cli.mjs login",
     "import-firefox": "node src/cli.mjs import-firefox",
     "collect": "node src/cli.mjs collect",
+    "batch": "node src/batch.mjs",
+    "batch-progress": "node src/batch.mjs progress",
     "ui": "node ui/server.mjs",
     "status": "node src/cli.mjs status",
     "report": "node src/cli.mjs report",
