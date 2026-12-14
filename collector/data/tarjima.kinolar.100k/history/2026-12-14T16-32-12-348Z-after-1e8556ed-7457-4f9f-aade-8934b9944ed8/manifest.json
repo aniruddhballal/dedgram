@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "tarjima.kinolar.100k",
+  "phase": "after",
+  "snapshot_at": "2026-12-14T16:32:12.348Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-14T16:32:12.328Z",
+  "profile_fetched_at": "2026-12-14T16:32:04.875Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 9,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-14T16:32:12.318Z"
+    }
+  }
+}

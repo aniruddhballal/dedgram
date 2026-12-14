@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "penitent.exe",
+  "phase": "after",
+  "snapshot_at": "2026-12-14T16:30:25.313Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-14T16:30:25.299Z",
+  "profile_fetched_at": "2026-12-14T16:30:16.955Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 10,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-14T16:30:25.285Z"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "qwerty.in1",
+  "phase": "after",
+  "snapshot_at": "2026-12-14T16:36:35.835Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-14T16:36:35.819Z",
+  "profile_fetched_at": "2026-12-14T16:36:18.748Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 47,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-14T16:36:35.810Z"
+    }
+  }
+}

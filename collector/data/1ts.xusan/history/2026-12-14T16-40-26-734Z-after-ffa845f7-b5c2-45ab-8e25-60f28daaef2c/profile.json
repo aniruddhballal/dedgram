@@ -1,0 +1,108 @@
+{
+  "username": "1ts.xusan",
+  "url": "https://www.instagram.com/1ts.xusan/",
+  "fetched_at": "2026-12-14T16:40:19.673Z",
+  "display_name": "💎",
+  "bio": "MAMENTO mori\nOBLIVION❗️\nFollowed by davtnsan",
+  "posts_count": {
+    "value": 7,
+    "raw": "7",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T16:40:19.673Z",
+  "followers_count": {
+    "value": 79988,
+    "raw": "79,988",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 11,
+    "raw": "11",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 79900,
+        "raw": "79.9K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 79988,
+        "raw": "79,988",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 80000,
+        "raw": "80K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 11,
+        "raw": "11",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 14,
+        "raw": "14",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 7,
+        "raw": "7",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 7,
+        "raw": "7",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Personal blog",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-9.fna.fbcdn.net/v/t51.82787-19/957932214_18103588235445486_7399866475701401696_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GLbiGDnuBO8ZHlFAAGD4gH1am7FmbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=T6jWI-3LxWUQ7kNvwHOqGox&_nc_oc=Adr7lGLEBahArqROADCaAeRTMDLJkr6Hze9wgzVu0JmEJzywqDvCG_Hy_soy3fSHrYMfLnbelwCBQBAgKIb6bd-M&_nc_zt=24&_nc_ht=instagram.fblr1-9.fna&_nc_gid=ULlTqUG-jPGFkvVmodvO8w&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUeMGonf5sii-xdzrxXHOY-qSWr3XfUDcapBPY-52yFFA&oe=6B25F8EE",
+  "date_joined": "March 2026",
+  "account_based_in": "Uzbekistan",
+  "former_usernames_count": {
+    "value": 11,
+    "raw": "11",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "1ts.xusan\n💎\n7 posts\n79.9K followers\n11 following\nPersonal blog\nMAMENTO mori\nOBLIVION❗️\nFollowed by davtnsan\nFollow\nMessage",
+    "about_text": "About this account\n1ts.xusan\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nMarch 2026\nAccount based in\nUzbekistan\nFormer usernames\n11\nClose",
+    "description": "80K Followers, 14 Following, 7 Posts - 💎 (@1ts.xusan) on Instagram: \"MAMENTO mori \nOBLIVION❗️\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "79.9K followers",
+        "exact_title": "79,988"
+      },
+      "following": {
+        "label": "11 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "1ts.xusan",
+  "username_history": [
+    {
+      "username": "1ts.xusan",
+      "role": "current username",
+      "first_seen_at": "2026-12-14T10:44:13.873Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

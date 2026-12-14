@@ -1,0 +1,104 @@
+{
+  "username": "cin.content",
+  "url": "https://www.instagram.com/cin.content/",
+  "fetched_at": "2026-12-14T10:47:31.968Z",
+  "display_name": "CIN…",
+  "bio": "クレヨンしんちゃん @cin.content\n!公式 instagram\nしんのすけと仲間たちのドタバタな毎日をお届けします!「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中! デジタル配信でも",
+  "posts_count": {
+    "value": 24,
+    "raw": "24",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T10:47:31.968Z",
+  "followers_count": {
+    "value": 3000,
+    "raw": "3,000",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 5,
+    "raw": "5",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 3000,
+        "raw": "3,000",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 3000,
+        "raw": "3,000",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1267,
+        "raw": "1,267",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 24,
+        "raw": "24",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 24,
+        "raw": "24",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/954638470_17876521245679038_1692455829309411519_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GIag5ji_HavymYI-AL-QBhicz3wXbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41NzAuQzMifQ%3D%3D&_nc_ohc=UVwymZHjeOIQ7kNvwF1jRay&_nc_oc=AdpFMpcsWRQUMAcFkkrTM9XM7r-EVyPp_gipDFj2mXnlIGQDJ8kmtn4BtcjpykuKvk2Qi3qrjJXDVqsPD8FJQgsN&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=Nzr_mQRXIbX5xTxZrjmOTA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU5H-18v2l4OPYfj6Lki2PyE0P6nl3fjRow_vz6g5nWBQ&oe=6B258251",
+  "date_joined": "December 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "cin.content\nCIN…\n24 posts\n3,000 followers\n5 following\nAI-generated profile\nクレヨンしんちゃん @cin.content\n!公式 instagram\nしんのすけと仲間たちのドタバタな毎日をお届けします!「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中! デジタル配信でも\nFollow",
+    "about_text": "About this account\ncin.content\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nAccount based in\nIndia\nClose",
+    "description": "1,267 Followers, 5 Following, 24 Posts - CIN… (@cin.content) on Instagram: \"クレヨンしんちゃん @cin.content \n!公式 instagram\nしんのすけと仲間たちのドタバタな毎日をお届けします!「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中! デジタル配信でも\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "3,000 followers",
+        "exact_title": "3,000"
+      },
+      "following": {
+        "label": "5 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "cin.content",
+  "username_history": [
+    {
+      "username": "cin.content",
+      "role": "current username",
+      "first_seen_at": "2026-12-14T10:47:31.963Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

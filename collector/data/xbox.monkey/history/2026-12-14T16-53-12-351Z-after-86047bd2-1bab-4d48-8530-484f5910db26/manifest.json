@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "xbox.monkey",
+  "phase": "after",
+  "snapshot_at": "2026-12-14T16:53:12.351Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-14T16:53:12.338Z",
+  "profile_fetched_at": "2026-12-14T16:53:05.041Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 7,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-14T16:53:12.327Z"
+    }
+  }
+}

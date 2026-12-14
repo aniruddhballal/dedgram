@@ -1,0 +1,104 @@
+{
+  "username": "penitent.exe",
+  "url": "https://www.instagram.com/penitent.exe/",
+  "current_username": "penitent.exe",
+  "fetched_at": "2026-12-14T16:30:16.955Z",
+  "username_history": [
+    {
+      "username": "penitent.exe",
+      "role": "current username",
+      "first_seen_at": "2026-12-14T06:47:50.689Z"
+    }
+  ],
+  "display_name": "Penitent One",
+  "bio": "JioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17 languages, and coverage of every major",
+  "posts_count": {
+    "value": 10,
+    "raw": "10",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T16:30:16.955Z",
+  "followers_count": {
+    "value": 746,
+    "raw": "746",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 746,
+        "raw": "746",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 746,
+        "raw": "746",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 716,
+        "raw": "716",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 10,
+        "raw": "10",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 10,
+        "raw": "10",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/954451639_18116053418236041_4278456621665887596_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GLfG4ziJ2LlgdFxAAGwlUBGhIWA7bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=ZwC3f2jY96AQ7kNvwHZB0L7&_nc_oc=AdrFGrkP2J69YvzXlwcibfRiYemzFb-OxNFsiUxpGMCCUVLHdfWBmdqP4msv9WPHlcreYqVZlAEVVYVDGcnS1-hF&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=r4gZIl1KMeAHs3KlIhbuOA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUALj9UYdbqMB9iySmbza_x-hCr1U1LBIY43K0kLxmI6Q&oe=6B25D862",
+  "date_joined": "December 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "penitent.exe\nPenitent One\n10 posts\n746 followers\n1 following\nJioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17... \nmore\nFollow\nMessage",
+    "about_text": "About this account\npenitent.exe\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nAccount based in\nIndia\nClose",
+    "description": "716 Followers, 1 Following, 10 Posts - Penitent One (@penitent.exe) on Instagram: \"JioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17 languages, and coverage of every major\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "746 followers",
+        "exact_title": "746"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
+}

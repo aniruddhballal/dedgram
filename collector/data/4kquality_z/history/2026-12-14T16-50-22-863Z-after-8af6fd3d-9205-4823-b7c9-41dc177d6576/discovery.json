@@ -1,0 +1,58 @@
+{
+  "reel": {
+    "items": [
+      {
+        "kind": "reel",
+        "shortcode": "Dg7IWPIzM4B",
+        "url": "https://www.instagram.com/reel/Dg7IWPIzM4B/",
+        "grid_views_raw": "278",
+        "grid_views_issue": null,
+        "grid_engagement": {
+          "likes": {
+            "value": 8,
+            "raw": "8",
+            "approximate": false,
+            "source": "profile_grid",
+            "observed_at": "2026-12-14T16:50:18.486Z"
+          },
+          "comments": {
+            "value": 1,
+            "raw": "1",
+            "approximate": false,
+            "source": "profile_grid",
+            "observed_at": "2026-12-14T16:50:18.486Z"
+          }
+        }
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg5hKdqTXop",
+        "url": "https://www.instagram.com/reel/Dg5hKdqTXop/",
+        "grid_views_raw": "596K",
+        "grid_views_issue": null,
+        "grid_engagement": {
+          "likes": {
+            "value": 37600,
+            "raw": "37.6K",
+            "approximate": true,
+            "source": "profile_grid",
+            "observed_at": "2026-12-14T16:50:18.486Z"
+          },
+          "comments": {
+            "value": 92,
+            "raw": "92",
+            "approximate": false,
+            "source": "profile_grid",
+            "observed_at": "2026-12-14T16:50:18.486Z"
+          }
+        }
+      }
+    ],
+    "complete": true,
+    "error": "",
+    "attempted_at": "2026-12-14T16:50:22.843Z",
+    "engagement_scan_complete": true,
+    "engagement_scan_version": 2,
+    "engagement_scan_error": null
+  }
+}

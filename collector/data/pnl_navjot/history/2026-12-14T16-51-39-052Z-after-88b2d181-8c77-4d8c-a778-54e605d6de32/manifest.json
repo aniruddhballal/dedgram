@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "pnl_navjot",
+  "phase": "after",
+  "snapshot_at": "2026-12-14T16:51:39.052Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-14T16:51:39.037Z",
+  "profile_fetched_at": "2026-12-14T16:51:22.961Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 39,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-14T16:51:39.028Z"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "1_hoiti",
+  "phase": "after",
+  "snapshot_at": "2026-12-14T16:40:41.100Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-14T16:40:41.088Z",
+  "profile_fetched_at": "2026-12-14T16:40:33.638Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 8,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-14T16:40:41.078Z"
+    }
+  }
+}
