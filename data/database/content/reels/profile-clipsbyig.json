@@ -5231,13 +5231,13 @@
       "kind": "reel",
       "account": "clipsbyig",
       "last_fetched_at": "2026-12-14T02:03:02.223Z",
-      "fetch_status": "Collected",
-      "status": "metrics_unavailable",
+      "fetch_status": "Incomplete",
+      "status": "partial",
       "grid_views_raw": "2,724",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-12T07:03:33.230Z",
       "caption": "Add a comment for clipsbyig",
-      "android_capture_complete": true,
+      "android_capture_complete": false,
       "publication_observation": {
         "raw_text": "4 days ago",
         "observed_at": "2026-12-14T02:03:07.538Z",
@@ -5285,10 +5285,8 @@
             "error": null
           },
           "saves": {
-            "value": 0,
-            "error": null,
-            "source": "user_assessment",
-            "observed_at": "2026-12-14T08:00:00+05:30"
+            "value": null,
+            "error": "Could not read the saves count from the reel UI."
           },
           "date_posted": {
             "value": "4 days ago",
@@ -5337,6 +5335,10 @@
         {
           "field": "shares",
           "message": "Could not read the shares count from the reel UI."
+        },
+        {
+          "field": "saves",
+          "message": "Could not read the saves count from the reel UI."
         }
       ],
       "views_count": 3357,
