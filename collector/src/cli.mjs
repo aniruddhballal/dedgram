@@ -20,6 +20,7 @@ if (!username || !/^[A-Za-z0-9._]{1,30}$/.test(username)) {
   throw new Error('Select an Instagram username present in data/database/profiles/index.json.');
 }
 const path = paths(root, username);
+const gridEngagementVersion = 2;
 const log = (value) => console.log(`[${new Date().toLocaleTimeString('en-GB')}] ${value}`);
 const exec = promisify(execFile);
 
@@ -159,8 +160,10 @@ async function collect() {
   let context;
   let profileStageComplete = skipProfile;
   try {
+    const engagementScanCurrent = discovery.reel?.engagement_scan_complete === true
+      && discovery.reel.engagement_scan_version === gridEngagementVersion;
     const needsReelGrid = discoveryKinds.includes('reel') && (refresh || gridCount(discovery.reel) === null
-      || (profileOnly && discovery.reel?.engagement_scan_complete !== true));
+      || (profileOnly && !engagementScanCurrent));
     const strictHeadless = process.env.DEDGRAM_STRICT_HEADLESS === '1';
     if (headless && needsReelGrid && !strictHeadless) log('Opening a visible browser so a rate-limited reel grid can remain available for manual inspection.');
     const launched = await launch(root, { headless: headless && (!needsReelGrid || strictHeadless) });
@@ -207,7 +210,7 @@ async function collect() {
         detail: 'Preparing grid scan' });
       const gridEngagement = profileOnly && kind === 'reel';
       if (gridCount(discovery[kind]) !== null && !refresh
-        && (!gridEngagement || discovery[kind].engagement_scan_complete === true)) {
+        && (!gridEngagement || engagementScanCurrent)) {
         await saveProgress({ task: `${kind}_grid`, label: `${kind === 'reel' ? 'Reel' : 'Post'} URL discovery`, action: `Finding every ${kind} URL in the profile grid`, completed: 1, total: 1,
           detail: `Using saved grid with ${discovery[kind].items.length} URLs` });
         log(`Using saved ${kind} grid`); continue;
@@ -231,7 +234,8 @@ async function collect() {
           complete: preserveVerifiedGrid || complete,
           error: preserveVerifiedGrid ? previousGrid.error : error,
           attempted_at: preserveVerifiedGrid ? previousGrid.attempted_at : now(),
-          ...(gridEngagement ? { engagement_scan_complete: complete, engagement_scan_error: error || null } : {})
+          ...(gridEngagement ? { engagement_scan_complete: complete, engagement_scan_version: gridEngagementVersion,
+            engagement_scan_error: error || null } : {})
         };
         await writeJson(path.discovery, discovery);
         await saveProgress({ task: `${kind}_grid`, label: `${kind === 'reel' ? 'Reel' : 'Post'} URL discovery`, action: `Finding every ${kind} URL in the profile grid`,

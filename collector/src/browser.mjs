@@ -182,7 +182,7 @@ async function discoverGrid(page, username, kind, onProgress,
       if (!readEngagement || !/\/(?:reels?)\/[\w-]+\/?$/.test(anchor.pathname)) return tile;
       // Instagram mounts the hover overlay before it becomes visible. Read the
       // icon-specific list entries directly so there is no hover or navigation.
-      for (const [field, icon] of [['likes', '.xhvdbge'], ['comments', '.x100pdo0']]) {
+      for (const [field, icon] of [['likes', '.xlsotpv.xhvdbge'], ['comments', '.x100pdo0']]) {
         const markers = anchor.querySelectorAll(`ul li ${icon}`);
         if (markers.length === 1) tile[field] = markers[0].closest('li').textContent.trim();
       }

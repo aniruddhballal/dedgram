@@ -37,9 +37,9 @@ test('grid engagement reads mounted hover labels without hovering or opening ree
       requests.push(new URL(route.request().url()).pathname);
       return route.fulfill({ contentType: 'text/html', body: `<main>
         <a href="/example/reel/REEL1/"><div><svg aria-label="View Count Icon"></svg>1.2M</div>
-          <ul hidden><li>103K<span class="xhvdbge"></span></li><li>0<span class="x100pdo0"></span></li></ul>
+          <ul hidden><li>103K<span class="xlsotpv xhvdbge"></span></li><li>0<span class="x100pdo0 xhvdbge"></span></li></ul>
         </a>
-        <a href="/example/reel/REEL2/">42 views<ul hidden><li>671<span class="x100pdo0"></span></li></ul></a>
+        <a href="/example/reel/REEL2/">42 views<ul hidden><li>671<span class="x100pdo0 xhvdbge"></span></li></ul></a>
         <a href="/example/reel/REEL3/">13 views</a>
       </main><script>window.tileHovers = 0;
         document.querySelectorAll('a').forEach(a => a.addEventListener('mouseenter', () => window.tileHovers++));
