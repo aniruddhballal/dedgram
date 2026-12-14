@@ -318,16 +318,14 @@ const profileLevelProfiles = [
 ];
 const retainedMetricProfiles = ['jellyfish.m3mes', 'prxctm0l', 'coopyyz', 'extreme_laugh_07', 'dank.meemz420', 'bollyxedit.7', 'funny.exe07'];
 const excludedProfiles = ['hnvx.07', 'prime_senchui', 'vlad.aep_', 'nxx._.nmercy', 'dexea.100k', 'igpostinggang', 'rzk.mp4', 'renyajichu', 'hammergag', 'caodogsfofo', 'back', '41.3k', 'short_vibesz', 'oooiway', 'zuxxie.pov', 'extreme.laugh8', 'iron_block2', 'memes.fatafat', 'waytoway__', 'luffytheegear5', 'chir.eze', 'dinosaur.24252627', 'ig_tarraaa'];
-const publishedProfiles = [...fullProfiles, ...profileLevelProfiles, ...retainedMetricProfiles, ...excludedProfiles];
 const files = ['profile.json', 'discovery.json', 'items.json', 'run.json', 'profile.csv', 'items.csv', 'report.html'];
 const sourceCatalog = JSON.parse(await readFile(join(repo, 'data', 'database', 'profiles', 'index.json'), 'utf8'));
 const catalog = {
   ...sourceCatalog,
   profile_keys: sourceCatalog.profile_keys.map((username) => usernameAliases[username] || username)
 };
-if (!Array.isArray(catalog.profile_keys) || publishedProfiles.some((username) => !catalog.profile_keys.includes(username))) {
-  throw new Error(`The profile catalog must contain ${publishedProfiles.join(', ')}.`);
-}
+if (!Array.isArray(catalog.profile_keys)) throw new Error('The profile catalog must contain a profile_keys array.');
+const publishedProfiles = catalog.profile_keys;
 await writeFile(join(snapshot, 'index.json'), JSON.stringify(catalog, null, 2) + '\n', 'utf8');
 const excludedRecords = {};
 for (const username of [...excludedProfiles, ...retainedMetricProfiles]) {
@@ -359,8 +357,7 @@ await writeFile(join(snapshot, 'resolutions.json'), JSON.stringify({ schema_vers
 const mediaDir = join(snapshot, 'media');
 await mkdir(mediaDir, { recursive: true });
 const images = [];
-const excludedSnapshotProfiles = excludedProfiles.filter((username) => excludedRecords[username].saved_data_available);
-for (const username of [...fullProfiles, ...profileLevelProfiles, ...retainedMetricProfiles, ...excludedSnapshotProfiles]) {
+for (const username of publishedProfiles) {
   const source = join(repo, 'collector', 'data', sourceUsername(username));
   const previousProfile = await optionalJson(join(snapshot, username, 'profile.json'), null);
   const previousItems = await optionalJson(join(snapshot, username, 'items.json'), []);

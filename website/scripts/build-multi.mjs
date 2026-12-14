@@ -304,7 +304,6 @@ const profileLevelProfiles = [
 const retainedMetricProfiles = ['jellyfish.m3mes', 'prxctm0l', 'coopyyz', 'extreme_laugh_07', 'dank.meemz420', 'bollyxedit.7', 'funny.exe07'];
 const retainedMetricSet = new Set(retainedMetricProfiles);
 const excludedProfiles = ['hnvx.07', 'prime_senchui', 'vlad.aep_', 'nxx._.nmercy', 'dexea.100k', 'igpostinggang', 'rzk.mp4', 'renyajichu', 'hammergag', 'caodogsfofo', 'back', '41.3k', 'short_vibesz', 'oooiway', 'zuxxie.pov', 'extreme.laugh8', 'iron_block2', 'memes.fatafat', 'waytoway__', 'luffytheegear5', 'chir.eze', 'dinosaur.24252627', 'ig_tarraaa'];
-const publishedProfiles = [...fullProfiles, ...profileLevelProfiles, ...retainedMetricProfiles, ...excludedProfiles];
 const profileLevelSet = new Set(profileLevelProfiles);
 const excludedSet = new Set(excludedProfiles);
 const files = ['profile.json', 'discovery.json', 'items.json', 'run.json', 'profile.csv', 'items.csv', 'report.html'];
@@ -334,14 +333,16 @@ const field = (label, value) => `<div class="fact"><dt>${esc(label)}</dt><dd>${e
 const localImage = async (file) => { try { await access(join(source, 'media', file)); return file; } catch { return null; } };
 
 const index = await readJson('index.json');
-if (!Array.isArray(index.profile_keys) || publishedProfiles.some((username) => !index.profile_keys.includes(username))) throw new Error('A published profile is missing from the catalog.');
+if (!Array.isArray(index.profile_keys)) throw new Error('The profile catalog must contain a profile_keys array.');
+const allProfiles = index.profile_keys;
+const publishedProfiles = allProfiles;
 if (!index.profile_keys.every((username) => /^[A-Za-z0-9._]{1,30}$/.test(username))) throw new Error('Catalog contains an invalid username.');
 if (new Set(index.profile_keys).size !== index.profile_keys.length) throw new Error('Catalog contains duplicate usernames.');
 const buildDate = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' }).format(new Date());
 
 const snapshotData = new Map();
 const excludedSnapshotProfiles = excludedProfiles.filter((username) => exclusionRecords.profiles?.[username]?.saved_data_available);
-const snapshotProfiles = [...fullProfiles, ...profileLevelProfiles, ...retainedMetricProfiles, ...excludedSnapshotProfiles];
+const snapshotProfiles = allProfiles;
 for (const username of snapshotProfiles) {
   const [profile, discovery, items, run] = await Promise.all([
     readJson(`${username}/profile.json`), readJson(`${username}/discovery.json`),
@@ -355,15 +356,22 @@ const zeroReelProfiles = new Set([...fullProfiles, ...profileLevelProfiles].filt
 }));
 
 const numberMetric = (value) => Number.isFinite(value?.value) ? value.value : null;
-const publishedSnapshotProfiles = [...fullProfiles, ...profileLevelProfiles, ...retainedMetricProfiles];
+const publishedSnapshotProfiles = allProfiles;
 const profileInstagramUrl = (username) => snapshotData.get(username)?.profile?.url || instagram(username);
 const profileTableData = publishedSnapshotProfiles.map((username) => {
   const snapshot = snapshotData.get(username);
   return { username, ...snapshot, observations: savedReelRows(snapshot.discovery, snapshot.items) };
 });
-const publishedReelRows = profileTableData.flatMap(({ username, observations }) => observations.map(item => ({ username, ...item })));
+const publishedReelRows = [...new Map(profileTableData
+  .flatMap(({ username, observations }) => observations.map(item => ({ username, ...item })))
+  .map(item => [`${item.username}\u0000${item.url || item.shortcode}`, item])).values()];
 // Discovery is historical: excluding an account must not erase its saved URLs.
-const publishedReelUrls = snapshotProfiles.reduce((sum, username) => sum + (snapshotData.get(username).discovery.reel.items || []).length, 0);
+const discoveredReelKeys = new Set();
+for (const username of snapshotProfiles) {
+  for (const item of snapshotData.get(username).discovery.reel.items || []) discoveredReelKeys.add(`${username}\u0000${item.url || item.shortcode}`);
+}
+for (const item of publishedReelRows) discoveredReelKeys.add(`${item.username}\u0000${item.url || item.shortcode}`);
+const publishedReelUrls = discoveredReelKeys.size;
 const reelDiscoveryProfileCount = snapshotProfiles.filter((username) => (snapshotData.get(username).discovery.reel.items || []).length > 0).length;
 const resolvedReelStatuses = new Set(['archived', 'metrics_unavailable']);
 const isCompleteReel = (item) => item.status === 'complete' && !item.last_error;
@@ -510,9 +518,9 @@ const overview = {
   completelyAnalyzedProfiles: completelyAnalyzedProfiles.size,
   profileRecords: publishedSnapshotProfiles.length,
   excludedRecords: excludedProfiles.length,
-  availableProfiles: publishedProfiles.length - excludedProfiles.length - retainedMetricProfiles.length,
+  availableProfiles: allProfiles.filter((username) => !excludedSet.has(username)).length,
   reelDiscoveryProfileCount,
-  futureCandidates: index.profile_keys.length - publishedProfiles.length,
+  futureCandidates: 0,
   nearTerm: tableTotals.nextToAnalyze,
   reelUrls: publishedReelUrls,
   reelDetails: completeReels.length + publishedReelRows.filter(isResolvedReel).length,
@@ -525,7 +533,7 @@ const overview = {
   reelFailed: reviewReels.filter((item) => item.status === 'failed' && !needsAccessReview(item)).length,
   reelAccessReview: reviewReels.filter(needsAccessReview).length,
   reelResolved: publishedReelRows.filter(isResolvedReel).length,
-  reelExcluded: excludedSnapshotProfiles.reduce((sum, username) => sum + (snapshotData.get(username).discovery.reel.items || []).length, 0),
+  reelExcluded: 0,
   posts: exactPostRows.reduce((sum, value) => sum + numberMetric(value), 0),
   views: totalMetric(publishedReelRows, 'views'),
   viewsCovered: measuredMetric(publishedReelRows, 'views').length,
@@ -657,15 +665,25 @@ const profileDetailsOnlyCount = publishedSnapshotProfiles.filter((username) => {
   return !zeroReelProfiles.has(username) && !(discovery.reel.items || []).length
     && !items.some((item) => item.kind === 'reel');
 }).length;
+const profileStatusCounts = { discovery: 0, pending: 0, analyzed: 0, zero: 0, historical: 0, excluded: 0, uncollected: 0 };
+for (const username of allProfiles) {
+  if (excludedSet.has(username)) profileStatusCounts.excluded++;
+  else if (retainedMetricSet.has(username)) profileStatusCounts.historical++;
+  else if (zeroReelProfiles.has(username)) profileStatusCounts.zero++;
+  else if (profileDetailsOnlyCount && !(snapshotData.get(username).discovery.reel.items || []).length) profileStatusCounts.discovery++;
+  else if (reelAnalysisPendingCount && !hasReelDetailAttempt(snapshotData.get(username).items)) profileStatusCounts.pending++;
+  else if (hasReelDetailAttempt(snapshotData.get(username).items)) profileStatusCounts.analyzed++;
+  else profileStatusCounts.uncollected++;
+}
 const profileStatusRows = [
-  { label: 'Reel discovery pending', count: profileDetailsOnlyCount, note: 'Profile details saved; reel count not verified', className: 'discovery' },
-  { label: 'Reel analysis pending', count: reelAnalysisPendingCount, note: 'URLs saved; reel pages not analyzed', className: 'pending' },
-  { label: 'Reel records collected', count: reelRecordProfileCount, note: 'Reel-level records exist', className: 'analyzed' },
-  { label: 'Confirmed zero reels', count: zeroReelProfiles.size, note: 'Profile details saved; no reels posted', className: 'zero' },
-  { label: 'Unavailable; saved metrics retained', count: retainedMetricProfiles.length, note: 'Collection stopped; captured numbers remain in analysis', className: 'historical' },
-  { label: 'Excluded after initial collection', count: excludedProfiles.length, note: 'Status records kept outside analysis', className: 'excluded' }
+  { label: 'Reel discovery pending', count: profileStatusCounts.discovery, note: 'Profile details saved; reel count not verified', className: 'discovery' },
+  { label: 'Reel analysis pending', count: profileStatusCounts.pending, note: 'URLs saved; reel pages not analyzed', className: 'pending' },
+  { label: 'Reel records collected', count: profileStatusCounts.analyzed, note: 'Reel-level records exist', className: 'analyzed' },
+  { label: 'Confirmed zero reels', count: profileStatusCounts.zero, note: 'Profile details saved; no reels posted', className: 'zero' },
+  { label: 'Unavailable; saved metrics retained', count: profileStatusCounts.historical, note: 'Collection stopped; captured numbers remain in analysis', className: 'historical' },
+  { label: 'Excluded after initial collection', count: profileStatusCounts.excluded, note: 'Status records kept and shown in the catalog', className: 'excluded' },
+  { label: 'Profile record only', count: profileStatusCounts.uncollected, note: 'Profile data saved; no reel collection state yet', className: 'uncollected' }
 ];
-if (overview.futureCandidates) profileStatusRows.push({ label: 'Not collected', count: overview.futureCandidates, note: 'Cataloged; profile details not collected', className: 'uncollected' });
 const profileStatusTotal = profileStatusRows.reduce((sum, row) => sum + row.count, 0);
 if (profileStatusTotal !== index.profile_keys.length) throw new Error(`Profile status breakdown covers ${profileStatusTotal} of ${index.profile_keys.length} catalog records.`);
 const profileStatusBar = profileStatusRows.map((row) => `<span class="profile-status-segment ${row.className}" style="width:${row.count / Math.max(profileStatusTotal, 1) * 100}%" title="${esc(`${row.label}: ${row.count}`)}"></span>`).join('');
