@@ -83,6 +83,9 @@ const fullProfiles = [
   'panther.63621715',
   'sukuna.avi',
   'clipper_ceater',
+  'kynex4vault',
+  'seeeeeenpaai',
+  'mentalistaa258',
 ];
 const profileLevelProfiles = [
   'dexter.aep8',
