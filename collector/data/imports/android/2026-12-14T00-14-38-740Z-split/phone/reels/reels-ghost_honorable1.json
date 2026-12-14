@@ -1,0 +1,1360 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgBjKIsI30U\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgBjKIsI30U",
+        "url": "https:\/\/www.instagram.com\/reel\/DgBjKIsI30U\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178004839,
+          "verified_at_epoch_ms": 1797178007166,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178003069,
+            "confirmed_at": 1797178009157,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178003069,
+            "confirmed_at": 1797178009157,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178003069,
+            "confirmed_at": 1797178009157,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "ghost_honorable1",
+        "captured_at": "1797178003053",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 864,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#SPRINKLES 話題のトッピング最新情報がついに解禁 思わず目を奪われてしまうカラフルな瞬間を一挙公開!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 November",
+          "observed_at": "2026-12-13T16:06:48.510Z",
+          "observed_at_epoch_ms": 1797178008510,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797178003053",
+      "updated_at": 1797178011331
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgBjEgIoRMZ\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgBjEgIoRMZ",
+        "url": "https:\/\/www.instagram.com\/reel\/DgBjEgIoRMZ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178027514,
+          "verified_at_epoch_ms": 1797178029648,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178025984,
+            "confirmed_at": 1797178031910,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178025984,
+            "confirmed_at": 1797178031910,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "ghost_honorable1",
+        "captured_at": "1797178025968",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 700,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#SPRINKLES 話題のトッピング最新情報がついに解禁 思わず目を奪われてしまうカラフルな瞬間を一挙公開!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 November",
+          "observed_at": "2026-12-13T16:07:11.326Z",
+          "observed_at_epoch_ms": 1797178031326,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797178025968",
+      "updated_at": 1797178034001
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgBi8y-I5It\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgBi8y-I5It",
+        "url": "https:\/\/www.instagram.com\/reel\/DgBi8y-I5It\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178049946,
+          "verified_at_epoch_ms": 1797178052063,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178048288,
+            "confirmed_at": 1797178053828,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178048288,
+            "confirmed_at": 1797178053828,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178048288,
+            "confirmed_at": 1797178053828,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "ghost_honorable1",
+        "captured_at": "1797178048274",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 753,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#SPRINKLES 話題のトッピング最新情報がついに解禁 思わず目を奪われてしまうカラフルな瞬間を一挙公開!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 November",
+          "observed_at": "2026-12-13T16:07:33.181Z",
+          "observed_at_epoch_ms": 1797178053181,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797178048274",
+      "updated_at": 1797178056031
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DgBi0yLTUrw\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DgBi0yLTUrw",
+        "url": "https:\/\/www.instagram.com\/reel\/DgBi0yLTUrw\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178072156,
+          "verified_at_epoch_ms": 1797178074342,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178070483,
+            "confirmed_at": 1797178076333,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178070483,
+            "confirmed_at": 1797178076333,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "ghost_honorable1",
+        "captured_at": "1797178070469",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 772,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#SPRINKLES 話題のトッピング最新情報がついに解禁 思わず目を奪われてしまうカラフルな瞬間を一挙公開!",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 November",
+          "observed_at": "2026-12-13T16:07:55.624Z",
+          "observed_at_epoch_ms": 1797178075624,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797178070469",
+      "updated_at": 1797178078459
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfjRzscpdgd\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfjRzscpdgd",
+        "url": "https:\/\/www.instagram.com\/reel\/DfjRzscpdgd\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178094143,
+          "verified_at_epoch_ms": 1797178096186,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178092546,
+            "confirmed_at": 1797178098107,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "ghost_honorable1",
+        "captured_at": "1797178092501",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3847,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 10,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 November",
+          "error": null
+        },
+        "caption": {
+          "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 November",
+          "observed_at": "2026-12-13T16:08:17.389Z",
+          "observed_at_epoch_ms": 1797178097389,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797178092501",
+      "updated_at": 1797178099937
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfjMAUwJqmK\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfjMAUwJqmK",
+        "url": "https:\/\/www.instagram.com\/reel\/DfjMAUwJqmK\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178115701,
+          "verified_at_epoch_ms": 1797178117920,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "ghost_honorable1",
+        "captured_at": "1797178114103",
+        "likes": {
+          "value": 19013,
+          "error": null
+        },
+        "comments": {
+          "value": 10,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 242907,
+          "error": null
+        },
+        "shares": {
+          "value": 187,
+          "error": null
+        },
+        "reposts": {
+          "value": 94,
+          "error": null
+        },
+        "saves": {
+          "value": 396,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 November",
+          "error": null
+        },
+        "caption": {
+          "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 November",
+          "observed_at": "2026-12-13T16:08:39.097Z",
+          "observed_at_epoch_ms": 1797178119097,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797178114103",
+      "updated_at": 1797178121701
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfjL7d1pmYe\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfjL7d1pmYe",
+        "url": "https:\/\/www.instagram.com\/reel\/DfjL7d1pmYe\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178137434,
+          "verified_at_epoch_ms": 1797178139436,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178135870,
+            "confirmed_at": 1797178141232,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178135870,
+            "confirmed_at": 1797178141232,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "ghost_honorable1",
+        "captured_at": "1797178135854",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 5466,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 7,
+          "error": null
+        },
+        "saves": {
+          "value": 25,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 November",
+          "error": null
+        },
+        "caption": {
+          "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 November",
+          "observed_at": "2026-12-13T16:09:00.616Z",
+          "observed_at_epoch_ms": 1797178140616,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797178135854",
+      "updated_at": 1797178143489
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfjBIFvpYpo\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfjBIFvpYpo",
+        "url": "https:\/\/www.instagram.com\/reel\/DfjBIFvpYpo\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178159241,
+          "verified_at_epoch_ms": 1797178161308,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "ghost_honorable1",
+        "captured_at": "1797178157565",
+        "likes": {
+          "value": 11708,
+          "error": null
+        },
+        "comments": {
+          "value": 18,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 335303,
+          "error": null
+        },
+        "shares": {
+          "value": 113,
+          "error": null
+        },
+        "reposts": {
+          "value": 132,
+          "error": null
+        },
+        "saves": {
+          "value": 532,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 November",
+          "error": null
+        },
+        "caption": {
+          "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 November",
+          "observed_at": "2026-12-13T16:09:22.679Z",
+          "observed_at_epoch_ms": 1797178162679,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797178157565",
+      "updated_at": 1797178165251
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfjA1TYpaU5\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfjA1TYpaU5",
+        "url": "https:\/\/www.instagram.com\/reel\/DfjA1TYpaU5\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178180659,
+          "verified_at_epoch_ms": 1797178182821,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "ghost_honorable1",
+        "captured_at": "1797178179013",
+        "likes": {
+          "value": 307411,
+          "error": null
+        },
+        "comments": {
+          "value": 391,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3327068,
+          "error": null
+        },
+        "shares": {
+          "value": 10532,
+          "error": null
+        },
+        "reposts": {
+          "value": 5013,
+          "error": null
+        },
+        "saves": {
+          "value": 10559,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 November",
+          "error": null
+        },
+        "caption": {
+          "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 November",
+          "observed_at": "2026-12-13T16:09:44.215Z",
+          "observed_at_epoch_ms": 1797178184215,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797178179013",
+      "updated_at": 1797178186836
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfjAtcep-2s\/",
+      "expected_account": "ghost_honorable1",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DfjAtcep-2s",
+        "url": "https:\/\/www.instagram.com\/reel\/DfjAtcep-2s\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178202353,
+          "verified_at_epoch_ms": 1797178204310,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178200758,
+            "confirmed_at": 1797178206148,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178200758,
+            "confirmed_at": 1797178206148,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "ghost_honorable1",
+        "captured_at": "1797178200741",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2894,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 November",
+          "error": null
+        },
+        "caption": {
+          "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 November",
+          "observed_at": "2026-12-13T16:10:05.544Z",
+          "observed_at_epoch_ms": 1797178205544,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797178200741",
+      "updated_at": 1797178208006
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfikcYsoRBk\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfikcYsoRBk",
+        "url": "https:\/\/www.instagram.com\/reel\/DfikcYsoRBk\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178223556,
+          "verified_at_epoch_ms": 1797178225682,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "ghost_honorable1",
+        "captured_at": "1797178221922",
+        "likes": {
+          "value": 9452,
+          "error": null
+        },
+        "comments": {
+          "value": 29,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 181480,
+          "error": null
+        },
+        "shares": {
+          "value": 1631,
+          "error": null
+        },
+        "reposts": {
+          "value": 218,
+          "error": null
+        },
+        "saves": {
+          "value": 366,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 November",
+          "error": null
+        },
+        "caption": {
+          "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 November",
+          "observed_at": "2026-12-13T16:10:27.114Z",
+          "observed_at_epoch_ms": 1797178227115,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797178221922",
+      "updated_at": 1797178230149
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfikOEXTusV\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfikOEXTusV",
+        "url": "https:\/\/www.instagram.com\/reel\/DfikOEXTusV\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178245289,
+          "verified_at_epoch_ms": 1797178247403,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178243702,
+            "confirmed_at": 1797178249162,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178243702,
+            "confirmed_at": 1797178249162,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "ghost_honorable1",
+        "captured_at": "1797178243683",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1131,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 6,
+          "error": null
+        },
+        "saves": {
+          "value": 6,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 November",
+          "error": null
+        },
+        "caption": {
+          "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 November",
+          "observed_at": "2026-12-13T16:10:48.525Z",
+          "observed_at_epoch_ms": 1797178248525,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797178243683",
+      "updated_at": 1797178250997
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfijliyT_BN\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfijliyT_BN",
+        "url": "https:\/\/www.instagram.com\/reel\/DfijliyT_BN\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178266253,
+          "verified_at_epoch_ms": 1797178268419,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178264607,
+            "confirmed_at": 1797178270262,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178264607,
+            "confirmed_at": 1797178270262,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "ghost_honorable1",
+        "captured_at": "1797178264590",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1913,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 November",
+          "error": null
+        },
+        "caption": {
+          "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 November",
+          "observed_at": "2026-12-13T16:11:09.592Z",
+          "observed_at_epoch_ms": 1797178269593,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797178264590",
+      "updated_at": 1797178272935
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfijfATTduX\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfijfATTduX",
+        "url": "https:\/\/www.instagram.com\/reel\/DfijfATTduX\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178288675,
+          "verified_at_epoch_ms": 1797178290820,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178287070,
+            "confirmed_at": 1797178292690,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178287070,
+            "confirmed_at": 1797178292690,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "ghost_honorable1",
+        "captured_at": "1797178287060",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1588,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 10,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 November",
+          "error": null
+        },
+        "caption": {
+          "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 November",
+          "observed_at": "2026-12-13T16:11:32.004Z",
+          "observed_at_epoch_ms": 1797178292004,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797178287060",
+      "updated_at": 1797178294560
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dfhq4QiTXfS\/",
+      "expected_account": "ghost_honorable1",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dfhq4QiTXfS",
+        "url": "https:\/\/www.instagram.com\/reel\/Dfhq4QiTXfS\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797178309805,
+          "verified_at_epoch_ms": 1797178311951,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797178308284,
+            "confirmed_at": 1797178314189,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "ghost_honorable1",
+        "captured_at": "1797178308251",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 38,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 402279,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 369,
+          "error": null
+        },
+        "saves": {
+          "value": 1294,
+          "error": null
+        },
+        "date_posted": {
+          "value": "9 November",
+          "error": null
+        },
+        "caption": {
+          "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "9 November",
+          "observed_at": "2026-12-13T16:11:53.504Z",
+          "observed_at_epoch_ms": 1797178313504,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797178308251",
+      "updated_at": 1797178316537
+    }
+  ],
+  "unlinked_captures": [
+    {
+      "shortcode": "",
+      "url": "",
+      "url_error": "Copied reel URL could not be verified.",
+      "url_observation": null,
+      "identity_source": "accessibility",
+      "retained_observations": null,
+      "metric_availability": {
+        "comments": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1797178331025,
+          "confirmed_at": 1797178336610,
+          "control_evidence": "visible_comment_control_without_count_before_repost",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        },
+        "reposts": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1797178331025,
+          "confirmed_at": 1797178336610,
+          "control_evidence": "visible_repost_control_without_count_before_share",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        },
+        "shares": {
+          "status": "not_exposed",
+          "source": "verified_reel_controls",
+          "samples": 2,
+          "details_capture_verified": true,
+          "first_observed_at": 1797178331025,
+          "confirmed_at": 1797178336610,
+          "control_evidence": "visible_share_control_without_count_before_save",
+          "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+        }
+      },
+      "account": "ghost_honorable1",
+      "captured_at": "1797178331008",
+      "likes": {
+        "value": null,
+        "error": null
+      },
+      "comments": {
+        "value": null,
+        "error": null
+      },
+      "views_or_plays": {
+        "value": 1734,
+        "error": null
+      },
+      "shares": {
+        "value": null,
+        "error": null
+      },
+      "reposts": {
+        "value": null,
+        "error": null
+      },
+      "saves": {
+        "value": 8,
+        "error": null
+      },
+      "date_posted": {
+        "value": "9 November",
+        "error": null
+      },
+      "caption": {
+        "value": "夕暮れのサントロペで が主催したプライベートディナーには、とが参加し、贅沢なひとときを演出。のシルクドレスがゲストの視線を釘付けにしました。",
+        "error": null
+      },
+      "publication_observation": {
+        "raw_text": "9 November",
+        "observed_at": "2026-12-13T16:12:16.014Z",
+        "observed_at_epoch_ms": 1797178336014,
+        "timezone": "Asia\/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "caption_expanded": true,
+      "navigation_error": null,
+      "capture_stage": "finished",
+      "likes_availability": "owner_only"
+    }
+  ]
+}

@@ -5847,13 +5847,13 @@
       "kind": "reel",
       "account": "clipper_ceater",
       "last_fetched_at": "2026-12-13T13:32:05.512Z",
-      "fetch_status": "Incomplete",
+      "fetch_status": "Collected",
       "status": "complete",
       "grid_views_raw": "492",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-12T07:02:59.174Z",
       "caption": "Like mother, like sons.\n\nStream Marvel Television’s #VisionQuest and the rest of the #MCU on Disney+.",
-      "android_capture_complete": false,
+      "android_capture_complete": true,
       "publication_observation": {
         "raw_text": "3 days ago",
         "observed_at": "2026-12-13T13:32:10.326Z",
@@ -5881,8 +5881,8 @@
           "account": "clipper_ceater",
           "captured_at": "1797168725512",
           "likes": {
-            "value": null,
-            "error": "Could not read the likes count from the reel UI."
+            "value": 52,
+            "error": null
           },
           "comments": {
             "value": 2,
@@ -5924,7 +5924,19 @@
           "caption_expanded": true,
           "navigation_error": null,
           "capture_stage": "finished",
-          "likes_availability": "unknown"
+          "likes_availability": "visible",
+          "manual_verification": {
+            "likes": {
+              "value": 52,
+              "observed_at": "2026-12-13T13:55:11.991Z",
+              "source": "user_manual_check",
+              "evidence": "Visible count below the heart in the Instagram reel viewer; confirmed on the connected phone screenshot.",
+              "previous_capture": {
+                "value": null,
+                "error": "Could not read the likes count from the reel UI."
+              }
+            }
+          }
         },
         "article_text": "Android reel capture by clipper_ceater\nLike mother, like sons.\n\nStream Marvel Television’s #VisionQuest and the rest of the #MCU on Disney+.\n3 days ago",
         "engagement": {
@@ -5937,12 +5949,7 @@
           "caption_expanded": true
         }
       },
-      "fetch_errors": [
-        {
-          "field": "likes",
-          "message": "Could not read the likes count from the reel UI."
-        }
-      ],
+      "fetch_errors": [],
       "comments_count": 2,
       "views_count": 548,
       "reposts_count": 5,

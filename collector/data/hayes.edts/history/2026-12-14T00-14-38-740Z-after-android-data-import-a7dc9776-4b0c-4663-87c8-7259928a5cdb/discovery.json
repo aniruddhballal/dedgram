@@ -1,0 +1,132 @@
+{
+  "reel": {
+    "items": [
+      {
+        "kind": "reel",
+        "shortcode": "Dg3wzHixSEA",
+        "url": "https://www.instagram.com/reel/Dg3wzHixSEA/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg2bAN5xs2P",
+        "url": "https://www.instagram.com/reel/Dg2bAN5xs2P/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgsPnqsRKdG",
+        "url": "https://www.instagram.com/reel/DgsPnqsRKdG/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgkhXfeTE7X",
+        "url": "https://www.instagram.com/reel/DgkhXfeTE7X/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgczBwstI7l",
+        "url": "https://www.instagram.com/reel/DgczBwstI7l/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgaOynsR_RH",
+        "url": "https://www.instagram.com/reel/DgaOynsR_RH/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgXpZyFtYNl",
+        "url": "https://www.instagram.com/reel/DgXpZyFtYNl/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgSWERQBqit",
+        "url": "https://www.instagram.com/reel/DgSWERQBqit/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgP1mAiha_h",
+        "url": "https://www.instagram.com/reel/DgP1mAiha_h/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgNWeXdBKlg",
+        "url": "https://www.instagram.com/reel/DgNWeXdBKlg/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgH8VV4BCnV",
+        "url": "https://www.instagram.com/reel/DgH8VV4BCnV/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgDEc5xBnwQ",
+        "url": "https://www.instagram.com/reel/DgDEc5xBnwQ/"
+      }
+    ],
+    "complete": true,
+    "error": "",
+    "attempted_at": "2026-12-13T16:31:39.288Z",
+    "android_analysis": {
+      "status": "complete",
+      "phase": "finished",
+      "username": "hayes.edts",
+      "started_at_epoch_ms": 1797179223371,
+      "updated_at_epoch_ms": 1797179499288,
+      "saved_count": 12,
+      "reused_count": 0,
+      "fresh_capture_count": 12,
+      "captured_count": 12,
+      "reels_with_errors": 0,
+      "profile_complete": true,
+      "scan_complete": true,
+      "total_reels": 12,
+      "detail": "Terminal collection position 11 of 12; every position covered by captures or matched resume boundaries; next action unavailable on repeated stable observations.",
+      "captured_shortcodes": [
+        "Dg3wzHixSEA",
+        "Dg2bAN5xs2P",
+        "DgsPnqsRKdG",
+        "DgkhXfeTE7X",
+        "DgczBwstI7l",
+        "DgaOynsR_RH",
+        "DgXpZyFtYNl",
+        "DgSWERQBqit",
+        "DgP1mAiha_h",
+        "DgNWeXdBKlg",
+        "DgH8VV4BCnV",
+        "DgDEc5xBnwQ"
+      ],
+      "visited_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "url_verified_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "boundary_skipped_positions": [],
+      "resume_blocks": [],
+      "resume_error": null,
+      "pending_resume": null,
+      "coverage_verification": "per_reel_url"
+    }
+  }
+}

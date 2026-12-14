@@ -1,6 +1,6 @@
 {
   "started_at": "2026-12-12T07:02:26.837Z",
-  "updated_at": "2026-12-13T14:01:14.612Z",
+  "updated_at": "2026-12-14T00:14:38.740Z",
   "status": "complete",
   "phase": "done",
   "scope": [
@@ -14,17 +14,17 @@
     "label": "Imported saved phone observations",
     "completed": 103,
     "total": 103,
-    "detail": "Verified 103 current reels; four older URLs archived after user confirmation.",
-    "updated_at": "2026-12-13T14:01:14.612Z"
+    "detail": "Phone scan reached a verified end",
+    "updated_at": "2026-12-14T00:14:38.740Z"
   },
   "android_import": {
-    "imported_at": "2026-12-13T13:43:46.417Z",
+    "imported_at": "2026-12-14T00:14:38.740Z",
     "source": "Documents/dedgram",
-    "new_captures": 103,
-    "updated_captures": 0
+    "new_captures": 0,
+    "updated_captures": 1
   },
   "android_analysis": {
-    "status": "partial",
+    "status": "complete",
     "phase": "finished",
     "username": "clipper_ceater",
     "started_at_epoch_ms": 1797167775731,
@@ -33,7 +33,7 @@
     "reused_count": 74,
     "fresh_capture_count": 29,
     "captured_count": 103,
-    "reels_with_errors": 1,
+    "reels_with_errors": 0,
     "profile_complete": true,
     "scan_complete": true,
     "total_reels": 103,
@@ -357,15 +357,21 @@
     "resume_blocks": [],
     "resume_error": null,
     "pending_resume": null,
-    "coverage_verification": "per_reel_url"
+    "coverage_verification": "per_reel_url",
+    "manual_verification": {
+      "reel_shortcode": "DgwCMNCS0lR",
+      "field": "likes",
+      "observed_at": "2026-12-13T13:55:11.991Z",
+      "source": "user_manual_check"
+    }
   },
   "android_summary": {
     "saved_reels": 103,
-    "full_data": 102,
-    "partial": 1,
+    "full_data": 103,
+    "partial": 0,
     "scan_complete": true,
     "total_reels": 103,
-    "native_status": "partial",
+    "native_status": "complete",
     "native_checkpoint_count": 103
   },
   "manual_verification": {

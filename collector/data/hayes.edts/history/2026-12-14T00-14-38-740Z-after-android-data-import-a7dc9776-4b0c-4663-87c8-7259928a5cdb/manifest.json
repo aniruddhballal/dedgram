@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "hayes.edts",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-14T00:14:38.740Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-14T00:14:38.740Z",
+  "profile_fetched_at": "2026-12-13T16:26:58.405Z",
+  "item_count": 12,
+  "complete_item_count": 11,
+  "discovery": {
+    "reel": {
+      "count": 12,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-13T16:31:39.288Z"
+    }
+  }
+}

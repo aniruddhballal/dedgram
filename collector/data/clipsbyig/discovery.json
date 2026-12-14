@@ -581,10 +581,165 @@
         "url": "https://www.instagram.com/reel/DgppYgXIvLB/",
         "grid_views_raw": "831K",
         "grid_views_issue": null
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg42fUqTTlz",
+        "url": "https://www.instagram.com/reel/Dg42fUqTTlz/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg42OoxRaEY",
+        "url": "https://www.instagram.com/reel/Dg42OoxRaEY/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4gOdbz5AP",
+        "url": "https://www.instagram.com/reel/Dg4gOdbz5AP/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4f_qmThYU",
+        "url": "https://www.instagram.com/reel/Dg4f_qmThYU/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4fzYbTXak",
+        "url": "https://www.instagram.com/reel/Dg4fzYbTXak/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4e7UezV8G",
+        "url": "https://www.instagram.com/reel/Dg4e7UezV8G/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4eQ8Fzzmw",
+        "url": "https://www.instagram.com/reel/Dg4eQ8Fzzmw/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4duHBTdDp",
+        "url": "https://www.instagram.com/reel/Dg4duHBTdDp/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4SyyST3lV",
+        "url": "https://www.instagram.com/reel/Dg4SyyST3lV/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4ShmEoJ9X",
+        "url": "https://www.instagram.com/reel/Dg4ShmEoJ9X/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4Rk1azYg3",
+        "url": "https://www.instagram.com/reel/Dg4Rk1azYg3/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4QLjToZzT",
+        "url": "https://www.instagram.com/reel/Dg4QLjToZzT/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4FQgCoKM5",
+        "url": "https://www.instagram.com/reel/Dg4FQgCoKM5/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg4FF31IpKw",
+        "url": "https://www.instagram.com/reel/Dg4FF31IpKw/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg388p9oLQS",
+        "url": "https://www.instagram.com/reel/Dg388p9oLQS/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dg3v29Mool-",
+        "url": "https://www.instagram.com/reel/Dg3v29Mool-/"
       }
     ],
-    "complete": true,
-    "error": "",
-    "attempted_at": "2026-12-12T07:03:33.230Z"
+    "complete": false,
+    "error": "Instagram requires attention: needs_review",
+    "attempted_at": "2026-12-13T15:31:12.472Z",
+    "android_analysis": {
+      "status": "partial",
+      "phase": "stopped",
+      "username": "clipsbyig",
+      "started_at_epoch_ms": 1797175485626,
+      "updated_at_epoch_ms": 1797175872472,
+      "saved_count": 16,
+      "reused_count": 0,
+      "fresh_capture_count": 16,
+      "captured_count": 16,
+      "reels_with_errors": 0,
+      "profile_complete": true,
+      "scan_complete": false,
+      "total_reels": null,
+      "detail": "Instagram requires attention: needs_review",
+      "captured_shortcodes": [
+        "Dg42fUqTTlz",
+        "Dg42OoxRaEY",
+        "Dg4gOdbz5AP",
+        "Dg4f_qmThYU",
+        "Dg4fzYbTXak",
+        "Dg4e7UezV8G",
+        "Dg4eQ8Fzzmw",
+        "Dg4duHBTdDp",
+        "Dg4SyyST3lV",
+        "Dg4ShmEoJ9X",
+        "Dg4Rk1azYg3",
+        "Dg4QLjToZzT",
+        "Dg4FQgCoKM5",
+        "Dg4FF31IpKw",
+        "Dg388p9oLQS",
+        "Dg3v29Mool-"
+      ],
+      "visited_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "url_verified_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "boundary_skipped_positions": [],
+      "resume_blocks": [],
+      "resume_error": null,
+      "pending_resume": null,
+      "coverage_verification": "per_reel_url"
+    }
   }
 }

@@ -1,0 +1,156 @@
+{
+  "reel": {
+    "items": [
+      {
+        "kind": "reel",
+        "shortcode": "DgBjKIsI30U",
+        "url": "https://www.instagram.com/reel/DgBjKIsI30U/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgBjEgIoRMZ",
+        "url": "https://www.instagram.com/reel/DgBjEgIoRMZ/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgBi8y-I5It",
+        "url": "https://www.instagram.com/reel/DgBi8y-I5It/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DgBi0yLTUrw",
+        "url": "https://www.instagram.com/reel/DgBi0yLTUrw/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DfjRzscpdgd",
+        "url": "https://www.instagram.com/reel/DfjRzscpdgd/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DfjMAUwJqmK",
+        "url": "https://www.instagram.com/reel/DfjMAUwJqmK/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DfjL7d1pmYe",
+        "url": "https://www.instagram.com/reel/DfjL7d1pmYe/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DfjBIFvpYpo",
+        "url": "https://www.instagram.com/reel/DfjBIFvpYpo/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DfjA1TYpaU5",
+        "url": "https://www.instagram.com/reel/DfjA1TYpaU5/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DfjAtcep-2s",
+        "url": "https://www.instagram.com/reel/DfjAtcep-2s/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DfikcYsoRBk",
+        "url": "https://www.instagram.com/reel/DfikcYsoRBk/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DfikOEXTusV",
+        "url": "https://www.instagram.com/reel/DfikOEXTusV/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DfijliyT_BN",
+        "url": "https://www.instagram.com/reel/DfijliyT_BN/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DfijfATTduX",
+        "url": "https://www.instagram.com/reel/DfijfATTduX/"
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Dfhq4QiTXfS",
+        "url": "https://www.instagram.com/reel/Dfhq4QiTXfS/"
+      }
+    ],
+    "complete": false,
+    "error": "Reel URL was not verified; traversal stopped. Copied reel URL could not be verified.",
+    "attempted_at": "2026-12-13T16:12:24.053Z",
+    "android_analysis": {
+      "status": "partial",
+      "phase": "stopped",
+      "username": "ghost_honorable1",
+      "started_at_epoch_ms": 1797177992358,
+      "updated_at_epoch_ms": 1797178344053,
+      "saved_count": 15,
+      "reused_count": 0,
+      "fresh_capture_count": 15,
+      "captured_count": 15,
+      "reels_with_errors": 1,
+      "profile_complete": true,
+      "scan_complete": false,
+      "total_reels": null,
+      "detail": "Reel URL was not verified; traversal stopped. Copied reel URL could not be verified.",
+      "captured_shortcodes": [
+        "DgBjKIsI30U",
+        "DgBjEgIoRMZ",
+        "DgBi8y-I5It",
+        "DgBi0yLTUrw",
+        "DfjRzscpdgd",
+        "DfjMAUwJqmK",
+        "DfjL7d1pmYe",
+        "DfjBIFvpYpo",
+        "DfjA1TYpaU5",
+        "DfjAtcep-2s",
+        "DfikcYsoRBk",
+        "DfikOEXTusV",
+        "DfijliyT_BN",
+        "DfijfATTduX",
+        "Dfhq4QiTXfS"
+      ],
+      "visited_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "url_verified_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "boundary_skipped_positions": [],
+      "resume_blocks": [],
+      "resume_error": null,
+      "pending_resume": null,
+      "coverage_verification": "per_reel_url"
+    }
+  }
+}

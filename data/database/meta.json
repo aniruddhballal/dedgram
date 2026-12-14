@@ -2,16 +2,26 @@
   "format": "dedgram-bot-account-info",
   "version": 1,
   "generated_at": "2026-10-23T07:45:04.869Z",
-  "updated_at": "2026-12-13T15:57:15.462Z",
+  "updated_at": "2026-12-14T00:14:38.740Z",
   "last_phone_import": {
-    "imported_at": "2026-12-13T13:43:46.417Z",
-    "manifest": "collector/data/imports/android/2026-12-13T13-43-46-417Z-split/manifest.json",
-    "phone_profiles": 1,
-    "phone_captures": 103,
-    "full_data": 102,
-    "partial": 1,
-    "new_profiles": [],
-    "new_reel_captures": 103
+    "imported_at": "2026-12-14T00:14:38.740Z",
+    "manifest": "collector/data/imports/android/2026-12-14T00-14-38-740Z-split/manifest.json",
+    "phone_profiles": 319,
+    "phone_captures": 793,
+    "full_data": 770,
+    "partial": 23,
+    "new_profiles": [
+      "cini.clickz",
+      "culturedmusicreels4u",
+      "ghost_honorable1",
+      "hayes.edts",
+      "jarvis.ai_84k",
+      "magic.prankss",
+      "mcuueditsx",
+      "moviesverseeee",
+      "wxxwxx.editer"
+    ],
+    "new_reel_captures": 54
   },
   "last_collector_sync": {
     "synced_at": "2026-12-13T15:57:15.462Z",

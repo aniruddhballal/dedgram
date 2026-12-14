@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "clipsbyig",
+  "phase": "before-android-data-import",
+  "snapshot_at": "2026-12-14T00:14:38.740Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-12T07:03:33.239Z",
+  "profile_fetched_at": "2026-12-12T07:03:05.805Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 83,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-12T07:03:33.230Z"
+    }
+  }
+}
