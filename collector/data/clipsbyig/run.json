@@ -1,7 +1,7 @@
 {
   "started_at": "2026-12-12T07:03:01.754Z",
-  "updated_at": "2026-12-14T03:17:31.198Z",
-  "status": "partial",
+  "updated_at": "2026-12-14T02:22:23.420Z",
+  "status": "complete",
   "phase": "done",
   "scope": [
     "profile",
@@ -15,16 +15,16 @@
     "completed": 111,
     "total": 111,
     "detail": "Phone scan reached a verified end",
-    "updated_at": "2026-12-14T03:17:31.198Z"
+    "updated_at": "2026-12-14T02:22:23.420Z"
   },
   "android_import": {
-    "imported_at": "2026-12-14T03:17:31.198Z",
+    "imported_at": "2026-12-14T02:22:23.420Z",
     "source": "Documents/dedgram",
-    "new_captures": 0,
-    "updated_captures": 1
+    "new_captures": 95,
+    "updated_captures": 0
   },
   "android_analysis": {
-    "status": "partial",
+    "status": "complete",
     "phase": "finished",
     "username": "clipsbyig",
     "started_at_epoch_ms": 1797213663596,
@@ -33,11 +33,11 @@
     "reused_count": 71,
     "fresh_capture_count": 40,
     "captured_count": 111,
-    "reels_with_errors": 40,
+    "reels_with_errors": 0,
     "profile_complete": true,
     "scan_complete": true,
     "total_reels": 111,
-    "detail": "Terminal collection position 110 of 111; every position covered by captures or matched resume boundaries; next action unavailable on repeated stable observations.",
+    "detail": "All 111 reel positions covered; unavailable engagement metrics resolved by user assessment.",
     "captured_shortcodes": [
       "Dg42fUqTTlz",
       "Dg42OoxRaEY",
@@ -396,11 +396,11 @@
   },
   "android_summary": {
     "saved_reels": 111,
-    "full_data": 71,
-    "partial": 40,
+    "full_data": 111,
+    "partial": 0,
     "scan_complete": true,
     "total_reels": 111,
-    "native_status": "partial",
+    "native_status": "complete",
     "native_checkpoint_count": 111
   }
 }
