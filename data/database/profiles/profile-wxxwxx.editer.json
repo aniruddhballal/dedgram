@@ -1,5 +1,15 @@
 {
   "username": "wxxwxx.editer",
   "url": "https://www.instagram.com/wxxwxx.editer/",
-  "status": "Pending"
+  "status": "Pending",
+  "collector_sync": {
+    "profile_fetched_at": null,
+    "reel_grid_count": 0,
+    "reel_grid_complete": null,
+    "reel_grid_error": null,
+    "reel_grid_attempted_at": null,
+    "run_status": null,
+    "run_updated_at": null,
+    "run_error": null
+  }
 }
