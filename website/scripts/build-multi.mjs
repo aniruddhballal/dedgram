@@ -549,7 +549,29 @@ if (reelStatusTotal !== overview.reelUrls) throw new Error(`Reel status totals c
 
 
 function shell({ title, description, base, active, profileKey, content }) {
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="${esc(description)}"><title>${esc(title)}</title><link rel="icon" href="${base}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="${base}assets/site.css"><script src="${base}assets/site.js" defer></script></head><body><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><div class="topbar-inner"><a class="brand" href="${base}" aria-label="dedgram home"><img class="brand-icon" src="${base}assets/favicon.svg" alt=""><span>dedgram</span></a><nav aria-label="Main navigation"><a class="${active === 'catalog' ? 'active' : ''}" href="${base}profiles/">Profiles</a><a class="${active === 'overview' ? 'active' : ''}" href="${base}">Overview</a>${profileKey ? `<a class="${active === 'profile' ? 'active' : ''}" href="./">Profile record</a>` : ''}</nav><span class="nav-status">COLLECTION IN PROGRESS</span></div></header><main id="main">${content}</main><footer class="footer"><div><strong>dedgram</strong><p>Saved profile records.</p></div><div><span>Updated ${esc(buildDate)}</span><span>Metrics reflect the saved snapshot.</span></div></footer></body></html>`;
+  const siteUrl = 'https://dedgram.vercel.app';
+  const shareImage = `${siteUrl}/assets/share-card.png`;
+  const path = profileKey ? `/profiles/${encodeURIComponent(profileKey)}/` : active === 'catalog' ? '/profiles/' : '/';
+  const socialMetadata = [
+    ['og:type', 'website'],
+    ['og:site_name', 'dedgram'],
+    ['og:url', siteUrl + path],
+    ['og:title', title],
+    ['og:description', description],
+    ['og:image', shareImage],
+    ['og:image:type', 'image/png'],
+    ['og:image:width', '1200'],
+    ['og:image:height', '630'],
+    ['og:image:alt', 'Dedgram. How dead is the internet? One reel at a time.'],
+  ].map(([property, value]) => `<meta property="${property}" content="${esc(value)}">`).join('');
+  const twitterMetadata = [
+    ['twitter:card', 'summary_large_image'],
+    ['twitter:title', title],
+    ['twitter:description', description],
+    ['twitter:image', shareImage],
+    ['twitter:image:alt', 'Dedgram. How dead is the internet? One reel at a time.'],
+  ].map(([name, value]) => `<meta name="${name}" content="${esc(value)}">`).join('');
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="${esc(description)}">${socialMetadata}${twitterMetadata}<title>${esc(title)}</title><link rel="icon" href="${base}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="${base}assets/site.css"><script src="${base}assets/site.js" defer></script></head><body><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><div class="topbar-inner"><a class="brand" href="${base}" aria-label="dedgram home"><img class="brand-icon" src="${base}assets/favicon.svg" alt=""><span>dedgram</span></a><nav aria-label="Main navigation"><a class="${active === 'catalog' ? 'active' : ''}" href="${base}profiles/">Profiles</a><a class="${active === 'overview' ? 'active' : ''}" href="${base}">Overview</a>${profileKey ? `<a class="${active === 'profile' ? 'active' : ''}" href="./">Profile record</a>` : ''}</nav><span class="nav-status">COLLECTION IN PROGRESS</span></div></header><main id="main">${content}</main><footer class="footer"><div><strong>dedgram</strong><p>Saved profile records.</p></div><div><span>Updated ${esc(buildDate)}</span><span>Metrics reflect the saved snapshot.</span></div></footer></body></html>`;
 }
 
 const publishedSet = new Set(publishedProfiles);
@@ -918,6 +940,6 @@ for (const page of profilePages) {
     }
   }
 }
-for (const file of ['site.css', 'site.js', 'favicon.svg']) await copyFile(join(root, 'src', file), join(output, 'assets', file));
+for (const file of ['site.css', 'site.js', 'favicon.svg', 'share-card.png']) await copyFile(join(root, 'src', file), join(output, 'assets', file));
 for (const file of await readdir(join(source, 'media'))) await copyFile(join(source, 'media', file), join(output, 'media', file));
 console.log(`Built ${output}: ${index.profile_keys.length} indexed profiles, ${publishedProfiles.length} published profiles.`);
