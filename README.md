@@ -20,6 +20,22 @@ The Android app, collector, shared data store, and public showcase have separate
 
 ## Current workflow
 
+### Headless batch to website
+
+Put one Instagram profile URL per line in [`more bots.md`](more%20bots.md), then run these steps:
+
+| Step | Folder | Command | What it does |
+| --- | --- | --- | --- |
+| 1 | `collector/` | `npm run batch` | Collects profile details, reel URLs and counts, and any views, likes, and comments readable from the grid. |
+| 2 | `collector/` | `npm run batch-progress` | Optionally checks progress from a second terminal while the batch runs. |
+| 3 | `collector/` | `npm run sync` | Updates the shared `data/` folder after the batch finishes. Keep the profiles in `more bots.md` through this step. |
+| 4 | `website/` | `npm run refresh` | Refreshes the website snapshot and builds the site. Wait for the `Built …` message. |
+| 5 | `website/` | `npm run serve` | Opens the local preview after the build. If the server is already running, refresh the browser. |
+
+Commit after any completed stage. To publish the updated site, commit `website/snapshot/` and push to `main` for Vercel to deploy.
+
+### Android capture and review
+
 The recommended workflow is:
 
 1. Capture profiles and reel details with the Android app, or collect them with the desktop collector.
