@@ -2,11 +2,11 @@
   "status": "complete",
   "phase": "done",
   "current_url": null,
-  "updated_at": "2026-12-14T00:57:16.732Z",
+  "updated_at": "2026-12-14T03:17:31.198Z",
   "android_import": {
-    "imported_at": "2026-12-14T00:57:16.732Z",
+    "imported_at": "2026-12-14T03:17:31.198Z",
     "source": "Documents/dedgram",
-    "new_captures": 10,
+    "new_captures": 0,
     "updated_captures": 1
   },
   "android_analysis": {
@@ -23,7 +23,7 @@
     "profile_complete": true,
     "scan_complete": true,
     "total_reels": 25,
-    "detail": "All 25 reel positions covered; the one previously unavailable repost count was resolved by user assessment.",
+    "detail": "All 25 reel positions covered; the previously unavailable repost count was resolved by user assessment.",
     "captured_shortcodes": [
       "DgBjKIsI30U",
       "DgBjEgIoRMZ",
@@ -146,6 +146,6 @@
     "completed": 25,
     "total": 25,
     "detail": "Phone scan reached a verified end",
-    "updated_at": "2026-12-14T00:57:16.732Z"
+    "updated_at": "2026-12-14T03:17:31.198Z"
   }
 }
