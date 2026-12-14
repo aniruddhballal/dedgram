@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "altrom.xe",
+  "phase": "after",
+  "snapshot_at": "2026-12-14T09:49:21.747Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-14T09:49:21.738Z",
+  "profile_fetched_at": "2026-12-14T09:48:42.926Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 121,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-14T09:49:21.728Z"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "uztrln",
+  "phase": "after",
+  "snapshot_at": "2026-12-14T10:40:29.108Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-14T10:40:29.097Z",
+  "profile_fetched_at": "2026-12-14T10:40:20.369Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 15,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-14T10:40:29.081Z"
+    }
+  }
+}

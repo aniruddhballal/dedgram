@@ -2,12 +2,103 @@
   "username": "trolls.og",
   "url": "https://www.instagram.com/trolls.og/",
   "current_username": "trolls.og",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T09:44:07.239Z",
   "username_history": [
     {
       "username": "trolls.og",
       "role": "current username",
       "first_seen_at": "2026-12-14T07:16:19.279Z"
     }
-  ]
+  ],
+  "display_name": "📈",
+  "bio": "1998年から2018年まで放送された、テレビシリーズ『オギー＆コックローチ』の公式チャンネルです！終わりのないドタバタの追いかけっこを、ぜひご覧ください！現在、『オギー＆コックローチ』はカートゥーン ネットワークのほか、デジタル配信やブルーレイ・DVDでもお楽しみいただけます。",
+  "posts_count": {
+    "value": 247,
+    "raw": "247",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T09:44:07.239Z",
+  "followers_count": {
+    "value": 34847,
+    "raw": "34,847",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 34800,
+        "raw": "34.8K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 34847,
+        "raw": "34,847",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 20000,
+        "raw": "20K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 247,
+        "raw": "247",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 247,
+        "raw": "247",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr24-2.fna.fbcdn.net/v/t51.82787-19/952328111_18196370617397828_5282813660705156069_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GK9fwzhE8tmugKVAAOVr6ewIU1BJbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=0Cef_2OIy9IQ7kNvwEhgJL1&_nc_oc=AdpEiH_NdADapsGmSrtRhRVLuH6PBvcc2_Kq1wlz0CNWqwPLkIUx9x3rl7gsohr9pT4&_nc_zt=24&_nc_ht=instagram.fblr24-2.fna&_nc_gid=ehH_W8oAzFrjXQ2QLWPFrw&_nc_ss=7ebaf&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVwq180bZ6NP7zhkeLwGrTuObPMbh-s9dAW2qraLiVgMQ&oe=6B25798E",
+  "date_joined": null,
+  "account_based_in": null,
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "trolls.og\n📈\n247 posts\n34.8K followers\n0 following\nFollow",
+    "about_text": "Close",
+    "description": "20K Followers, 0 Following, 247 Posts - 📈 (@trolls.og) on Instagram: \"1998年から2018年まで放送された、テレビシリーズ『オギー＆コックローチ』の公式チャンネルです！終わりのないドタバタの追いかけっこを、ぜひご覧ください！現在、『オギー＆コックローチ』はカートゥーン ネットワークのほか、デジタル配信やブルーレイ・DVDでもお楽しみいただけます。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "34.8K followers",
+        "exact_title": "34,847"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

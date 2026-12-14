@@ -1,0 +1,104 @@
+{
+  "username": "who.iam069",
+  "url": "https://www.instagram.com/who.iam069/",
+  "fetched_at": "2026-12-14T10:38:02.274Z",
+  "display_name": "🥀",
+  "bio": "!公式 instagram 「クレヨンしんちゃん」 しんのすと仲間たちのドタバタな毎日をお届けします! 「クレヨンしんちゃん」は、テレビ朝日にて絶 賛放送中! デジタル配信でも",
+  "posts_count": {
+    "value": 3,
+    "raw": "3",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T10:38:02.274Z",
+  "followers_count": {
+    "value": 9747,
+    "raw": "9,747",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 9747,
+        "raw": "9,747",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 9747,
+        "raw": "9,747",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 9710,
+        "raw": "9,710",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 2,
+        "raw": "2",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 3,
+        "raw": "3",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 3,
+        "raw": "3",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-7.fna.fbcdn.net/v/t51.82787-19/931680190_17986221320960311_496041155242454073_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GL5PiDc3_a98X_Y-ADlsM3TNSuIGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=vmVgjs1puAUQ7kNvwFY2OWI&_nc_oc=AdqHjRUvJXv07DZ0Xe-tiIXdwIJWDf37cYDl1XWk6ofvs6EkMqW8egAiRxMXGzjg1NKBq1pETk6YrU4LE-mYaA23&_nc_zt=24&_nc_ht=instagram.fblr1-7.fna&_nc_gid=REw-6IzicwPTqEA8_PAAww&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVNYaIWEUB3gTV5egK4cJk2lTI86Lwv8chdPEfIiBDyEg&oe=6B25921B",
+  "date_joined": "November 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "who.iam069\n🥀\n3 posts\n9,747 followers\n1 following\n!公式 instagram 「クレヨンしんちゃん」 しんのすと仲間たちのドタバタな毎日をお届けします! 「クレヨンしんちゃん」は、テレビ朝日にて絶 賛放送中! デジタル配信でも\nFollow",
+    "about_text": "About this account\nwho.iam069\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nIndia\nConfirmed\nClose",
+    "description": "9,710 Followers, 2 Following, 3 Posts - 🥀 (@who.iam069) on Instagram: \"!公式 instagram 「クレヨンしんちゃん」 しんのすと仲間たちのドタバタな毎日をお届けします! 「クレヨンしんちゃん」は、テレビ朝日にて絶 賛放送中! デジタル配信でも\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "9,747 followers",
+        "exact_title": "9,747"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "who.iam069",
+  "username_history": [
+    {
+      "username": "who.iam069",
+      "role": "current username",
+      "first_seen_at": "2026-12-14T10:38:02.268Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

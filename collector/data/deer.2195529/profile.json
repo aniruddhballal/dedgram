@@ -2,12 +2,103 @@
   "username": "deer.2195529",
   "url": "https://www.instagram.com/deer.2195529/",
   "current_username": "deer.2195529",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T09:58:53.201Z",
   "username_history": [
     {
       "username": "deer.2195529",
       "role": "current username",
       "first_seen_at": "2026-12-14T07:38:46.088Z"
     }
-  ]
+  ],
+  "display_name": null,
+  "bio": "！公式 instagram「クレヨンしんちゃん」しんのすけと仲間たちのドタバタな毎日をお届けします！「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中！デジタル配信でも",
+  "posts_count": {
+    "value": 16,
+    "raw": "16",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T09:58:53.201Z",
+  "followers_count": {
+    "value": 2837,
+    "raw": "2,837",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 2837,
+        "raw": "2,837",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 2837,
+        "raw": "2,837",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 16,
+        "raw": "16",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 16,
+        "raw": "16",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/954405614_17899933848457074_7930121236319703110_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GO4S4zhyT4oe5Zc-AEYQnrQ-cw1ubmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=IeMIWwcDIm8Q7kNvwFHOLP-&_nc_oc=AdoIF8SCH0n0QwOdlkNw4B2xaRudNl_kk47vVZhd5kg7WLnahKMtryfqFS8cPf2jx-iHD6NveouDWgt4qE3aHUcA&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=w_T5Wt-_TEvD4xmli35KIw&_nc_ss=7e7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU6Snk2U5bU6f-vc6ex0dqjDGPOoOktYmSytc6yBK2PYg&oe=6B25A063",
+  "date_joined": "December 2026",
+  "account_based_in": null,
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "deer.2195529\n16 posts\n2,837 followers\n1 following\n！公式 instagram「クレヨンしんちゃん」しんのすけと仲間たちのドタバタな毎日をお届けします！「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中！デジタル配信でも\nFollow\nMessage\n😍",
+    "about_text": "About this account\ndeer.2195529\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nClose",
+    "description": "0 Followers, 1 Following, 16 Posts - @deer.2195529 on Instagram: \"！公式 instagram「クレヨンしんちゃん」しんのすけと仲間たちのドタバタな毎日をお届けします！「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中！デジタル配信でも\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "2,837 followers",
+        "exact_title": "2,837"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

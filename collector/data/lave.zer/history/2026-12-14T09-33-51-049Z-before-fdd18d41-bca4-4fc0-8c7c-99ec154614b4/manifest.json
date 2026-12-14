@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "lave.zer",
+  "phase": "before",
+  "snapshot_at": "2026-12-14T09:33:51.049Z",
+  "run_status": "paused",
+  "run_updated_at": "2026-12-14T09:10:22.486Z",
+  "profile_fetched_at": "2026-12-14T09:09:29.224Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 153,
+      "complete": false,
+      "error": null,
+      "attempted_at": "2026-12-14T09:10:13.587Z"
+    }
+  }
+}

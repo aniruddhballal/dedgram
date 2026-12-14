@@ -1,0 +1,104 @@
+{
+  "username": "hobo_ae",
+  "url": "https://www.instagram.com/hobo_ae/",
+  "fetched_at": "2026-12-14T11:17:54.795Z",
+  "display_name": "HOBO",
+  "bio": "linktr.ee/HOBOedits",
+  "posts_count": {
+    "value": 160,
+    "raw": "160",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T11:17:54.795Z",
+  "followers_count": {
+    "value": 107282,
+    "raw": "107,282",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 56,
+    "raw": "56",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 107000,
+        "raw": "107K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 107282,
+        "raw": "107,282",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 107000,
+        "raw": "107K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 56,
+        "raw": "56",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 71,
+        "raw": "71",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 160,
+        "raw": "160",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 160,
+        "raw": "160",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr24-3.fna.fbcdn.net/v/t51.82787-19/722910730_17959431648135189_9013510322031088099_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GAq_FisVSMEHAs4-AOPR_tvhaxZ9bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=5c6EwJohK8kQ7kNvwEdoluy&_nc_oc=AdrxHHtsWq-_7MAm5V7dsuaICJkCaTPJEgQiHvy1mT33W7x5SLNFV8ycNQsohITi9QLo44kEvKYpRDi-IP1jpT2v&_nc_zt=24&_nc_ht=instagram.fblr24-3.fna&_nc_gid=PjkVjKDlkYepojRXlG6JXQ&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW7_CWq5Kcz6OWmyiGsB-aVzgtHinnOtOGkhr73zEzHcw&oe=6B25A39C",
+  "date_joined": "December 2023",
+  "account_based_in": "Iran",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "hobo_ae\nHOBO\n160 posts\n107K followers\n56 following\nlinktr.ee/HOBOedits\nFollow\nMessage",
+    "about_text": "About this account\nhobo_ae\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2023\nAccount based in\nIran\nClose",
+    "description": "107K Followers, 71 Following, 160 Posts - HOBO (@hobo_ae) on Instagram: \"\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "107K followers",
+        "exact_title": "107,282"
+      },
+      "following": {
+        "label": "56 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "hobo_ae",
+  "username_history": [
+    {
+      "username": "hobo_ae",
+      "role": "current username",
+      "first_seen_at": "2026-12-14T11:17:54.789Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

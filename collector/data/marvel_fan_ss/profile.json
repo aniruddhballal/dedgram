@@ -2,12 +2,107 @@
   "username": "marvel_fan_ss",
   "url": "https://www.instagram.com/marvel_fan_ss/",
   "current_username": "marvel_fan_ss",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T10:14:20.217Z",
   "username_history": [
     {
       "username": "marvel_fan_ss",
       "role": "current username",
       "first_seen_at": "2026-12-14T07:38:46.086Z"
     }
-  ]
+  ],
+  "display_name": "shankar",
+  "bio": "JioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17 languages, and coverage of every major",
+  "posts_count": {
+    "value": 82,
+    "raw": "82",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T10:14:20.217Z",
+  "followers_count": {
+    "value": 18074,
+    "raw": "18,074",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 18000,
+        "raw": "18K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 18074,
+        "raw": "18,074",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 6612,
+        "raw": "6,612",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 82,
+        "raw": "82",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 82,
+        "raw": "82",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Reel creator",
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/959002634_17915082531396766_6013666266797956127_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GAo4KTme3GcyrKU-AB-cPZ6b1XRTbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=axUPFE7P-rgQ7kNvwHAn0yG&_nc_oc=AdrTiIU5Ne0VsLQlT77O0qNdFIdt28K5V_DifxK8OKTHNZ4nKkQGVJsDBCqETJ-9PbX2ak9gOaEQOQLS_x6YdJc9&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=Z4-B4eqqAMf5g-rG9iadAg&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWW12E5m-yVByXItCwLzg9b42Mkb2oEzlcTOwNEAkfLdQ&oe=6B259405",
+  "date_joined": "October 2026",
+  "account_based_in": "Not shared",
+  "former_usernames_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "marvel_fan_ss\nshankar\n82 posts\n18K followers\n1 following\nReel creator • \nAI-generated profile\nJioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17... \nmore\nFollow",
+    "about_text": "About this account\nmarvel_fan_ss\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2026\nAccount based in\nNot shared\nFormer usernames\n1\nClose",
+    "description": "6,612 Followers, 1 Following, 82 Posts - shankar (@marvel_fan_ss) on Instagram: \"JioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17 languages, and coverage of every major\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "18K followers",
+        "exact_title": "18,074"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

@@ -2,12 +2,107 @@
   "username": "aeortiqov",
   "url": "https://www.instagram.com/aeortiqov/",
   "current_username": "aeortiqov",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T08:59:17.668Z",
   "username_history": [
     {
       "username": "aeortiqov",
       "role": "current username",
       "first_seen_at": "2026-12-14T07:16:52.035Z"
     }
-  ]
+  ],
+  "display_name": "muhsinbekk💤",
+  "bio": "#SPRINKLES🎌 話題のトッピング最新情報がついに解禁 🍭 Unintentionally captivating moments of Kufur are now revealed all at once",
+  "posts_count": {
+    "value": 26,
+    "raw": "26",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T08:59:17.668Z",
+  "followers_count": {
+    "value": 2808,
+    "raw": "2,808",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 12,
+    "raw": "12",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 2808,
+        "raw": "2,808",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 2808,
+        "raw": "2,808",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 2667,
+        "raw": "2,667",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 12,
+        "raw": "12",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 12,
+        "raw": "12",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 26,
+        "raw": "26",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 26,
+        "raw": "26",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Digital creator",
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/949967516_17911676307362278_623272088775891022_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GJxanzjm0aEfk6I-AE4Y55mpTqYIbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDc4LkMzIn0%3D&_nc_ohc=1e_VJqeVSRoQ7kNvwGline2&_nc_oc=AdqGI4I6MHuzCgSgqW_e4-SmlRvJ1367kXUWbkCHwCf-U-GiRHcajDC4phbrmpsP1iIChdUN_0nannniLEjnLyjD&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=ZxasK9OninTEMHIbsox2Ew&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUxFTNCta2yqeFnNeZze5OZUR9uHjXVbmWpC7A1S74bXA&oe=6B256F6D",
+  "date_joined": "December 2026",
+  "account_based_in": "Uzbekistan",
+  "former_usernames_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "aeortiqov\nmuhsinbekk💤\n26 posts\n2,808 followers\n12 following\nDigital creator • \nAI-generated profile\n#SPRINKLES🎌 話題のトッピング最新情報がついに解禁 🍭 Unintentionally captivating moments of Kufur are now revealed all at once\nFollow\nMessage",
+    "about_text": "About this account\naeortiqov\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nAccount based in\nUzbekistan\nFormer usernames\n1\nClose",
+    "description": "2,667 Followers, 12 Following, 26 Posts - muhsinbekk💤 (@aeortiqov) on Instagram: \"#SPRINKLES🎌 話題のトッピング最新情報がついに解禁 🍭 Unintentionally captivating moments of Kufur are now revealed all at once\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "2,808 followers",
+        "exact_title": "2,808"
+      },
+      "following": {
+        "label": "12 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

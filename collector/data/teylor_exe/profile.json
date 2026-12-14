@@ -1,0 +1,104 @@
+{
+  "username": "teylor_exe",
+  "url": "https://www.instagram.com/teylor_exe/",
+  "fetched_at": "2026-12-14T10:57:15.392Z",
+  "display_name": "Teylor_Exes",
+  "bio": null,
+  "posts_count": {
+    "value": 13,
+    "raw": "13",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T10:57:15.392Z",
+  "followers_count": {
+    "value": 472,
+    "raw": "472",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 472,
+        "raw": "472",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 472,
+        "raw": "472",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 466,
+        "raw": "466",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 2,
+        "raw": "2",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 13,
+        "raw": "13",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 13,
+        "raw": "13",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.89012-19/573323465_1219825463302212_7278921664109726296_n.png?stp=dst-jpg_tt6&_nc_cat=1&ig_cache_key=YW5vbnltb3VzX3Byb2ZpbGVfcGlj.3-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=EjTtyHMXJd0Q7kNvwEW72YI&_nc_oc=AdroUzN6K0yUB8YidPLJVs7HxB8l9IMbaJkQKfsIv-esoUaGVp4yM_Cj8A9QGR_UD2YTR36v_DRNaETlFmMUX7mp&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=Zw_S1qB12ZS0HYwundqIGA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWX_zmCjJMVET0n7D_DTDoip_tn1XRATGQQzWuhdA11eA&oe=6B25AA99",
+  "date_joined": "October 2026",
+  "account_based_in": "Bangladesh",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "teylor_exe\nTeylor_Exes\n13 posts\n472 followers\n1 following\nFollow\nMessage",
+    "about_text": "About this account\nteylor_exe\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2026\nAccount based in\nBangladesh\nClose",
+    "description": "466 Followers, 2 Following, 13 Posts - Teylor_Exes (@teylor_exe) on Instagram: \"\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "472 followers",
+        "exact_title": "472"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "teylor_exe",
+  "username_history": [
+    {
+      "username": "teylor_exe",
+      "role": "current username",
+      "first_seen_at": "2026-12-14T10:57:15.388Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

@@ -2,12 +2,103 @@
   "username": "gtox.1m",
   "url": "https://www.instagram.com/gtox.1m/",
   "current_username": "gtox.1m",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T09:07:38.180Z",
   "username_history": [
     {
       "username": "gtox.1m",
       "role": "current username",
       "first_seen_at": "2026-12-14T06:57:50.821Z"
     }
-  ]
+  ],
+  "display_name": null,
+  "bio": "1998年から2018年まで放送された、テレビシリーズ 『オギー&コックローチ』の公式チャンネルです! 終わりのないドタバタの追いかけっこを、ぜひご覧ください! 現在、『オギー&コックローチ』はカートゥーンネットワークのほか、デジタル配信やブルーレイ・ DVDでもお楽しみいただけます。",
+  "posts_count": {
+    "value": 67,
+    "raw": "67",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T09:07:38.180Z",
+  "followers_count": {
+    "value": 9282,
+    "raw": "9,282",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 4,
+    "raw": "4",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 9282,
+        "raw": "9,282",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 9282,
+        "raw": "9,282",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 9077,
+        "raw": "9,077",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 4,
+        "raw": "4",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 4,
+        "raw": "4",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 67,
+        "raw": "67",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 67,
+        "raw": "67",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Reel creator",
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr1-6.fna.fbcdn.net/v/t51.82787-19/849773389_18133116631661945_6657129216597387688_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GE2DpjJ5PYA3_WtAAKhpKWPA32JcbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=XPyMCiO_ekIQ7kNvwEf17yD&_nc_oc=Adq3l-2nfr1jVlgYrDurjcA-UFxaJHBSLQJ51vZBgIwJ14KQVgcu89VJ5eA6xrCXnVfYVgr7UNd8hrsSrkYdF5KM&_nc_zt=24&_nc_ht=instagram.fblr1-6.fna&_nc_gid=_hJdXULyZCHvxZlON1wtFw&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVwdA5s4ExhG8TGJBmKfBbQfKc1bjzB3w0YwMUwGw_keQ&oe=6B258819",
+  "date_joined": "October 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "gtox.1m\n67 posts\n9,282 followers\n4 following\nReel creator • \nAI-generated profile\n1998年から2018年まで放送された、テレビシリーズ 『オギー&コックローチ』の公式チャンネルです! 終わりのないドタバタの追いかけっこを、ぜひご覧ください!... \nmore\nFollow\nMessage\n1 follower thank",
+    "about_text": "About this account\ngtox.1m\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2026\nAccount based in\nIndia\nClose",
+    "description": "9,077 Followers, 4 Following, 67 Posts - @gtox.1m on Instagram: \"1998年から2018年まで放送された、テレビシリーズ 『オギー&コックローチ』の公式チャンネルです! 終わりのないドタバタの追いかけっこを、ぜひご覧ください! 現在、『オギー&コックローチ』はカートゥーンネットワークのほか、デジタル配信やブルーレイ・ DVDでもお楽しみいただけます。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "9,282 followers",
+        "exact_title": "9,282"
+      },
+      "following": {
+        "label": "4 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

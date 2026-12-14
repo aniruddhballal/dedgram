@@ -2,12 +2,107 @@
   "username": "falkorvv_",
   "url": "https://www.instagram.com/falkorvv_/",
   "current_username": "falkorvv_",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T09:05:46.383Z",
   "username_history": [
     {
       "username": "falkorvv_",
       "role": "current username",
       "first_seen_at": "2026-12-14T07:03:49.526Z"
     }
-  ]
+  ],
+  "display_name": "FALKO",
+  "bio": "映画「マスク」のユニークな世界と驚きの冒険を存分に楽しもう！愉快なシーンや忘れられない物語が満載。デジタル配サービスでも視聴可能。Blu-ray & DVDも好評発売中。",
+  "posts_count": {
+    "value": 51,
+    "raw": "51",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T09:05:46.383Z",
+  "followers_count": {
+    "value": 3492,
+    "raw": "3,492",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 3492,
+        "raw": "3,492",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 3492,
+        "raw": "3,492",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 3482,
+        "raw": "3,482",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 51,
+        "raw": "51",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 51,
+        "raw": "51",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr24-3.fna.fbcdn.net/v/t51.82787-19/861268603_17892940245474713_3534430458820049109_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GHvqVTOZnVHLiJE-ANU4Sq3G0QwxbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41NzYuQzMifQ%3D%3D&_nc_ohc=ZTkSYTH8HTgQ7kNvwEUb8eV&_nc_oc=AdrSKFEyA4ToLpNDpP5XAqy7OHtOcJnnvSL3lSSYaxLqdMOhLvztBrF1L-fuHtXu_n02LwspvIlRdRlfzM7pCQBC&_nc_zt=24&_nc_ht=instagram.fblr24-3.fna&_nc_gid=e1DeQwa6JjE3qbwdt0uMvw&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXyV5nXRb5Z8it86o-BA8xuQgXidxIlMBpnqt9VAhy8DA&oe=6B256873",
+  "date_joined": "October 2026",
+  "account_based_in": "Russia",
+  "former_usernames_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "falkorvv_\nFALKO\n51 posts\n3,492 followers\n1 following\n映画「マスク」のユニークな世界と驚きの冒険を存分に楽しもう！愉快なシーンや忘れられない物語が満載。デジタル配サービスでも視聴可能。Blu-ray & DVDも好評発売中。\nFollow\nMessage",
+    "about_text": "About this account\nfalkorvv_\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2026\nAccount based in\nRussia\nFormer usernames\n1\nClose",
+    "description": "3,482 Followers, 1 Following, 51 Posts - FALKO (@falkorvv_) on Instagram: \"映画「マスク」のユニークな世界と驚きの冒険を存分に楽しもう！愉快なシーンや忘れられない物語が満載。デジタル配サービスでも視聴可能。Blu-ray & DVDも好評発売中。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "3,492 followers",
+        "exact_title": "3,492"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

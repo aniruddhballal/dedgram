@@ -2,12 +2,107 @@
   "username": "patrick.x.janee",
   "url": "https://www.instagram.com/patrick.x.janee/",
   "current_username": "patrick.x.janee",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T09:37:13.706Z",
   "username_history": [
     {
       "username": "patrick.x.janee",
       "role": "current username",
       "first_seen_at": "2026-12-14T07:06:58.070Z"
     }
-  ]
+  ],
+  "display_name": null,
+  "bio": "「クレヨンしんちゃん」公式 instagram!\nしんのすけと仲間たちのドタバタな毎日をお届けします！\n「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中！\nデジタル配信でも",
+  "posts_count": {
+    "value": 22,
+    "raw": "22",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T09:37:13.706Z",
+  "followers_count": {
+    "value": 1186,
+    "raw": "1,186",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 2,
+    "raw": "2",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 1186,
+        "raw": "1,186",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 1186,
+        "raw": "1,186",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1060,
+        "raw": "1,060",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 2,
+        "raw": "2",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 2,
+        "raw": "2",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 22,
+        "raw": "22",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 22,
+        "raw": "22",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr24-4.fna.fbcdn.net/v/t51.82787-19/887967881_17956500258057921_4534070246117600060_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GIlQ7TTBbkqDV8s-ADzrgcbdQOw_bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=IGjffTo9MTIQ7kNvwEm6Xv7&_nc_oc=AdoCplN1_KiOzEcro0JF2uGqQ-f5R4L_IJTiI_R4Qa2u63fSmHzRt16GhUg9rn3lW8yA6Un2QjqrrOWvizVSD-cj&_nc_zt=24&_nc_ht=instagram.fblr24-4.fna&_nc_gid=qEtiA4c2nrP9q_axvl4KOA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXkkstgdTfEcVdXIJJdigntA9GJbQbidUbxmqrnDf8HPQ&oe=6B259FAE",
+  "date_joined": "November 2026",
+  "account_based_in": "Tajikistan",
+  "former_usernames_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "patrick.x.janee\n22 posts\n1,186 followers\n2 following\nAI-generated profile\n「クレヨンしんちゃん」公式 instagram!\nしんのすけと仲間たちのドタバタな毎日をお届けします！\n「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中！\nデジタル配信でも\nFollow\nMessage",
+    "about_text": "About this account\npatrick.x.janee\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nTajikistan\nFormer usernames\n1\nClose",
+    "description": "1,060 Followers, 2 Following, 22 Posts - @patrick.x.janee on Instagram: \"「クレヨンしんちゃん」公式 instagram!\nしんのすけと仲間たちのドタバタな毎日をお届けします！\n「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中！\nデジタル配信でも\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "1,186 followers",
+        "exact_title": "1,186"
+      },
+      "following": {
+        "label": "2 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "ghkdamd",
+  "phase": "after",
+  "snapshot_at": "2026-12-14T10:02:36.869Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-14T10:02:36.861Z",
+  "profile_fetched_at": "2026-12-14T10:02:10.244Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 75,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-14T10:02:36.851Z"
+    }
+  }
+}

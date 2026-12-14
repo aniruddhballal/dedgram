@@ -2,12 +2,107 @@
   "username": "marvel.1xx",
   "url": "https://www.instagram.com/marvel.1xx/",
   "current_username": "marvel.1xx",
-  "fetched_at": null,
+  "fetched_at": "2026-12-14T10:13:52.097Z",
   "username_history": [
     {
       "username": "marvel.1xx",
       "role": "current username",
       "first_seen_at": "2026-12-14T07:38:46.085Z"
     }
-  ]
+  ],
+  "display_name": "🪐",
+  "bio": "公式Instagram! しんのすけ「クレヨンしんちゃん」けと仲間たちのハチャメチャで楽しい日常をお届けします。は現在、テレビ朝日で放送「クレヨンしんちゃん」中! デジタル配でもお楽しみいただけます",
+  "posts_count": {
+    "value": 20,
+    "raw": "20",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-14T10:13:52.097Z",
+  "followers_count": {
+    "value": 940,
+    "raw": "940",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 940,
+        "raw": "940",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 940,
+        "raw": "940",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 786,
+        "raw": "786",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 20,
+        "raw": "20",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 20,
+        "raw": "20",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Digital creator",
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/952285874_18097260134242340_9055175611602176828_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GLK6wjgkmLW5XEtAADwLVAw_cqp9bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MjAuQzMifQ%3D%3D&_nc_ohc=WRFUsFLcshUQ7kNvwECCMbY&_nc_oc=AdoB75kuQR2EIBZ37QCLig-8JNmdu0NUD6RUwYtno4U-aYZLQPeVOBDDOO3Fb-9bKS5esKnTdCaloYn15Dy1aY_1&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=7nJGS5nzUGaH--kMPYJKyQ&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXTZKF9YvT7duUEVTY4HFIEzycsPFcUuEbAEGhLKnUMBw&oe=6B2582C1",
+  "date_joined": "December 2026",
+  "account_based_in": "India",
+  "former_usernames_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "marvel.1xx\n🪐\n20 posts\n940 followers\n1 following\nDigital creator • \nAI-generated profile\n公式Instagram! しんのすけ「クレヨンしんちゃん」けと仲間たちのハチャメチャで楽しい日常をお届けします。は現在、テレビ朝日で放送「クレヨンしんちゃん」中! デジタル配でもお楽しみいただけます\nFollow\nMessage",
+    "about_text": "About this account\nmarvel.1xx\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nAccount based in\nIndia\nFormer usernames\n1\nClose",
+    "description": "786 Followers, 1 Following, 20 Posts - 🪐 (@marvel.1xx) on Instagram: \"公式Instagram! しんのすけ「クレヨンしんちゃん」けと仲間たちのハチャメチャで楽しい日常をお届けします。は現在、テレビ朝日で放送「クレヨンしんちゃん」中! デジタル配でもお楽しみいただけます\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "940 followers",
+        "exact_title": "940"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }
