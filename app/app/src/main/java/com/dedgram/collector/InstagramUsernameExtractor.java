@@ -10,10 +10,10 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 public final class InstagramUsernameExtractor {
-    // Instagram permits usernames to end in an underscore, but not a period.
-    private static final Pattern USERNAME_PATTERN = Pattern.compile("@?([A-Za-z0-9](?:[A-Za-z0-9._]{0,28}[A-Za-z0-9_])?)");
-    private static final Pattern PROFILE_DESCRIPTION = Pattern.compile("(?i)(?:profile\\s+(?:picture|photo|avatar)|(?:profile|avatar|picture)(?!\\s+(?:picture|photo|avatar)\\b))(?:\\s+(?:of|for))?\\s+@?([A-Za-z0-9](?:[A-Za-z0-9._]{0,28}[A-Za-z0-9_])?)");
-    private static final Pattern PROFILE_URL = Pattern.compile("(?i)(?:https?://)?(?:www\\.)?instagram\\.com/([A-Za-z0-9](?:[A-Za-z0-9._]{0,28}[A-Za-z0-9_])?)/?");
+    // Instagram permits usernames to start or end in an underscore, but not a period.
+    private static final Pattern USERNAME_PATTERN = Pattern.compile("@?([_A-Za-z0-9](?:[A-Za-z0-9._]{0,28}[A-Za-z0-9_])?)");
+    private static final Pattern PROFILE_DESCRIPTION = Pattern.compile("(?i)(?:profile\\s+(?:picture|photo|avatar)|(?:profile|avatar|picture)(?!\\s+(?:picture|photo|avatar)\\b))(?:\\s+(?:of|for))?\\s+@?([_A-Za-z0-9](?:[A-Za-z0-9._]{0,28}[A-Za-z0-9_])?)");
+    private static final Pattern PROFILE_URL = Pattern.compile("(?i)(?:https?://)?(?:www\\.)?instagram\\.com/([_A-Za-z0-9](?:[A-Za-z0-9._]{0,28}[A-Za-z0-9_])?)/?");
     private static final Pattern METRIC_TOKEN = Pattern.compile("(?i)\\d+(?:\\.\\d+)?[kmb]?(?:posts?|followers?|following?|likes?|comments?)");
     private static final String[] REJECTED = {
             "instagram", "followers", "following", "follow", "message", "editprofile", "edit profile",

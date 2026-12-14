@@ -33,8 +33,8 @@ public final class ProfileStore {
 
     private static final String FILE_NAME = "profiles.json";
     private static final String RELATIVE_PATH = Environment.DIRECTORY_DOCUMENTS + "/dedgram";
-    // Instagram permits usernames to end in an underscore, but not a period.
-    private static final Pattern USERNAME_PATTERN = Pattern.compile("[a-z0-9](?:[a-z0-9._]{0,28}[a-z0-9_])?");
+    // Instagram permits usernames to start or end in an underscore, but not a period.
+    private static final Pattern USERNAME_PATTERN = Pattern.compile("[_a-z0-9](?:[a-z0-9._]{0,28}[a-z0-9_])?");
     private static final Object LOCK = new Object();
     private static boolean readFailed;
     private static String lastReadError;

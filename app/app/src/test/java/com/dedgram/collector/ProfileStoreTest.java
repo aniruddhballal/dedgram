@@ -38,6 +38,7 @@ public final class ProfileStoreTest {
     }
     @Test public void acceptsProfileUrlsButNotReelUrls() {
         assertEquals("owner.name",ProfileStore.usernameFromInput("https://www.instagram.com/Owner.Name/"));
+        assertEquals("_owner",ProfileStore.usernameFromInput("https://www.instagram.com/_Owner/?igsh=tracking"));
         assertEquals("",ProfileStore.usernameFromInput("https://www.instagram.com/reel/CODE/"));
     }
 }
