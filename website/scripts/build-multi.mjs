@@ -296,6 +296,7 @@ const profileLevelProfiles = [
   'ghost_honorable1',
   'hayes.edts',
   'mcuueditsx',
+  'unclee_memez',
 ];
 const retainedMetricProfiles = ['jellyfish.m3mes', 'prxctm0l', 'coopyyz', 'extreme_laugh_07', 'dank.meemz420', 'bollyxedit.7', 'funny.exe07'];
 const retainedMetricSet = new Set(retainedMetricProfiles);

@@ -14036,7 +14036,7 @@
     "kind": "reel",
     "shortcode": "Dgu7n1jo_RO",
     "url": "https://www.instagram.com/reel/Dgu7n1jo_RO/",
-    "status": "partial",
+    "status": "metrics_unavailable",
     "likes": null,
     "comments": null,
     "views": {
@@ -14066,8 +14066,18 @@
     "last_attempt_at": "2026-12-14T02:03:02.223Z",
     "last_error": null,
     "access_review": null,
-    "extraction_review": "Android capture remains incomplete; unresolved fields are not confirmed unavailable.",
-    "analysis_resolution": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "user_assessment",
+      "recorded_at": "2026-12-14T08:00:00+05:30",
+      "reason": "User confirmed these metrics are not shown or available in the Instagram UI for this capture pattern. Missing values remain unknown, not zero.",
+      "unavailable_fields": [
+        "likes",
+        "comments",
+        "shares"
+      ]
+    },
     "hashtags": [],
     "mentions": [],
     "observed_owner_username": "clipsbyig",
@@ -14132,8 +14142,10 @@
           "error": null
         },
         "saves": {
-          "value": null,
-          "error": "Could not read the saves count from the reel UI."
+          "value": 0,
+          "error": null,
+          "source": "user_assessment",
+          "observed_at": "2026-12-14T08:00:00+05:30"
         },
         "date_posted": {
           "value": "4 days ago",
@@ -14176,13 +14188,15 @@
     },
     "missing": [
       "likes",
-      "comments"
+      "comments",
+      "shares"
     ],
     "missing_reasons": {
-      "likes": "No readable like count was found on the content page or in its metadata.",
-      "comments": "No readable comment count was found on the content page or in its metadata."
+      "likes": "Confirmed unavailable by user assessment for this capture pattern.",
+      "comments": "Confirmed unavailable by user assessment for this capture pattern.",
+      "shares": "Confirmed unavailable by user assessment for this capture pattern."
     },
-    "android_capture_complete": false
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
