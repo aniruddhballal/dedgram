@@ -1,0 +1,3353 @@
+[
+  {
+    "kind": "reel",
+    "shortcode": "Dg42fUqTTlz",
+    "url": "https://www.instagram.com/reel/Dg42fUqTTlz/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 121,
+      "raw": "121",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:24:56.857Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 3749,
+      "raw": "3749",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:24:56.857Z"
+    },
+    "reshares": {
+      "value": 7,
+      "raw": "7",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:24:56.857Z"
+    },
+    "shares": null,
+    "saves": {
+      "value": 14,
+      "raw": "14",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:24:56.857Z"
+    },
+    "caption": "今年もよろしくお願いします！今年も幸せいっぱいの一年になりますように🥺！\n\n#オギーとコキブリたち",
+    "fetched_at": "2026-12-13T15:24:56.857Z",
+    "last_attempt_at": "2026-12-13T15:24:56.857Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:24:56.857Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#オギーとコキブリたち"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:24:56.857Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "3 hours ago",
+      "observed_at": "2026-12-13T15:25:02.866Z",
+      "observed_at_epoch_ms": 1797175502866,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175496880,
+        "confirmed_at": 1797175503529,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175496880,
+        "confirmed_at": 1797175503529,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:24:56.857Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg42fUqTTlz",
+        "url": "https://www.instagram.com/reel/Dg42fUqTTlz/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175498670,
+          "verified_at_epoch_ms": 1797175501225,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175496880,
+            "confirmed_at": 1797175503529,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175496880,
+            "confirmed_at": 1797175503529,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175496857",
+        "likes": {
+          "value": 121,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3749,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 7,
+          "error": null
+        },
+        "saves": {
+          "value": 14,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします！今年も幸せいっぱいの一年になりますように🥺！\n\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 hours ago",
+          "observed_at": "2026-12-13T15:25:02.866Z",
+          "observed_at_epoch_ms": 1797175502866,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by clipsbyig\n今年もよろしくお願いします！今年も幸せいっぱいの一年になりますように🥺！\n\n#オギーとコキブリたち\n3 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg42OoxRaEY",
+    "url": "https://www.instagram.com/reel/Dg42OoxRaEY/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": null,
+    "views": {
+      "value": 2109,
+      "raw": "2109",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:25:22.287Z"
+    },
+    "reshares": null,
+    "shares": null,
+    "saves": {
+      "value": 3,
+      "raw": "3",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:25:22.287Z"
+    },
+    "caption": "今年もよろしくお願いします！今年も幸せいっぱいの一年になりますように🥺！\n\n#オギーとコキブリたち",
+    "fetched_at": "2026-12-13T15:25:22.287Z",
+    "last_attempt_at": "2026-12-13T15:25:22.287Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:25:22.287Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes",
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#オギーとコキブリたち"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:25:22.287Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "3 hours ago",
+      "observed_at": "2026-12-13T15:25:27.198Z",
+      "observed_at_epoch_ms": 1797175527198,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175522304,
+        "confirmed_at": 1797175527866,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "reposts": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175522304,
+        "confirmed_at": 1797175527866,
+        "control_evidence": "visible_repost_control_without_count_before_share",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175522304,
+        "confirmed_at": 1797175527866,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:25:22.287Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg42OoxRaEY",
+        "url": "https://www.instagram.com/reel/Dg42OoxRaEY/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175523867,
+          "verified_at_epoch_ms": 1797175526001,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175522304,
+            "confirmed_at": 1797175527866,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175522304,
+            "confirmed_at": 1797175527866,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175522304,
+            "confirmed_at": 1797175527866,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175522287",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2109,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします！今年も幸せいっぱいの一年になりますように🥺！\n\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 hours ago",
+          "observed_at": "2026-12-13T15:25:27.198Z",
+          "observed_at_epoch_ms": 1797175527198,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\n今年もよろしくお願いします！今年も幸せいっぱいの一年になりますように🥺！\n\n#オギーとコキブリたち\n3 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4gOdbz5AP",
+    "url": "https://www.instagram.com/reel/Dg4gOdbz5AP/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:25:45.233Z"
+    },
+    "views": {
+      "value": 2238,
+      "raw": "2238",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:25:45.233Z"
+    },
+    "reshares": null,
+    "shares": null,
+    "saves": {
+      "value": 3,
+      "raw": "3",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:25:45.233Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:25:45.233Z",
+    "last_attempt_at": "2026-12-13T15:25:45.233Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:25:45.233Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:25:45.233Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-13T15:25:50.328Z",
+      "observed_at_epoch_ms": 1797175550329,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "reposts": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175545255,
+        "confirmed_at": 1797175550951,
+        "control_evidence": "visible_repost_control_without_count_before_share",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175545255,
+        "confirmed_at": 1797175550951,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:25:45.233Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4gOdbz5AP",
+        "url": "https://www.instagram.com/reel/Dg4gOdbz5AP/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175546832,
+          "verified_at_epoch_ms": 1797175548946,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175545255,
+            "confirmed_at": 1797175550951,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175545255,
+            "confirmed_at": 1797175550951,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175545233",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2238,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-13T15:25:50.328Z",
+          "observed_at_epoch_ms": 1797175550329,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n6 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4f_qmThYU",
+    "url": "https://www.instagram.com/reel/Dg4f_qmThYU/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": {
+      "value": 2,
+      "raw": "2",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:26:07.409Z"
+    },
+    "views": {
+      "value": 3232,
+      "raw": "3232",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:26:07.409Z"
+    },
+    "reshares": null,
+    "shares": null,
+    "saves": {
+      "value": 7,
+      "raw": "7",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:26:07.409Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:26:07.409Z",
+    "last_attempt_at": "2026-12-13T15:26:07.409Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:26:07.409Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:26:07.409Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-13T15:26:12.665Z",
+      "observed_at_epoch_ms": 1797175572665,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "reposts": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175567423,
+        "confirmed_at": 1797175573274,
+        "control_evidence": "visible_repost_control_without_count_before_share",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175567423,
+        "confirmed_at": 1797175573274,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:26:07.409Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4f_qmThYU",
+        "url": "https://www.instagram.com/reel/Dg4f_qmThYU/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175569069,
+          "verified_at_epoch_ms": 1797175571303,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175567423,
+            "confirmed_at": 1797175573274,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175567423,
+            "confirmed_at": 1797175573274,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175567409",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3232,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 7,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-13T15:26:12.665Z",
+          "observed_at_epoch_ms": 1797175572665,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n6 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4fzYbTXak",
+    "url": "https://www.instagram.com/reel/Dg4fzYbTXak/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": null,
+    "views": {
+      "value": 2579,
+      "raw": "2579",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:26:31.077Z"
+    },
+    "reshares": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:26:31.077Z"
+    },
+    "shares": null,
+    "saves": {
+      "value": 3,
+      "raw": "3",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:26:31.077Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:26:31.077Z",
+    "last_attempt_at": "2026-12-13T15:26:31.077Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:26:31.077Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes",
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:26:31.077Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "6 hours ago",
+      "observed_at": "2026-12-13T15:26:35.996Z",
+      "observed_at_epoch_ms": 1797175595996,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175591095,
+        "confirmed_at": 1797175596648,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175591095,
+        "confirmed_at": 1797175596648,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:26:31.077Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4fzYbTXak",
+        "url": "https://www.instagram.com/reel/Dg4fzYbTXak/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175592724,
+          "verified_at_epoch_ms": 1797175594726,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175591095,
+            "confirmed_at": 1797175596648,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175591095,
+            "confirmed_at": 1797175596648,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175591077",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2579,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "6 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "6 hours ago",
+          "observed_at": "2026-12-13T15:26:35.996Z",
+          "observed_at_epoch_ms": 1797175595996,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n6 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4e7UezV8G",
+    "url": "https://www.instagram.com/reel/Dg4e7UezV8G/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": null,
+    "views": {
+      "value": 2638,
+      "raw": "2638",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:26:53.624Z"
+    },
+    "reshares": null,
+    "shares": null,
+    "saves": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:26:53.624Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:26:53.624Z",
+    "last_attempt_at": "2026-12-13T15:26:53.624Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:26:53.624Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes",
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:26:53.624Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "7 hours ago",
+      "observed_at": "2026-12-13T15:26:58.570Z",
+      "observed_at_epoch_ms": 1797175618570,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175613649,
+        "confirmed_at": 1797175619205,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "reposts": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175613649,
+        "confirmed_at": 1797175619205,
+        "control_evidence": "visible_repost_control_without_count_before_share",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175613649,
+        "confirmed_at": 1797175619205,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:26:53.624Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4e7UezV8G",
+        "url": "https://www.instagram.com/reel/Dg4e7UezV8G/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175615305,
+          "verified_at_epoch_ms": 1797175617300,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175613649,
+            "confirmed_at": 1797175619205,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175613649,
+            "confirmed_at": 1797175619205,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175613649,
+            "confirmed_at": 1797175619205,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175613624",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2638,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "7 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "7 hours ago",
+          "observed_at": "2026-12-13T15:26:58.570Z",
+          "observed_at_epoch_ms": 1797175618570,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n7 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4eQ8Fzzmw",
+    "url": "https://www.instagram.com/reel/Dg4eQ8Fzzmw/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:27:16.411Z"
+    },
+    "views": {
+      "value": 55982,
+      "raw": "55982",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:27:16.411Z"
+    },
+    "reshares": {
+      "value": 5,
+      "raw": "5",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:27:16.411Z"
+    },
+    "shares": null,
+    "saves": {
+      "value": 34,
+      "raw": "34",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:27:16.411Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:27:16.411Z",
+    "last_attempt_at": "2026-12-13T15:27:16.411Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:27:16.411Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:27:16.411Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "7 hours ago",
+      "observed_at": "2026-12-13T15:27:21.527Z",
+      "observed_at_epoch_ms": 1797175641527,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175636430,
+        "confirmed_at": 1797175642168,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:27:16.411Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4eQ8Fzzmw",
+        "url": "https://www.instagram.com/reel/Dg4eQ8Fzzmw/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175638063,
+          "verified_at_epoch_ms": 1797175640191,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175636430,
+            "confirmed_at": 1797175642168,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175636411",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 55982,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 5,
+          "error": null
+        },
+        "saves": {
+          "value": 34,
+          "error": null
+        },
+        "date_posted": {
+          "value": "7 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "7 hours ago",
+          "observed_at": "2026-12-13T15:27:21.527Z",
+          "observed_at_epoch_ms": 1797175641527,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n7 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4duHBTdDp",
+    "url": "https://www.instagram.com/reel/Dg4duHBTdDp/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": {
+      "value": 2,
+      "raw": "2",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:27:40.227Z"
+    },
+    "views": {
+      "value": 29999,
+      "raw": "29999",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:27:40.227Z"
+    },
+    "reshares": {
+      "value": 14,
+      "raw": "14",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:27:40.227Z"
+    },
+    "shares": null,
+    "saves": {
+      "value": 40,
+      "raw": "40",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:27:40.227Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:27:40.227Z",
+    "last_attempt_at": "2026-12-13T15:27:40.227Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:27:40.227Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:27:40.227Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "7 hours ago",
+      "observed_at": "2026-12-13T15:27:45.207Z",
+      "observed_at_epoch_ms": 1797175665207,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175660243,
+        "confirmed_at": 1797175665859,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:27:40.227Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4duHBTdDp",
+        "url": "https://www.instagram.com/reel/Dg4duHBTdDp/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175661768,
+          "verified_at_epoch_ms": 1797175663900,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175660243,
+            "confirmed_at": 1797175665859,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175660227",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 29999,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 14,
+          "error": null
+        },
+        "saves": {
+          "value": 40,
+          "error": null
+        },
+        "date_posted": {
+          "value": "7 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "7 hours ago",
+          "observed_at": "2026-12-13T15:27:45.207Z",
+          "observed_at_epoch_ms": 1797175665207,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n7 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4SyyST3lV",
+    "url": "https://www.instagram.com/reel/Dg4SyyST3lV/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": null,
+    "views": {
+      "value": 2176,
+      "raw": "2176",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:28:03.720Z"
+    },
+    "reshares": null,
+    "shares": null,
+    "saves": {
+      "value": 3,
+      "raw": "3",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:28:03.720Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:28:03.720Z",
+    "last_attempt_at": "2026-12-13T15:28:03.720Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:28:03.720Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes",
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:28:03.720Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "8 hours ago",
+      "observed_at": "2026-12-13T15:28:08.668Z",
+      "observed_at_epoch_ms": 1797175688668,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175683745,
+        "confirmed_at": 1797175689307,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "reposts": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175683745,
+        "confirmed_at": 1797175689307,
+        "control_evidence": "visible_repost_control_without_count_before_share",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175683745,
+        "confirmed_at": 1797175689307,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:28:03.720Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4SyyST3lV",
+        "url": "https://www.instagram.com/reel/Dg4SyyST3lV/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175685375,
+          "verified_at_epoch_ms": 1797175687430,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175683745,
+            "confirmed_at": 1797175689307,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175683745,
+            "confirmed_at": 1797175689307,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175683745,
+            "confirmed_at": 1797175689307,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175683720",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2176,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "8 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "8 hours ago",
+          "observed_at": "2026-12-13T15:28:08.668Z",
+          "observed_at_epoch_ms": 1797175688668,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n8 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4ShmEoJ9X",
+    "url": "https://www.instagram.com/reel/Dg4ShmEoJ9X/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": {
+      "value": 2,
+      "raw": "2",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:28:26.997Z"
+    },
+    "views": {
+      "value": 2703,
+      "raw": "2703",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:28:26.997Z"
+    },
+    "reshares": null,
+    "shares": null,
+    "saves": null,
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:28:26.997Z",
+    "last_attempt_at": "2026-12-13T15:28:26.997Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:28:26.997Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:28:26.997Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "8 hours ago",
+      "observed_at": "2026-12-13T15:28:31.888Z",
+      "observed_at_epoch_ms": 1797175711889,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "reposts": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175707021,
+        "confirmed_at": 1797175712563,
+        "control_evidence": "visible_repost_control_without_count_before_share",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175707021,
+        "confirmed_at": 1797175712563,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "saves": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175707021,
+        "confirmed_at": 1797175712563,
+        "control_evidence": "visible_save_control_without_count_before_more",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:28:26.997Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4ShmEoJ9X",
+        "url": "https://www.instagram.com/reel/Dg4ShmEoJ9X/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175708589,
+          "verified_at_epoch_ms": 1797175710591,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175707021,
+            "confirmed_at": 1797175712563,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175707021,
+            "confirmed_at": 1797175712563,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175707021,
+            "confirmed_at": 1797175712563,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175706997",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2703,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "8 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "8 hours ago",
+          "observed_at": "2026-12-13T15:28:31.888Z",
+          "observed_at_epoch_ms": 1797175711889,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n8 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4Rk1azYg3",
+    "url": "https://www.instagram.com/reel/Dg4Rk1azYg3/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": null,
+    "views": {
+      "value": 1743,
+      "raw": "1743",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:28:50.585Z"
+    },
+    "reshares": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:28:50.585Z"
+    },
+    "shares": null,
+    "saves": {
+      "value": 4,
+      "raw": "4",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:28:50.585Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:28:50.585Z",
+    "last_attempt_at": "2026-12-13T15:28:50.585Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:28:50.585Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes",
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:28:50.585Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "9 hours ago",
+      "observed_at": "2026-12-13T15:28:55.749Z",
+      "observed_at_epoch_ms": 1797175735749,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175730597,
+        "confirmed_at": 1797175736435,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175730597,
+        "confirmed_at": 1797175736435,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:28:50.585Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4Rk1azYg3",
+        "url": "https://www.instagram.com/reel/Dg4Rk1azYg3/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175732159,
+          "verified_at_epoch_ms": 1797175734418,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175730597,
+            "confirmed_at": 1797175736435,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175730597,
+            "confirmed_at": 1797175736435,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175730585",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1743,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "9 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "9 hours ago",
+          "observed_at": "2026-12-13T15:28:55.749Z",
+          "observed_at_epoch_ms": 1797175735749,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n9 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4QLjToZzT",
+    "url": "https://www.instagram.com/reel/Dg4QLjToZzT/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 66,
+      "raw": "66",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:29:14.790Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 2129,
+      "raw": "2129",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:29:14.790Z"
+    },
+    "reshares": null,
+    "shares": null,
+    "saves": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:29:14.790Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:29:14.790Z",
+    "last_attempt_at": "2026-12-13T15:29:14.790Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:29:14.790Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:29:14.790Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "9 hours ago",
+      "observed_at": "2026-12-13T15:29:19.814Z",
+      "observed_at_epoch_ms": 1797175759815,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175754800,
+        "confirmed_at": 1797175760509,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "reposts": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175754800,
+        "confirmed_at": 1797175760509,
+        "control_evidence": "visible_repost_control_without_count_before_share",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175754800,
+        "confirmed_at": 1797175760509,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:29:14.790Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4QLjToZzT",
+        "url": "https://www.instagram.com/reel/Dg4QLjToZzT/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175756461,
+          "verified_at_epoch_ms": 1797175758507,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175754800,
+            "confirmed_at": 1797175760509,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175754800,
+            "confirmed_at": 1797175760509,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175754800,
+            "confirmed_at": 1797175760509,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175754790",
+        "likes": {
+          "value": 66,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2129,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "9 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "9 hours ago",
+          "observed_at": "2026-12-13T15:29:19.814Z",
+          "observed_at_epoch_ms": 1797175759815,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n9 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4FQgCoKM5",
+    "url": "https://www.instagram.com/reel/Dg4FQgCoKM5/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 12,
+      "raw": "12",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:29:39.016Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 2200,
+      "raw": "2200",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:29:39.016Z"
+    },
+    "reshares": null,
+    "shares": null,
+    "saves": null,
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:29:39.016Z",
+    "last_attempt_at": "2026-12-13T15:29:39.016Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:29:39.016Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:29:39.016Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "10 hours ago",
+      "observed_at": "2026-12-13T15:29:44.233Z",
+      "observed_at_epoch_ms": 1797175784233,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175779028,
+        "confirmed_at": 1797175784884,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "reposts": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175779028,
+        "confirmed_at": 1797175784884,
+        "control_evidence": "visible_repost_control_without_count_before_share",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175779028,
+        "confirmed_at": 1797175784884,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "saves": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175779028,
+        "confirmed_at": 1797175784884,
+        "control_evidence": "visible_save_control_without_count_before_more",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:29:39.016Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4FQgCoKM5",
+        "url": "https://www.instagram.com/reel/Dg4FQgCoKM5/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175780653,
+          "verified_at_epoch_ms": 1797175782950,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175779028,
+            "confirmed_at": 1797175784884,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175779028,
+            "confirmed_at": 1797175784884,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175779028,
+            "confirmed_at": 1797175784884,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175779028,
+            "confirmed_at": 1797175784884,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175779016",
+        "likes": {
+          "value": 12,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2200,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 hours ago",
+          "observed_at": "2026-12-13T15:29:44.233Z",
+          "observed_at_epoch_ms": 1797175784233,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n10 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4FF31IpKw",
+    "url": "https://www.instagram.com/reel/Dg4FF31IpKw/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": null,
+    "views": {
+      "value": 2405,
+      "raw": "2405",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:30:02.686Z"
+    },
+    "reshares": null,
+    "shares": null,
+    "saves": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:30:02.686Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:30:02.686Z",
+    "last_attempt_at": "2026-12-13T15:30:02.686Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:30:02.686Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes",
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:30:02.686Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "10 hours ago",
+      "observed_at": "2026-12-13T15:30:07.495Z",
+      "observed_at_epoch_ms": 1797175807495,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175802697,
+        "confirmed_at": 1797175808113,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "reposts": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175802697,
+        "confirmed_at": 1797175808113,
+        "control_evidence": "visible_repost_control_without_count_before_share",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175802697,
+        "confirmed_at": 1797175808113,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:30:02.686Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4FF31IpKw",
+        "url": "https://www.instagram.com/reel/Dg4FF31IpKw/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175804182,
+          "verified_at_epoch_ms": 1797175806272,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175802697,
+            "confirmed_at": 1797175808113,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175802697,
+            "confirmed_at": 1797175808113,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175802697,
+            "confirmed_at": 1797175808113,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175802686",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2405,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 hours ago",
+          "observed_at": "2026-12-13T15:30:07.495Z",
+          "observed_at_epoch_ms": 1797175807495,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n10 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg388p9oLQS",
+    "url": "https://www.instagram.com/reel/Dg388p9oLQS/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": null,
+    "views": {
+      "value": 2260,
+      "raw": "2260",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:30:26.115Z"
+    },
+    "reshares": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:30:26.115Z"
+    },
+    "shares": null,
+    "saves": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:30:26.115Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:30:26.115Z",
+    "last_attempt_at": "2026-12-13T15:30:26.115Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:30:26.115Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes",
+        "comments"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:30:26.115Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "12 hours ago",
+      "observed_at": "2026-12-13T15:30:31.278Z",
+      "observed_at_epoch_ms": 1797175831278,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175826149,
+        "confirmed_at": 1797175831984,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175826149,
+        "confirmed_at": 1797175831984,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:30:26.115Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg388p9oLQS",
+        "url": "https://www.instagram.com/reel/Dg388p9oLQS/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175827766,
+          "verified_at_epoch_ms": 1797175830026,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175826149,
+            "confirmed_at": 1797175831984,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175826149,
+            "confirmed_at": 1797175831984,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175826115",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2260,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "12 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "12 hours ago",
+          "observed_at": "2026-12-13T15:30:31.278Z",
+          "observed_at_epoch_ms": 1797175831278,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n12 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg3v29Mool-",
+    "url": "https://www.instagram.com/reel/Dg3v29Mool-/",
+    "status": "metrics_unavailable",
+    "likes": null,
+    "comments": {
+      "value": 7,
+      "raw": "7",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:30:49.857Z"
+    },
+    "views": {
+      "value": 17564,
+      "raw": "17564",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:30:49.857Z"
+    },
+    "reshares": {
+      "value": 17,
+      "raw": "17",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:30:49.857Z"
+    },
+    "shares": null,
+    "saves": {
+      "value": 46,
+      "raw": "46",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T15:30:49.857Z"
+    },
+    "caption": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+    "fetched_at": "2026-12-13T15:30:49.857Z",
+    "last_attempt_at": "2026-12-13T15:30:49.857Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T15:30:49.857Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    },
+    "hashtags": [
+      "#愛知グルメ",
+      "#japanesefood",
+      "#岡崎グルメ"
+    ],
+    "mentions": [],
+    "observed_owner_username": "clipsbyig",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T15:30:49.857Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "13 hours ago",
+      "observed_at": "2026-12-13T15:30:54.890Z",
+      "observed_at_epoch_ms": 1797175854891,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797175849877,
+        "confirmed_at": 1797175855555,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T15:30:49.857Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-clipsbyig.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg3v29Mool-",
+        "url": "https://www.instagram.com/reel/Dg3v29Mool-/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797175851458,
+          "verified_at_epoch_ms": 1797175853618,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797175849877,
+            "confirmed_at": 1797175855555,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "clipsbyig",
+        "captured_at": "1797175849857",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 7,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 17564,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 17,
+          "error": null
+        },
+        "saves": {
+          "value": 46,
+          "error": null
+        },
+        "date_posted": {
+          "value": "13 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "13 hours ago",
+          "observed_at": "2026-12-13T15:30:54.890Z",
+          "observed_at_epoch_ms": 1797175854891,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "article_text": "Android reel capture by clipsbyig\nジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ\n13 hours ago",
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "No readable like count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  }
+]

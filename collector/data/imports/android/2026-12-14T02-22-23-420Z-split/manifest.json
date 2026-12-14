@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "imported_at": "2026-12-14T02:22:23.420Z",
+  "source_layout": "android-split-v4",
+  "archive_mode": "changed-profile-delta",
+  "archived_source_files": [
+    "profiles/profile-clipsbyig.json",
+    "reels/reels-clipsbyig.json"
+  ],
+  "sha256": {
+    "profiles/profile-clipsbyig.json": "07918dcf2771eed8520eeab89fb498f5e7dea7aacd709432c7928339d0c97d46",
+    "reels/reels-clipsbyig.json": "9e4d1d336e9787812e228a180e1afcb0913455e90c8915b31519f82c1dc64d31"
+  },
+  "summary": {
+    "mode": "apply",
+    "source_profiles": 1,
+    "source_reels": 111,
+    "known_profiles_before": 319,
+    "known_profiles_after": 319,
+    "new_profiles": [],
+    "native_profile_captures": 1,
+    "new_reel_captures": 95,
+    "refreshed_reel_records": 0,
+    "changed_collector_profiles": [
+      "clipsbyig"
+    ],
+    "changed_profile_mirrors": 1,
+    "changed_reel_mirrors": 1,
+    "phone_full_data": 71,
+    "phone_partial": 40,
+    "verified_phone_scans": [
+      "clipsbyig"
+    ],
+    "catalog_changed": true,
+    "index_changed": false
+  },
+  "profiles": [
+    {
+      "username": "clipsbyig",
+      "saved_reels": 111,
+      "full_data": 71,
+      "partial": 40,
+      "scan_complete": true,
+      "total_reels": 111,
+      "native_status": "partial",
+      "native_checkpoint_count": 111,
+      "changed": true,
+      "new_captures": 95,
+      "refreshed_records": 0
+    }
+  ]
+}
