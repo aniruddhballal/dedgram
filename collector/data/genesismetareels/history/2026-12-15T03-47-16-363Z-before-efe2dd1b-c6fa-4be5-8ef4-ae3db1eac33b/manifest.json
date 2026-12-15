@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "genesismetareels",
+  "phase": "before",
+  "snapshot_at": "2026-12-15T03:47:16.363Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T02:11:51.088Z",
+  "profile_fetched_at": "2026-12-15T02:10:46.186Z",
+  "item_count": 1,
+  "complete_item_count": 1,
+  "discovery": {
+    "reel": {
+      "count": 212,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T02:11:51.080Z"
+    }
+  }
+}

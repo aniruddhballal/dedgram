@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "aynan_aep",
+  "phase": "before",
+  "snapshot_at": "2026-12-15T02:39:10.547Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-14T09:50:27.888Z",
+  "profile_fetched_at": "2026-12-14T09:49:52.037Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 110,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-14T09:50:27.879Z"
+    }
+  }
+}

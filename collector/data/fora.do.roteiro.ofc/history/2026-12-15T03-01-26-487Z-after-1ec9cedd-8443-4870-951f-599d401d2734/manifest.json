@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "fora.do.roteiro.ofc",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T03:01:26.487Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T03:01:26.466Z",
+  "profile_fetched_at": "2026-12-15T03:00:44.608Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 127,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T03:01:26.459Z"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "username": "bear.7883270",
+  "url": "https://www.instagram.com/bear.7883270/",
+  "current_username": "bear.7883270",
+  "fetched_at": "2026-12-15T02:42:57.677Z",
+  "username_history": [
+    {
+      "username": "bear.7883270",
+      "role": "current username",
+      "first_seen_at": "2026-12-14T07:38:46.087Z"
+    }
+  ],
+  "display_name": null,
+  "bio": "有村架純さんは、俳優としてのキャリアを通じて自分自身を成長させてきました。今、彼女は「自分とは何者なのかという問いに向き合い、自分自身を深く理解しようとしているのでしょうか。",
+  "posts_count": {
+    "value": 421,
+    "raw": "421",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-15T02:42:57.677Z",
+  "followers_count": {
+    "value": 126586,
+    "raw": "126,586",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 5,
+    "raw": "5",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 126000,
+        "raw": "126K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 126586,
+        "raw": "126,586",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 113000,
+        "raw": "113K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 421,
+        "raw": "421",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 421,
+        "raw": "421",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fixe1-4.fna.fbcdn.net/v/t51.82787-19/935358743_18011272418791143_2590802156663809918_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GBdxwDfnjnkmKP0-AH4nQ7fVYPQjbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=lEomr4bb3d8Q7kNvwGmzK9w&_nc_oc=AdrsZoP8psQo2E8KR7HBCD6ESAKAA0f8tFP2Kb6TZbZgwVq_2mIMb_0Gzb8bTyg89xfD3926krth9IjtTuecxZzW&_nc_zt=24&_nc_ht=instagram.fixe1-4.fna&_nc_gid=yvvGLdGxRJs0s_D0E8w5vg&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVloZeVwd4CKDv7-A8onKqRqOED8uGhTgy_0cGKiZsE4A&oe=6B268A03",
+  "date_joined": "November 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "bear.7883270\n421 posts\n126K followers\n5 following\n有村架純さんは、俳優としてのキャリアを通じて自分自身を成長させてきました。今、彼女は「自分とは何者なのかという問いに向き合い、自分自身を深く理解しようとしているのでしょうか。\nFollow",
+    "about_text": "About this account\nbear.7883270\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nIndia\nClose",
+    "description": "113K Followers, 5 Following, 421 Posts - @bear.7883270 on Instagram: \"有村架純さんは、俳優としてのキャリアを通じて自分自身を成長させてきました。今、彼女は「自分とは何者なのかという問いに向き合い、自分自身を深く理解しようとしているのでしょうか。\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "126K followers",
+        "exact_title": "126,586"
+      },
+      "following": {
+        "label": "5 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
+}

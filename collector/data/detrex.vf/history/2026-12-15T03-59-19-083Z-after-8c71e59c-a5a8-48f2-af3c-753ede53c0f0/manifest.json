@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "detrex.vf",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T03:59:19.083Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T03:59:19.065Z",
+  "profile_fetched_at": "2026-12-15T03:58:38.899Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 122,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T03:59:19.055Z"
+    }
+  }
+}

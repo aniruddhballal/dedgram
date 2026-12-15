@@ -1,0 +1,104 @@
+{
+  "username": "lave.zer",
+  "url": "https://www.instagram.com/lave.zer/",
+  "current_username": "lave.zer",
+  "fetched_at": "2026-12-15T03:47:32.924Z",
+  "username_history": [
+    {
+      "username": "lave.zer",
+      "role": "current username",
+      "first_seen_at": "2026-12-14T07:15:21.167Z"
+    }
+  ],
+  "display_name": null,
+  "bio": "公式Instagramでは、ドタバタ追いかけっこのすべてをお届け！ Cartoon Networkでは「まいにちトムとジェリー」を放送中。 さらに『映画トムとジェリー』はデジタル配信中！ブルーレイ・DVDも好評発売中です！",
+  "posts_count": {
+    "value": 206,
+    "raw": "206",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-15T03:47:32.924Z",
+  "followers_count": {
+    "value": 35338,
+    "raw": "35,338",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 35300,
+        "raw": "35.3K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 35338,
+        "raw": "35,338",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 35000,
+        "raw": "35K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 206,
+        "raw": "206",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 206,
+        "raw": "206",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-10.fna.fbcdn.net/v/t51.82787-19/909122842_18113078171185198_6423475652389733954_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GBodMDYusC6mv1lAAEKGD6QSxSRZbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MzYuQzMifQ%3D%3D&_nc_ohc=FJ_irAdQqQwQ7kNvwGbkntM&_nc_oc=AdpMeV9tTwON1AekkCKQO1y51WEOB5k3_oPzjo2fks7eliNOLf37Kh-WoxFRYlNgr0yN1tQJzkAb_zsSLnrYuRP5&_nc_zt=24&_nc_ht=instagram.fblr1-10.fna&_nc_gid=fVJ_bctCrYgcbG3o8pkOaA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX9KgvVwXAZk88meTrvvWgf0PvZRNQmSulJGKoTezvacA&oe=6B267B32",
+  "date_joined": "November 2026",
+  "account_based_in": "Georgia",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "lave.zer\n206 posts\n35.3K followers\n0 following\n公式Instagramでは、ドタバタ追いかけっこのすべてをお届け！ Cartoon Networkでは「まいにちトムとジェリー」を放送中。 さらに『映画トムとジェリー』はデジタル配信中！ブルーレイ・DVDも好評発売中です！\nFollow",
+    "about_text": "About this account\nlave.zer\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nGeorgia\nClose",
+    "description": "35K Followers, 0 Following, 206 Posts - @lave.zer on Instagram: \"公式Instagramでは、ドタバタ追いかけっこのすべてをお届け！ Cartoon Networkでは「まいにちトムとジェリー」を放送中。 さらに『映画トムとジェリー』はデジタル配信中！ブルーレイ・DVDも好評発売中です！\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "35.3K followers",
+        "exact_title": "35,338"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
+}
