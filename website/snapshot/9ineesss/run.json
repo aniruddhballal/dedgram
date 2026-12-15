@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-15T05:52:28.761Z",
-  "updated_at": "2026-12-15T05:53:01.827Z",
+  "started_at": "2026-12-15T13:44:01.656Z",
+  "updated_at": "2026-12-15T13:44:04.641Z",
   "status": "blocked",
   "phase": "profile",
   "scope": [
@@ -8,7 +8,7 @@
     "reel_grid"
   ],
   "current_url": null,
-  "error": "Instagram did not show the profile header.",
+  "error": "Instagram reports this page is unavailable.",
   "deletion_check": {
     "operation": "automated reel availability check",
     "issue_type": "Missing date, likes, comments",
@@ -41,8 +41,8 @@
     "percent": 0,
     "remaining": 1,
     "current_item": null,
-    "detail": "Blocked: Instagram did not show the profile header.",
-    "updated_at": "2026-12-15T05:53:01.827Z"
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-15T13:44:04.641Z"
   },
   "android_import": {
     "imported_at": "2026-11-14T19:45:51.511Z",

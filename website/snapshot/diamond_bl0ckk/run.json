@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-15T05:54:40.459Z",
-  "updated_at": "2026-12-15T05:55:13.116Z",
+  "started_at": "2026-12-15T13:44:36.474Z",
+  "updated_at": "2026-12-15T13:44:39.340Z",
   "status": "blocked",
   "phase": "profile",
   "scope": [
@@ -8,7 +8,7 @@
     "reel_grid"
   ],
   "current_url": null,
-  "error": "Instagram did not show the profile header.",
+  "error": "Instagram reports this page is unavailable.",
   "manual_availability_review": {
     "checked_at": "2026-11-05T17:54:20.269Z",
     "verified_by": "user",
@@ -41,8 +41,8 @@
     "percent": 0,
     "remaining": 1,
     "current_item": null,
-    "detail": "Blocked: Instagram did not show the profile header.",
-    "updated_at": "2026-12-15T05:55:13.116Z"
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-15T13:44:39.340Z"
   },
   "browser_left_open": false
 }

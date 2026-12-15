@@ -2,12 +2,103 @@
   "username": "hammergag",
   "url": "https://www.instagram.com/hammergag/",
   "current_username": "hammergag",
-  "fetched_at": null,
+  "fetched_at": "2026-12-15T14:02:57.068Z",
   "username_history": [
     {
       "username": "hammergag",
       "role": "current username",
       "first_seen_at": "2026-10-18T05:20:23.996Z"
     }
-  ]
+  ],
+  "display_name": "hello 👋🏻",
+  "bio": "Hi welcome to my instagram page",
+  "posts_count": {
+    "value": 1797,
+    "raw": "1,797",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-15T14:02:57.068Z",
+  "followers_count": {
+    "value": 80382,
+    "raw": "80,382",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 80300,
+        "raw": "80.3K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 80382,
+        "raw": "80,382",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 80000,
+        "raw": "80K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 3,
+        "raw": "3",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 1797,
+        "raw": "1,797",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1797,
+        "raw": "1,797",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-10.fna.fbcdn.net/v/t51.82787-19/620913039_17954900670072485_837910108355311302_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GI9hAiWlxmoU48k-AMY2OtrN2qALbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Zuom6TI-i50Q7kNvwFwFbRl&_nc_oc=AdoYPwvJcyKpxmKLwSldAmftXLnw2aiFSp2aR2cgPmEEzWsSvWm-7gMNAEdED6jcD6SjwGb50I-1Z2kvDFqKB9kd&_nc_zt=24&_nc_ht=instagram.fblr1-10.fna&_nc_gid=E7-XXSj0piXiESS9Nj8Ffw&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV87EN6kqN_QnPnem4C53ze4Y9xosZczCSoAVvT-TT3jg&oe=6B27135C",
+  "date_joined": "October 2023",
+  "account_based_in": "Not shared",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "hammergag\nhello 👋🏻\n1,797 posts\n80.3K followers\n0 following\nHi welcome to my instagram page\nFollow\nMessage",
+    "about_text": "About this account\nhammergag\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2023\nAccount based in\nNot shared\nClose",
+    "description": "80K Followers, 3 Following, 1,797 Posts - hello 👋🏻 (@hammergag) on Instagram: \"Hi welcome to my instagram page\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "80.3K followers",
+        "exact_title": "80,382"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
 }

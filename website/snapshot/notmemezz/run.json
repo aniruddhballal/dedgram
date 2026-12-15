@@ -1,24 +1,25 @@
 {
-  "started_at": "2026-11-05T15:11:40.204Z",
-  "updated_at": "2026-11-05T17:24:39.692Z",
+  "started_at": "2026-12-15T13:45:17.689Z",
+  "updated_at": "2026-12-15T13:45:22.448Z",
   "status": "complete",
   "phase": "done",
   "scope": [
-    "reel"
+    "profile",
+    "reel_grid"
   ],
   "current_url": null,
   "error": null,
   "progress": {
-    "task": "item_details",
-    "label": "Reel details",
-    "action": "Opening reel pages and extracting dates, captions, views, likes and comments",
-    "completed": 42,
-    "total": 42,
+    "task": "reel_grid",
+    "label": "Reel URL discovery",
+    "action": "Finding every reel URL in the profile grid",
+    "completed": 1,
+    "total": 1,
     "percent": 100,
     "remaining": 0,
     "current_item": null,
-    "detail": "Analysis complete for all available data: 37 complete reels; 5 manually marked deleted; no reels awaiting review.",
-    "updated_at": "2026-11-05T17:24:39.692Z"
+    "detail": "Stage complete",
+    "updated_at": "2026-12-15T13:45:22.448Z"
   },
   "completion_basis": "All available reel data analyzed; 37 reels complete and 5 reels manually marked deleted by the user.",
   "manual_review": {

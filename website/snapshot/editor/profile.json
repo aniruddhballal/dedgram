@@ -1,7 +1,7 @@
 {
   "username": "editor",
   "url": "https://www.instagram.com/editor/",
-  "fetched_at": "2026-12-15T05:55:24.946Z",
+  "fetched_at": "2026-12-15T13:44:45.395Z",
   "display_name": "editor",
   "bio": null,
   "posts_count": {
@@ -53,7 +53,11 @@
       "conflict": true
     },
     "posts": {
-      "header": null,
+      "header": {
+        "value": 19,
+        "raw": "19",
+        "approximate": false
+      },
       "metadata": {
         "value": 19,
         "raw": "19",
@@ -63,13 +67,13 @@
   },
   "category": "editor",
   "ai_generated_profile": false,
-  "profile_picture_url": "https://scontent.cdninstagram.com/v/t51.2885-19/269591835_709747806661831_7426642526786617779_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GBulERDHbOUJg4UCALMB7bIHvBBnbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NjAuQzMifQ%3D%3D&_nc_ohc=HUs5Aw3dBHwQ7kNvwG5QV5v&_nc_oc=Adp_CCjdSooM6OFXZJoMNKiftMsF45Wpy5_mKxMCIDMYRVgjEIdiI095blbYAimpUZ8LyYHnBaG8hwE909QEZe4_&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW3kRC3nWzhGbGiQ9843NbREPa7w7haZruliD2SRGjQoA&oe=6B26BA17",
+  "profile_picture_url": "https://instagram.fblr1-6.fna.fbcdn.net/v/t51.2885-19/269591835_709747806661831_7426642526786617779_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GBulERDHbOUJg4UCALMB7bIHvBBnbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NjAuQzMifQ%3D%3D&_nc_ohc=HUs5Aw3dBHwQ7kNvwG5Cv5s&_nc_oc=AdpZ-Myg3e5G0wzRGuenQjbSAEHNGoqDc18ZPdPa3UaYIDLUK2Cv7Xl_BDMe9lLFvbwoUIp-IF_RhbgBjAjKOK3z&_nc_zt=24&_nc_ht=instagram.fblr1-6.fna&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXOOD3poz2cZRUmp2cozYdpkjRvYYfCkR-W80_vpTZXaQ&oe=6B272A97",
   "date_joined": "November 2010",
   "account_based_in": "Belgium",
   "former_usernames_count": null,
   "raw": {
-    "header_text": "editor\n6,854 followers\n453 following\neditor",
-    "about_text": "",
+    "header_text": "editor\neditor\n19 posts\n6,854 followers\n453 following\nFollow",
+    "about_text": "About this account\neditor\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2010\nAccount based in\nBelgium\nClose",
     "description": "6,854 Followers, 464 Following, 19 Posts - @editor on Instagram: \"\"",
     "stat_evidence": {
       "posts": {
@@ -86,10 +90,8 @@
       }
     }
   },
-  "issues": [
-    "About this account unavailable"
-  ],
-  "posts_count_observed_at": "2026-12-15T05:55:24.946Z",
+  "issues": [],
+  "posts_count_observed_at": "2026-12-15T13:44:45.395Z",
   "current_username": "editor",
   "username_history": [
     {
