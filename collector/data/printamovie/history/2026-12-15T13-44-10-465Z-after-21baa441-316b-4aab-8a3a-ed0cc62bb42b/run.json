@@ -1,0 +1,43 @@
+{
+  "started_at": "2026-12-15T13:44:07.450Z",
+  "updated_at": "2026-12-15T13:44:10.433Z",
+  "status": "blocked",
+  "phase": "profile",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "current_url": null,
+  "error": "Instagram reports this page is unavailable.",
+  "manual_review": {
+    "operation": "manual reel review",
+    "performed_at": "2026-10-28T11:19:28.691Z",
+    "resolved_items": [
+      {
+        "shortcode": "DewckqaBBJ0",
+        "resolution": "date_completed"
+      },
+      {
+        "shortcode": "DetiSDHBBtb",
+        "resolution": "metrics_completed"
+      },
+      {
+        "shortcode": "DepDEFtB_AY",
+        "resolution": "metrics_completed"
+      }
+    ]
+  },
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-15T13:44:10.433Z"
+  },
+  "browser_left_open": false
+}

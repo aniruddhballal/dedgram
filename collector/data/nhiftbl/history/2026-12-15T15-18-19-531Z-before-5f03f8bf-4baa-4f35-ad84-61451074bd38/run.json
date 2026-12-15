@@ -1,0 +1,33 @@
+{
+  "started_at": "2026-10-28T11:47:05.106Z",
+  "updated_at": "2026-11-05T17:36:32.208Z",
+  "status": "complete",
+  "phase": "done",
+  "scope": [
+    "reel"
+  ],
+  "current_url": null,
+  "error": null,
+  "progress": {
+    "task": "item_details",
+    "label": "Reel details",
+    "action": "Opening reel pages and extracting dates, captions, views, likes and comments",
+    "completed": 29,
+    "total": 29,
+    "percent": 100,
+    "remaining": 0,
+    "current_item": null,
+    "detail": "2 reel dates recovered from saved evidence. 0 reels still need analysis or review.",
+    "updated_at": "2026-11-05T17:36:32.208Z"
+  },
+  "completion_basis": "All available reel data analyzed; missing dates recovered from saved evidence.",
+  "metadata_date_recovery": {
+    "updated_at": "2026-11-05T17:36:32.208Z",
+    "recovered_reels": [
+      "DVgIcUODMtK",
+      "DVfnRgPDLSj"
+    ],
+    "newly_complete_reels": 2,
+    "network_requests": 0
+  }
+}

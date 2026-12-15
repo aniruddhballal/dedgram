@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "printamovie",
+  "phase": "before",
+  "snapshot_at": "2026-12-15T13:10:20.951Z",
+  "run_status": "blocked",
+  "run_updated_at": "2026-12-15T05:53:37.237Z",
+  "profile_fetched_at": "2026-10-23T14:38:36.931Z",
+  "item_count": 98,
+  "complete_item_count": 98,
+  "discovery": {
+    "reel": {
+      "count": 98,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-10-23T14:39:09.437Z"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "username": "reposted",
+  "url": "https://www.instagram.com/reposted/",
+  "fetched_at": "2026-12-15T13:43:13.379Z",
+  "display_name": "Reposted",
+  "bio": "Get your content reposted @clippingculture",
+  "posts_count": {
+    "value": 11,
+    "raw": "11",
+    "approximate": false
+  },
+  "followers_count": {
+    "value": 79,
+    "raw": "79",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 79,
+        "raw": "79",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 79,
+        "raw": "79",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 79,
+        "raw": "79",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 11,
+        "raw": "11",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 11,
+        "raw": "11",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-10.fna.fbcdn.net/v/t51.82787-19/582300162_17843319219617510_3546338302582516684_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GAIytSLm-rJ-Z2Q-AMzryprlHzcxbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDEwLkMzIn0%3D&_nc_ohc=LiyYJZlNKyUQ7kNvwHzq4q7&_nc_oc=Ado3awZbYaFyMF09DE1mNpOLIbKKXqfgF6OXKZPbPEDu4R6uCe51hXvHsoPOH68Y-_Uh87SGmxSCqyUI6ZGrWeDf&_nc_zt=24&_nc_ht=instagram.fblr1-10.fna&_nc_gid=vVTQpRa70JeG8KFVXDXxlA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVmeP0n1Qt2Ir2IZ5TgLMibycxUw1-QpEbba8n0ZHC5ew&oe=6B271CBE",
+  "date_joined": "November 2025",
+  "account_based_in": "Not shared",
+  "former_usernames_count": {
+    "value": 28,
+    "raw": "28",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "reposted\nReposted\n11 posts\n79 followers\n1 following\nGet your content reposted @clippingculture\nFollow",
+    "about_text": "About this account\nreposted\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2025\nAccount based in\nNot shared\nFormer usernames\n28\nClose",
+    "description": "79 Followers, 1 Following, 11 Posts - Reposted (@reposted) on Instagram: \"Get your content reposted @clippingculture\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "79 followers",
+        "exact_title": "79"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "posts_count_observed_at": "2026-12-15T13:43:13.379Z",
+  "current_username": "reposted",
+  "username_history": [
+    {
+      "username": "reposted",
+      "role": "current username",
+      "first_seen_at": "2026-10-23T14:24:35.968Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

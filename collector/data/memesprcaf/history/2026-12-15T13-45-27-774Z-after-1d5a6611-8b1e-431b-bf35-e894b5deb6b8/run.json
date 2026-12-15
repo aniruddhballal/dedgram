@@ -1,0 +1,61 @@
+{
+  "started_at": "2026-12-15T13:45:24.803Z",
+  "updated_at": "2026-12-15T13:45:27.558Z",
+  "status": "blocked",
+  "phase": "profile",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "current_url": null,
+  "error": "Instagram reports this page is unavailable.",
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-15T13:45:27.558Z"
+  },
+  "deletion_check": {
+    "operation": "automated reel availability check",
+    "issue_type": "Missing date, likes, comments",
+    "started_at": "2026-10-29T02:22:39.804Z",
+    "completed_at": "2026-10-29T02:23:18.184Z",
+    "counts": {
+      "deleted": 0,
+      "exists": 7,
+      "check_failed": 1
+    }
+  },
+  "manual_review": {
+    "operation": "manual reel review",
+    "performed_at": "2026-10-29T02:27:40.849Z",
+    "source": "manual user review",
+    "resolved_items": [
+      {
+        "shortcode": "Dd2L0NtPH4L",
+        "resolution": "age_restricted",
+        "reason": "Instagram displayed age-restricted content; viewing requires viewers to be 25 or older. Full reel details should be retried after the rate limit clears."
+      }
+    ]
+  },
+  "metadata_date_recovery": {
+    "updated_at": "2026-11-05T17:36:32.208Z",
+    "recovered_reels": [
+      "Dd2L0NtPH4L"
+    ],
+    "newly_complete_reels": 0,
+    "network_requests": 0
+  },
+  "android_import": {
+    "imported_at": "2026-11-14T19:45:51.511Z",
+    "source_batch": "data/imports/android/2026-11-14T19-45-51-511Z",
+    "updated_reels": 1
+  },
+  "browser_left_open": false
+}

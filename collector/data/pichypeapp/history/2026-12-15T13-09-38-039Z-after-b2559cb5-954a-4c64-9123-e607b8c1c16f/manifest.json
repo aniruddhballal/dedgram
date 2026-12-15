@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "pichypeapp",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T13:09:38.039Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T13:09:38.009Z",
+  "profile_fetched_at": "2026-12-15T13:09:07.083Z",
+  "item_count": 75,
+  "complete_item_count": 74,
+  "discovery": {
+    "reel": {
+      "count": 82,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T13:09:37.994Z"
+    }
+  }
+}

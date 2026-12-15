@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "username": "not.your.ordinary.nga",
+  "phase": "before",
+  "snapshot_at": "2026-12-15T13:08:12.891Z",
+  "run_status": "blocked",
+  "run_updated_at": "2026-12-15T06:15:18.784Z",
+  "profile_fetched_at": "2026-12-15T05:16:31.001Z",
+  "item_count": 1106,
+  "complete_item_count": 0,
+  "discovery": {
+    "post": {
+      "count": 12,
+      "complete": false,
+      "error": "Windows EPERM prevented saving the post grid scan before it finished.",
+      "attempted_at": "2026-10-23T14:11:12.372Z"
+    },
+    "reel": {
+      "count": 0,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T05:17:00.540Z"
+    }
+  }
+}

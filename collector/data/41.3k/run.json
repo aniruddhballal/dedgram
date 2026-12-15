@@ -1,9 +1,10 @@
 {
-  "started_at": "2026-11-01T12:34:10.981Z",
-  "updated_at": "2026-11-01T12:35:17.489Z",
-  "status": "partial",
+  "started_at": "2026-12-15T15:16:12.610Z",
+  "updated_at": "2026-12-15T15:16:25.400Z",
+  "status": "complete",
   "phase": "done",
   "scope": [
+    "profile",
     "reel_grid"
   ],
   "current_url": null,
@@ -13,7 +14,7 @@
     "reason": "Manual review: @41.3k was marked as a false profile report and should not be treated as a confirmed account in the collection.",
     "username_is_syntactically_valid": true
   },
-  "error": "reel grid: Grid made no progress for 60 seconds at scroll 13/963 with 0 reel links.",
+  "error": null,
   "progress": {
     "task": "reel_grid",
     "label": "Reel URL discovery",
@@ -23,7 +24,7 @@
     "percent": 100,
     "remaining": 0,
     "current_item": null,
-    "detail": "Stage finished with review required",
-    "updated_at": "2026-11-01T12:35:17.489Z"
+    "detail": "Stage complete",
+    "updated_at": "2026-12-15T15:16:25.400Z"
   }
 }

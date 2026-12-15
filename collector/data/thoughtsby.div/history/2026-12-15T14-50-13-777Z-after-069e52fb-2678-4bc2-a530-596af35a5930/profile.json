@@ -1,0 +1,104 @@
+{
+  "username": "thoughtsby.div",
+  "url": "https://www.instagram.com/thoughtsby.div/",
+  "fetched_at": "2026-12-15T14:44:50.866Z",
+  "display_name": "🦢 its/o/ver",
+  "bio": "📧thoughtsby.div@gmail.com\napple.co/4zFFQA1",
+  "posts_count": {
+    "value": 1614,
+    "raw": "1,614",
+    "approximate": false
+  },
+  "followers_count": {
+    "value": 174230,
+    "raw": "174,230",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 10,
+    "raw": "10",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 174000,
+        "raw": "174K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 174230,
+        "raw": "174,230",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 174000,
+        "raw": "174K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 10,
+        "raw": "10",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 12,
+        "raw": "12",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 1614,
+        "raw": "1,614",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1614,
+        "raw": "1,614",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-10.fna.fbcdn.net/v/t51.82787-19/788384241_17930056602390232_8992780461887221057_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GPHJ-S7YjpaeSrM-AEFt3C0vxsx8bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NjIuQzMifQ%3D%3D&_nc_ohc=mldzc_fJJRAQ7kNvwEojKOo&_nc_oc=AdpCwpqNFnGi3xEd7LfnN8523vn8lQX0aHd39FmMUQViRcL93wl1REf_wjCSXxao5umwUgXfntbCO_3tCo5VGgaj&_nc_zt=24&_nc_ht=instagram.fblr1-10.fna&_nc_gid=rYWUw-NAwN0xwwBcNRZtTg&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX3VLl_l3_-R2GMHjXrk8pLFY1yph3HrCAjBNrPowMYAg&oe=6B27141B",
+  "date_joined": "January 2025",
+  "account_based_in": "Not shared",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "thoughtsby.div\n🦢\nits/o/ver\n1,614 posts\n174K followers\n10 following\n📧thoughtsby.div@gmail.com\napple.co/4zFFQA1\nFollow\nMessage\n🦢",
+    "about_text": "About this account\nthoughtsby.div\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nJanuary 2025\nAccount based in\nNot shared\nClose",
+    "description": "174K Followers, 12 Following, 1,614 Posts - 🦢 (@thoughtsby.div) on Instagram: \"📧thoughtsby.div@gmail.com\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "174K followers",
+        "exact_title": "174,230"
+      },
+      "following": {
+        "label": "10 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "posts_count_observed_at": "2026-12-15T14:44:50.866Z",
+  "current_username": "thoughtsby.div",
+  "username_history": [
+    {
+      "username": "thoughtsby.div",
+      "role": "current username",
+      "first_seen_at": "2026-10-24T07:12:44.930Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

@@ -1,0 +1,104 @@
+{
+  "username": "kanyeglazerwest",
+  "url": "https://www.instagram.com/kanyeglazerwest/",
+  "fetched_at": "2026-12-15T13:44:52.347Z",
+  "display_name": "kanyeglazerwest",
+  "bio": "Hi",
+  "posts_count": {
+    "value": 733,
+    "raw": "733",
+    "approximate": false
+  },
+  "followers_count": {
+    "value": 66325,
+    "raw": "66,325",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 496,
+    "raw": "496",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 66300,
+        "raw": "66.3K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 66325,
+        "raw": "66,325",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 66000,
+        "raw": "66K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 496,
+        "raw": "496",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 586,
+        "raw": "586",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 733,
+        "raw": "733",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 733,
+        "raw": "733",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-7.fna.fbcdn.net/v/t51.82787-19/946664176_17932325499428270_5909655994624455096_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GPDybDiu3WPjWrU-ALgxWQDRUANSbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=5VXFvCELA1MQ7kNvwFwmyAe&_nc_oc=AdpQkXjnDZX0gg2rqQ23jebqFs0yJcvjY2PNCmeXYZU1cFDyWnMYfqv5jRneuEhWa619PUhNiLjZ97T5xnQLPAAI&_nc_zt=24&_nc_ht=instagram.fblr1-7.fna&_nc_gid=q6QQVZWWmhBwo-P1J1rcwA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUKwp6-vFsK07eANh1mSAuR94GOv4SBEv6taw1J6y663Q&oe=6B271085",
+  "date_joined": "March 2025",
+  "account_based_in": "United States",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "kanyeglazerwest\nkanyeglazerwest\n733 posts\n66.3K followers\n496 following\nHi\nFollow\nMessage\nCREDITS\nPROMO",
+    "about_text": "About this account\nkanyeglazerwest\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nMarch 2025\nAccount based in\nUnited States\nAccounts with shared followers\n1\nClose",
+    "description": "66K Followers, 586 Following, 733 Posts - @kanyeglazerwest on Instagram: \"Hi\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "66.3K followers",
+        "exact_title": "66,325"
+      },
+      "following": {
+        "label": "496 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "posts_count_observed_at": "2026-12-15T13:44:52.347Z",
+  "current_username": "kanyeglazerwest",
+  "username_history": [
+    {
+      "username": "kanyeglazerwest",
+      "role": "current username",
+      "first_seen_at": "2026-10-24T06:55:00.235Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-12-15T14:23:52.245Z",
+  "updated_at": "2026-12-15T14:23:54.638Z",
+  "status": "blocked",
+  "phase": "profile",
+  "error": "Instagram reports this page is unavailable.",
+  "current_url": null,
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-15T14:23:54.638Z"
+  },
+  "browser_left_open": false
+}

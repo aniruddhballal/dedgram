@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "pichypeapp",
+  "phase": "before",
+  "snapshot_at": "2026-12-15T13:09:02.420Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-15T05:52:18.029Z",
+  "profile_fetched_at": "2026-12-15T05:52:14.868Z",
+  "item_count": 75,
+  "complete_item_count": 74,
+  "discovery": {
+    "reel": {
+      "count": 83,
+      "complete": false,
+      "error": "The logged out preview showed a limited grid. Sign in to discover the full list.",
+      "attempted_at": "2026-12-15T05:52:18.016Z"
+    }
+  }
+}

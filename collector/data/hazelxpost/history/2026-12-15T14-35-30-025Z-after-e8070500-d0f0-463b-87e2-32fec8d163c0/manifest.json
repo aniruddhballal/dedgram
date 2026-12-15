@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "hazelxpost",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T14:35:30.025Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T14:35:30.006Z",
+  "profile_fetched_at": "2026-12-15T14:35:19.034Z",
+  "item_count": 23,
+  "complete_item_count": 23,
+  "discovery": {
+    "reel": {
+      "count": 23,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T14:35:29.997Z"
+    }
+  }
+}

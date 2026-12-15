@@ -1,0 +1,108 @@
+{
+  "username": "nhiftbl",
+  "url": "https://www.instagram.com/nhiftbl/",
+  "fetched_at": "2026-12-15T15:18:23.587Z",
+  "display_name": "￴NHI",
+  "bio": "𝙉𝙊𝙒 𝙄 𝘼𝙈 𝘽𝘼𝘾𝙆 🔥",
+  "posts_count": {
+    "value": 30,
+    "raw": "30",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-15T15:18:23.587Z",
+  "followers_count": {
+    "value": 1982,
+    "raw": "1,982",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 6,
+    "raw": "6",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 1982,
+        "raw": "1,982",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 1982,
+        "raw": "1,982",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1984,
+        "raw": "1,984",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 6,
+        "raw": "6",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 10,
+        "raw": "10",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 30,
+        "raw": "30",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 30,
+        "raw": "30",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Editor",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-4.fna.fbcdn.net/v/t51.82787-19/818583972_17896948443607629_2365858688141727140_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKSZyjBNcosGLpU-AKSVdSfxN9UgbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=EY9nHJg2c7IQ7kNvwGY20xt&_nc_oc=AdqCFE6iwpi5zZ47YrSVgCzMTbq068F_H9ySNbW07mbgGkJF2yUY3ZrnUvHgPlbS35-aaHz4_vwtQ1jXg2mF1U2L&_nc_zt=24&_nc_ht=instagram.fblr1-4.fna&_nc_gid=FygDy__eG-e-moH5EjiqQQ&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVMGqQQ1RaSs6tgpT9hDlcio1ackUTNXDzxLq8KSuk-JA&oe=6B2747A1",
+  "date_joined": "November 2025",
+  "account_based_in": "Pakistan",
+  "former_usernames_count": {
+    "value": 2,
+    "raw": "2",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "nhiftbl\n￴NHI\n30 posts\n1,982 followers\n6 following\nEditor\n𝙉𝙊𝙒 𝙄 𝘼𝙈 𝘽𝘼𝘾𝙆 🔥\nFollow\nMessage",
+    "about_text": "About this account\nnhiftbl\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2025\nAccount based in\nPakistan\nFormer usernames\n2\nClose",
+    "description": "1,984 Followers, 10 Following, 30 Posts - ￴NHI (@nhiftbl) on Instagram: \"𝙉𝙊𝙒 𝙄 𝘼𝙈 𝘽𝘼𝘾𝙆 🔥\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "1,982 followers",
+        "exact_title": "1,982"
+      },
+      "following": {
+        "label": "6 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "nhiftbl",
+  "username_history": [
+    {
+      "username": "nhiftbl",
+      "role": "current username",
+      "first_seen_at": "2026-10-28T09:01:27.691Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

@@ -1,0 +1,108 @@
+{
+  "username": "reelrestock",
+  "url": "https://www.instagram.com/reelrestock/",
+  "fetched_at": "2026-12-15T14:31:40.531Z",
+  "display_name": null,
+  "bio": "Grocery Store\nRestocking daily reels for your entertainment",
+  "posts_count": {
+    "value": 1064,
+    "raw": "1,064",
+    "approximate": false
+  },
+  "followers_count": {
+    "value": 175231,
+    "raw": "175,231",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 175000,
+        "raw": "175K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 175231,
+        "raw": "175,231",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 175000,
+        "raw": "175K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 26,
+        "raw": "26",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 1064,
+        "raw": "1,064",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1064,
+        "raw": "1,064",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-10.fna.fbcdn.net/v/t51.82787-19/810421347_18392557012204817_4038213315978544041_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GGMMTjARPTnj7ldBAKlDJ5KdnQo4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=ZVa5XfVXUDIQ7kNvwHT0a8k&_nc_oc=AdqYx64kWqlZcXNhGzf11PYWBZrVBB3wkn65AVmHq1Rbl61DKGdci6x-IA-9LDEHXBhZno4V2-vhmIMjLgIwrJoc&_nc_zt=24&_nc_ht=instagram.fblr1-10.fna&_nc_gid=_G8lxwCoUbEusaQ1xZsvfg&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU1ALXNIV1RNJWpkzunNEz1VZVAmfL0huFbJtJgMj5qhA&oe=6B270943",
+  "date_joined": "September 2017",
+  "account_based_in": "United Kingdom",
+  "former_usernames_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "reelrestock\n1,064 posts\n175K followers\n0 following\nGrocery Store\nRestocking daily reels for your entertainment\nFollow\nMessage",
+    "about_text": "About this account\nreelrestock\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nSeptember 2017\nAccount based in\nUnited Kingdom\nFormer usernames\n1\nClose",
+    "description": "175K Followers, 26 Following, 1,064 Posts - @reelrestock on Instagram: \"Restocking daily reels for your entertainment\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "175K followers",
+        "exact_title": "175,231"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "posts_count_observed_at": "2026-12-15T14:31:40.531Z",
+  "current_username": "reelrestock",
+  "username_history": [
+    {
+      "username": "reelrestock",
+      "role": "current username",
+      "first_seen_at": "2026-10-23T17:15:47.293Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

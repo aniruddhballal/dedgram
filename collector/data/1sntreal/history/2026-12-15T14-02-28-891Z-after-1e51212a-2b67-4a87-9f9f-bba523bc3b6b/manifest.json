@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "1sntreal",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T14:02:28.891Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T14:02:28.852Z",
+  "profile_fetched_at": "2026-12-15T14:00:03.398Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 474,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T14:02:28.841Z"
+    }
+  }
+}

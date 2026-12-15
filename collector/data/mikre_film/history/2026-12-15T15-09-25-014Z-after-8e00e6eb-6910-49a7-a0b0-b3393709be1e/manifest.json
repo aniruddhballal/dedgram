@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "mikre_film",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T15:09:25.014Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T15:09:25.002Z",
+  "profile_fetched_at": "2026-12-15T15:09:16.775Z",
+  "item_count": 8,
+  "complete_item_count": 8,
+  "discovery": {
+    "reel": {
+      "count": 12,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T15:09:24.995Z"
+    }
+  }
+}

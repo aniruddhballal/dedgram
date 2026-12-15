@@ -1,0 +1,104 @@
+{
+  "username": "not.your.ordinary.nga",
+  "url": "https://www.instagram.com/not.your.ordinary.nga/",
+  "fetched_at": "2026-12-15T13:08:17.682Z",
+  "display_name": null,
+  "bio": "I may just be a guy but I am @not.your.ordinary.nga",
+  "posts_count": {
+    "value": 2037,
+    "raw": "2,037",
+    "approximate": false
+  },
+  "followers_count": {
+    "value": 62291,
+    "raw": "62,291",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 8,
+    "raw": "8",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 62200,
+        "raw": "62.2K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 62291,
+        "raw": "62,291",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 62000,
+        "raw": "62K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 8,
+        "raw": "8",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 8,
+        "raw": "8",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 2037,
+        "raw": "2,037",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 2037,
+        "raw": "2,037",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Digital creator",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-10.fna.fbcdn.net/v/t51.82787-19/798291195_18104132056986512_7736592971246079045_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GPv0lC_QMzm4nFFAAEUM6C5R5l1rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MzQuQzMifQ%3D%3D&_nc_ohc=RxoOAWIWlbUQ7kNvwFzkSPA&_nc_oc=AdphuhNQXqvCQypPcWK9t6qhp5YIUypsiUv-dpqngDTS48A2Hw7XxtXOfAEEEKloSNBf-5KLbuFfjY9GK5Qu26X0&_nc_zt=24&_nc_ht=instagram.fblr1-10.fna&_nc_gid=oyjedCFJm6MVTgcaui1fLg&_nc_ss=7f3a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUDfNjuu6fG7X2BPz30xNuE-wGiUnXJ-w_IJRIjR-db4w&oe=6B26F6E1",
+  "date_joined": "September 2026",
+  "account_based_in": "Not shared",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "not.your.ordinary.nga\n2,037 posts\n62.2K followers\n8 following\nDigital creator\nI may just be a guy but I am @not.your.ordinary.nga\nFollow\nMessage",
+    "about_text": "About this account\nnot.your.ordinary.nga\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nSeptember 2026\nAccount based in\nNot shared\nClose",
+    "description": "62K Followers, 8 Following, 2,037 Posts - @not.your.ordinary.nga on Instagram: \"I may just be a guy but I am @not.your.ordinary.nga\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "62.2K followers",
+        "exact_title": "62,291"
+      },
+      "following": {
+        "label": "8 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "posts_count_observed_at": "2026-12-15T13:08:17.682Z",
+  "current_username": "not.your.ordinary.nga",
+  "username_history": [
+    {
+      "username": "not.your.ordinary.nga",
+      "role": "current username",
+      "first_seen_at": "2026-10-23T14:16:21.989Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

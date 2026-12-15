@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-11-05T15:06:14.282Z",
+  "updated_at": "2026-11-05T17:19:34.461Z",
+  "status": "complete",
+  "phase": "done",
+  "scope": [
+    "reel"
+  ],
+  "current_url": null,
+  "error": null,
+  "progress": {
+    "task": "item_details",
+    "label": "Reel details",
+    "action": "Opening reel pages and extracting dates, captions, views, likes and comments",
+    "completed": 40,
+    "total": 40,
+    "percent": 100,
+    "remaining": 0,
+    "current_item": null,
+    "detail": "Analysis complete for all available data: 32 complete reels; 8 manually confirmed deleted; no reels awaiting review.",
+    "updated_at": "2026-11-05T17:19:34.461Z"
+  },
+  "completion_basis": "All available reel data analyzed; 32 reels complete and 8 reels manually confirmed deleted by the user.",
+  "manual_review": {
+    "completed_at": "2026-11-05T17:19:34.461Z",
+    "verified_by": "user",
+    "deleted_reels": [
+      "Dd7wsSXOAGV",
+      "DddWq12OAiW",
+      "DddVvOKuTzD",
+      "DcxSZaXMh1c",
+      "Dcv988iOEoC",
+      "DcTlnZzOuw8",
+      "DcTd4mSxRLz",
+      "DcRTKAnMUz_"
+    ],
+    "remaining_review_reels": 0
+  }
+}

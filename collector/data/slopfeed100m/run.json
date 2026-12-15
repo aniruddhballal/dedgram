@@ -1,9 +1,10 @@
 {
-  "started_at": "2026-11-01T12:31:57.100Z",
-  "updated_at": "2026-11-01T12:33:03.289Z",
+  "started_at": "2026-12-15T15:22:02.264Z",
+  "updated_at": "2026-12-15T15:22:14.966Z",
   "status": "complete",
   "phase": "done",
   "scope": [
+    "profile",
     "reel_grid"
   ],
   "current_url": null,
@@ -17,7 +18,7 @@
     "percent": 100,
     "remaining": 0,
     "current_item": null,
-    "detail": "Stage complete — user verified zero reels",
-    "updated_at": "2026-11-01T12:33:03.289Z"
+    "detail": "Stage complete",
+    "updated_at": "2026-12-15T15:22:14.966Z"
   }
 }

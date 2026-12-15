@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "nhiftbl",
+  "phase": "before",
+  "snapshot_at": "2026-12-15T15:18:19.531Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-11-05T17:36:32.208Z",
+  "profile_fetched_at": "2026-10-28T09:01:27.694Z",
+  "item_count": 29,
+  "complete_item_count": 29,
+  "discovery": {
+    "reel": {
+      "count": 29,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-10-28T09:42:11.623Z"
+    }
+  }
+}

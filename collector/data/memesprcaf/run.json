@@ -1,20 +1,25 @@
 {
-  "started_at": "2026-10-28T11:24:58.024Z",
-  "updated_at": "2026-11-14T19:45:51.511Z",
-  "status": "partial",
-  "phase": "done",
+  "started_at": "2026-12-15T13:45:24.803Z",
+  "updated_at": "2026-12-15T13:45:27.558Z",
+  "status": "blocked",
+  "phase": "profile",
   "scope": [
-    "reel"
+    "profile",
+    "reel_grid"
   ],
   "current_url": null,
-  "error": null,
+  "error": "Instagram reports this page is unavailable.",
   "progress": {
-    "task": "android_import",
-    "label": "Import Android reel captures",
-    "completed": 1,
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
     "total": 1,
-    "detail": "Phone captures imported; unresolved saved reels remain",
-    "updated_at": "2026-11-14T19:45:51.511Z"
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-15T13:45:27.558Z"
   },
   "deletion_check": {
     "operation": "automated reel availability check",
@@ -51,5 +56,6 @@
     "imported_at": "2026-11-14T19:45:51.511Z",
     "source_batch": "data/imports/android/2026-11-14T19-45-51-511Z",
     "updated_reels": 1
-  }
+  },
+  "browser_left_open": false
 }

@@ -1,0 +1,32 @@
+{
+  "started_at": "2026-12-15T14:16:06.413Z",
+  "updated_at": "2026-12-15T14:16:08.890Z",
+  "status": "blocked",
+  "phase": "profile",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "current_url": null,
+  "account_status": "age_restricted",
+  "minimum_age": 25,
+  "age_restriction": {
+    "after_classified_at": "2026-10-18T00:36:19.004Z",
+    "before_initial_blocked_or_failed_at": "2026-10-22T16:21:54.359Z",
+    "exact_timestamp_known": false
+  },
+  "error": "Instagram reports this page is unavailable.",
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-15T14:16:08.890Z"
+  },
+  "browser_left_open": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "reelrestock",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T14:31:47.343Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T14:31:47.333Z",
+  "profile_fetched_at": "2026-12-15T14:31:40.531Z",
+  "item_count": 5,
+  "complete_item_count": 5,
+  "discovery": {
+    "reel": {
+      "count": 5,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T14:31:47.326Z"
+    }
+  }
+}

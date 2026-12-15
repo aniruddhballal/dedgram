@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "reellbuddy",
+  "phase": "before",
+  "snapshot_at": "2026-12-15T14:09:23.136Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-10-23T15:28:39.170Z",
+  "profile_fetched_at": "2026-10-23T15:25:56.932Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 534,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-10-23T15:28:39.165Z"
+    }
+  }
+}

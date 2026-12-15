@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "reposted",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T13:43:13.410Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T13:43:13.393Z",
+  "profile_fetched_at": "2026-12-15T13:43:13.379Z",
+  "item_count": 11,
+  "complete_item_count": 11,
+  "discovery": {
+    "reel": {
+      "count": 11,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T05:21:05.189Z"
+    }
+  }
+}

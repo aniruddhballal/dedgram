@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "woe_almighty",
+  "phase": "before",
+  "snapshot_at": "2026-12-15T15:04:39.928Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-10-24T06:49:10.813Z",
+  "profile_fetched_at": "2026-10-24T06:45:53.047Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 662,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-10-24T06:49:10.804Z"
+    }
+  }
+}

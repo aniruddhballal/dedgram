@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "hulksmash.exe",
+  "phase": "before",
+  "snapshot_at": "2026-12-15T13:10:29.678Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-15T05:54:27.434Z",
+  "profile_fetched_at": "2026-12-15T05:54:23.463Z",
+  "item_count": 44,
+  "complete_item_count": 44,
+  "discovery": {
+    "reel": {
+      "count": 45,
+      "complete": false,
+      "error": "The logged out preview showed a limited grid. Sign in to discover the full list.",
+      "attempted_at": "2026-12-15T05:54:27.419Z"
+    }
+  }
+}

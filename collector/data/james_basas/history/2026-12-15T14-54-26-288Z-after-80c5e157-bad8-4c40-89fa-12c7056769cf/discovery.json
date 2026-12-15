@@ -1,0 +1,35 @@
+{
+  "reel": {
+    "items": [
+      {
+        "kind": "reel",
+        "shortcode": "DeRdDviM5Dn",
+        "url": "https://www.instagram.com/reel/DeRdDviM5Dn/",
+        "grid_views_raw": "4.8M",
+        "grid_views_issue": null,
+        "grid_engagement": {
+          "likes": {
+            "value": 216000,
+            "raw": "216K",
+            "approximate": true,
+            "source": "profile_grid",
+            "observed_at": "2026-12-15T14:54:21.941Z"
+          },
+          "comments": {
+            "value": 2417,
+            "raw": "2,417",
+            "approximate": false,
+            "source": "profile_grid",
+            "observed_at": "2026-12-15T14:54:21.941Z"
+          }
+        }
+      }
+    ],
+    "complete": true,
+    "error": "",
+    "attempted_at": "2026-12-15T14:54:26.274Z",
+    "engagement_scan_complete": true,
+    "engagement_scan_version": 2,
+    "engagement_scan_error": null
+  }
+}

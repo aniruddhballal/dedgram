@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "hezciv",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T13:36:38.864Z",
+  "run_status": "blocked",
+  "run_updated_at": "2026-12-15T13:36:38.855Z",
+  "profile_fetched_at": "2026-10-23T15:05:04.642Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 69,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-10-23T15:05:28.030Z"
+    }
+  }
+}

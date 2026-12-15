@@ -1,0 +1,33 @@
+{
+  "started_at": "2026-12-15T14:22:12.226Z",
+  "updated_at": "2026-12-15T14:22:33.478Z",
+  "status": "complete",
+  "phase": "done",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "current_url": null,
+  "error": null,
+  "progress": {
+    "task": "reel_grid",
+    "label": "Reel URL discovery",
+    "action": "Finding every reel URL in the profile grid",
+    "completed": 1,
+    "total": 1,
+    "percent": 100,
+    "remaining": 0,
+    "current_item": null,
+    "detail": "Stage complete",
+    "updated_at": "2026-12-15T14:22:33.478Z"
+  },
+  "metadata_date_recovery": {
+    "updated_at": "2026-11-05T17:36:32.208Z",
+    "recovered_reels": [
+      "DbyGzDLBb8M"
+    ],
+    "newly_complete_reels": 0,
+    "network_requests": 0
+  },
+  "browser_left_open": true
+}

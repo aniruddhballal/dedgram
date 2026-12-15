@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "micro.siss",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T15:16:57.803Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T15:16:57.779Z",
+  "profile_fetched_at": "2026-12-15T15:16:33.543Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 70,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T15:16:57.770Z"
+    }
+  }
+}

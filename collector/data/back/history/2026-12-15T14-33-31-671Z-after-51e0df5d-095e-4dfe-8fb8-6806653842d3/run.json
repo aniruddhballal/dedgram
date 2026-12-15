@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-12-15T14:33:28.865Z",
+  "updated_at": "2026-12-15T14:33:31.658Z",
+  "status": "blocked",
+  "phase": "profile",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "current_url": null,
+  "account_status": "false_identification",
+  "false_identification": {
+    "identified_at": "2026-10-18T12:09:42.962Z",
+    "reason": "Manual review: the Android extractor may have captured the generic UI label 'back'; no successful profile snapshot confirms this as an Instagram username.",
+    "username_is_syntactically_valid": true
+  },
+  "error": "Instagram reports this page is unavailable.",
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-15T14:33:31.658Z"
+  },
+  "browser_left_open": false
+}

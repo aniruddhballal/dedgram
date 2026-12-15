@@ -1,0 +1,104 @@
+{
+  "username": "editor",
+  "url": "https://www.instagram.com/editor/",
+  "fetched_at": "2026-12-15T13:16:37.247Z",
+  "display_name": "editor",
+  "bio": null,
+  "posts_count": {
+    "value": 19,
+    "raw": "19",
+    "approximate": false
+  },
+  "followers_count": {
+    "value": 6854,
+    "raw": "6,854",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 453,
+    "raw": "453",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 6854,
+        "raw": "6,854",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 6854,
+        "raw": "6,854",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 6854,
+        "raw": "6,854",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 453,
+        "raw": "453",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 464,
+        "raw": "464",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 19,
+        "raw": "19",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 19,
+        "raw": "19",
+        "approximate": false
+      }
+    }
+  },
+  "category": "editor",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-6.fna.fbcdn.net/v/t51.2885-19/269591835_709747806661831_7426642526786617779_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GBulERDHbOUJg4UCALMB7bIHvBBnbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NjAuQzMifQ%3D%3D&_nc_ohc=HUs5Aw3dBHwQ7kNvwHxjyrR&_nc_oc=Adpf0Vmks2xtGv0Het3twpueE1nOXcs7ZTM2YHioJHdZ3eaSn0D6M3aPXuZaDD2ubRIuqJAmomq7gKrT1aJrQmrS&_nc_zt=24&_nc_ht=instagram.fblr1-6.fna&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUGinT-_z3ls7QDYWqzq__HvQ-_mxrGYk0TU4yagZsdsg&oe=6B272A97",
+  "date_joined": "November 2010",
+  "account_based_in": "Belgium",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "editor\neditor\n19 posts\n6,854 followers\n453 following\nFollow",
+    "about_text": "About this account\neditor\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2010\nAccount based in\nBelgium\nClose",
+    "description": "6,854 Followers, 464 Following, 19 Posts - @editor on Instagram: \"\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "6,854 followers",
+        "exact_title": "6,854"
+      },
+      "following": {
+        "label": "453 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "posts_count_observed_at": "2026-12-15T13:16:37.247Z",
+  "current_username": "editor",
+  "username_history": [
+    {
+      "username": "editor",
+      "role": "current username",
+      "first_seen_at": "2026-10-23T14:44:59.503Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

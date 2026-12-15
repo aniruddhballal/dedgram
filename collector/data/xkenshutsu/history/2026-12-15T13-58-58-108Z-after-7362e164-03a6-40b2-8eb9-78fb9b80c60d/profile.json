@@ -1,0 +1,104 @@
+{
+  "username": "xkenshutsu",
+  "url": "https://www.instagram.com/xkenshutsu/",
+  "fetched_at": "2026-12-15T13:49:42.186Z",
+  "display_name": null,
+  "bio": "Average meme page",
+  "posts_count": {
+    "value": 478,
+    "raw": "478",
+    "approximate": false
+  },
+  "followers_count": {
+    "value": 82225,
+    "raw": "82,225",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 7,
+    "raw": "7",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 82200,
+        "raw": "82.2K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 82225,
+        "raw": "82,225",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 82000,
+        "raw": "82K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 7,
+        "raw": "7",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 11,
+        "raw": "11",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 478,
+        "raw": "478",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 478,
+        "raw": "478",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Reel creator",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-9.fna.fbcdn.net/v/t51.82787-19/847550012_18132106516733260_1739221835962346330_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GDyWhDJMnfUHDmtAAFprI4YL9SIYbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NDIuQzMifQ%3D%3D&_nc_ohc=x3ydBUmCWvAQ7kNvwEzsqaE&_nc_oc=AdoG9NBk9EsRYW__DiOY-WXPteUb01L3zb0jBlSJi1bqUc3HfAI2Pro9HtZ6NcNpmWjotXUHStIEE0a-aNnczsvA&_nc_zt=24&_nc_ht=instagram.fblr1-9.fna&_nc_gid=cjsBNlTjHTBDJRsNVLR4qg&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUNWsysqI6r3gXPM8qM7aL_cmXWoRlXZSQD2f0WCVb_AQ&oe=6B271833",
+  "date_joined": "May 2026",
+  "account_based_in": "United States",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "xkenshutsu\n478 posts\n82.2K followers\n7 following\nReel creator\nAverage meme page\nFollow\nMessage",
+    "about_text": "About this account\nxkenshutsu\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nMay 2026\nAccount based in\nUnited States\nClose",
+    "description": "82K Followers, 11 Following, 478 Posts - @xkenshutsu on Instagram: \"Average meme page\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "82.2K followers",
+        "exact_title": "82,225"
+      },
+      "following": {
+        "label": "7 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "posts_count_observed_at": "2026-12-15T13:49:42.186Z",
+  "current_username": "xkenshutsu",
+  "username_history": [
+    {
+      "username": "xkenshutsu",
+      "role": "current username",
+      "first_seen_at": "2026-10-23T16:45:13.380Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

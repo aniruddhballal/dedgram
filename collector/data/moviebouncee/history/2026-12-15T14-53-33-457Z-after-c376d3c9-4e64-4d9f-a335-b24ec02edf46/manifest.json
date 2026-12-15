@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "moviebouncee",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T14:53:33.457Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T14:53:33.443Z",
+  "profile_fetched_at": "2026-12-15T14:53:12.646Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 55,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T14:53:33.436Z"
+    }
+  }
+}

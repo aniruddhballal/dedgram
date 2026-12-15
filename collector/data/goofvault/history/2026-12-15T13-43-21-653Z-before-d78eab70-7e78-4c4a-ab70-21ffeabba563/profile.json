@@ -1,0 +1,104 @@
+{
+  "username": "goofvault",
+  "url": "https://www.instagram.com/goofvault/",
+  "fetched_at": "2026-12-15T13:08:48.636Z",
+  "display_name": null,
+  "bio": "Followed by 7m0d1.13",
+  "posts_count": {
+    "value": 2237,
+    "raw": "2,237",
+    "approximate": false
+  },
+  "followers_count": {
+    "value": 155011,
+    "raw": "155,011",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 12,
+    "raw": "12",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 155000,
+        "raw": "155K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 155011,
+        "raw": "155,011",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 155000,
+        "raw": "155K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 12,
+        "raw": "12",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 14,
+        "raw": "14",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 2237,
+        "raw": "2,237",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 2237,
+        "raw": "2,237",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr24-3.fna.fbcdn.net/v/t51.82787-19/919801038_18104528192386151_8857891880971170485_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GM4M0zZntLvz_FFAALVyGhC8je16bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=ROQFKXkCOewQ7kNvwEXBMWY&_nc_oc=Adq_z1EkywnIBMHbrUuEUJygUWjObuXKDl3zNsme8HH86ltvfQjutjoIqWO65eaOccrWbhpLbIe6PrZ424Ve-4Xv&_nc_zt=24&_nc_ht=instagram.fblr24-3.fna&_nc_gid=MWnlnBtQfY-gqe_FK0M6Vg&_nc_ss=7e7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWrzYNSKtfxJmpSuTGbpluurAoe32z0BK-GKmNQeJ1bhQ&oe=6B272907",
+  "date_joined": "March 2026",
+  "account_based_in": "United States",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "goofvault\n2,237 posts\n155K followers\n12 following\nFollow\nMessage\ngrowth🔝\nyoutube",
+    "about_text": "About this account\ngoofvault\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nMarch 2026\nAccount based in\nUnited States\nClose",
+    "description": "155K Followers, 14 Following, 2,237 Posts - @goofvault on Instagram: \"\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "155K followers",
+        "exact_title": "155,011"
+      },
+      "following": {
+        "label": "12 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "posts_count_observed_at": "2026-12-15T13:08:48.636Z",
+  "current_username": "goofvault",
+  "username_history": [
+    {
+      "username": "goofvault",
+      "role": "current username",
+      "first_seen_at": "2026-10-24T07:54:02.979Z"
+    }
+  ],
+  "username_change_observed_at": null
+}
