@@ -3,6 +3,12 @@ const known = value => typeof value === 'string' && Boolean(value.trim())
 const numeric = metric => Number.isFinite(metric?.value) && metric.value >= 0;
 const complete = item => item.status === 'complete' && !item.last_error;
 const resolved = item => ['archived', 'metrics_unavailable'].includes(item.status) && !item.last_error && !item.access_review;
+export function hasCompleteReelCoverage(grid, items) {
+  if (grid?.complete !== true || !Array.isArray(grid.items)) return false;
+  if (!grid.items.length) return !items.some(item => item.kind === 'reel');
+  const handled = new Set(items.filter(item => item.kind === 'reel' && (complete(item) || resolved(item))).map(item => item.url));
+  return grid.items.every(item => handled.has(item.url));
+}
 const sum = (rows, field) => {
   const available = rows.filter(row => numeric(row[field]));
   return { value: available.reduce((total, row) => total + row[field].value, 0),
@@ -21,7 +27,7 @@ export function summarizeProfileTable(rows) {
     const captured=reels.filter(complete).length, handled=reels.filter(resolved).length;
     reelsFound+=count;reelsComplete+=captured;reelsResolved+=handled;reelsAnalyzed+=captured+handled;
     const stopped=profile.excluded_from_collection || profile.excluded_from_analysis || run?.excluded_from_collection || run?.excluded_from_analysis;
-    if (!stopped && !(discovery.reel?.complete === true && reels.length === count && captured+handled === reels.length)) nextToAnalyze++;
+    if (!stopped && !hasCompleteReelCoverage(discovery.reel, reels)) nextToAnalyze++;
   }
   return { profiles: rows.length,
     countries: new Set(countries.map(profile => profile.account_based_in.trim().toLowerCase())).size,

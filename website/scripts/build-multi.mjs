@@ -3,7 +3,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { normalizeReelDate, reelTimelineDay } from '../lib/reel-date.mjs';
 import { savedReelRows } from '../lib/saved-observations.mjs';
-import { summarizeProfileTable } from '../lib/profile-totals.mjs';
+import { hasCompleteReelCoverage, summarizeProfileTable } from '../lib/profile-totals.mjs';
 import { geoNaturalEarth1, geoPath } from 'd3-geo';
 import { feature } from 'topojson-client';
 
@@ -379,16 +379,11 @@ const isResolvedReel = (item) => resolvedReelStatuses.has(item.status) && !item.
 const needsAccessReview = item => ['age_restricted', 'needs_review'].includes(item.status) || Boolean(item.access_review);
 const completelyAnalyzedProfiles = new Set(publishedSnapshotProfiles.filter((username) => {
   const snapshot = snapshotData.get(username);
-  const discoveredReels = snapshot.discovery.reel.items || [];
-  const reelItems = (snapshot.items || []).filter((item) => item.kind === 'reel');
-  return snapshot.discovery.reel.complete === true
-    && discoveredReels.length === reelItems.length
-    && reelItems.every((item) => isCompleteReel(item) || isResolvedReel(item));
+  return hasCompleteReelCoverage(snapshot.discovery.reel, snapshot.items);
 }));
 const partialPublishedProfiles = new Set([...fullProfiles, ...profileLevelProfiles].filter((username) => {
   const snapshot = snapshotData.get(username);
-  return snapshot?.discovery.reel?.complete !== true
-    || (snapshot?.items || []).some((item) => item.kind === 'reel' && !isCompleteReel(item) && !isResolvedReel(item));
+  return !snapshot || !hasCompleteReelCoverage(snapshot.discovery.reel, snapshot.items);
 }));
 const completeReels = publishedReelRows.filter(isCompleteReel);
 const timelineDaysByReel = new Map();

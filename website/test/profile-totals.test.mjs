@@ -1,8 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { summarizeProfileTable } from '../lib/profile-totals.mjs';
+import { hasCompleteReelCoverage, summarizeProfileTable } from '../lib/profile-totals.mjs';
 const metric=(value,approximate=false)=>({value,approximate});
-const row=(profile={},items=[],extra={})=>({profile,items,discovery:{reel:{items:items.map(item=>({url:item.url})),complete:true}},observations:items,run:{},...extra});
+const row=(profile={},items=[],extra={})=>{
+  const records=items.map((item,index)=>({url:`reel-${index}`,...item}));
+  return {profile,items:records,discovery:{reel:{items:records.map(({url})=>({url})),complete:true}},observations:records,run:{},...extra};
+};
 const reel=(status,values={})=>({kind:'reel',status,...values});
 
 test('totals use readable values and keep zero, missingness and source precision distinct',()=>{
@@ -42,4 +45,11 @@ test('work-remaining excludes confirmed empty grids, resolved profiles and stopp
     row({},[reel('pending')]),row({},[],{discovery:{reel:{items:[],complete:false}}})
   ]);
   assert.equal(result.nextToAnalyze,2);
+});
+test('completion checks current reel URLs and preserves excess historical records',()=>{
+  const grid={complete:true,items:[{url:'current'}]};
+  assert(hasCompleteReelCoverage(grid,[reel('complete',{url:'current'}),reel('pending',{url:'historical'})]));
+  assert(!hasCompleteReelCoverage(grid,[reel('complete',{url:'historical'})]));
+  assert(!hasCompleteReelCoverage({...grid,complete:false},[reel('complete',{url:'current'})]));
+  assert(!hasCompleteReelCoverage({...grid,items:[]},[reel('complete',{url:'historical'})]));
 });
