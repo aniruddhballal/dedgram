@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "pexe.bh",
+  "phase": "before-manual-engagement",
+  "snapshot_at": "2026-12-15T15:06:23.690Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T13:43:58.729Z",
+  "profile_fetched_at": "2026-12-15T13:43:58.704Z",
+  "item_count": 79,
+  "complete_item_count": 77,
+  "discovery": {
+    "reel": {
+      "count": 79,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T13:10:13.713Z"
+    }
+  }
+}

@@ -1973,32 +1973,62 @@
       "shortcode": "De174p0hXDA",
       "kind": "reel",
       "account": "hulksmash.exe",
-      "last_fetched_at": "2026-12-15T05:54:23.463Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
-      "grid_views_raw": "7,306",
+      "last_fetched_at": "2026-12-15T14:36:27.517Z",
+      "fetch_status": "Collected",
+      "status": "complete",
+      "grid_views_raw": "7,307",
       "grid_views_issue": null,
       "likes_count": 231,
-      "likes_source": "profile_grid",
       "comments_count": 5,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 231,
           "raw": "231",
           "approximate": false,
           "source": "profile_grid",
-          "observed_at": "2026-12-15T05:54:26.526Z"
+          "observed_at": "2026-12-15T13:10:35.908Z"
         },
         "comments": {
           "value": 5,
           "raw": "5",
           "approximate": false,
           "source": "profile_grid",
-          "observed_at": "2026-12-15T05:54:26.526Z"
+          "observed_at": "2026-12-15T13:10:35.908Z"
         }
       },
-      "discovery_observed_at": "2026-12-15T05:54:27.419Z"
+      "discovery_observed_at": "2026-12-15T05:54:27.419Z",
+      "caption": "#あらゆる追いかけっこを繰り広げる",
+      "publication_observation": null,
+      "raw": {
+        "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月23日、「いいね！」231件、コメント5件 - hulksmash.exe",
+        "article_text": "Never miss a post from hulksmash.exe\nSign up for Instagram to stay in the loop.\nBy continuing, you agree to Instagram's Terms of Use and Privacy Policy.\nSign up\nLog in\nhulksmash.exe\n•\nFollow\nOriginal audio\nhulksmash.exe\n \n7w\n#あらゆる追いかけっこを繰り広げる\nant_fazz\n1 like\nReply\ndynx1al\nLike\nReply\nblack_cursader\n6 likes\nReply\nhulksmash.exe\n \n7w\ntag that one bro tho\nLike\nReply\n231\n5\nOctober 23\nLog in to like or comment.\nMore posts from hulksmash.exe\nSee more posts",
+        "aria_text": "",
+        "json_ld": {},
+        "engagement": {
+          "scope": "reel_action_controls",
+          "availability": {
+            "likes": {
+              "state": "not_captured",
+              "evidence": "Control located but no reliable numeric value parsed."
+            },
+            "comments": {
+              "state": "not_captured",
+              "evidence": "Control located but no reliable numeric value parsed."
+            },
+            "shares": {
+              "state": "not_captured",
+              "evidence": "Control located but no reliable numeric value parsed."
+            }
+          },
+          "likes_visibility": "not_shown"
+        },
+        "capture_checks": null
+      },
+      "fetch_errors": [],
+      "date": "2026-10-23T15:59:40.000Z",
+      "date_precision": "timestamp",
+      "views_count": 7307,
+      "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/864661638_1650108330094298_3858154823430942157_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HMapMVLcREIQ7kNvwGm0_ty&_nc_oc=Adrq7ZNITF2-RMWS1rcbPrthnrXjEWaE-jagJ71h2XbLdOwH6RxynsVsBchGtmWm-LlQZlj7ItqUl8eTCDFCu0of&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=h7SyyP-osQYoveyorgnBvA&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQW-GRzN8wBho9y2-K71AXSGTgNYNRVeBIHDl7eaCv0bpw&oe=6B273B5B"
     }
   ]
 }

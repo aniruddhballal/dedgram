@@ -3315,5 +3315,95 @@
         }
       }
     }
+  },
+  {
+    "account": "hulksmash.exe",
+    "kind": "reel",
+    "shortcode": "De174p0hXDA",
+    "url": "https://www.instagram.com/reel/De174p0hXDA/",
+    "grid_views_raw": "7,307",
+    "grid_views_issue": null,
+    "grid_engagement": {
+      "likes": {
+        "value": 231,
+        "raw": "231",
+        "approximate": false,
+        "source": "profile_grid",
+        "observed_at": "2026-12-15T05:54:26.526Z"
+      },
+      "comments": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false,
+        "source": "profile_grid",
+        "observed_at": "2026-12-15T05:54:26.526Z"
+      }
+    },
+    "fetched_at": "2026-12-15T14:36:27.517Z",
+    "extraction_review": "Metric extraction is incomplete; absence has not been confirmed. Inspect or retry rather than assume hidden counts.",
+    "status": "complete",
+    "date": "2026-10-23T15:59:40.000Z",
+    "date_precision": "timestamp",
+    "date_source": "page_timestamp",
+    "caption": "#あらゆる追いかけっこを繰り広げる",
+    "hashtags": [
+      "#あらゆる追いかけっこを繰り広げる"
+    ],
+    "mentions": [],
+    "likes": {
+      "value": 231,
+      "raw": "231",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-15T13:10:35.908Z"
+    },
+    "comments": {
+      "value": 5,
+      "raw": "5",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-15T13:10:35.908Z"
+    },
+    "reshares": null,
+    "shares": null,
+    "likes_visibility": "not_shown",
+    "views": {
+      "value": 7307,
+      "raw": "7,307",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-15T13:10:49.939Z"
+    },
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/864661638_1650108330094298_3858154823430942157_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HMapMVLcREIQ7kNvwGm0_ty&_nc_oc=Adrq7ZNITF2-RMWS1rcbPrthnrXjEWaE-jagJ71h2XbLdOwH6RxynsVsBchGtmWm-LlQZlj7ItqUl8eTCDFCu0of&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=h7SyyP-osQYoveyorgnBvA&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQW-GRzN8wBho9y2-K71AXSGTgNYNRVeBIHDl7eaCv0bpw&oe=6B273B5B",
+    "media_url": null,
+    "missing": [],
+    "missing_reasons": {},
+    "raw": {
+      "description": "「#あらゆる追いかけっこを繰り広げる」 - 2026年10月23日、「いいね！」231件、コメント5件 - hulksmash.exe",
+      "article_text": "Never miss a post from hulksmash.exe\nSign up for Instagram to stay in the loop.\nBy continuing, you agree to Instagram's Terms of Use and Privacy Policy.\nSign up\nLog in\nhulksmash.exe\n•\nFollow\nOriginal audio\nhulksmash.exe\n \n7w\n#あらゆる追いかけっこを繰り広げる\nant_fazz\n1 like\nReply\ndynx1al\nLike\nReply\nblack_cursader\n6 likes\nReply\nhulksmash.exe\n \n7w\ntag that one bro tho\nLike\nReply\n231\n5\nOctober 23\nLog in to like or comment.\nMore posts from hulksmash.exe\nSee more posts",
+      "aria_text": "",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "not_captured",
+            "evidence": "Control located but no reliable numeric value parsed."
+          },
+          "comments": {
+            "state": "not_captured",
+            "evidence": "Control located but no reliable numeric value parsed."
+          },
+          "shares": {
+            "state": "not_captured",
+            "evidence": "Control located but no reliable numeric value parsed."
+          }
+        },
+        "likes_visibility": "not_shown"
+      },
+      "capture_checks": null
+    },
+    "last_attempt_at": "2026-12-15T14:36:27.517Z",
+    "last_error": null
   }
 ]
