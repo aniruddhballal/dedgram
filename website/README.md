@@ -13,14 +13,14 @@ The committed `snapshot/` directory is the complete input for the Vercel build. 
 From this folder, run:
 
 ```powershell
-npm run refresh
+npm run sync
 ```
 
-`sync` copies the current catalog and the published collector outputs from the parent repository into `snapshot/`, records account outcomes excluded after initial collection from `data/database/profiles/`, and refreshes thumbnails. `build` generates the static `dist/` site solely from `snapshot/`. Commit the refreshed snapshot for publication through the Vercel deployment workflow. Refreshing, building or committing locally does not change the live deployment until those commits reach it.
+`npm run sync` copies the current catalog and saved collector outputs into `snapshot/`, updates account exclusion records and thumbnails, and builds the static site in `dist/`. Use `npm run build` to rebuild from the existing snapshot. To publish the refreshed snapshot, commit it and push to the Vercel deployment branch.
 
 For a local preview after building, run `npm run serve`. The Node launcher finds Python 3 (`py`, `python`, or `python3` on Windows; `python3` or `python` on Linux/macOS), then serves `dist` on localhost. It tries ports 3000 through 3100 and prints the chosen URL, so an occupied port does not require stopping another application. Ctrl+C stops the preview.
 
-To sync using saved data and images without contacting Instagram, run `node scripts/sync.mjs --offline`, then `npm run build`. Offline sync copies locally saved profile avatars and preserves existing reel thumbnails. Profiles with only header details show reel discovery as not started; interrupted grids show their partial URL inventory without claiming a verified final reel count. The December 13 snapshot has 302 published records from 308 indexed profiles, including 272 available profiles, seven unavailable accounts with retained historical metrics, and 23 excluded records. Historical metrics for the seven retained profiles continue to contribute to engagement totals.
+To sync using saved data and images without contacting Instagram, run `npm run sync -- --offline`. Offline sync copies locally saved profile avatars and preserves existing reel thumbnails. Profiles with only header details show reel discovery as not started; interrupted grids show their partial URL inventory without claiming a verified final reel count. The December 13 snapshot has 302 published records from 308 indexed profiles, including 272 available profiles, seven unavailable accounts with retained historical metrics, and 23 excluded records. Historical metrics for the seven retained profiles continue to contribute to engagement totals.
 
 The Profiles page shows published accounts, with uncollected candidates available through a disclosure. Full reel pages support searches by shortcode or caption and sorting by views. Profile-level pages show saved reel observations in a table. On mobile, long tables start with five rows and offer an option to show all rows.
 

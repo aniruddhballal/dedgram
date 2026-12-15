@@ -437,3 +437,5 @@ for (let i = 0; !offline && i < images.length; i += 6) {
   }));
 }
 console.log(`Snapshot updated: ${catalog.profile_keys.length} profiles, ${publishedProfiles.length} published records (${excludedProfiles.length} excluded after initial collection), ${saved} images saved, ${failed} unavailable.`);
+
+if (process.argv.includes('--build')) await import('./build-multi.mjs');

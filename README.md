@@ -29,7 +29,7 @@ Put one Instagram profile URL per line in [`profiles/bots.md`](profiles/bots.md)
 | 1 | `collector/` | `npm run batch` | Collects profile details, reel URLs and counts, and any views, likes, and comments readable from the grid. |
 | 2 | `collector/` | `npm run batch-progress` | Optionally checks progress from a second terminal while the batch runs. |
 | 3 | `collector/` | `npm run sync` | Updates the shared `data/` folder after the batch finishes. Keep the profiles in `profiles/bots.md` through this step. |
-| 4 | `website/` | `npm run refresh` | Refreshes the website snapshot and builds the site. Wait for the `Built …` message. |
+| 4 | `website/` | `npm run sync` | Refreshes the website snapshot and builds the site. Wait for the `Built …` message. |
 | 5 | `website/` | `npm run serve` | Opens the local preview after the build. If the server is already running, refresh the browser. |
 
 Commit after any completed stage. To publish the updated site, commit `website/snapshot/` and push to `main` for Vercel to deploy.
@@ -160,7 +160,7 @@ To refresh and build the showcase after new collector outputs are ready:
 ```powershell
 cd website
 npm install
-npm run refresh       # sync published data and build dist
+npm run sync          # sync published data and build dist
 npm run build         # build only from the committed snapshot
 npm run serve         # local preview; prints the available localhost URL
 ```
