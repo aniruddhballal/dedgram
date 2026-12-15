@@ -104,5 +104,12 @@
       "first_seen_at": "2026-10-23T16:25:35.922Z"
     }
   ],
-  "username_change_observed_at": null
+  "username_change_observed_at": null,
+  "saved_metric_peaks": {
+    "posts_count": {
+      "value": 68,
+      "raw": "68",
+      "approximate": false
+    }
+  }
 }

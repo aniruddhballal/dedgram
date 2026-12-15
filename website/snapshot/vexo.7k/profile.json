@@ -100,5 +100,17 @@
       "first_seen_at": "2026-10-28T09:01:07.376Z"
     }
   ],
-  "username_change_observed_at": null
+  "username_change_observed_at": null,
+  "observed_countries": [
+    "Tajikistan",
+    "Russia"
+  ],
+  "saved_metric_peaks": {
+    "followers_count": {
+      "value": 2420,
+      "raw": "2,420",
+      "approximate": false,
+      "source": "header_title"
+    }
+  }
 }

@@ -2,7 +2,8 @@ import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promi
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { normalizeReelDate } from '../lib/reel-date.mjs';
-import { retainProfileObservations, retainReelObservations, savedReelRows } from '../lib/saved-observations.mjs';
+import { mergeReelGridHistory, retainProfileObservations, retainReelObservations, savedReelRows } from '../lib/saved-observations.mjs';
+import { hasCompleteReelCoverage } from '../lib/profile-totals.mjs';
 import { writeReport } from '../../collector/src/report.mjs';
 
 async function optionalJson(file, fallback) {
@@ -29,6 +30,7 @@ const site = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const repo = resolve(site, '..');
 const snapshot = join(site, 'snapshot');
 const offline = process.argv.includes('--offline');
+const retainedSnapshot = process.argv.find(arg => arg.startsWith('--retain-from='))?.slice('--retain-from='.length);
 const usernameAliases = {};
 const sourceUsername = (username) => Object.entries(usernameAliases).find(([, current]) => current === username)?.[0] || username;
 const fullProfiles = [
@@ -361,6 +363,15 @@ for (const username of publishedProfiles) {
   const source = join(repo, 'collector', 'data', sourceUsername(username));
   const previousProfile = await optionalJson(join(snapshot, username, 'profile.json'), null);
   const previousItems = await optionalJson(join(snapshot, username, 'items.json'), []);
+  const previousGrid = (await optionalJson(join(snapshot, username, 'discovery.json'), {})).reel;
+  const retained = retainedSnapshot ? {
+    source: 'retained_website_snapshot',
+    profile: await optionalJson(join(retainedSnapshot, username, 'profile.json'), null),
+    items: await optionalJson(join(retainedSnapshot, username, 'items.json'), []),
+    grid: (await optionalJson(join(retainedSnapshot, username, 'discovery.json'), {})).reel
+  } : null;
+  const snapshots = [{ source: 'previous_website_snapshot', profile: previousProfile, items: previousItems, grid: previousGrid }];
+  if (retained) snapshots.push(retained);
   const history = await savedHistory(source);
   await mkdir(join(snapshot, username), { recursive: true });
   for (const file of files) {
@@ -376,7 +387,7 @@ for (const username of publishedProfiles) {
     await copyFile(join(source, file), join(snapshot, username, file));
   }
   const profile = retainProfileObservations(JSON.parse(await readFile(join(source, 'profile.json'), 'utf8')),
-    [...history.map(h => ({ record: h.profile, source: h.source })), { record: previousProfile, source: 'previous_website_snapshot' }]);
+    [...history, ...snapshots].map(h => ({ record: h.profile, source: h.source })));
   profile.username = username;
   await writeFile(join(snapshot, username, 'profile.json'), JSON.stringify(profile, null, 2) + '\n', 'utf8');
   const profileCsv = await readFile(join(source, 'profile.csv'), 'utf8');
@@ -386,11 +397,11 @@ for (const username of publishedProfiles) {
   const discovery = await optionalJson(join(snapshot, username, 'discovery.json'), {});
   if (!discovery.reel || typeof discovery.reel !== 'object') {
     discovery.reel = { items: [], complete: false, error: 'Grid has not been scanned.', attempted_at: null };
-    await writeFile(join(snapshot, username, 'discovery.json'), JSON.stringify(discovery, null, 2) + '\n');
   }
-  const grids = new Map((discovery.reel?.items || []).map(item => [item.url, item]));
+  discovery.reel = mergeReelGridHistory(discovery.reel, snapshots.map(s => s.grid));
+  const grids = new Map([...(discovery.reel.historical_items || []), ...discovery.reel.items].map(item => [item.url, item]));
   const candidates = new Map();
-  for (const saved of [...history, { source: 'previous_website_snapshot', items: previousItems }]) {
+  for (const saved of [...history, ...snapshots]) {
     for (const record of saved.items) {
       if (!candidates.has(record.url)) candidates.set(record.url, []);
       candidates.get(record.url).push({ record, source: saved.source });
@@ -398,16 +409,23 @@ for (const username of publishedProfiles) {
   }
   const currentItems = JSON.parse(await readFile(join(source, 'items.json'), 'utf8'));
   const currentUrls = new Set(currentItems.map(item => item.url));
-  for (const [url, saved] of candidates) if (!currentUrls.has(url) && grids.has(url)) {
+  const retainedUrls = new Set(snapshots.flatMap(s => s.items.map(item => item.url)));
+  for (const [url, saved] of candidates) if (!currentUrls.has(url) && (grids.has(url) || retainedUrls.has(url))) {
     currentItems.push(saved[0].record);
   }
   const items = currentItems.map(item => retainReelObservations(normalizeReelDate(item), candidates.get(item.url) || [],
     grids.get(item.url), discovery.reel?.attempted_at));
+  if (hasCompleteReelCoverage(discovery.reel, items)
+    || snapshots.some(s => s.grid?.previously_completed_analysis
+      || (!discovery.reel.historical_items?.length || s.grid?.items?.length) && hasCompleteReelCoverage(s.grid, s.items))) {
+    discovery.reel.previously_completed_analysis = true;
+  }
+  await writeFile(join(snapshot, username, 'discovery.json'), JSON.stringify(discovery, null, 2) + '\n', 'utf8');
   await writeFile(join(snapshot, username, 'items.json'), JSON.stringify(items, null, 2) + '\n', 'utf8');
   // Regenerate exports from the same retained observations used by the website.
   await writeReport({ base: join(snapshot, username), csv: join(snapshot, username, 'items.csv'),
     profileCsv: join(snapshot, username, 'profile.csv'), report: join(snapshot, username, 'report.html') }, profile, discovery,
-    [...items.filter(item => item.kind !== 'reel'), ...savedReelRows(discovery, items)],
+    [...items.filter(item => item.kind !== 'reel'), ...savedReelRows(discovery, items, { includeHistory: true })],
     await optionalJson(join(source, 'run.json'), {}));
   images.push({ file: `avatar-${username}.jpg`, url: profile.profile_picture_url });
   if (offline) {

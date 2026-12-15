@@ -3714,7 +3714,8 @@
     "missing_reasons": {
       "reshares": "Could not read the repost count from the reel UI."
     },
-    "android_capture_complete": false
+    "android_capture_complete": false,
+    "previously_analyzed": true
   },
   {
     "kind": "reel",

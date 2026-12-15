@@ -487,5 +487,12 @@
   "posts_count_observed_at": "2026-12-01T02:20:20.773Z",
   "reels_count": 38,
   "reels_count_observed_at": "2026-12-01T02:20:20.773Z",
-  "reels_count_source": "android"
+  "reels_count_source": "android",
+  "saved_metric_peaks": {
+    "posts_count": {
+      "value": 58,
+      "raw": "58",
+      "approximate": false
+    }
+  }
 }

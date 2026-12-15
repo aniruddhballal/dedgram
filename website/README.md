@@ -18,6 +18,8 @@ npm run sync
 
 `npm run sync` copies the current catalog and saved collector outputs into `snapshot/`, updates account exclusion records and thumbnails, and builds the static site in `dist/`. Use `npm run build` to rebuild from the existing snapshot. To publish the refreshed snapshot, commit it and push to the Vercel deployment branch.
 
+The overview keeps previously discovered reel URLs, saved analyses, and observed countries when later scans expose less data. Engagement totals use the highest saved count per reel and metric. Completed Analysis counts profiles that completed a verified reel inventory at least once. Profile pages still use the current verified inventory to show pending work.
+
 For a local preview after building, run `npm run serve`. The Node launcher finds Python 3 (`py`, `python`, or `python3` on Windows; `python3` or `python` on Linux/macOS), then serves `dist` on localhost. It tries ports 3000 through 3100 and prints the chosen URL, so an occupied port does not require stopping another application. Ctrl+C stops the preview.
 
 To sync using saved data and images without contacting Instagram, run `npm run sync -- --offline`. Offline sync copies locally saved profile avatars and preserves existing reel thumbnails. Profiles with only header details show reel discovery as not started; interrupted grids show their partial URL inventory without claiming a verified final reel count. The December 13 snapshot has 302 published records from 308 indexed profiles, including 272 available profiles, seven unavailable accounts with retained historical metrics, and 23 excluded records. Historical metrics for the seven retained profiles continue to contribute to engagement totals.

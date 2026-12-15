@@ -69,7 +69,7 @@
   "ai_generated_profile": false,
   "profile_picture_url": "https://instagram.fblr1-10.fna.fbcdn.net/v/t51.82787-19/798291195_18104132056986512_7736592971246079045_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GPv0lC_QMzm4nFFAAEUM6C5R5l1rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MzQuQzMifQ%3D%3D&_nc_ohc=RxoOAWIWlbUQ7kNvwENFTf7&_nc_oc=AdrfvLpO7WRKXRGQWNHOgPAMG6Oti7ofnF8zKSpKSkEuwCTN0Bfv9clABdWXLcYCanTYVTfAT8SqE4MO0_3OLPg2&_nc_zt=24&_nc_ht=instagram.fblr1-10.fna&_nc_gid=LY1sNb_OY0kHzaW2dbCcPw&_nc_ss=7f3a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXoE8IeSoSBy70r9LztEAzBLRH4phbBg8cY-hu4kxqaiQ&oe=6B272F21",
   "date_joined": "September 2026",
-  "account_based_in": "Not shared",
+  "account_based_in": "India",
   "former_usernames_count": null,
   "raw": {
     "header_text": "not.your.ordinary.nga\n2,037 posts\n62.2K followers\n8 following\nDigital creator\nI may just be a guy but I am @not.your.ordinary.nga\nFollow\nMessage",
@@ -100,5 +100,25 @@
       "first_seen_at": "2026-10-23T14:16:21.989Z"
     }
   ],
-  "username_change_observed_at": null
+  "username_change_observed_at": null,
+  "saved_observations": {
+    "account_based_in": {
+      "source": "saved_record",
+      "observed_at": "2026-10-23T14:16:21.989Z",
+      "retained_from": "collector/history/2026-12-15T05-16-22-667Z-before-d4375740-8422-43a3-acac-4286d149fcbd"
+    }
+  },
+  "saved_metric_peaks": {
+    "posts_count": {
+      "value": 2897,
+      "raw": "2,897",
+      "approximate": false
+    },
+    "followers_count": {
+      "value": 63130,
+      "raw": "63,130",
+      "approximate": false,
+      "source": "header_title"
+    }
+  }
 }

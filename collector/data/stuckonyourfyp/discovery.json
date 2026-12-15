@@ -5435,6 +5435,15 @@
     "attempted_at": "2026-12-15T15:04:29.688Z",
     "engagement_scan_complete": true,
     "engagement_scan_version": 2,
-    "engagement_scan_error": null
+    "engagement_scan_error": null,
+    "historical_items": [
+      {
+        "kind": "reel",
+        "shortcode": "DenMpPRxaxu",
+        "url": "https://www.instagram.com/reel/DenMpPRxaxu/",
+        "grid_views_raw": "625K",
+        "grid_views_issue": null
+      }
+    ]
   }
 }

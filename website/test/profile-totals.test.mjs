@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { hasCompleteReelCoverage, summarizeProfileTable } from '../lib/profile-totals.mjs';
+import { mergeReelGridHistory, retainProfileObservations, savedReelRows } from '../lib/saved-observations.mjs';
 const metric=(value,approximate=false)=>({value,approximate});
 const row=(profile={},items=[],extra={})=>{
   const records=items.map((item,index)=>({url:`reel-${index}`,...item}));
@@ -52,4 +53,26 @@ test('completion checks current reel URLs and preserves excess historical record
   assert(!hasCompleteReelCoverage(grid,[reel('complete',{url:'historical'})]));
   assert(!hasCompleteReelCoverage({...grid,complete:false},[reel('complete',{url:'current'})]));
   assert(!hasCompleteReelCoverage({...grid,items:[]},[reel('complete',{url:'historical'})]));
+  assert(!hasCompleteReelCoverage({...grid,items:[],historical_items:[{url:'historical'}]},[]));
+});
+test('older discoveries, engagement and countries survive a smaller current grid',()=>{
+  const previous={complete:true,items:[{url:'old',grid_views_raw:'4K'},{url:'current',grid_views_raw:'200'}]};
+  const grid=mergeReelGridHistory({complete:true,items:[{url:'current',grid_views_raw:'100'}]},[previous]);
+  const discovery={reel:grid};
+  const items=[reel('complete',{url:'old',likes:metric(20)})];
+  const profile=retainProfileObservations({account_based_in:'India',followers_count:metric(10)},[
+    {record:{account_based_in:'Nigeria',followers_count:metric(20)}}
+  ]);
+  const observations=savedReelRows(discovery,items,{includeHistory:true});
+  const totals=summarizeProfileTable([{profile,items,discovery,observations}]);
+  assert.deepEqual(savedReelRows(discovery,items).map(r=>r.url),['current']);
+  assert.equal(totals.reelsFound,2);
+  assert.equal(totals.reelsAnalyzed,1);
+  assert.deepEqual(totals.views,{value:4200,covered:2,approximate:true});
+  assert.equal(totals.likes.value,20);
+  assert.equal(totals.countries,2);
+  assert.equal(totals.countryCoverage,1);
+  assert.equal(totals.followers.value,20);
+  assert.equal(totals.nextToAnalyze,1);
+  assert.equal(retainProfileObservations({account_based_in:'Not shared'},[{record:{account_based_in:'Nigeria'}}]).account_based_in,'Nigeria');
 });

@@ -15,20 +15,18 @@
     "hashtags": [],
     "mentions": [],
     "likes": {
-      "value": 1500000,
-      "raw": "1.5M",
+      "value": 1700000,
+      "raw": "1.7M",
       "approximate": true,
-      "source": "dom_action_control",
-      "label": "Like",
-      "observed_at": "2026-12-14T12:24:07.830Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-15T02:11:06.453Z"
     },
     "comments": {
-      "value": 2511,
-      "raw": "2,511",
+      "value": 2825,
+      "raw": "2,825",
       "approximate": false,
-      "source": "dom_action_control",
-      "label": "Comment",
-      "observed_at": "2026-12-14T12:24:07.830Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-15T02:11:06.453Z"
     },
     "reshares": {
       "value": 54800,
@@ -48,11 +46,11 @@
     },
     "likes_visibility": "count_available",
     "views": {
-      "value": 44600000,
-      "raw": "44.6M",
+      "value": 54500000,
+      "raw": "54.5M",
       "approximate": true,
       "source": "profile_grid",
-      "observed_at": "2026-12-14T09:07:30.786Z"
+      "observed_at": "2026-12-15T02:11:51.080Z"
     },
     "thumbnail_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-15/958181857_1162612229512421_3772191537096543904_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=1&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuNjQweDY0MC5DMyJ9&_nc_ohc=rI_q8l6AlzcQ7kNvwFVZUgi&_nc_oc=AdqRj2_IeRp6BT0thcjX9t-a1Un1-P81xButX_219lqio2iWUY1mRhd9zAhyQ8cQ_6aLmUvwIevvD5o8Galc4eu4&_nc_zt=23&_nc_ht=instagram.fblr1-3.fna&_nc_gid=x8NlSlTO1ILmCRcHC5uPSA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQValihwCY35W9kPx64LyEBZkSVhPixfrjqTktF7pWXI_Q&oe=6B259FC1&ig_cache_key=MDJSQVF6QnVHeEhEa0hZeUVFQU9XYzg4QUhONFJaTktET1g1RTpjbXAxX2RzdC1qcGdfZTM1X3M2NDB4NjQwX3R0Ng%3D%3D",
     "media_url": null,

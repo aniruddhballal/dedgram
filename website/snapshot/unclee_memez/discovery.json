@@ -322,6 +322,7 @@
       "resume_error": null,
       "pending_resume": null,
       "coverage_verification": "entry_exit_resume"
-    }
+    },
+    "previously_completed_analysis": true
   }
 }

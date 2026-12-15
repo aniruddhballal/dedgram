@@ -7,6 +7,7 @@ import { launch, captureProfile, discover, captureItem, saveProfilePicture } fro
 import { itemAnalysisHandled, normalizeReelDate, exactPostCount, gridCount, gridCountError, itemFromSnapshot, now, postCountError, profileFromSnapshot, profileHeaderComplete, profileLevelComplete } from './model.mjs';
 import { paths, readJson, writeJson, writeSnapshot, mergeDiscoveryItems, mergeItem, mergeProfile, syncGridViews } from './store.mjs';
 import { writeReport } from './report.mjs';
+import { mergeReelGridHistory } from '../../website/lib/saved-observations.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const command = process.argv[2] || 'status';
@@ -230,6 +231,7 @@ async function collect() {
         const preserveVerifiedGrid = gridEngagement && !refresh && !complete && previousGrid?.complete
           && found.every(item => verifiedUrls.has(item.url));
         discovery[kind] = {
+          ...(kind === 'reel' && previousGrid?.historical_items ? { historical_items: previousGrid.historical_items } : {}),
           items: mergeDiscoveryItems(discovery[kind]?.items || [], found, complete),
           complete: preserveVerifiedGrid || complete,
           error: preserveVerifiedGrid ? previousGrid.error : error,
@@ -237,6 +239,9 @@ async function collect() {
           ...(gridEngagement ? { engagement_scan_complete: complete, engagement_scan_version: gridEngagementVersion,
             engagement_scan_error: error || null } : {})
         };
+        if (kind === 'reel' && complete && previousGrid) {
+          discovery[kind] = mergeReelGridHistory(discovery[kind], [previousGrid]);
+        }
         await writeJson(path.discovery, discovery);
         await saveProgress({ task: `${kind}_grid`, label: `${kind === 'reel' ? 'Reel' : 'Post'} URL discovery`, action: `Finding every ${kind} URL in the profile grid`,
           completed: found.length, total: null, detail: error || (scan.phase === 'seeking_bottom' ? `Seeking bottom: scroll ${Math.round(scan.scroll_y)}/${Math.round(scan.scroll_height)}; URL collection deferred` : `${found.length} ${kind} URLs found so far`) });

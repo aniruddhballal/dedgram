@@ -100,5 +100,13 @@
     }
   },
   "issues": [],
-  "username_change_observed_at": null
+  "username_change_observed_at": null,
+  "saved_metric_peaks": {
+    "followers_count": {
+      "value": 588,
+      "raw": "588",
+      "approximate": false,
+      "source": "header_title"
+    }
+  }
 }

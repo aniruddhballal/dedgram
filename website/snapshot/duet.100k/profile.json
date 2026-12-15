@@ -100,5 +100,12 @@
     }
   },
   "issues": [],
-  "username_change_observed_at": null
+  "username_change_observed_at": null,
+  "saved_metric_peaks": {
+    "posts_count": {
+      "value": 188,
+      "raw": "188",
+      "approximate": false
+    }
+  }
 }

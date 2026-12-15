@@ -739,6 +739,16 @@
     "attempted_at": "2026-12-15T15:24:32.383Z",
     "engagement_scan_complete": true,
     "engagement_scan_version": 2,
-    "engagement_scan_error": null
+    "engagement_scan_error": null,
+    "historical_items": [
+      {
+        "kind": "reel",
+        "shortcode": "DfAyjhUzPVb",
+        "url": "https://www.instagram.com/reel/DfAyjhUzPVb/",
+        "grid_views_raw": "457K",
+        "grid_views_issue": null
+      }
+    ],
+    "previously_completed_analysis": true
   }
 }

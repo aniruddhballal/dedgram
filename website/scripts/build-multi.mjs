@@ -2,7 +2,7 @@ import { access, copyFile, mkdir, readdir, readFile, rm, writeFile } from 'node:
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { normalizeReelDate, reelTimelineDay } from '../lib/reel-date.mjs';
-import { savedReelRows } from '../lib/saved-observations.mjs';
+import { knownCountry, savedReelRows } from '../lib/saved-observations.mjs';
 import { hasCompleteReelCoverage, summarizeProfileTable } from '../lib/profile-totals.mjs';
 import { geoNaturalEarth1, geoPath } from 'd3-geo';
 import { feature } from 'topojson-client';
@@ -360,7 +360,7 @@ const publishedSnapshotProfiles = allProfiles;
 const profileInstagramUrl = (username) => snapshotData.get(username)?.profile?.url || instagram(username);
 const profileTableData = publishedSnapshotProfiles.map((username) => {
   const snapshot = snapshotData.get(username);
-  return { username, ...snapshot, observations: savedReelRows(snapshot.discovery, snapshot.items) };
+  return { username, ...snapshot, observations: savedReelRows(snapshot.discovery, snapshot.items, { includeHistory: true }) };
 });
 const publishedReelRows = [...new Map(profileTableData
   .flatMap(({ username, observations }) => observations.map(item => ({ username, ...item })))
@@ -372,7 +372,7 @@ for (const username of snapshotProfiles) {
 }
 for (const item of publishedReelRows) discoveredReelKeys.add(`${item.username}\u0000${item.url || item.shortcode}`);
 const publishedReelUrls = discoveredReelKeys.size;
-const reelDiscoveryProfileCount = snapshotProfiles.filter((username) => (snapshotData.get(username).discovery.reel.items || []).length > 0).length;
+const reelDiscoveryProfileCount = profileTableData.filter(({ observations }) => observations.length > 0).length;
 const resolvedReelStatuses = new Set(['archived', 'metrics_unavailable']);
 const isCompleteReel = (item) => item.status === 'complete' && !item.last_error;
 const isResolvedReel = (item) => resolvedReelStatuses.has(item.status) && !item.last_error && !item.access_review;
@@ -434,7 +434,7 @@ const timelinePoints = reelTimelineRows.map(([day, count], index) => {
 });
 const reelTimelineData = JSON.stringify({ reels: reelTimelineRows, profiles: monthlyProfiles }).replaceAll('<', '\\u003c');
 const reelTimelineChart = `<section class="timeline-section" id="activity"><div class="section-head"><div><span class="overline">TEMPORAL PATTERNS</span><h2>Activity over time</h2><p>Compare daily reel totals, reels per posting profile, and monthly profile creation. Relative labels are estimated from capture day and time; dates without a year use the capture year.</p></div><strong class="timeline-total">${fmt(timelineDaysByReel.size)} dated reels</strong></div>${timelinePoints.length ? `<div class="timeline-mode-controls" role="group" aria-label="Timeline measure"><button type="button" data-timeline-mode="reels" aria-pressed="true">Reels posted</button><button type="button" data-timeline-mode="profiles" aria-pressed="false">Profiles created</button><button type="button" data-timeline-mode="per-profile" aria-pressed="false">Reels / profile</button></div><div class="timeline-controls" role="group" aria-label="Timeline range">${[['30','1M'],['90','3M'],['180','6M'],['365','1Y'],['all','All']].map(([value, label], index) => `<button type="button" data-timeline-range="${value}" aria-pressed="${index === 4}">${label}</button>`).join('')}</div><div class="timeline-chart" id="reel-timeline-chart"><svg viewBox="0 0 960 300" role="img" aria-label="Temporal activity chart"><g id="timeline-grid"></g><path id="timeline-line" class="timeline-line"></path><g id="timeline-points"></g><g id="timeline-labels"></g></svg><div id="timeline-tooltip" class="timeline-tooltip" role="status" aria-live="polite">Select or hover a point to inspect its value.</div></div><script type="application/json" id="reel-timeline-data">${reelTimelineData}</script>` : '<p class="muted">No saved temporal data is available yet.</p>'}</section>`;
-const reviewReels = publishedReelRows.filter((item) => !isCompleteReel(item) && !isResolvedReel(item));
+const reviewReels = publishedReelRows.filter((item) => !isCompleteReel(item) && !isResolvedReel(item) && !item.previously_analyzed);
 const totalMetric = (rows, key) => rows.reduce((sum, row) => sum + (numberMetric(row[key]) || 0), 0);
 const measuredMetric = (rows, key) => rows.filter((row) => numberMetric(row[key]) !== null);
 const compactTotal = (value) => {
@@ -462,8 +462,6 @@ const countValues = (values) => Object.entries(values.reduce((counts, value) => 
   if (value) counts[value] = (counts[value] || 0) + 1;
   return counts;
 }, {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-const knownCountry = (value) => typeof value === 'string' && Boolean(value.trim())
-  && !/^(?:not shared|not shown|not available|unavailable|unknown|n\/?a|none|[-–—])$/i.test(value.trim());
 const countryRows = countValues(publishedSnapshotProfiles.map((username) => snapshotData.get(username).profile.account_based_in));
 const countryCentroids = { India:[77,22], 'United States':[-100,38], Canada:[-106,57], Mexico:[-102,23], Brazil:[-52,-10], Argentina:[-64,-34], Colombia:[-74,4], Peru:[-76,-10], Russia:[90,60], China:[104,35], Japan:[138,36], Uzbekistan:[64,41], Pakistan:[69,30], Bangladesh:[90,24], Indonesia:[117,-2], Australia:[134,-25], 'United Kingdom':[-3,55], France:[2,46], Germany:[10,51], Spain:[-4,40], Italy:[12,42], Turkey:[35,39], Egypt:[30,27], Nigeria:[8,9], 'South Africa':[24,-30], Kenya:[37,0], Ukraine:[32,49] };
 const countryMetricFields = ['comments', 'likes', 'views'];
@@ -517,12 +515,8 @@ const overview = {
   reelDiscoveryProfileCount,
   nearTerm: tableTotals.nextToAnalyze,
   reelUrls: publishedReelUrls,
-  reelDetails: completeReels.length + publishedReelRows.filter(isResolvedReel).length,
-  reelPending: publishedSnapshotProfiles.reduce((total, username) => {
-    const saved = snapshotData.get(username);
-    const detailed = new Map(saved.items.filter((item) => item.kind === 'reel').map((item) => [item.url, item]));
-    return total + (saved.discovery.reel.items || []).filter((item) => !detailed.has(item.url) || detailed.get(item.url).status === 'pending').length;
-  }, 0),
+  reelDetails: publishedReelRows.filter(item => isCompleteReel(item) || isResolvedReel(item) || item.previously_analyzed).length,
+  reelPending: reviewReels.filter(item => !needsAccessReview(item) && !['partial', 'failed'].includes(item.status)).length,
   reelPartial: reviewReels.filter((item) => item.status === 'partial' && !needsAccessReview(item)).length,
   reelFailed: reviewReels.filter((item) => item.status === 'failed' && !needsAccessReview(item)).length,
   reelAccessReview: reviewReels.filter(needsAccessReview).length,
@@ -633,10 +627,8 @@ const countryMapMarks = countryMetricRows.map((row) => {
 const countryRankingRows = countryMetricRows.map((row, index) => `<div class="country-rank"${index >= 7 ? ' hidden' : ''} ${countryMetricAttrs(row)}><div><span>${esc(row.name)}</span><strong class="country-rank-value"><span class="country-rank-number">${fmt(row.profiles)}</span> <small hidden>(${fmt(row.profiles)} ${row.profiles === 1 ? 'profile' : 'profiles'})</small></strong></div><div class="bar-track"><span></span></div></div>`).join('');
 const countryExplorer = `<section class="country-explorer" id="geography"><div class="country-map-panel"><div class="section-head"><div><span class="overline">PROFILE ORIGINS</span><h2>Where the profiles come from</h2></div></div><div class="world-map"><div class="map-sidebar"><label class="metric-select map-metric" for="country-metric">SHADE BY<select id="country-metric">${Object.entries(metricLabels).map(([value, label]) => `<option value="${value}">${label}</option>`).join('')}</select></label><aside class="country-ranking map-ranking"><span class="overline">PROFILE COMPARISON / TOP 7</span><h2 id="country-ranking-title"><span>Profiles</span> <small id="country-ranking-coverage" ${countryCoverageAttrs(countryCoverage)}>${fmt(countryCoverage.profiles)} profiles</small></h2>${countryRankingRows}<p class="rank-count-note" hidden>Numbers in parentheses are profile counts for the selected metric.</p></aside></div><div class="map-viewport"><svg id="country-map" viewBox="115 12 730 356" role="img" aria-label="World map showing profile origins"><g id="country-map-layer">${worldMapCountryPaths}${countryMapMarks}</g></svg><div class="map-toolbar" aria-label="Map controls"><button type="button" data-map-zoom="out" aria-label="Zoom out">−</button><button type="button" data-map-zoom="reset" aria-label="Reset map zoom">Reset</button><button type="button" data-map-zoom="in" aria-label="Zoom in">+</button></div></div></div><p class="panel-foot">Country fill intensity uses the selected metric. Hover or tap a country for its value. Coverage includes profiles with a stated country and a saved value for the selected metric.</p></div></section>`;
 const overviewAccountRows = profileTableData.map(({ username, profile, discovery, items, observations }) => {
-  const reels = discovery.reel.items || [];
-  const details = items.filter((item) => item.kind === 'reel');
-  const complete = details.filter(isCompleteReel).length;
-  const handled = details.filter((item) => isCompleteReel(item) || isResolvedReel(item)).length;
+  const reels = observations;
+  const handled = observations.filter(item => isCompleteReel(item) || isResolvedReel(item) || item.previously_analyzed).length;
   const status = retainedMetricSet.has(username) ? 'Unavailable; historical metrics retained' : profileLevelSet.has(username) ? (discovery.reel.complete ? 'Profile and reel grid complete' : 'Profile details complete; reel grid pending') : partialPublishedProfiles.has(username) ? 'Partial reel coverage' : 'Reel analysis complete';
   const totalFor = field => discovery.reel.complete && reels.length === 0
     ? { display: '0', actual: '0', title: 'Confirmed empty reel grid; total is zero.' }
@@ -717,14 +709,14 @@ const profileTotalMetric = (summary, label) => totalCell({
 }, label);
 const metricUnit = (label) => label.includes('FOLLOWER') ? 'followers' : label.includes('VIEW') ? 'views' : label.includes('LIKE') ? 'likes' : label.includes('COMMENT') ? 'comments' : label.includes('POST') ? 'posts' : label.includes('COUNTR') ? 'countries' : label.includes('JOIN') ? 'profile records' : label.includes('REEL') || label.includes('ANALYZED') || label.includes('FAILED') || label.includes('REVIEW') || label.includes('EXCLUDED') ? 'reels' : 'profiles';
 const availableAnalyzedProfiles = [...fullProfiles, ...profileLevelProfiles]
-  .filter((username) => completelyAnalyzedProfiles.has(username)).length;
+  .filter((username) => completelyAnalyzedProfiles.has(username) || snapshotData.get(username)?.discovery.reel.previously_completed_analysis).length;
 const collectedMetricCard = (label, value, note, unit = metricUnit(label)) => `<div class="summary-card"><div class="summary-face"><span>${label}</span><strong>${value}</strong></div><small class="summary-description">${note} · ${unit}</small></div>`;
 const collectedMetricsHtml = `<section class="stat-strip overview-stat-strip secondary-stats combined-stats" aria-label="Public collection statistics"><div class="combined-stats-heading"><span class="overline">ACTUAL STORED NUMBERS</span><h2>Saved profile and reel totals</h2><p>Collection status and stored totals from the current public snapshot.</p></div>${[
-  collectedMetricCard('COMPLETED ANALYSIS', `${fmt(availableAnalyzedProfiles)}/${fmt(overview.availableProfiles)}`, 'Available profiles with complete reel coverage', 'profiles'),
+  collectedMetricCard('COMPLETED ANALYSIS', `${fmt(availableAnalyzedProfiles)}/${fmt(overview.availableProfiles)}`, 'Available profiles with a completed reel analysis on record', 'profiles'),
   collectedMetricCard('AVAILABLE PROFILES', `${fmt(overview.availableProfiles)}/${fmt(overview.publicRecords)}`, 'Active profiles; excluded and historical records omitted'),
   collectedMetricCard('REELS DISCOVERED', fmt(overview.reelUrls), `${fmt(overview.reelDiscoveryProfileCount)} profiles with saved reel URL inventories`),
   collectedMetricCard('REELS ANALYZED', fmt(overview.reelDetails), 'Reels with complete analysis or a resolved status'),
-  collectedMetricCard('COUNTRIES REPRESENTED', fmt(tableTotals.countries), `${fmt(tableTotals.countryCoverage)} profiles with a shared country`),
+  collectedMetricCard('COUNTRIES REPRESENTED', fmt(tableTotals.countries), `${fmt(tableTotals.countryCoverage)} profiles with a country on record`),
   collectedMetricCard('INSTAGRAM POSTS', fmt(tableTotals.posts.value), `${fmt(tableTotals.posts.covered)} profiles with saved counts`),
   collectedMetricCard('TOTAL FOLLOWERS', profileTotalMetric(tableTotals.followers, 'Total followers'), `Sum of ${fmt(tableTotals.followers.covered)} saved follower counts`),
   collectedMetricCard('TOTAL REEL VIEWS', profileTotalMetric(tableTotals.views, 'Total reel views'), `${fmt(tableTotals.views.covered)} reels with readable views`),

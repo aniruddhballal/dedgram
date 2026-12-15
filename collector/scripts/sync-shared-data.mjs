@@ -2,6 +2,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readProfileList } from '../src/store.mjs';
+import { knownCountry } from '../../website/lib/saved-observations.mjs';
 
 const repo = resolve(process.argv[2] || fileURLToPath(new URL('../..', import.meta.url)));
 const collectorDir = join(repo, 'collector', 'data');
@@ -43,6 +44,9 @@ function mirrorProfile(previous, profile, discovery, run) {
       followers_count: 'followers_count', following_count: 'following_count', category: 'category',
       former_usernames_count: 'former_usernames_count', profile_picture_url: 'profile_picture_url' };
     for (const [source, target] of Object.entries(names)) if (profile[source] != null) next[target] = profile[source];
+    const countries = [...new Set([previous?.country, ...(previous?.observed_countries || []), next.country].filter(knownCountry))];
+    if (!knownCountry(next.country) && countries.length) next.country = countries[0];
+    if (countries.length > 1) next.observed_countries = countries;
     if (profile.posts_count) next.posts_count = profile.posts_count.raw ?? profile.posts_count.value;
     next.last_fetched_at = profile.fetched_at;
     next.profile_text = profile.raw?.header_text || previous?.profile_text || '';
@@ -99,7 +103,7 @@ function mergeReels(previous, items, discovery, username, observedAt) {
     }
     records.set(item.url, reelRecordFromItem(old, item, username));
   }
-  for (const item of discovery?.reel?.items || []) {
+  for (const item of [...(discovery?.reel?.historical_items || []), ...(discovery?.reel?.items || [])]) {
     if (!item?.url) continue;
     const old = records.get(item.url);
     const gridCounts = {};

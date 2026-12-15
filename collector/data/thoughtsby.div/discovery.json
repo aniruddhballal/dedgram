@@ -16123,6 +16123,15 @@
     "attempted_at": "2026-12-15T14:50:13.713Z",
     "engagement_scan_complete": true,
     "engagement_scan_version": 2,
-    "engagement_scan_error": null
+    "engagement_scan_error": null,
+    "historical_items": [
+      {
+        "kind": "reel",
+        "shortcode": "DW5sgJtDN46",
+        "url": "https://www.instagram.com/reel/DW5sgJtDN46/",
+        "grid_views_raw": "9,864",
+        "grid_views_issue": null
+      }
+    ]
   }
 }

@@ -356,5 +356,13 @@
   },
   "reels_count": 1,
   "reels_count_observed_at": "2026-11-29T09:52:26.749Z",
-  "reels_count_source": "android"
+  "reels_count_source": "android",
+  "saved_metric_peaks": {
+    "followers_count": {
+      "value": 69,
+      "raw": "69",
+      "approximate": false,
+      "source": "header_title"
+    }
+  }
 }

@@ -582,6 +582,43 @@
     "attempted_at": "2026-12-15T15:08:48.814Z",
     "engagement_scan_complete": true,
     "engagement_scan_version": 2,
-    "engagement_scan_error": null
+    "engagement_scan_error": null,
+    "historical_items": [
+      {
+        "kind": "reel",
+        "shortcode": "De1dqMOT5hK",
+        "url": "https://www.instagram.com/reel/De1dqMOT5hK/",
+        "grid_views_raw": "52",
+        "grid_views_issue": null
+      },
+      {
+        "kind": "reel",
+        "shortcode": "De1dlrfzv9R",
+        "url": "https://www.instagram.com/reel/De1dlrfzv9R/",
+        "grid_views_raw": "273",
+        "grid_views_issue": null
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DezS6wNTAVH",
+        "url": "https://www.instagram.com/reel/DezS6wNTAVH/",
+        "grid_views_raw": "2,481",
+        "grid_views_issue": null
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DezSUPcs4VY",
+        "url": "https://www.instagram.com/reel/DezSUPcs4VY/",
+        "grid_views_raw": "479",
+        "grid_views_issue": null
+      },
+      {
+        "kind": "reel",
+        "shortcode": "Det_YHTTng5",
+        "url": "https://www.instagram.com/reel/Det_YHTTng5/",
+        "grid_views_raw": "1,621",
+        "grid_views_issue": null
+      }
+    ]
   }
 }

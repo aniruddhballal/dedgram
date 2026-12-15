@@ -5,6 +5,8 @@ const reelFields = ['date', 'caption', ...metrics, 'thumbnail_url', 'media_url']
 const profileFields = ['display_name', 'bio', 'category', 'account_based_in', 'date_joined',
   'posts_count', 'followers_count', 'following_count', 'profile_picture_url'];
 const present = value => value !== null && value !== undefined && value !== '';
+export const knownCountry = value => typeof value === 'string' && Boolean(value.trim())
+  && !/^(?:not shared|not shown|not available|unavailable|unknown|n\/?a|none|[-\u2013\u2014])$/i.test(value.trim());
 const hasValue = (field, value) => metrics.includes(field)
   ? Number.isFinite(value?.value) || Boolean(parseSavedCount(value?.raw))
   : present(value);
@@ -24,10 +26,11 @@ function invalidated(record, field) {
 function fill(record, candidates, fields) {
   const result = structuredClone(record);
   for (const field of fields) {
-    if (hasValue(field, result[field])) continue;
+    const available = value => field === 'account_based_in' ? knownCountry(value) : hasValue(field, value);
+    if (available(result[field])) continue;
     // A correction is evidence against restoring older, known-bad numbers.
     if (metrics.includes(field) && [record, ...candidates.map(c => c.record)].some(r => invalidated(r, field))) continue;
-    const candidate = candidates.find(c => hasValue(field, c.record?.[field]));
+    const candidate = candidates.find(c => available(c.record?.[field]));
     if (!candidate) continue;
     result[field] = structuredClone(candidate.record[field]);
     const observedAt = candidate.record[field]?.observed_at || candidate.record.fetched_at || null;
@@ -46,7 +49,52 @@ function fill(record, candidates, fields) {
 }
 
 export function retainProfileObservations(current, candidates = []) {
-  return fill(current, candidates, profileFields);
+  const result = fill(current, candidates, profileFields);
+  const records = [current, ...candidates.map(candidate => candidate.record)].filter(Boolean);
+  const countries = new Map();
+  for (const record of records) for (const country of [record.account_based_in, ...(record.observed_countries || [])]) {
+    if (knownCountry(country)) countries.set(country.trim().toLowerCase(), country.trim());
+  }
+  if (countries.size > 1) result.observed_countries = [...countries.values()];
+  for (const field of ['posts_count', 'followers_count']) {
+    const peak = largestCount(result[field], records.flatMap(record => [record[field], record.saved_metric_peaks?.[field]]));
+    if (peak?.value > (result[field]?.value ?? -1)) {
+      result.saved_metric_peaks = { ...result.saved_metric_peaks, [field]: peak };
+    }
+  }
+  return result;
+}
+
+function largestCount(initial, candidates) {
+  return candidates.reduce((best, metric) => Number.isFinite(metric?.value) && metric.value >= 0
+    && (!Number.isFinite(best?.value) || metric.value > best.value) ? metric : best, initial);
+}
+
+export function mergeReelGridHistory(current, previousGrids = []) {
+  const active = new Map((current.items || []).map(row => [row.url, { ...row }]));
+  const historical = new Map();
+  for (const grid of [current, ...previousGrids].filter(Boolean)) {
+    const prior = grid === current ? grid.historical_items || [] : [...(grid.items || []), ...(grid.historical_items || [])];
+    for (const row of prior) {
+      if (!row.url) continue;
+      const next = active.get(row.url) || historical.get(row.url) || { ...row };
+      const previousViews = parseSavedCount(row.grid_views_raw);
+      const currentViews = parseSavedCount(next.grid_views_raw);
+      if (previousViews?.value > (currentViews?.value ?? -1)) {
+        next.grid_views_raw = row.grid_views_raw;
+        next.grid_views_observed_at = row.grid_views_observed_at || grid.attempted_at || null;
+      }
+      for (const field of ['likes', 'comments']) {
+        const metric = row.grid_engagement?.[field];
+        if (Number.isFinite(metric?.value) && metric.value > (next.grid_engagement?.[field]?.value ?? -1)) {
+          next.grid_engagement = { ...next.grid_engagement, [field]: metric };
+        }
+      }
+      if (!active.has(row.url)) historical.set(row.url, next);
+    }
+  }
+  return { ...current, items: [...active.values()],
+    ...(historical.size ? { historical_items: [...historical.values()] } : {}) };
 }
 
 export function retainReelObservations(current, candidates = [], grid = null, gridObservedAt = null) {
@@ -76,13 +124,33 @@ export function retainReelObservations(current, candidates = [], grid = null, gr
       result[field] = { ...gridMetric };
     }
   }
+  for (const field of ['likes', 'comments', 'views']) {
+    if ([current, ...candidates.map(c => c.record)].some(record => invalidated(record, field))) continue;
+    const gridMetric = field === 'views' && grid?.grid_views_raw
+      ? { ...parseSavedCount(grid.grid_views_raw), source: 'profile_grid',
+        observed_at: grid.grid_views_observed_at || gridObservedAt }
+      : grid?.grid_engagement?.[field];
+    result[field] = largestCount(result[field], [...candidates.map(c => c.record?.[field]), gridMetric]);
+    if (result[field] === undefined) delete result[field];
+  }
+  const handled = row => row && !row.last_error && !row.access_review
+    && ['complete', 'archived', 'metrics_unavailable'].includes(row.status);
+  if (!handled(result) && candidates.some(({ record }) => record?.previously_analyzed || handled(record))) {
+    result.previously_analyzed = true;
+  }
   // Existing status/missing fields describe collection work; display fallbacks do not promote it.
   return normalizeReelDate(result);
 }
 
-export function savedReelRows(discovery, items) {
+export function savedReelRows(discovery, items, { includeHistory = false } = {}) {
   const byUrl = new Map(items.filter(i => i.kind === 'reel').map(i => [i.url, i]));
   const grid = discovery?.reel;
-  return (grid?.items || []).map(item => retainReelObservations(
+  const tiles = new Map((grid?.items || []).map(item => [item.url, item]));
+  if (includeHistory) {
+    for (const item of [...(grid?.historical_items || []), ...byUrl.values()]) {
+      if (item.url && !tiles.has(item.url)) tiles.set(item.url, item);
+    }
+  }
+  return [...tiles.values()].map(item => retainReelObservations(
     byUrl.get(item.url) || { ...item, kind: 'reel', status: 'pending' }, [], item, grid.attempted_at));
 }

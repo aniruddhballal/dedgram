@@ -100,5 +100,13 @@
       "first_seen_at": "2026-12-14T11:21:47.420Z"
     }
   ],
-  "username_change_observed_at": null
+  "username_change_observed_at": null,
+  "saved_metric_peaks": {
+    "followers_count": {
+      "value": 9891,
+      "raw": "9,891",
+      "approximate": false,
+      "source": "header_title"
+    }
+  }
 }
