@@ -1,0 +1,108 @@
+{
+  "username": "kleinnn.memes",
+  "url": "https://www.instagram.com/kleinnn.memes/",
+  "fetched_at": "2026-12-15T01:52:16.683Z",
+  "display_name": "kleinnn",
+  "bio": "#TVアニメ『NEBULOSA』幻想の星雲が、ついに姿を現す。✨ 最新ビジュアル解禁!!",
+  "posts_count": {
+    "value": 50,
+    "raw": "50",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-15T01:52:16.683Z",
+  "followers_count": {
+    "value": 43831,
+    "raw": "43,831",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 41,
+    "raw": "41",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 43800,
+        "raw": "43.8K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 43831,
+        "raw": "43,831",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 44000,
+        "raw": "44K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 41,
+        "raw": "41",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 43,
+        "raw": "43",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 50,
+        "raw": "50",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 50,
+        "raw": "50",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/865226414_17915484531533145_8250541439376391958_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GK5OkjNZJXvLCaY-ABZ-q9K5z39ybmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41NDUuQzMifQ%3D%3D&_nc_ohc=gbS6asld9DwQ7kNvwHvqmCV&_nc_oc=AdoJx6fnCwMA3T9NPVtkmOYgOrYDQA30kD1TzqczXde1cNW8dc_TTkgqy0LegkXc-02TbyyuH3SAKOfyf68d0sn5&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=n1WbH7Nro_lOCx8ee3Cpqg&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUuUkr7_b7lH9NNMI9xpALjquaMZEUlKqfJKZwxZ9wEhg&oe=6B2677F9",
+  "date_joined": "July 2025",
+  "account_based_in": "Brazil",
+  "former_usernames_count": {
+    "value": 7,
+    "raw": "7",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "kleinnn.memes\nkleinnn\n50 posts\n43.8K followers\n41 following\n#TVアニメ『NEBULOSA』幻想の星雲が、ついに姿を現す。✨ 最新ビジュアル解禁!!\nFollow\nMessage",
+    "about_text": "About this account\nkleinnn.memes\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nJuly 2025\nAccount based in\nBrazil\nFormer usernames\n7\nClose",
+    "description": "44K Followers, 43 Following, 50 Posts - kleinnn (@kleinnn.memes) on Instagram: \"#TVアニメ『NEBULOSA』幻想の星雲が、ついに姿を現す。✨ 最新ビジュアル解禁!!\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "43.8K followers",
+        "exact_title": "43,831"
+      },
+      "following": {
+        "label": "41 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "kleinnn.memes",
+  "username_history": [
+    {
+      "username": "kleinnn.memes",
+      "role": "current username",
+      "first_seen_at": "2026-12-14T11:13:56.282Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

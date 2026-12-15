@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "humour_gunz",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T01:51:37.522Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T01:51:37.508Z",
+  "profile_fetched_at": "2026-12-15T01:51:05.472Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 96,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T01:51:37.501Z"
+    }
+  }
+}

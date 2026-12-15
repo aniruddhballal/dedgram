@@ -1,0 +1,108 @@
+{
+  "username": "your.xkmtlyv",
+  "url": "https://www.instagram.com/your.xkmtlyv/",
+  "current_username": "your.xkmtlyv",
+  "fetched_at": "2026-12-15T01:37:15.438Z",
+  "username_history": [
+    {
+      "username": "your.xkmtlyv",
+      "role": "current username",
+      "first_seen_at": "2026-12-14T06:57:13.012Z"
+    }
+  ],
+  "display_name": "\"your\"",
+  "bio": "CAMEBACK💀",
+  "posts_count": {
+    "value": 65,
+    "raw": "65",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-15T01:37:15.438Z",
+  "followers_count": {
+    "value": 86235,
+    "raw": "86,235",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 17,
+    "raw": "17",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 86200,
+        "raw": "86.2K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 86235,
+        "raw": "86,235",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 86000,
+        "raw": "86K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 17,
+        "raw": "17",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 23,
+        "raw": "23",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 65,
+        "raw": "65",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 65,
+        "raw": "65",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Reel creator",
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr24-4.fna.fbcdn.net/v/t51.82787-19/946221542_18128073844937259_4913721559123510093_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GOYxZjgrUv0ZY2dAAE1DvFi5CzFEbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=E1AJQZSHJnUQ7kNvwGZIJcX&_nc_oc=AdqvvC5KHynDCDy9IelUEXnqQK2mNOltRSMU-JHu9a66DSfd59_AExchQx6Me4IJB68o0ufDKOh4Y3RATdFM6VXl&_nc_zt=24&_nc_ht=instagram.fblr24-4.fna&_nc_gid=1RwUDdmp3MVvY3bo3_O6Bw&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVsU6f6xgR6RUDqOH_zBZa7AzXIeS6BFs3sPwO7ynWp3A&oe=6B2681CE",
+  "date_joined": "October 2026",
+  "account_based_in": "Uzbekistan",
+  "former_usernames_count": {
+    "value": 6,
+    "raw": "6",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "your.xkmtlyv\n\"your\"\n65 posts\n86.2K followers\n17 following\nReel creator • \nAI-generated profile\nCAMEBACK💀\nFollow\nMessage",
+    "about_text": "About this account\nyour.xkmtlyv\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2026\nAccount based in\nUzbekistan\nFormer usernames\n6\nClose",
+    "description": "86K Followers, 23 Following, 65 Posts - \"your\" (@your.xkmtlyv) on Instagram: \"CAMEBACK💀\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "86.2K followers",
+        "exact_title": "86,235"
+      },
+      "following": {
+        "label": "17 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
+}

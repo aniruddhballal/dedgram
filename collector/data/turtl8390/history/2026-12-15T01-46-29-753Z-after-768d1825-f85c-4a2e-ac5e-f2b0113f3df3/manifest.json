@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "turtl8390",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T01:46:29.753Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T01:46:29.720Z",
+  "profile_fetched_at": "2026-12-15T01:45:56.434Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 100,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T01:46:29.710Z"
+    }
+  }
+}
