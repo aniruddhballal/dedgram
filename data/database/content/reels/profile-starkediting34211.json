@@ -8,7 +8,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "20.3K",
+      "grid_views_raw": "41.7K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -20,7 +20,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "41.5K",
+      "grid_views_raw": "76.1K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -32,7 +32,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "492K",
+      "grid_views_raw": "506K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -44,7 +44,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "27.2K",
+      "grid_views_raw": "29.1K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -56,7 +56,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "647K",
+      "grid_views_raw": "659K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -68,7 +68,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "50K",
+      "grid_views_raw": "51.9K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -80,7 +80,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "532K",
+      "grid_views_raw": "550K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -92,7 +92,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "189K",
+      "grid_views_raw": "190K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -116,7 +116,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "42.9K",
+      "grid_views_raw": "44.4K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -128,7 +128,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "73.2K",
+      "grid_views_raw": "75.2K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -140,7 +140,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "6,171",
+      "grid_views_raw": "6,482",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -152,7 +152,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "428K",
+      "grid_views_raw": "431K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -164,9 +164,29 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "22.5K",
+      "grid_views_raw": "22.7K",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-12-14T11:31:34.451Z"
+      "discovery_observed_at": "2026-12-14T11:31:34.451Z",
+      "likes_count": 2285,
+      "likes_source": "profile_grid",
+      "comments_count": 9,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 2285,
+          "raw": "2,285",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:17.178Z"
+        },
+        "comments": {
+          "value": 9,
+          "raw": "9",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:17.178Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DgmGcqbi-I0/",
@@ -176,7 +196,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "97.3K",
+      "grid_views_raw": "98.5K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -188,7 +208,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "381K",
+      "grid_views_raw": "384K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -200,7 +220,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "13.6K",
+      "grid_views_raw": "13.7K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -212,7 +232,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "4,083",
+      "grid_views_raw": "4,113",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -224,7 +244,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "748K",
+      "grid_views_raw": "764K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -236,7 +256,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "30.2K",
+      "grid_views_raw": "30.6K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -248,7 +268,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "59.4K",
+      "grid_views_raw": "59.7K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -260,7 +280,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "5,206",
+      "grid_views_raw": "5,231",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -296,7 +316,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "5,442",
+      "grid_views_raw": "5,453",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -320,7 +340,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "386K",
+      "grid_views_raw": "388K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -332,7 +352,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "64K",
+      "grid_views_raw": "64.1K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -344,7 +364,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "74.9K",
+      "grid_views_raw": "75K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -356,7 +376,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "174K",
+      "grid_views_raw": "176K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -380,7 +400,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "10.3K",
+      "grid_views_raw": "10.4K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -404,7 +424,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "3,400",
+      "grid_views_raw": "3,403",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -416,7 +436,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "6,368",
+      "grid_views_raw": "6,377",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -428,7 +448,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "250K",
+      "grid_views_raw": "256K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -440,7 +460,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "216K",
+      "grid_views_raw": "217K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -452,7 +472,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "116K",
+      "grid_views_raw": "117K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -464,7 +484,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "139K",
+      "grid_views_raw": "140K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -500,7 +520,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "648K",
+      "grid_views_raw": "652K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -512,7 +532,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "51.6K",
+      "grid_views_raw": "51.7K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -536,7 +556,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "78.8K",
+      "grid_views_raw": "79.1K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -548,7 +568,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "147K",
+      "grid_views_raw": "148K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -560,7 +580,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "542K",
+      "grid_views_raw": "545K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -572,7 +592,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "271K",
+      "grid_views_raw": "272K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -584,7 +604,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "24.1K",
+      "grid_views_raw": "24.2K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -620,7 +640,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "90.6K",
+      "grid_views_raw": "90.9K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -632,7 +652,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "1,554",
+      "grid_views_raw": "1,558",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -656,7 +676,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "1,450",
+      "grid_views_raw": "1,455",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -668,7 +688,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "7,249",
+      "grid_views_raw": "7,258",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -680,7 +700,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "1,638",
+      "grid_views_raw": "1,642",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -692,7 +712,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "3,070",
+      "grid_views_raw": "3,082",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -704,7 +724,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "6,056",
+      "grid_views_raw": "6,062",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -728,7 +748,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "5,135",
+      "grid_views_raw": "5,137",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -752,7 +772,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "85.2K",
+      "grid_views_raw": "85.4K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -764,7 +784,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "4,612",
+      "grid_views_raw": "4,699",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -788,7 +808,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "5,691",
+      "grid_views_raw": "5,930",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -800,9 +820,29 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "757K",
+      "grid_views_raw": "758K",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-12-14T11:31:34.451Z"
+      "discovery_observed_at": "2026-12-14T11:31:34.451Z",
+      "likes_count": 55300,
+      "likes_source": "profile_grid",
+      "comments_count": 623,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 55300,
+          "raw": "55.3K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:32.169Z"
+        },
+        "comments": {
+          "value": 623,
+          "raw": "623",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:32.169Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DfgZJsCsHiP/",
@@ -836,7 +876,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "65K",
+      "grid_views_raw": "65.1K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -848,7 +888,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "46.7K",
+      "grid_views_raw": "46.8K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -862,7 +902,27 @@
       "status": "grid_only",
       "grid_views_raw": "2.3M",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-12-14T11:31:34.451Z"
+      "discovery_observed_at": "2026-12-14T11:31:34.451Z",
+      "likes_count": 210000,
+      "likes_source": "profile_grid",
+      "comments_count": 1112,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 210000,
+          "raw": "210K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:33.922Z"
+        },
+        "comments": {
+          "value": 1112,
+          "raw": "1,112",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:33.922Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DfcYJ-4udZW/",
@@ -884,7 +944,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "94.1K",
+      "grid_views_raw": "94.5K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -920,7 +980,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "525",
+      "grid_views_raw": "530",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -932,7 +992,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "168K",
+      "grid_views_raw": "169K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -944,7 +1004,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "356K",
+      "grid_views_raw": "357K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -956,7 +1016,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "54.6K",
+      "grid_views_raw": "54.9K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -968,7 +1028,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "8,158",
+      "grid_views_raw": "8,160",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -980,7 +1040,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "4,722",
+      "grid_views_raw": "4,727",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -992,7 +1052,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "3,961",
+      "grid_views_raw": "3,966",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1028,7 +1088,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "7,544",
+      "grid_views_raw": "7,549",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1040,7 +1100,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "88.3K",
+      "grid_views_raw": "89.7K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1052,9 +1112,29 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "50.7K",
+      "grid_views_raw": "50.8K",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-12-14T11:31:34.451Z"
+      "discovery_observed_at": "2026-12-14T11:31:34.451Z",
+      "likes_count": 4142,
+      "likes_source": "profile_grid",
+      "comments_count": 8,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 4142,
+          "raw": "4,142",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:39.189Z"
+        },
+        "comments": {
+          "value": 8,
+          "raw": "8",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:39.189Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DfUOXsvucTa/",
@@ -1064,7 +1144,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "563K",
+      "grid_views_raw": "564K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1078,7 +1158,27 @@
       "status": "grid_only",
       "grid_views_raw": "21K",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-12-14T11:31:34.451Z"
+      "discovery_observed_at": "2026-12-14T11:31:34.451Z",
+      "likes_count": 2223,
+      "likes_source": "profile_grid",
+      "comments_count": 35,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 2223,
+          "raw": "2,223",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:40.068Z"
+        },
+        "comments": {
+          "value": 35,
+          "raw": "35",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:40.068Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DfToes-swIT/",
@@ -1088,9 +1188,29 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "50.3K",
+      "grid_views_raw": "50.4K",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-12-14T11:31:34.451Z"
+      "discovery_observed_at": "2026-12-14T11:31:34.451Z",
+      "likes_count": 3685,
+      "likes_source": "profile_grid",
+      "comments_count": 23,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 3685,
+          "raw": "3,685",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:40.068Z"
+        },
+        "comments": {
+          "value": 23,
+          "raw": "23",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:40.068Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DfSVMynOpFY/",
@@ -1102,7 +1222,27 @@
       "status": "grid_only",
       "grid_views_raw": "132K",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-12-14T11:31:34.451Z"
+      "discovery_observed_at": "2026-12-14T11:31:34.451Z",
+      "likes_count": 12400,
+      "likes_source": "profile_grid",
+      "comments_count": 59,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 12400,
+          "raw": "12.4K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:40.944Z"
+        },
+        "comments": {
+          "value": 59,
+          "raw": "59",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:40.944Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DfSNGRKu70z/",
@@ -1112,9 +1252,29 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "246K",
+      "grid_views_raw": "259K",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-12-14T11:31:34.451Z"
+      "discovery_observed_at": "2026-12-14T11:31:34.451Z",
+      "likes_count": 29400,
+      "likes_source": "profile_grid",
+      "comments_count": 134,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 29400,
+          "raw": "29.4K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:40.944Z"
+        },
+        "comments": {
+          "value": 134,
+          "raw": "134",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:40.944Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DfRsPGaOKMx/",
@@ -1126,7 +1286,27 @@
       "status": "grid_only",
       "grid_views_raw": "10.2K",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-12-14T11:31:34.451Z"
+      "discovery_observed_at": "2026-12-14T11:31:34.451Z",
+      "likes_count": 693,
+      "likes_source": "profile_grid",
+      "comments_count": 4,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 693,
+          "raw": "693",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:40.944Z"
+        },
+        "comments": {
+          "value": 4,
+          "raw": "4",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:40.944Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DfRbYpTuMJQ/",
@@ -1138,7 +1318,27 @@
       "status": "grid_only",
       "grid_views_raw": "21K",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-12-14T11:31:34.451Z"
+      "discovery_observed_at": "2026-12-14T11:31:34.451Z",
+      "likes_count": 2718,
+      "likes_source": "profile_grid",
+      "comments_count": 21,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 2718,
+          "raw": "2,718",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:41.822Z"
+        },
+        "comments": {
+          "value": 21,
+          "raw": "21",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T04:18:41.822Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DfQ-9w0s7yR/",
@@ -1160,7 +1360,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "72.2K",
+      "grid_views_raw": "72.6K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1172,7 +1372,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "8,889",
+      "grid_views_raw": "8,899",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1184,7 +1384,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "6,720",
+      "grid_views_raw": "6,729",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1196,7 +1396,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "52.3K",
+      "grid_views_raw": "52.5K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1220,7 +1420,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "57.7K",
+      "grid_views_raw": "57.8K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1256,7 +1456,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "417K",
+      "grid_views_raw": "422K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1268,7 +1468,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "4,035",
+      "grid_views_raw": "4,054",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1280,7 +1480,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "114K",
+      "grid_views_raw": "116K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1292,7 +1492,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "142K",
+      "grid_views_raw": "144K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1316,7 +1516,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "243K",
+      "grid_views_raw": "244K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1328,7 +1528,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "418K",
+      "grid_views_raw": "420K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1340,7 +1540,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "5,525",
+      "grid_views_raw": "5,528",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1352,7 +1552,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "8,349",
+      "grid_views_raw": "8,360",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1364,7 +1564,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "6,261",
+      "grid_views_raw": "6,262",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1388,7 +1588,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "87.5K",
+      "grid_views_raw": "87.8K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1412,7 +1612,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "470K",
+      "grid_views_raw": "473K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1424,7 +1624,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "189K",
+      "grid_views_raw": "191K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1436,7 +1636,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "88.3K",
+      "grid_views_raw": "88.7K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1448,7 +1648,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "280K",
+      "grid_views_raw": "281K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1460,7 +1660,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "85K",
+      "grid_views_raw": "85.1K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1472,7 +1672,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "436K",
+      "grid_views_raw": "441K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1496,7 +1696,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "22.3K",
+      "grid_views_raw": "22.4K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1508,7 +1708,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "45.5K",
+      "grid_views_raw": "45.6K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1520,7 +1720,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "75.7K",
+      "grid_views_raw": "76.2K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1544,7 +1744,7 @@
       "last_fetched_at": "2026-12-14T11:30:49.849Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "815K",
+      "grid_views_raw": "816K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
     },
@@ -1583,6 +1783,30 @@
       "grid_views_raw": "56.2K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-12-14T11:31:34.451Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg76jDbixlS/",
+      "shortcode": "Dg76jDbixlS",
+      "kind": "reel",
+      "account": "starkediting34211",
+      "last_fetched_at": "2026-12-15T04:18:13.301Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "164K",
+      "grid_views_issue": null,
+      "discovery_observed_at": "2026-12-15T04:18:56.668Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg7k6GNioxT/",
+      "shortcode": "Dg7k6GNioxT",
+      "kind": "reel",
+      "account": "starkediting34211",
+      "last_fetched_at": "2026-12-15T04:18:13.301Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "18.6K",
+      "grid_views_issue": null,
+      "discovery_observed_at": "2026-12-15T04:18:56.668Z"
     }
   ]
 }
