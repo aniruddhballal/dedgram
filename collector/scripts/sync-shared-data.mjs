@@ -130,7 +130,7 @@ function mergeReels(previous, items, discovery, username, observedAt) {
 }
 
 const importedAt = new Date().toISOString();
-const usernames = await readProfileList(join(repo, 'more bots.md'));
+const usernames = await readProfileList(join(repo, 'profiles', 'bots.md'));
 
 const catalog = await readJson(catalogPath, { version: 1, profiles: [] });
 const index = await readJson(indexPath, { profile_keys: [] });
