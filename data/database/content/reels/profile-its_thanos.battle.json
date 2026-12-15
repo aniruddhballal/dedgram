@@ -2435,6 +2435,934 @@
       "grid_views_raw": "172K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-10-23T15:39:30.001Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgp0igSt4SJ/",
+      "shortcode": "Dgp0igSt4SJ",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "9,957",
+      "grid_views_issue": null,
+      "likes_count": 35,
+      "likes_source": "profile_grid",
+      "comments_count": 1,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 35,
+          "raw": "35",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 1,
+          "raw": "1",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgp0UyLNFnY/",
+      "shortcode": "Dgp0UyLNFnY",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "409K",
+      "grid_views_issue": null,
+      "likes_count": 4902,
+      "likes_source": "profile_grid",
+      "comments_count": 9,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 4902,
+          "raw": "4,902",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 9,
+          "raw": "9",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgpz_CstzZ1/",
+      "shortcode": "Dgpz_CstzZ1",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "547K",
+      "grid_views_issue": null,
+      "likes_count": 6144,
+      "likes_source": "profile_grid",
+      "comments_count": 236,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 6144,
+          "raw": "6,144",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 236,
+          "raw": "236",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpzsNDNoUZ/",
+      "shortcode": "DgpzsNDNoUZ",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "350K",
+      "grid_views_issue": null,
+      "likes_count": 5847,
+      "likes_source": "profile_grid",
+      "comments_count": 20,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 5847,
+          "raw": "5,847",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 20,
+          "raw": "20",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpzEhXtV9L/",
+      "shortcode": "DgpzEhXtV9L",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "338K",
+      "grid_views_issue": null,
+      "likes_count": 9675,
+      "likes_source": "profile_grid",
+      "comments_count": 81,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 9675,
+          "raw": "9,675",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 81,
+          "raw": "81",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgpy2F6tt8k/",
+      "shortcode": "Dgpy2F6tt8k",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "66.1K",
+      "grid_views_issue": null,
+      "likes_count": 469,
+      "likes_source": "profile_grid",
+      "comments_count": 2,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 469,
+          "raw": "469",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 2,
+          "raw": "2",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgpym7lNhfq/",
+      "shortcode": "Dgpym7lNhfq",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "32.7K",
+      "grid_views_issue": null,
+      "likes_count": 1003,
+      "likes_source": "profile_grid",
+      "comments_count": 2,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 1003,
+          "raw": "1,003",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 2,
+          "raw": "2",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpyVAKNa9y/",
+      "shortcode": "DgpyVAKNa9y",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "187K",
+      "grid_views_issue": null,
+      "likes_count": 1458,
+      "likes_source": "profile_grid",
+      "comments_count": 8,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 1458,
+          "raw": "1,458",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 8,
+          "raw": "8",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpyFlHNNun/",
+      "shortcode": "DgpyFlHNNun",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "708K",
+      "grid_views_issue": null,
+      "likes_count": 3831,
+      "likes_source": "profile_grid",
+      "comments_count": 17,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 3831,
+          "raw": "3,831",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 17,
+          "raw": "17",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpxrxutIQz/",
+      "shortcode": "DgpxrxutIQz",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "16.4K",
+      "grid_views_issue": null,
+      "likes_count": 303,
+      "likes_source": "profile_grid",
+      "comments_count": 2,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 303,
+          "raw": "303",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 2,
+          "raw": "2",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpxWtTtuQb/",
+      "shortcode": "DgpxWtTtuQb",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "11.6K",
+      "grid_views_issue": null,
+      "likes_count": 79,
+      "likes_source": "profile_grid",
+      "comments_count": 1,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 79,
+          "raw": "79",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 1,
+          "raw": "1",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgpw92NtA9N/",
+      "shortcode": "Dgpw92NtA9N",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "658K",
+      "grid_views_issue": null,
+      "likes_count": 6033,
+      "likes_source": "profile_grid",
+      "comments_count": 16,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 6033,
+          "raw": "6,033",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        },
+        "comments": {
+          "value": 16,
+          "raw": "16",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:02.612Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpX6sYN7KP/",
+      "shortcode": "DgpX6sYN7KP",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "478K",
+      "grid_views_issue": null,
+      "likes_count": 683,
+      "likes_source": "profile_grid",
+      "comments_count": 8,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 683,
+          "raw": "683",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:03.491Z"
+        },
+        "comments": {
+          "value": 8,
+          "raw": "8",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:03.491Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpXtfstlno/",
+      "shortcode": "DgpXtfstlno",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "249K",
+      "grid_views_issue": null,
+      "likes_count": 6497,
+      "likes_source": "profile_grid",
+      "comments_count": 44,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 6497,
+          "raw": "6,497",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:03.491Z"
+        },
+        "comments": {
+          "value": 44,
+          "raw": "44",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:03.491Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpXefotg98/",
+      "shortcode": "DgpXefotg98",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "84.5K",
+      "grid_views_issue": null,
+      "likes_count": 3428,
+      "likes_source": "profile_grid",
+      "comments_count": 22,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 3428,
+          "raw": "3,428",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:03.491Z"
+        },
+        "comments": {
+          "value": 22,
+          "raw": "22",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:03.491Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpW5B7tpyn/",
+      "shortcode": "DgpW5B7tpyn",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "104K",
+      "grid_views_issue": null,
+      "likes_count": 3257,
+      "likes_source": "profile_grid",
+      "comments_count": 15,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 3257,
+          "raw": "3,257",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:04.372Z"
+        },
+        "comments": {
+          "value": 15,
+          "raw": "15",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:04.372Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpWan5t9W5/",
+      "shortcode": "DgpWan5t9W5",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "42.8K",
+      "grid_views_issue": null,
+      "likes_count": 702,
+      "likes_source": "profile_grid",
+      "comments_count": 28,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 702,
+          "raw": "702",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:04.372Z"
+        },
+        "comments": {
+          "value": 28,
+          "raw": "28",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:04.372Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpWF3ntZxO/",
+      "shortcode": "DgpWF3ntZxO",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "266K",
+      "grid_views_issue": null,
+      "likes_count": 5301,
+      "likes_source": "profile_grid",
+      "comments_count": 13,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 5301,
+          "raw": "5,301",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:04.372Z"
+        },
+        "comments": {
+          "value": 13,
+          "raw": "13",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:04.372Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpV33GtThF/",
+      "shortcode": "DgpV33GtThF",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "61.9K",
+      "grid_views_issue": null,
+      "likes_count": 343,
+      "likes_source": "profile_grid",
+      "comments_count": 3,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 343,
+          "raw": "343",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:05.239Z"
+        },
+        "comments": {
+          "value": 3,
+          "raw": "3",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:05.239Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpVrqwtB9C/",
+      "shortcode": "DgpVrqwtB9C",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "94.9K",
+      "grid_views_issue": null,
+      "likes_count": 2632,
+      "likes_source": "profile_grid",
+      "comments_count": 27,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 2632,
+          "raw": "2,632",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:05.239Z"
+        },
+        "comments": {
+          "value": 27,
+          "raw": "27",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:05.239Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgpVbzQNkX5/",
+      "shortcode": "DgpVbzQNkX5",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "81.6K",
+      "grid_views_issue": null,
+      "likes_count": 1267,
+      "likes_source": "profile_grid",
+      "comments_count": 119,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 1267,
+          "raw": "1,267",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:05.239Z"
+        },
+        "comments": {
+          "value": 119,
+          "raw": "119",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:05.239Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgo0RwINRWZ/",
+      "shortcode": "Dgo0RwINRWZ",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "62.4K",
+      "grid_views_issue": null,
+      "likes_count": 989,
+      "likes_source": "profile_grid",
+      "comments_count": 129,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 989,
+          "raw": "989",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.108Z"
+        },
+        "comments": {
+          "value": 129,
+          "raw": "129",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.108Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgo0Fx9NJi2/",
+      "shortcode": "Dgo0Fx9NJi2",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "190K",
+      "grid_views_issue": null,
+      "likes_count": 5100,
+      "likes_source": "profile_grid",
+      "comments_count": 12,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 5100,
+          "raw": "5,100",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.108Z"
+        },
+        "comments": {
+          "value": 12,
+          "raw": "12",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.108Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgoz2mItOe1/",
+      "shortcode": "Dgoz2mItOe1",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "45.1K",
+      "grid_views_issue": null,
+      "likes_count": 406,
+      "likes_source": "profile_grid",
+      "comments_count": 32,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 406,
+          "raw": "406",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.108Z"
+        },
+        "comments": {
+          "value": 32,
+          "raw": "32",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.108Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgoIU3wSPp-/",
+      "shortcode": "DgoIU3wSPp-",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "1.1M",
+      "grid_views_issue": null,
+      "likes_count": 25500,
+      "likes_source": "profile_grid",
+      "comments_count": 108,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 25500,
+          "raw": "25.5K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.986Z"
+        },
+        "comments": {
+          "value": 108,
+          "raw": "108",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.986Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgnPJ_nNH1S/",
+      "shortcode": "DgnPJ_nNH1S",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "1.2M",
+      "grid_views_issue": null,
+      "likes_count": 12300,
+      "likes_source": "profile_grid",
+      "comments_count": 15,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 12300,
+          "raw": "12.3K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.986Z"
+        },
+        "comments": {
+          "value": 15,
+          "raw": "15",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.986Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgmwYnatgkM/",
+      "shortcode": "DgmwYnatgkM",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "848K",
+      "grid_views_issue": null,
+      "likes_count": 45900,
+      "likes_source": "profile_grid",
+      "comments_count": 51,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 45900,
+          "raw": "45.9K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.986Z"
+        },
+        "comments": {
+          "value": 51,
+          "raw": "51",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:06.986Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DglwPTENcZb/",
+      "shortcode": "DglwPTENcZb",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "579K",
+      "grid_views_issue": null,
+      "likes_count": 10300,
+      "likes_source": "profile_grid",
+      "comments_count": 86,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 10300,
+          "raw": "10.3K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:07.852Z"
+        },
+        "comments": {
+          "value": 86,
+          "raw": "86",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:07.852Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgkpY3HtUtK/",
+      "shortcode": "DgkpY3HtUtK",
+      "kind": "reel",
+      "account": "its_thanos.battle",
+      "last_fetched_at": "2026-12-15T14:23:00.736Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "1.7M",
+      "grid_views_issue": null,
+      "likes_count": 28600,
+      "likes_source": "profile_grid",
+      "comments_count": 45,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 28600,
+          "raw": "28.6K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:07.852Z"
+        },
+        "comments": {
+          "value": 45,
+          "raw": "45",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:23:07.852Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T14:23:12.213Z"
     }
   ]
 }

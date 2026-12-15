@@ -659,6 +659,166 @@
       "grid_views_raw": "87.8K",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-10-23T16:21:38.530Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgfvsKQRMFD/",
+      "shortcode": "DgfvsKQRMFD",
+      "kind": "reel",
+      "account": "memesupreme.tv",
+      "last_fetched_at": "2026-12-15T15:13:16.032Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "1,326",
+      "grid_views_issue": null,
+      "likes_count": 76,
+      "likes_source": "profile_grid",
+      "comments_count": 1,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 76,
+          "raw": "76",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:13:18.145Z"
+        },
+        "comments": {
+          "value": 1,
+          "raw": "1",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:13:18.145Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:13:22.481Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgd0ewbIUlo/",
+      "shortcode": "Dgd0ewbIUlo",
+      "kind": "reel",
+      "account": "memesupreme.tv",
+      "last_fetched_at": "2026-12-15T15:13:16.032Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "22.2K",
+      "grid_views_issue": null,
+      "likes_count": 1483,
+      "likes_source": "profile_grid",
+      "comments_count": 44,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 1483,
+          "raw": "1,483",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:13:18.145Z"
+        },
+        "comments": {
+          "value": 44,
+          "raw": "44",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:13:18.145Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:13:22.481Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgd0VuxICKu/",
+      "shortcode": "Dgd0VuxICKu",
+      "kind": "reel",
+      "account": "memesupreme.tv",
+      "last_fetched_at": "2026-12-15T15:13:16.032Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "3,789",
+      "grid_views_issue": null,
+      "likes_count": 95,
+      "likes_source": "profile_grid",
+      "comments_count": 4,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 95,
+          "raw": "95",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:13:18.145Z"
+        },
+        "comments": {
+          "value": 4,
+          "raw": "4",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:13:18.145Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:13:22.481Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgd0OjwoCL-/",
+      "shortcode": "Dgd0OjwoCL-",
+      "kind": "reel",
+      "account": "memesupreme.tv",
+      "last_fetched_at": "2026-12-15T15:13:16.032Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "5,222",
+      "grid_views_issue": null,
+      "likes_count": 148,
+      "likes_source": "profile_grid",
+      "comments_count": 15,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 148,
+          "raw": "148",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:13:18.145Z"
+        },
+        "comments": {
+          "value": 15,
+          "raw": "15",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:13:18.145Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:13:22.481Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dgd0HtGIFuf/",
+      "shortcode": "Dgd0HtGIFuf",
+      "kind": "reel",
+      "account": "memesupreme.tv",
+      "last_fetched_at": "2026-12-15T15:13:16.032Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "2,964",
+      "grid_views_issue": null,
+      "likes_count": 66,
+      "likes_source": "profile_grid",
+      "comments_count": 3,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 66,
+          "raw": "66",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:13:18.145Z"
+        },
+        "comments": {
+          "value": 3,
+          "raw": "3",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:13:18.145Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:13:22.481Z"
     }
   ]
 }

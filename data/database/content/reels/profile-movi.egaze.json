@@ -118,7 +118,23 @@
       "likes_count": 21000,
       "comments_count": 178,
       "views_count": 1000000,
-      "grid_views_raw": "1M"
+      "grid_views_raw": "1.2M",
+      "grid_engagement": {
+        "likes": {
+          "value": 23100,
+          "raw": "23.1K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        },
+        "comments": {
+          "value": 198,
+          "raw": "198",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/De4M0gcvkza/",
@@ -166,7 +182,23 @@
       "likes_count": 366000,
       "comments_count": 811,
       "views_count": 3600000,
-      "grid_views_raw": "3.6M"
+      "grid_views_raw": "4M",
+      "grid_engagement": {
+        "likes": {
+          "value": 399000,
+          "raw": "399K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        },
+        "comments": {
+          "value": 842,
+          "raw": "842",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DezRfM-B2L7/",
@@ -190,7 +222,23 @@
       "likes_count": 48,
       "comments_count": 0,
       "views_count": 2278,
-      "grid_views_raw": "2,278"
+      "grid_views_raw": "2,478",
+      "grid_engagement": {
+        "likes": {
+          "value": 50,
+          "raw": "50",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DezE8DKgyh1/",
@@ -214,7 +262,23 @@
       "likes_count": 48,
       "comments_count": 0,
       "views_count": 3394,
-      "grid_views_raw": "3,394"
+      "grid_views_raw": "3,579",
+      "grid_engagement": {
+        "likes": {
+          "value": 49,
+          "raw": "49",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DeyW4IvuN_C/",
@@ -254,7 +318,23 @@
       "views_count": 3822,
       "reposts_count": 5,
       "shares_count": 10,
-      "grid_views_raw": "3,822"
+      "grid_views_raw": "4,032",
+      "grid_engagement": {
+        "likes": {
+          "value": 108,
+          "raw": "108",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DewzgSkg9Um/",
@@ -278,7 +358,23 @@
       "likes_count": 93,
       "comments_count": 0,
       "views_count": 8414,
-      "grid_views_raw": "8,414"
+      "grid_views_raw": "8,600",
+      "grid_engagement": {
+        "likes": {
+          "value": 93,
+          "raw": "93",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DewpIL2Bexb/",
@@ -302,7 +398,87 @@
       "likes_count": 69,
       "comments_count": 0,
       "views_count": 3036,
-      "grid_views_raw": "3,036"
+      "grid_views_raw": "3,176",
+      "grid_engagement": {
+        "likes": {
+          "value": 72,
+          "raw": "72",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        }
+      }
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgVtY8xNGv-/",
+      "shortcode": "DgVtY8xNGv-",
+      "kind": "reel",
+      "account": "movi.egaze",
+      "last_fetched_at": "2026-12-15T15:21:53.196Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "2,835",
+      "grid_views_issue": null,
+      "likes_count": 76,
+      "likes_source": "profile_grid",
+      "comments_count": 1,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 76,
+          "raw": "76",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        },
+        "comments": {
+          "value": 1,
+          "raw": "1",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:00.506Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgVtNgGtcVx/",
+      "shortcode": "DgVtNgGtcVx",
+      "kind": "reel",
+      "account": "movi.egaze",
+      "last_fetched_at": "2026-12-15T15:21:53.196Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "1,745",
+      "grid_views_issue": null,
+      "likes_count": 29,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 29,
+          "raw": "29",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:21:55.308Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:00.506Z"
     }
   ]
 }

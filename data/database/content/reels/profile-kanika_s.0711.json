@@ -459,7 +459,8 @@
         }
       },
       "fetch_errors": [],
-      "views_count": 2916
+      "views_count": 2916,
+      "grid_views_raw": "24.2K"
     },
     {
       "url": "https://www.instagram.com/reel/DgRM8hbuIxu/",
@@ -804,7 +805,8 @@
         }
       },
       "fetch_errors": [],
-      "views_count": 3733
+      "views_count": 3733,
+      "grid_views_raw": "21.3K"
     },
     {
       "url": "https://www.instagram.com/reel/DgOuS6HhpGa/",
@@ -947,7 +949,8 @@
         }
       },
       "fetch_errors": [],
-      "views_count": 4371
+      "views_count": 4371,
+      "grid_views_raw": "19.8K"
     },
     {
       "url": "https://www.instagram.com/reel/DgMlDUjJThT/",
@@ -1081,7 +1084,8 @@
       },
       "fetch_errors": [],
       "views_count": 4364,
-      "saves_count": 1
+      "saves_count": 1,
+      "grid_views_raw": "18.7K"
     },
     {
       "url": "https://www.instagram.com/reel/DgK93BlPlfW/",
@@ -1210,7 +1214,8 @@
         }
       ],
       "views_count": 6121,
-      "saves_count": 2
+      "saves_count": 2,
+      "grid_views_raw": "18.9K"
     },
     {
       "url": "https://www.instagram.com/reel/Df90FrszneY/",
@@ -1478,7 +1483,8 @@
       "fetch_errors": [],
       "views_count": 8129,
       "reposts_count": 1,
-      "saves_count": 1
+      "saves_count": 1,
+      "grid_views_raw": "15.8K"
     },
     {
       "url": "https://www.instagram.com/reel/Df4piahP9Cy/",
@@ -2014,6 +2020,574 @@
       "comments_count": 5,
       "views_count": 26400,
       "grid_views_raw": "26.4K"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg-HThyTKH-/",
+      "shortcode": "Dg-HThyTKH-",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "459",
+      "grid_views_issue": null,
+      "likes_count": 5,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 5,
+          "raw": "5",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg-HIInzpv7/",
+      "shortcode": "Dg-HIInzpv7",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "2,191",
+      "grid_views_issue": null,
+      "likes_count": 10,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 10,
+          "raw": "10",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg-GsZXzH_3/",
+      "shortcode": "Dg-GsZXzH_3",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "1,054",
+      "grid_views_issue": null,
+      "likes_count": 4,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 4,
+          "raw": "4",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg-GmPCTVSZ/",
+      "shortcode": "Dg-GmPCTVSZ",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "2,583",
+      "grid_views_issue": null,
+      "likes_count": 17,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 17,
+          "raw": "17",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg-GYE7TRY7/",
+      "shortcode": "Dg-GYE7TRY7",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "1,354",
+      "grid_views_issue": null,
+      "likes_count": 16,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 16,
+          "raw": "16",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg-GQ46TSlS/",
+      "shortcode": "Dg-GQ46TSlS",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "3,804",
+      "grid_views_issue": null,
+      "likes_count": 40,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 40,
+          "raw": "40",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg-GGcCzqKF/",
+      "shortcode": "Dg-GGcCzqKF",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "732",
+      "grid_views_issue": null,
+      "likes_count": 2,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 2,
+          "raw": "2",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg-FzNbzj4r/",
+      "shortcode": "Dg-FzNbzj4r",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "497",
+      "grid_views_issue": null,
+      "likes_count": 3,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 3,
+          "raw": "3",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg-FXHRT7Mk/",
+      "shortcode": "Dg-FXHRT7Mk",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "908",
+      "grid_views_issue": null,
+      "likes_count": 1,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 1,
+          "raw": "1",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg9qeSZTrKK/",
+      "shortcode": "Dg9qeSZTrKK",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "1,329",
+      "grid_views_issue": null,
+      "likes_count": 2,
+      "likes_source": "profile_grid",
+      "comments_count": 1,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 2,
+          "raw": "2",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 1,
+          "raw": "1",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg9pq-NToEl/",
+      "shortcode": "Dg9pq-NToEl",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "1,796",
+      "grid_views_issue": null,
+      "likes_count": 18,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 18,
+          "raw": "18",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg9UXbCz2ol/",
+      "shortcode": "Dg9UXbCz2ol",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "1,001",
+      "grid_views_issue": null,
+      "likes_count": 26,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 26,
+          "raw": "26",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:40.160Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg9UB70zkvI/",
+      "shortcode": "Dg9UB70zkvI",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "998",
+      "grid_views_issue": null,
+      "likes_count": 16,
+      "likes_source": "profile_grid",
+      "comments_count": 0,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 16,
+          "raw": "16",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:41.036Z"
+        },
+        "comments": {
+          "value": 0,
+          "raw": "0",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:41.036Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgfGXZkJplu/",
+      "shortcode": "DgfGXZkJplu",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "5.5M",
+      "grid_views_issue": null,
+      "likes_count": 234000,
+      "likes_source": "profile_grid",
+      "comments_count": 97,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 234000,
+          "raw": "234K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:41.036Z"
+        },
+        "comments": {
+          "value": 97,
+          "raw": "97",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:41.036Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgeAlj1pSGa/",
+      "shortcode": "DgeAlj1pSGa",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "6.8M",
+      "grid_views_issue": null,
+      "likes_count": 391000,
+      "likes_source": "profile_grid",
+      "comments_count": 422,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 391000,
+          "raw": "391K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:41.036Z"
+        },
+        "comments": {
+          "value": 422,
+          "raw": "422",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:41.036Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgckE3eRgeu/",
+      "shortcode": "DgckE3eRgeu",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "3.8M",
+      "grid_views_issue": null,
+      "likes_count": 48900,
+      "likes_source": "profile_grid",
+      "comments_count": 75,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 48900,
+          "raw": "48.9K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:41.909Z"
+        },
+        "comments": {
+          "value": 75,
+          "raw": "75",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:41.909Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgZ1RNchIrM/",
+      "shortcode": "DgZ1RNchIrM",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "5.6M",
+      "grid_views_issue": null,
+      "likes_count": 100000,
+      "likes_source": "profile_grid",
+      "comments_count": 225,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 100000,
+          "raw": "100K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:41.909Z"
+        },
+        "comments": {
+          "value": 225,
+          "raw": "225",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T15:22:41.909Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgZSbw0vx-h/",
+      "shortcode": "DgZSbw0vx-h",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "2.5M",
+      "grid_views_issue": null,
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgUy_zNR-JI/",
+      "shortcode": "DgUy_zNR-JI",
+      "kind": "reel",
+      "account": "kanika_s.0711",
+      "last_fetched_at": "2026-12-15T15:22:37.777Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "575K",
+      "grid_views_issue": null,
+      "discovery_observed_at": "2026-12-15T15:22:48.868Z"
     }
   ]
 }

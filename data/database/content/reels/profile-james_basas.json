@@ -22,7 +22,23 @@
       "likes_count": 143000,
       "comments_count": 1841,
       "views_count": 3000000,
-      "grid_views_raw": "3M"
+      "grid_views_raw": "4.8M",
+      "grid_engagement": {
+        "likes": {
+          "value": 216000,
+          "raw": "216K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:54:21.941Z"
+        },
+        "comments": {
+          "value": 2417,
+          "raw": "2,417",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-15T14:54:21.941Z"
+        }
+      }
     }
   ]
 }
