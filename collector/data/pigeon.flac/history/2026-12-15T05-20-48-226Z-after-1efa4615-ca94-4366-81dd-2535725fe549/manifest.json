@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "pigeon.flac",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T05:20:48.226Z",
+  "run_status": "blocked",
+  "run_updated_at": "2026-12-15T05:20:48.202Z",
+  "profile_fetched_at": "2026-10-23T14:23:49.182Z",
+  "item_count": 118,
+  "complete_item_count": 118,
+  "discovery": {
+    "reel": {
+      "count": 118,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-10-23T14:24:27.853Z"
+    }
+  }
+}

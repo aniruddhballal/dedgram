@@ -1,0 +1,53 @@
+{
+  "started_at": "2026-12-15T05:52:28.761Z",
+  "updated_at": "2026-12-15T05:53:01.827Z",
+  "status": "blocked",
+  "phase": "profile",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "current_url": null,
+  "error": "Instagram did not show the profile header.",
+  "deletion_check": {
+    "operation": "automated reel availability check",
+    "issue_type": "Missing date, likes, comments",
+    "started_at": "2026-10-29T02:22:39.804Z",
+    "completed_at": "2026-10-29T02:23:18.300Z",
+    "counts": {
+      "deleted": 0,
+      "exists": 7,
+      "check_failed": 1
+    }
+  },
+  "metadata_date_recovery": {
+    "updated_at": "2026-11-05T17:36:32.208Z",
+    "recovered_reels": [
+      "Der1sPXNK8e",
+      "DepX5e5y6mX",
+      "DemspEgNjMh",
+      "DemF44bOhLI",
+      "DekHtr1t9oL"
+    ],
+    "newly_complete_reels": 0,
+    "network_requests": 0
+  },
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram did not show the profile header.",
+    "updated_at": "2026-12-15T05:53:01.827Z"
+  },
+  "android_import": {
+    "imported_at": "2026-11-14T19:45:51.511Z",
+    "source_batch": "data/imports/android/2026-11-14T19-45-51-511Z",
+    "updated_reels": 4
+  },
+  "browser_left_open": false
+}

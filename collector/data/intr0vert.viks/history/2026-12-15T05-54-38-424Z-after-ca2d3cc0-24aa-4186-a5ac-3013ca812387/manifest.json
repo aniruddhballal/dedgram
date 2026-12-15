@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "intr0vert.viks",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T05:54:38.424Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-15T05:54:38.410Z",
+  "profile_fetched_at": "2026-12-15T05:54:34.271Z",
+  "item_count": 1,
+  "complete_item_count": 1,
+  "discovery": {
+    "reel": {
+      "count": 1962,
+      "complete": false,
+      "error": "The logged out preview showed a limited grid. Sign in to discover the full list.",
+      "attempted_at": "2026-12-15T05:54:38.391Z"
+    }
+  }
+}

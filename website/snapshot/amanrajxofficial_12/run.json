@@ -1,12 +1,25 @@
 {
-  "started_at": "2026-10-23T14:39:11.829Z",
-  "updated_at": "2026-10-23T14:40:13.813Z",
-  "status": "complete",
-  "phase": "done",
+  "started_at": "2026-12-15T05:53:39.869Z",
+  "updated_at": "2026-12-15T05:54:15.771Z",
+  "status": "blocked",
+  "phase": "profile",
   "scope": [
     "profile",
     "reel_grid"
   ],
   "current_url": null,
-  "error": null
+  "error": "Instagram did not show the profile header.",
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram did not show the profile header.",
+    "updated_at": "2026-12-15T05:54:15.771Z"
+  },
+  "browser_left_open": false
 }

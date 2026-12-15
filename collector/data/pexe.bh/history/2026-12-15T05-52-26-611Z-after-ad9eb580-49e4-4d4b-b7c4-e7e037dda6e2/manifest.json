@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "pexe.bh",
+  "phase": "after",
+  "snapshot_at": "2026-12-15T05:52:26.611Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-15T05:52:26.591Z",
+  "profile_fetched_at": "2026-12-15T05:52:23.792Z",
+  "item_count": 62,
+  "complete_item_count": 62,
+  "discovery": {
+    "reel": {
+      "count": 74,
+      "complete": false,
+      "error": "The logged out preview showed a limited grid. Sign in to discover the full list.",
+      "attempted_at": "2026-12-15T05:52:26.578Z"
+    }
+  }
+}

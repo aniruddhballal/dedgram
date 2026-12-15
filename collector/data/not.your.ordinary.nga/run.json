@@ -1,13 +1,26 @@
 {
-  "started_at": "2026-10-23T14:16:13.207Z",
-  "updated_at": "2026-10-23T14:39:01.092Z",
-  "status": "complete",
-  "phase": "done",
+  "started_at": "2026-12-15T06:15:13.640Z",
+  "updated_at": "2026-12-15T06:15:18.784Z",
+  "status": "blocked",
+  "phase": "profile",
   "scope": [
     "profile",
     "reel_grid"
   ],
   "current_url": null,
-  "error": null,
-  "verification_source": "loaded_firefox_reel_grid"
+  "error": "Instagram returned HTTP 429 (rate limit). URL: https://www.instagram.com/ajax/bulk-route-definitions/",
+  "verification_source": "loaded_firefox_reel_grid",
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram returned HTTP 429 (rate limit). URL: https://www.instagram.com/ajax/bulk-route-definitions/",
+    "updated_at": "2026-12-15T06:15:18.784Z"
+  },
+  "browser_left_open": false
 }

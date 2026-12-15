@@ -1,13 +1,14 @@
 {
-  "started_at": "2026-10-24T09:25:57.310Z",
-  "updated_at": "2026-10-28T11:19:28.691Z",
-  "status": "complete",
-  "phase": "done",
+  "started_at": "2026-12-15T05:53:04.722Z",
+  "updated_at": "2026-12-15T05:53:37.237Z",
+  "status": "blocked",
+  "phase": "profile",
   "scope": [
-    "reel"
+    "profile",
+    "reel_grid"
   ],
   "current_url": null,
-  "error": null,
+  "error": "Instagram did not show the profile header.",
   "manual_review": {
     "operation": "manual reel review",
     "performed_at": "2026-10-28T11:19:28.691Z",
@@ -25,5 +26,18 @@
         "resolution": "metrics_completed"
       }
     ]
-  }
+  },
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram did not show the profile header.",
+    "updated_at": "2026-12-15T05:53:37.237Z"
+  },
+  "browser_left_open": false
 }
