@@ -599,7 +599,7 @@ const publicCatalogHtml = catalogHtmlForOutput
   .replaceAll('src="./assets/', 'src="../assets/')
   .replaceAll('href="./profiles/', 'href="./');
 
-const overviewBars = rows => rows.length ? rows.slice(0, 9).map(([name, count], index, visibleRows) => `<div class="bar-row"><div><span>${esc(name)}</span><strong>${fmt(count)}</strong></div><div class="bar-track"><span style="width:${Math.max(5, Math.round(count / Math.max(visibleRows[0][1], 1) * 100))}%"></span></div></div>`).join('') : '<p class="muted">No completed data yet.</p>';
+const overviewBars = rows => rows.length ? rows.map(([name, count]) => `<div class="bar-row"><div><span>${esc(name)}</span><strong>${fmt(count)}</strong></div><div class="bar-track"><span style="width:${Math.max(5, Math.round(count / Math.max(rows[0][1], 1) * 100))}%"></span></div></div>`).join('') : '<p class="muted">No completed data yet.</p>';
 const wordStopWords = new Set('a an and are as at be been being but by can could did do does doing for from had has have he her here hers him his how i if in into is it its just me more most my no not of on or our ours she so some than that the their theirs them then there these they this those through to too us very was we were what when where which who will with you your yours all about account bio com contact dm follow followers http https instagram link official page www'.split(' '));
 const wordPattern = /https?:\/\/\S+|www\.\S+|[@#][\p{L}\p{N}_.-]+|[\p{L}\p{M}\p{N}]+(?:['’.-][\p{L}\p{M}\p{N}]+)*/gu;
 const wordsFor = (value, omitCommon) => (String(value || '').match(wordPattern) || [])
@@ -623,7 +623,8 @@ const countryChanges = profileTableData.flatMap(({ username, profile }) =>
   .sort((a, b) => (b.observed_at || '').localeCompare(a.observed_at || '') || a.username.localeCompare(b.username));
 const countryChangeRows = countryChanges.map(({ username, from, to }) => `<tr><td><a href="../profiles/${esc(username)}/">@${esc(username)}</a></td><td>${esc(from)}</td><td>${esc(to)}</td></tr>`).join('');
 const countryChangePanel = `<section class="overview-panel country-change-panel"><h2 id="country-change-title">Profile country changes</h2>${countryChangeRows ? `<table class="country-change-table" aria-labelledby="country-change-title"><thead><tr><th scope="col">Profile</th><th scope="col">Before</th><th scope="col">After</th></tr></thead><tbody>${countryChangeRows}</tbody></table>` : '<p class="muted">No saved country changes.</p>'}</section>`;
-const hashtagPanel = `<section class="overview-panel hashtag-panel"><span class="overline">REEL LANGUAGE / TOP 9</span><h2>Frequent hashtags</h2>${overviewBars(hashtagRows)}<p class="panel-foot">From completed reel captions.</p></section>`;
+const hashtagLimit = 14;
+const hashtagPanel = `<section class="overview-panel hashtag-panel"><span class="overline">REEL LANGUAGE / TOP ${hashtagLimit}</span><h2>Frequent hashtags</h2>${overviewBars(hashtagRows.slice(0, hashtagLimit))}<p class="panel-foot">From completed reel captions.</p></section>`;
 const metricLabels = { profiles: 'Profiles', comments: 'Average comments / profile', likes: 'Average likes / profile', views: 'Average views / profile', comments_total: 'Total comments', likes_total: 'Total likes', views_total: 'Total views / plays' };
 const countryMapMarks = countryMetricRows.map((row) => {
   const point = countryCentroids[row.name]; if (!point) return '';
