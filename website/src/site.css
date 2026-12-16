@@ -549,3 +549,14 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
   color: #fff;
   font-weight: 700;
 }
+
+.profile-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(58px, 1fr));
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.profile-photo-grid a { display: block; }
+.profile-photo-grid a:focus-visible { position: relative; z-index: 1; }
+.profile-photo-grid img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; }
