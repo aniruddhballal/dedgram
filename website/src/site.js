@@ -509,3 +509,35 @@ if (timelineData) {
   }));
   render('all');
 }
+
+for (const tile of document.querySelectorAll('.reused-cover-tile')) {
+  const trigger = tile.querySelector('.cover-owner-trigger');
+  const panel = tile.querySelector('.cover-owners');
+  let closeTimer;
+  const close = () => {
+    clearTimeout(closeTimer);
+    panel.hidden = true;
+    trigger.setAttribute('aria-expanded', 'false');
+    tile.classList.remove('owners-open');
+  };
+  const open = () => {
+    clearTimeout(closeTimer);
+    panel.hidden = false;
+    trigger.setAttribute('aria-expanded', 'true');
+    tile.classList.add('owners-open');
+    panel.style.left = '0px';
+    const box = panel.getBoundingClientRect();
+    panel.style.left = `${Math.min(0, window.innerWidth - 12 - box.right)}px`;
+  };
+  tile.addEventListener('mouseenter', open);
+  tile.addEventListener('mouseleave', () => {
+    closeTimer = setTimeout(() => { if (!tile.contains(document.activeElement)) close(); }, 150);
+  });
+  tile.addEventListener('focusin', open);
+  tile.addEventListener('focusout', event => { if (!tile.contains(event.relatedTarget)) close(); });
+  trigger.addEventListener('click', open);
+  tile.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { trigger.focus(); close(); event.preventDefault(); }
+  });
+  document.addEventListener('click', event => { if (!tile.contains(event.target)) close(); });
+}

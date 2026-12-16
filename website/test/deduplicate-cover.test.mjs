@@ -22,6 +22,7 @@ test('exact duplicates share a file while counts survive repeated runs and sync 
     await writeFile(join(root, 'media/c.jpg'), image(102));
     const first = await deduplicateCovers(root);
     assert.equal(first.removed, 1);
+    assert.deepEqual(first.reusedCovers.groups[0].usernames, ['one', 'two']);
     assert.deepEqual(await readdir(join(root, 'media')), ['a.jpg', 'c.jpg']);
     assert.equal(first.aliases['b.jpg'], 'a.jpg');
     assert.deepEqual(first.reusedCovers.groups.map(({ reels, profiles }) => ({ reels, profiles })), [{ reels: 3, profiles: 2 }]);

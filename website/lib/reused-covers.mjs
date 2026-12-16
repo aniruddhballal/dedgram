@@ -80,7 +80,7 @@ export async function findReusedCovers(mediaDir, reels, { aliases = {}, fingerpr
   return {
     scanned,
     groups: groups.filter(group => group.reels > 1)
-      .map(({ file, reels, profiles }) => ({ file, reels, profiles: profiles.size }))
+      .map(({ file, reels, profiles }) => ({ file, reels, profiles: profiles.size, usernames: [...profiles].sort() }))
       .sort((a, b) => b.reels - a.reels || b.profiles - a.profiles || a.file.localeCompare(b.file))
   };
 }

@@ -641,8 +641,14 @@ const profilePhotoTiles = profilePhotoFiles.map(file => {
 }).join('');
 const profilePhotoSection = `<section class="overview-panel"><h2>Profile photos</h2><p class="panel-foot">${fmt(profilePhotoFiles.length)} saved profile photos.</p>${profilePhotoTiles ? `<ul class="profile-photo-grid">${profilePhotoTiles}</ul>` : '<p class="muted">No saved profile photos.</p>'}</section>`;
 const reusedCovers = coverAnalysis.reusedCovers;
-const reusedCoverTiles = reusedCovers.groups.map(({ file, reels, profiles }) =>
-  `<li><img src="../media/${esc(mediaAliases[file] || file)}" alt="" loading="lazy" decoding="async"><span class="reused-cover-count" aria-label="${fmt(reels)} reels from ${fmt(profiles)} profiles">${fmt(reels)} (${fmt(profiles)})</span></li>`).join('');
+const reusedCoverTiles = (await Promise.all(reusedCovers.groups.map(async ({ file, reels, profiles, usernames }, tileIndex) => {
+  if (!Array.isArray(usernames)) throw new Error('Cover profile links require refreshed analysis. Run npm run deduplicate-cover, then npm run build.');
+  const owners = await Promise.all(usernames.filter(username => savedProfileNames.has(username)).map(async username => {
+    const avatar = await localImage(`avatar-${username}.jpg`);
+    return `<a class="cover-owner" href="../profiles/${encodeURIComponent(username)}/">${avatar ? `<img src="../media/${esc(avatar)}" alt="" loading="lazy" decoding="async">` : '<span class="cover-owner-fallback" aria-hidden="true">@</span>'}<span>@${esc(username)}</span></a>`;
+  }));
+  return `<li class="reused-cover-tile"><button class="cover-owner-trigger" type="button" aria-expanded="false" aria-controls="cover-owners-${tileIndex}" aria-label="Show ${fmt(profiles)} profiles using this cover"><img src="../media/${esc(mediaAliases[file] || file)}" alt="" loading="lazy" decoding="async"><span class="reused-cover-count">${fmt(reels)} (${fmt(profiles)})</span></button><div class="cover-owners" id="cover-owners-${tileIndex}" hidden><div class="cover-owner-list">${owners.join('')}</div></div></li>`;
+}))).join('');
 const reusedCoverSection = `<section class="overview-panel"><h2>Reused reel covers</h2><p class="panel-foot">Based on ${fmt(reusedCovers.scanned)} saved covers. Each tile shows the number of reels using the same or a visually similar cover, with the number of distinct profiles in parentheses.</p>${reusedCoverTiles ? `<ul class="reused-cover-grid">${reusedCoverTiles}</ul>` : '<p class="muted">No reused covers found in the saved images.</p>'}</section>`;
 const countryChanges = profileTableData.flatMap(({ username, profile }) =>
   (profile.country_changes || []).map(change => ({ username, ...change })))
