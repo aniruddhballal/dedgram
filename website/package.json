@@ -6,8 +6,7 @@
     "dev": "node scripts/dev.mjs",
     "serve": "node scripts/serve.mjs",
     "sync": "node scripts/sync.mjs",
-    "build": "node scripts/build.mjs",
-    "refresh": "npm run sync"
+    "build": "node scripts/build.mjs"
   },
   "dependencies": {
     "d3-geo": "^3.1.2",
