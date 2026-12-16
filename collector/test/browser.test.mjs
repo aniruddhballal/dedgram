@@ -155,7 +155,7 @@ test('cover discovery pairs grid images with canonical reel URLs without reading
     await page.route('https://www.instagram.com/**', route => {
       navigations.push(new URL(route.request().url()).pathname);
       return route.fulfill({ contentType: 'text/html', body: `<main>
-        <a href="/example/reel/TEST1/"><img src="${cover}">800 views</a>
+        <div><img src="${cover}"><a href="/example/reel/TEST1/">800 views</a></div>
         <a href="/example/reel/TEST2/">12 views</a>
       </main>` });
     });

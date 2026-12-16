@@ -174,9 +174,27 @@ async function discoverGrid(page, username, kind, onProgress,
   for (let pass = 0; pass < maxPasses; pass++) {
     const raw = seekingBottom ? [] : await page.evaluate(({ readEngagement, readCovers }) => [...document.querySelectorAll('main a[href]')].map((anchor) => {
       if (readCovers) {
-        const img = [...anchor.querySelectorAll('img')].find(image => image.complete && image.naturalWidth >= 80 && image.naturalHeight >= 80);
-        const source = img?.currentSrc || img?.src;
-        return { href: anchor.href, cover_url: /^https:\/\//i.test(source || '') ? source : null };
+        const reelPath = /\/reels?\/[\w-]+\/?$/;
+        if (!reelPath.test(anchor.pathname)) return { href: anchor.href };
+        let tile = anchor;
+        for (let depth = 0; depth < 3 && tile.parentElement; depth++) {
+          const parent = tile.parentElement;
+          if (parent.matches('main, [role="main"]') || parent.querySelectorAll('a[href*="/reel/"], a[href*="/reels/"]').length !== 1) break;
+          tile = parent;
+        }
+        const candidates = [];
+        for (const image of tile.querySelectorAll('img')) {
+          if (image.naturalWidth && (image.naturalWidth < 80 || image.naturalHeight < 80)) continue;
+          candidates.push(image.currentSrc, image.src, image.getAttribute('data-src'));
+        }
+        for (const video of tile.querySelectorAll('video[poster]')) candidates.push(video.poster);
+        for (const node of [tile, ...tile.querySelectorAll('[style]')]) {
+          const background = getComputedStyle(node).backgroundImage;
+          const match = background.match(/^url\(["']?(.*?)["']?\)$/i);
+          if (match) candidates.push(match[1]);
+        }
+        const cover_url = candidates.find(source => /^https:\/\//i.test(source || '')) || null;
+        return { href: anchor.href, cover_url };
       }
       const tile = {
         href: anchor.href,
