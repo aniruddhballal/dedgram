@@ -16,7 +16,7 @@ From this folder, run:
 npm run sync
 ```
 
-`npm run sync` copies the current catalog and saved collector outputs into `snapshot/`, updates account exclusion records and thumbnails, and builds the static site in `dist/`. Use `npm run build` to rebuild from the existing snapshot. To publish the refreshed snapshot, commit it and push to the Vercel deployment branch.
+`npm run sync` copies the current catalog and saved collector outputs into `snapshot/` and updates account exclusion records and thumbnails. It does not build the site. Run `npm run build` separately to generate the static site in `dist/` from the snapshot. `npm run refresh` also only syncs. To publish the refreshed snapshot, commit it and push to the Vercel deployment branch.
 
 The overview keeps previously discovered reel URLs, saved analyses, and observed countries when later scans expose less data. Engagement totals use the highest saved count per reel and metric. Completed Analysis counts profiles that completed a verified reel inventory at least once. Profile pages still use the current verified inventory to show pending work.
 
