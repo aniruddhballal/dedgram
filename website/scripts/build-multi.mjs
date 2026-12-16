@@ -951,7 +951,8 @@ await mkdir(join(output, 'profiles'), { recursive: true });
 await writeFile(join(output, 'index.html'), overviewHomeHtml);
 await writeFile(join(output, 'overview', 'index.html'), overviewWithExclusionTerminology);
 await writeFile(join(output, 'profiles', 'index.html'), publicCatalogHtml);
-for (const page of profilePages) {
+for (const [pageIndex, page] of profilePages.entries()) {
+  console.log(`Writing profile ${pageIndex + 1}/${profilePages.length}: @${page.published}`);
   await mkdir(join(output, 'profiles', page.published), { recursive: true });
   await mkdir(join(output, 'downloads', page.published), { recursive: true });
   await writeFile(join(output, 'profiles', page.published, 'index.html'), publicProfileHtml(page.html));

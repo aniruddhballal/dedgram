@@ -136,3 +136,13 @@ The tests exercise count and metadata parsing plus the browser adapter against l
 Create `profiles/bots-cover.md` at the repo root with one Instagram profile URL per line. From `collector`, run `npm run batch-cover`. This uses the existing headless browser session, visits each profile's Reels grid, and saves reel URLs, cover URLs, and downloaded images in `collector/data/<username>/covers.json` and the adjacent `covers/` directory. Existing images are reused on reruns. The command leaves the regular profile and reel analysis records untouched.
 
 For profiles already published on the site, run `npm run sync` from `website` to include those saved images in the website's Reused reel covers grid.
+
+## Saved command logs
+
+Every npm script in `collector/` and `website/` saves a separate run history under the repository's `.logs/collector/` or `.logs/website/` directory. These folders are Git-ignored. The terminal prints the log path at startup.
+
+Each run creates a timestamped `.jsonl` transcript of stdout, stderr, and progress messages, plus a `.json` summary with the script, working directory, start/end times, duration, exit code, and completion/failure/interruption status. Runs print a heartbeat every 15 seconds, including elapsed time and time since the last output. Heartbeats indicate that the command is still running, not that a particular operation has completed. Concurrent runs have distinct filenames.
+
+Profile/reel identifiers and outcomes printed by collection are retained, including warnings about unavailable profiles and incomplete grids. `batch-cover` also reports each newly saved reel cover. Existing structured collector records (`run.json`, discovery, items, covers, and history) remain the source for saved collection state; command logs preserve the output produced during that run, rather than independently verifying whether a profile was deleted.
+
+Cookie/token/password fields and URL query strings are redacted from captured output. Logs remain local and can contain profile data. They accumulate until you remove them. Only runs started after this change are logged; direct `node` invocations bypass the npm logger. If the process is force-killed or the machine loses power, its summary may remain `running` without an end time; the saved transcript is still available.

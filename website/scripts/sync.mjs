@@ -371,7 +371,8 @@ for (const [file, retained] of Object.entries(mediaAliases)) {
 await writeFile(join(snapshot, 'media-aliases.json'), '{}\n');
 const images = [];
 const gridCovers = new Map();
-for (const username of publishedProfiles) {
+for (const [profileIndex, username] of publishedProfiles.entries()) {
+  console.log(`Sync ${profileIndex + 1}/${publishedProfiles.length}: @${username}`);
   const source = join(repo, 'collector', 'data', sourceUsername(username));
   const coverRecords = await optionalJson(join(source, 'covers.json'), []);
   for (const { shortcode, url, cover_file } of coverRecords) {

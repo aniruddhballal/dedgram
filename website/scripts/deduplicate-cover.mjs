@@ -22,9 +22,12 @@ export async function deduplicateCovers(snapshot) {
   const targets = new Map();
   const duplicates = [];
   let savedBytes = 0;
+  console.log(`Hashing ${files.length} JPEG files.`);
+  let hashed = 0;
   for (const file of files) {
     const bytes = await readFile(join(media, file));
     const digest = createHash('sha256').update(bytes).digest('hex');
+    if (++hashed % 500 === 0 || hashed === files.length) console.log(`Hashing ${hashed}/${files.length}: ${file}`);
     const target = canonical.get(digest) || file;
     canonical.set(digest, target);
     targets.set(file, target);
@@ -44,13 +47,17 @@ export async function deduplicateCovers(snapshot) {
     const items = await readJson(`${username}/items.json`, []);
     reels.push(...savedReelRows(discovery, items, { includeHistory: true }).map(item => ({ username, ...item })));
   }
-  console.log(`Analysing ${files.length} image files; ${duplicates.length} exact duplicates. Cached fingerprints are reused.`);
-  const reusedCovers = await findReusedCovers(media, reels, { aliases, fingerprints });
+  console.log(`Analysing ${files.length} image files; ${duplicates.length} exact duplicates. ${Object.keys(fingerprints).length} cached fingerprints available.`);
+  const reusedCovers = await findReusedCovers(media, reels, { aliases, fingerprints, onProgress: ({ processed, total, file }) => console.log(`Similarity ${processed}/${total}: ${file}`) });
   // Persist references before removing duplicates, so interruption cannot lose reel mappings.
   await saveJson('media-aliases.json', aliases);
   await saveJson('cover-fingerprints.json', fingerprints);
   await saveJson('cover-analysis.json', { schema_version: 1, aliases, reusedCovers });
-  for (const file of duplicates) await unlink(join(media, file));
+  console.log(`Saving complete; removing ${duplicates.length} exact duplicate files.`);
+  for (const [index, file] of duplicates.entries()) {
+    await unlink(join(media, file));
+    if ((index + 1) % 1000 === 0) console.log(`Removed ${index + 1}/${duplicates.length} duplicates.`);
+  }
   console.log(`Removed ${duplicates.length} exact duplicates (${(savedBytes / 1024 / 1024).toFixed(1)} MB). Preserved ${reusedCovers.scanned} reel covers and their reuse counts.`);
   return { aliases, reusedCovers, removed: duplicates.length };
 }

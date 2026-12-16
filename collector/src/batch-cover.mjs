@@ -68,6 +68,7 @@ async function collectCovers(page, username) {
       files.add(file);
       records.get(shortcode).cover_file = file;
       records.get(shortcode).cover_url = coverUrl;
+      console.log(`@${username} reel ${shortcode}: cover saved (${file}).`);
     } catch (error) {
       console.warn(`@${username} ${shortcode}: ${error.message}`);
       await rm(temporary, { force: true }).catch(cleanupError => console.warn(cleanupError.message));

@@ -21,3 +21,6 @@ web-dashboard/node_modules/
 website/node_modules/
 web-dashboard/dist/
 
+
+# Local npm run histories (may contain private collected output)
+.logs/

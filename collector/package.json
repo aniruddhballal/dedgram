@@ -3,17 +3,17 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "login": "node src/cli.mjs login",
-    "import-firefox": "node src/cli.mjs import-firefox",
-    "collect": "node src/cli.mjs collect",
-    "batch": "node src/batch.mjs",
-    "batch-cover": "node src/batch-cover.mjs",
-    "batch-progress": "node src/batch.mjs progress",
-    "sync": "node scripts/sync-shared-data.mjs",
-    "ui": "node ui/server.mjs",
-    "status": "node src/cli.mjs status",
-    "report": "node src/cli.mjs report",
-    "test": "node --test"
+    "login": "node ../scripts/run-logged.mjs login src/cli.mjs login",
+    "import-firefox": "node ../scripts/run-logged.mjs import-firefox src/cli.mjs import-firefox",
+    "collect": "node ../scripts/run-logged.mjs collect src/cli.mjs collect",
+    "batch": "node ../scripts/run-logged.mjs batch src/batch.mjs",
+    "batch-cover": "node ../scripts/run-logged.mjs batch-cover src/batch-cover.mjs",
+    "batch-progress": "node ../scripts/run-logged.mjs batch-progress src/batch.mjs progress",
+    "sync": "node ../scripts/run-logged.mjs sync scripts/sync-shared-data.mjs",
+    "ui": "node ../scripts/run-logged.mjs ui ui/server.mjs",
+    "status": "node ../scripts/run-logged.mjs status src/cli.mjs status",
+    "report": "node ../scripts/run-logged.mjs report src/cli.mjs report",
+    "test": "node ../scripts/run-logged.mjs test --test"
   },
   "dependencies": {
     "playwright": "^1.58.2"

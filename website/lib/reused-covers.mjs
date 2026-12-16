@@ -38,7 +38,7 @@ function sameCover(first, second) {
   return true;
 }
 
-export async function findReusedCovers(mediaDir, reels, { aliases = {}, fingerprints = {} } = {}) {
+export async function findReusedCovers(mediaDir, reels, { aliases = {}, fingerprints = {}, onProgress = () => {} } = {}) {
   const ownerByShortcode = new Map();
   for (const { shortcode, username } of reels) {
     if (shortcode && username && !ownerByShortcode.has(shortcode)) ownerByShortcode.set(shortcode, username);
@@ -49,7 +49,9 @@ export async function findReusedCovers(mediaDir, reels, { aliases = {}, fingerpr
   const groups = [];
   const byDigest = new Map();
   let scanned = 0;
+  let processed = 0;
   for (const file of files) {
+    if (++processed % 250 === 0 || processed === files.length) onProgress({ processed, total: files.length, file });
     const bytes = await readFile(join(mediaDir, aliases[file] || file));
     const digest = createHash('sha256').update(bytes).digest('hex');
     let group = byDigest.get(digest);
