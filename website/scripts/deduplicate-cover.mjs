@@ -1,0 +1,60 @@
+import { readdir, readFile, writeFile, rename, unlink } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { findReusedCovers } from '../lib/reused-covers.mjs';
+import { savedReelRows } from '../lib/saved-observations.mjs';
+
+export async function deduplicateCovers(snapshot) {
+  const media = join(snapshot, 'media');
+  const readJson = async (file, fallback) => {
+    try { return JSON.parse(await readFile(join(snapshot, file), 'utf8')); }
+    catch (error) { if (error.code === 'ENOENT' && fallback !== undefined) return fallback; throw error; }
+  };
+  const saveJson = async (file, data) => {
+    await writeFile(join(snapshot, `${file}.tmp`), JSON.stringify(data) + '\n');
+    await rename(join(snapshot, `${file}.tmp`), join(snapshot, file));
+  };
+  const previous = await readJson('media-aliases.json', {});
+  const fingerprints = await readJson('cover-fingerprints.json', {});
+  const files = (await readdir(media)).filter(file => /\.jpg$/i.test(file)).sort();
+  const canonical = new Map();
+  const targets = new Map();
+  const duplicates = [];
+  let savedBytes = 0;
+  for (const file of files) {
+    const bytes = await readFile(join(media, file));
+    const digest = createHash('sha256').update(bytes).digest('hex');
+    const target = canonical.get(digest) || file;
+    canonical.set(digest, target);
+    targets.set(file, target);
+    if (target !== file) { duplicates.push(file); savedBytes += bytes.length; }
+  }
+  const aliases = {};
+  // Physical files take precedence when sync has refreshed a previously aliased image.
+  for (const file of new Set([...Object.keys(previous), ...files])) {
+    const target = targets.get(file) || targets.get(previous[file]);
+    if (!target) throw new Error(`Missing retained image for ${file}; restore it before deduplicating.`);
+    if (target !== file) aliases[file] = target;
+  }
+  const { profile_keys } = await readJson('index.json');
+  const reels = await readJson('reel-covers.json', []);
+  for (const username of profile_keys) {
+    const discovery = await readJson(`${username}/discovery.json`, {});
+    const items = await readJson(`${username}/items.json`, []);
+    reels.push(...savedReelRows(discovery, items, { includeHistory: true }).map(item => ({ username, ...item })));
+  }
+  console.log(`Analysing ${files.length} image files; ${duplicates.length} exact duplicates. Cached fingerprints are reused.`);
+  const reusedCovers = await findReusedCovers(media, reels, { aliases, fingerprints });
+  // Persist references before removing duplicates, so interruption cannot lose reel mappings.
+  await saveJson('media-aliases.json', aliases);
+  await saveJson('cover-fingerprints.json', fingerprints);
+  await saveJson('cover-analysis.json', { schema_version: 1, aliases, reusedCovers });
+  for (const file of duplicates) await unlink(join(media, file));
+  console.log(`Removed ${duplicates.length} exact duplicates (${(savedBytes / 1024 / 1024).toFixed(1)} MB). Preserved ${reusedCovers.scanned} reel covers and their reuse counts.`);
+  return { aliases, reusedCovers, removed: duplicates.length };
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  await deduplicateCovers(resolve(dirname(fileURLToPath(import.meta.url)), '../snapshot'));
+}

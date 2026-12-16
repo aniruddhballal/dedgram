@@ -6,6 +6,7 @@
     "dev": "node scripts/dev.mjs",
     "serve": "node scripts/serve.mjs",
     "sync": "node scripts/sync.mjs",
+    "deduplicate-cover": "node scripts/deduplicate-cover.mjs",
     "build": "node scripts/build.mjs"
   },
   "dependencies": {

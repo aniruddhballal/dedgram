@@ -14,9 +14,11 @@ From this folder, run:
 
 ```powershell
 npm run sync
+npm run deduplicate-cover
+npm run build
 ```
 
-`npm run sync` copies the current catalog and saved collector outputs into `snapshot/` and updates account exclusion records and thumbnails. It does not build the site. Run `npm run build` separately to generate the static site in `dist/` from the snapshot. To publish the refreshed snapshot, commit it and push to the Vercel deployment branch.
+`npm run sync` copies the current catalog and saved collector outputs into `snapshot/` and updates account exclusion records and thumbnails. It does not build the site. Run `npm run deduplicate-cover` to prepare images and reuse counts, then `npm run build` to generate the static site in `dist/` from the snapshot. To publish the refreshed snapshot, commit it and push to the Vercel deployment branch.
 
 The overview keeps previously discovered reel URLs, saved analyses, and observed countries when later scans expose less data. Engagement totals use the highest saved count per reel and metric. Completed Analysis counts profiles that completed a verified reel inventory at least once. Profile pages still use the current verified inventory to show pending work.
 
@@ -41,3 +43,11 @@ The Overview headline counts published profiles, and **Completed analysis** is m
 The timeline counts each reel once when it has a saved calendar date or an interpretable date label. It estimates relative labels from their observation timestamp and assigns the observation year to day-and-month labels. Source records preserve their original labels and precision. **Reels posted** uses daily buckets and shows how many distinct profiles posted on the selected day. **Profiles created** treats Instagram join dates as month and year. **Reels / profile** divides each day’s reel count by its distinct posting profiles and plots days with posts. The top-right count follows the selected view. Move across the chart, tap, or use the arrow keys to inspect the nearest plotted point.
 
 The country map groups profiles by their saved account country. The count next to the selected metric covers every country in the analysis. Engagement averages divide by profiles with a saved value for that metric, including recorded zeroes. The top-seven ranking shows the corresponding profile count in parentheses for engagement metrics. On phones, the map appears above the ranking; tap a country for its value and use the zoom controls to inspect it.
+
+### Deduplicate covers and prepare reuse counts
+
+After syncing, run `npm run deduplicate-cover`, then `npm run build`. Deduplication removes only byte-identical JPEG copies from `snapshot/media/`, including duplicate profile photos. Collector files remain untouched. Visually similar images remain separate.
+
+Commit the updated snapshot, including image deletions and `media-aliases.json`, `cover-fingerprints.json`, and `cover-analysis.json`. The alias map preserves each reel's original image reference; reuse counts still count reels and distinct profiles rather than physical files. Builds read the saved analysis and never recalculate image similarity. A build without prepared analysis stops with instructions to run the command.
+
+Fingerprints are cached by image content, so unchanged images do not need decoding again. Sync restores logical image filenames before refreshing images and invalidates the saved analysis. Run deduplication again after each sync. The command also works repeatedly without syncing. It does not rewrite an existing `dist/`; run the build to regenerate deployment files.

@@ -1,4 +1,3 @@
-import { findReusedCovers } from '../lib/reused-covers.mjs';
 import { rankTextMatches } from '../lib/text-matches.mjs';
 import { access, copyFile, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
@@ -332,7 +331,9 @@ const date = (value, precision) => {
   return Number.isNaN(parsed.valueOf()) ? value : new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone }).format(parsed);
 };
 const field = (label, value) => `<div class="fact"><dt>${esc(label)}</dt><dd>${esc(value ?? 'Unavailable')}</dd></div>`;
-const localImage = async (file) => { try { await access(join(source, 'media', file)); return file; } catch { return null; } };
+const coverAnalysis = await readJson('cover-analysis.json').catch(error => { throw new Error('Run npm run deduplicate-cover before building the website.', { cause: error }); });
+const mediaAliases = coverAnalysis.aliases;
+const localImage = async (file) => { file = mediaAliases[file] || file; try { await access(join(source, 'media', file)); return file; } catch { return null; } };
 
 const index = await readJson('index.json');
 if (!Array.isArray(index.profile_keys)) throw new Error('The profile catalog must contain a profile_keys array.');
@@ -630,20 +631,18 @@ const textMatchSection = ({ heading, texts, recordLabel }) => {
 const bioMatchSection = textMatchSection({ heading: 'Exact bio matches', texts: profileBios, recordLabel: 'profiles' });
 const captionMatchSection = textMatchSection({ heading: 'Exact caption matches', texts: reelCaptions, recordLabel: 'reels' });
 const savedProfileNames = new Set(publishedSnapshotProfiles);
-const profilePhotoFiles = (await readdir(join(source, 'media')))
+const profilePhotoFiles = [...new Set([...(await readdir(join(source, 'media'))), ...Object.keys(mediaAliases)])]
   .filter(file => /^avatar-[a-z0-9._]+\.jpg$/i.test(file))
   .sort((a, b) => a.localeCompare(b));
 const profilePhotoTiles = profilePhotoFiles.map(file => {
   const username = file.slice('avatar-'.length, -'.jpg'.length);
-  const photo = `<img src="../media/${esc(file)}" alt="@${esc(username)}" title="@${esc(username)}" loading="lazy" decoding="async">`;
+  const photo = `<img src="../media/${esc(mediaAliases[file] || file)}" alt="@${esc(username)}" title="@${esc(username)}" loading="lazy" decoding="async">`;
   return `<li>${savedProfileNames.has(username) ? `<a href="../profiles/${encodeURIComponent(username)}/">${photo}</a>` : photo}</li>`;
 }).join('');
 const profilePhotoSection = `<section class="overview-panel"><h2>Profile photos</h2><p class="panel-foot">${fmt(profilePhotoFiles.length)} saved profile photos.</p>${profilePhotoTiles ? `<ul class="profile-photo-grid">${profilePhotoTiles}</ul>` : '<p class="muted">No saved profile photos.</p>'}</section>`;
-const gridCoverRows = await readFile(join(source, 'reel-covers.json'), 'utf8')
-  .then(JSON.parse).catch(error => { if (error.code === 'ENOENT') return []; throw error; });
-const reusedCovers = await findReusedCovers(join(source, 'media'), [...gridCoverRows, ...publishedReelRows]);
+const reusedCovers = coverAnalysis.reusedCovers;
 const reusedCoverTiles = reusedCovers.groups.map(({ file, reels, profiles }) =>
-  `<li><img src="../media/${esc(file)}" alt="" loading="lazy" decoding="async"><span class="reused-cover-count" aria-label="${fmt(reels)} reels from ${fmt(profiles)} profiles">${fmt(reels)} (${fmt(profiles)})</span></li>`).join('');
+  `<li><img src="../media/${esc(mediaAliases[file] || file)}" alt="" loading="lazy" decoding="async"><span class="reused-cover-count" aria-label="${fmt(reels)} reels from ${fmt(profiles)} profiles">${fmt(reels)} (${fmt(profiles)})</span></li>`).join('');
 const reusedCoverSection = `<section class="overview-panel"><h2>Reused reel covers</h2><p class="panel-foot">Based on ${fmt(reusedCovers.scanned)} saved covers. Each tile shows the number of reels using the same or a visually similar cover, with the number of distinct profiles in parentheses.</p>${reusedCoverTiles ? `<ul class="reused-cover-grid">${reusedCoverTiles}</ul>` : '<p class="muted">No reused covers found in the saved images.</p>'}</section>`;
 const countryChanges = profileTableData.flatMap(({ username, profile }) =>
   (profile.country_changes || []).map(change => ({ username, ...change })))

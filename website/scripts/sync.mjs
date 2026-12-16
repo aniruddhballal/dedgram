@@ -358,6 +358,17 @@ for (const username of [...excludedProfiles, ...retainedMetricProfiles]) {
 await writeFile(join(snapshot, 'resolutions.json'), JSON.stringify({ schema_version: 1, profiles: excludedRecords }, null, 2) + '\n', 'utf8');
 const mediaDir = join(snapshot, 'media');
 await mkdir(mediaDir, { recursive: true });
+// Restore logical filenames before refreshing any shared representative image.
+await rm(join(snapshot, 'cover-analysis.json'), { force: true });
+const mediaAliases = await optionalJson(join(snapshot, 'media-aliases.json'), {});
+for (const [file, retained] of Object.entries(mediaAliases)) {
+  try { await readFile(join(mediaDir, file)); }
+  catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+    await copyFile(join(mediaDir, retained), join(mediaDir, file));
+  }
+}
+await writeFile(join(snapshot, 'media-aliases.json'), '{}\n');
 const images = [];
 const gridCovers = new Map();
 for (const username of publishedProfiles) {
@@ -475,4 +486,5 @@ for (let i = 0; !offline && i < images.length; i += 6) {
 }
 console.log(`Snapshot updated: ${catalog.profile_keys.length} profiles, ${publishedProfiles.length} published records (${excludedProfiles.length} excluded after initial collection), ${saved} images saved, ${failed} unavailable.`);
 
-if (process.argv.includes('--build')) await import('./build-multi.mjs');
+await rm(join(snapshot, 'cover-analysis.json'), { force: true });
+console.log('Next: npm run deduplicate-cover, then npm run build.');

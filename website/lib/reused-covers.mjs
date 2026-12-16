@@ -1,4 +1,4 @@
-﻿import { readdir, readFile } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import jpeg from 'jpeg-js';
@@ -38,26 +38,29 @@ function sameCover(first, second) {
   return true;
 }
 
-export async function findReusedCovers(mediaDir, reels) {
+export async function findReusedCovers(mediaDir, reels, { aliases = {}, fingerprints = {} } = {}) {
   const ownerByShortcode = new Map();
   for (const { shortcode, username } of reels) {
     if (shortcode && username && !ownerByShortcode.has(shortcode)) ownerByShortcode.set(shortcode, username);
   }
 
-  const files = (await readdir(mediaDir, { withFileTypes: true })).filter(entry => entry.isFile())
-    .map(entry => entry.name).filter(file => file.endsWith('.jpg') && ownerByShortcode.has(file.slice(0, -4))).sort();
+  const present = new Set((await readdir(mediaDir, { withFileTypes: true })).filter(entry => entry.isFile()).map(entry => entry.name));
+  const files = [...new Set([...present, ...Object.keys(aliases)])].filter(file => file.endsWith('.jpg') && ownerByShortcode.has(file.slice(0, -4))).sort();
   const groups = [];
   const byDigest = new Map();
   let scanned = 0;
   for (const file of files) {
-    const bytes = await readFile(join(mediaDir, file));
+    const bytes = await readFile(join(mediaDir, aliases[file] || file));
     const digest = createHash('sha256').update(bytes).digest('hex');
     let group = byDigest.get(digest);
     if (!group) {
       let image;
       try {
-        image = fingerprint(bytes);
+        image = Object.hasOwn(fingerprints, digest) ? fingerprints[digest] : fingerprint(bytes);
+        fingerprints[digest] = image;
+        if (!image) continue;
       } catch {
+        fingerprints[digest] = null;
         continue;
       }
       group = groups.find(candidate => sameCover(candidate.image, image));
