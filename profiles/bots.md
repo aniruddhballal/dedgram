@@ -1,3 +1,16 @@
+https://www.instagram.com/cini.clickz/
+https://www.instagram.com/culturedmusicreels4u/
+https://www.instagram.com/ghost_honorable1/
+https://www.instagram.com/hayes.edts/
+https://www.instagram.com/jarvis.ai_84k/
+https://www.instagram.com/magic.prankss/
+https://www.instagram.com/mcuueditsx/
+https://www.instagram.com/moviesverseeee/
+https://www.instagram.com/kynex4vault/
+https://www.instagram.com/seeeeeenpaai/
+https://www.instagram.com/unclee_memez/
+https://www.instagram.com/mentalistaa258/
+https://www.instagram.com/sehuma247/
 https://www.instagram.com/not.your.ordinary.nga/
 https://www.instagram.com/uz87b/
 https://www.instagram.com/not.yourtyppee/
@@ -142,19 +155,6 @@ https://www.instagram.com/the.edit.zone59/
 https://www.instagram.com/trobss.ns/
 https://www.instagram.com/zipx_rrr/
 https://www.instagram.com/ironman_10d/
-https://www.instagram.com/cini.clickz/
 https://www.instagram.com/culturedmusicreels4u/
-https://www.instagram.com/ghost_honorable1/
 https://www.instagram.com/hayes.edts/
-https://www.instagram.com/jarvis.ai_84k/
 https://www.instagram.com/magic.prankss/
-https://www.instagram.com/mcuueditsx/
-https://www.instagram.com/moviesverseeee/
-https://www.instagram.com/kynex4vault/
-https://www.instagram.com/seeeeeenpaai/
-https://www.instagram.com/unclee_memez/
-https://www.instagram.com/mentalistaa258/
-https://www.instagram.com/sehuma247/
-
-
-now update the order of the profiles in the bots.md such that all the profiles that were added into the repostory yesterday are at the very top, and the rest are under it - that is, if any of the profiles that were added yesterday are part of the current list in bots.md
