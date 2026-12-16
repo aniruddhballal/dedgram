@@ -5,19 +5,25 @@
     "url": "https://www.instagram.com/reel/Dg42fUqTTlz/",
     "status": "metrics_unavailable",
     "likes": {
-      "value": 121,
-      "raw": "121",
+      "value": 151,
+      "raw": "151",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:24:56.857Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:01.808Z"
     },
-    "comments": null,
-    "views": {
-      "value": 3749,
-      "raw": "3749",
+    "comments": {
+      "value": 1,
+      "raw": "1",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:24:56.857Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:01.808Z"
+    },
+    "views": {
+      "value": 5969,
+      "raw": "5,969",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 7,
@@ -209,11 +215,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 2109,
-      "raw": "2109",
+      "value": 2812,
+      "raw": "2,812",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:25:22.287Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -434,11 +440,11 @@
       "observed_at": "2026-12-13T15:25:45.233Z"
     },
     "views": {
-      "value": 2238,
-      "raw": "2238",
+      "value": 4845,
+      "raw": "4,845",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:25:45.233Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -638,11 +644,11 @@
       "observed_at": "2026-12-13T15:26:07.409Z"
     },
     "views": {
-      "value": 3232,
-      "raw": "3232",
+      "value": 6851,
+      "raw": "6,851",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:26:07.409Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -836,11 +842,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 2579,
-      "raw": "2579",
+      "value": 5189,
+      "raw": "5,189",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:26:31.077Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1,
@@ -1043,11 +1049,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 2638,
-      "raw": "2638",
+      "value": 6329,
+      "raw": "6,329",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:26:53.624Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -1261,7 +1267,13 @@
     "shortcode": "Dg4eQ8Fzzmw",
     "url": "https://www.instagram.com/reel/Dg4eQ8Fzzmw/",
     "status": "metrics_unavailable",
-    "likes": null,
+    "likes": {
+      "value": 640,
+      "raw": "640",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:03.539Z"
+    },
     "comments": {
       "value": 1,
       "raw": "1",
@@ -1270,11 +1282,11 @@
       "observed_at": "2026-12-13T15:27:16.411Z"
     },
     "views": {
-      "value": 55982,
-      "raw": "55982",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:27:16.411Z"
+      "value": 64000,
+      "raw": "64K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 5,
@@ -1460,11 +1472,11 @@
       "observed_at": "2026-12-13T15:27:40.227Z"
     },
     "views": {
-      "value": 29999,
-      "raw": "29999",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:27:40.227Z"
+      "value": 34400,
+      "raw": "34.4K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 14,
@@ -1644,11 +1656,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 2176,
-      "raw": "2176",
+      "value": 3870,
+      "raw": "3,870",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:28:03.720Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -1871,11 +1883,11 @@
       "observed_at": "2026-12-13T15:28:26.997Z"
     },
     "views": {
-      "value": 2703,
-      "raw": "2703",
+      "value": 7453,
+      "raw": "7,453",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:28:26.997Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -2083,11 +2095,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 1743,
-      "raw": "1743",
+      "value": 3717,
+      "raw": "3,717",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:28:50.585Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1,
@@ -2512,13 +2524,19 @@
       "source": "instagram_android_ui",
       "observed_at": "2026-12-13T15:29:39.016Z"
     },
-    "comments": null,
-    "views": {
-      "value": 2200,
-      "raw": "2200",
+    "comments": {
+      "value": 0,
+      "raw": "0",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:29:39.016Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:05.292Z"
+    },
+    "views": {
+      "value": 3507,
+      "raw": "3,507",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -2740,11 +2758,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 2405,
-      "raw": "2405",
+      "value": 3319,
+      "raw": "3,319",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:30:02.686Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -2961,11 +2979,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 2260,
-      "raw": "2260",
+      "value": 4597,
+      "raw": "4,597",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:30:26.115Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1,
@@ -3174,11 +3192,11 @@
       "observed_at": "2026-12-13T15:30:49.857Z"
     },
     "views": {
-      "value": 17564,
-      "raw": "17564",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-13T15:30:49.857Z"
+      "value": 21300,
+      "raw": "21.3K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 17,
@@ -3585,11 +3603,11 @@
       "observed_at": "2026-12-14T01:17:05.929Z"
     },
     "views": {
-      "value": 21395,
-      "raw": "21395",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:17:05.929Z"
+      "value": 21900,
+      "raw": "21.9K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -3789,11 +3807,11 @@
       "observed_at": "2026-12-14T01:17:29.700Z"
     },
     "views": {
-      "value": 55835,
-      "raw": "55835",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:17:29.700Z"
+      "value": 56900,
+      "raw": "56.9K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -4197,11 +4215,11 @@
       "observed_at": "2026-12-14T01:18:20.342Z"
     },
     "views": {
-      "value": 2152,
-      "raw": "2152",
+      "value": 2725,
+      "raw": "2,725",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:18:20.342Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -4401,11 +4419,11 @@
       "observed_at": "2026-12-14T01:18:43.911Z"
     },
     "views": {
-      "value": 64451,
-      "raw": "64451",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:18:43.911Z"
+      "value": 65300,
+      "raw": "65.3K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -4605,11 +4623,11 @@
       "observed_at": "2026-12-14T01:19:07.498Z"
     },
     "views": {
-      "value": 1741,
-      "raw": "1741",
+      "value": 2084,
+      "raw": "2,084",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:19:07.498Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -4807,11 +4825,11 @@
       "observed_at": "2026-12-14T01:19:30.892Z"
     },
     "views": {
-      "value": 7512,
-      "raw": "7512",
+      "value": 8388,
+      "raw": "8,388",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:19:30.892Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -5009,11 +5027,11 @@
       "observed_at": "2026-12-14T01:19:54.255Z"
     },
     "views": {
-      "value": 1873,
-      "raw": "1873",
+      "value": 2334,
+      "raw": "2,334",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:19:54.255Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": null,
     "shares": null,
@@ -5225,11 +5243,11 @@
       "observed_at": "2026-12-14T01:20:17.911Z"
     },
     "views": {
-      "value": 4220,
-      "raw": "4220",
+      "value": 5065,
+      "raw": "5,065",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:20:17.911Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 4,
@@ -5413,11 +5431,11 @@
       "observed_at": "2026-12-14T01:20:43.240Z"
     },
     "views": {
-      "value": 2741,
-      "raw": "2741",
+      "value": 3294,
+      "raw": "3,294",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:20:43.240Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1,
@@ -5593,19 +5611,25 @@
     "url": "https://www.instagram.com/reel/Dg1-dqhzF7F/",
     "status": "metrics_unavailable",
     "likes": {
-      "value": 64,
-      "raw": "64",
+      "value": 72,
+      "raw": "72",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:21:07.908Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:09.668Z"
     },
-    "comments": null,
-    "views": {
-      "value": 4648,
-      "raw": "4648",
+    "comments": {
+      "value": 0,
+      "raw": "0",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:21:07.908Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:09.668Z"
+    },
+    "views": {
+      "value": 5356,
+      "raw": "5,356",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1,
@@ -5803,11 +5827,11 @@
       "observed_at": "2026-12-14T01:21:32.744Z"
     },
     "views": {
-      "value": 3855,
-      "raw": "3855",
+      "value": 4473,
+      "raw": "4,473",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:21:32.744Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 4,
@@ -5986,11 +6010,11 @@
     "url": "https://www.instagram.com/reel/Dg1CFyCT52V/",
     "status": "complete",
     "likes": {
-      "value": 94,
-      "raw": "94",
+      "value": 99,
+      "raw": "99",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:21:57.583Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:10.537Z"
     },
     "comments": {
       "value": 3,
@@ -6000,11 +6024,11 @@
       "observed_at": "2026-12-14T01:21:57.583Z"
     },
     "views": {
-      "value": 7740,
-      "raw": "7740",
+      "value": 8379,
+      "raw": "8,379",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:21:57.583Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 7,
@@ -6157,11 +6181,11 @@
       "observed_at": "2026-12-14T01:22:23.405Z"
     },
     "views": {
-      "value": 2006,
-      "raw": "2006",
+      "value": 2351,
+      "raw": "2,351",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:22:23.405Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 4,
@@ -6342,11 +6366,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 3739,
-      "raw": "3739",
+      "value": 4241,
+      "raw": "4,241",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:22:47.640Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 5,
@@ -6550,11 +6574,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 2277,
-      "raw": "2277",
+      "value": 2655,
+      "raw": "2,655",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:23:12.081Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1,
@@ -6761,11 +6785,11 @@
       "observed_at": "2026-12-14T01:23:34.766Z"
     },
     "views": {
-      "value": 2252,
-      "raw": "2252",
+      "value": 2713,
+      "raw": "2,713",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:23:34.766Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 3,
@@ -6949,11 +6973,11 @@
       "observed_at": "2026-12-14T01:23:58.498Z"
     },
     "views": {
-      "value": 6013,
-      "raw": "6013",
+      "value": 7002,
+      "raw": "7,002",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:23:58.498Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 22,
@@ -7137,11 +7161,11 @@
       "observed_at": "2026-12-14T01:24:23.159Z"
     },
     "views": {
-      "value": 3068,
-      "raw": "3068",
+      "value": 3518,
+      "raw": "3,518",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:24:23.159Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 4,
@@ -7325,11 +7349,11 @@
       "observed_at": "2026-12-14T01:24:46.690Z"
     },
     "views": {
-      "value": 9478,
-      "raw": "9478",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:24:46.690Z"
+      "value": 10300,
+      "raw": "10.3K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 38,
@@ -7513,11 +7537,11 @@
       "observed_at": "2026-12-14T01:25:11.907Z"
     },
     "views": {
-      "value": 7477,
-      "raw": "7477",
+      "value": 8219,
+      "raw": "8,219",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:25:11.907Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 4,
@@ -7701,11 +7725,11 @@
       "observed_at": "2026-12-14T01:25:37.091Z"
     },
     "views": {
-      "value": 2773,
-      "raw": "2773",
+      "value": 3069,
+      "raw": "3,069",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:25:37.091Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 3,
@@ -7889,11 +7913,11 @@
       "observed_at": "2026-12-14T01:26:00.706Z"
     },
     "views": {
-      "value": 4160,
-      "raw": "4160",
+      "value": 4730,
+      "raw": "4,730",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:26:00.706Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 7,
@@ -8077,11 +8101,11 @@
       "observed_at": "2026-12-14T01:26:25.128Z"
     },
     "views": {
-      "value": 3580,
-      "raw": "3580",
+      "value": 4250,
+      "raw": "4,250",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:26:25.128Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1,
@@ -8265,11 +8289,11 @@
       "observed_at": "2026-12-14T01:26:48.999Z"
     },
     "views": {
-      "value": 9960,
-      "raw": "9960",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:26:48.999Z"
+      "value": 10500,
+      "raw": "10.5K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 5,
@@ -8453,11 +8477,11 @@
       "observed_at": "2026-12-14T01:27:13.684Z"
     },
     "views": {
-      "value": 4982,
-      "raw": "4982",
+      "value": 5692,
+      "raw": "5,692",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:27:13.684Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 4,
@@ -8641,11 +8665,11 @@
       "observed_at": "2026-12-14T01:27:38.513Z"
     },
     "views": {
-      "value": 4874,
-      "raw": "4874",
+      "value": 5461,
+      "raw": "5,461",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:27:38.513Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 6,
@@ -8829,11 +8853,11 @@
       "observed_at": "2026-12-14T01:28:03.668Z"
     },
     "views": {
-      "value": 174307,
-      "raw": "174307",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:28:03.668Z"
+      "value": 180000,
+      "raw": "180K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 510,
@@ -9017,11 +9041,11 @@
       "observed_at": "2026-12-14T01:28:28.989Z"
     },
     "views": {
-      "value": 176357,
-      "raw": "176357",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:28:28.989Z"
+      "value": 177000,
+      "raw": "177K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 510,
@@ -9197,11 +9221,11 @@
     "url": "https://www.instagram.com/reel/DgyB6r0RK56/",
     "status": "complete",
     "likes": {
-      "value": 6386,
-      "raw": "6386",
+      "value": 6389,
+      "raw": "6,389",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:28:53.852Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:14.922Z"
     },
     "comments": {
       "value": 233,
@@ -9381,11 +9405,11 @@
       "observed_at": "2026-12-14T01:29:19.091Z"
     },
     "views": {
-      "value": 79167,
-      "raw": "79167",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:29:19.091Z"
+      "value": 79600,
+      "raw": "79.6K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 111,
@@ -9569,11 +9593,11 @@
       "observed_at": "2026-12-14T01:29:43.007Z"
     },
     "views": {
-      "value": 931412,
-      "raw": "931412",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:29:43.007Z"
+      "value": 937000,
+      "raw": "937K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 4399,
@@ -9757,11 +9781,11 @@
       "observed_at": "2026-12-14T01:30:07.675Z"
     },
     "views": {
-      "value": 19080,
-      "raw": "19080",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:30:07.675Z"
+      "value": 19600,
+      "raw": "19.6K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 55,
@@ -10133,11 +10157,11 @@
       "observed_at": "2026-12-14T01:30:58.135Z"
     },
     "views": {
-      "value": 492913,
-      "raw": "492913",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:30:58.135Z"
+      "value": 497000,
+      "raw": "497K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1261,
@@ -10509,11 +10533,11 @@
       "observed_at": "2026-12-14T01:31:47.162Z"
     },
     "views": {
-      "value": 99276,
-      "raw": "99276",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:31:47.162Z"
+      "value": 100000,
+      "raw": "100K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 349,
@@ -10689,25 +10713,25 @@
     "url": "https://www.instagram.com/reel/DgxLIFmx0J8/",
     "status": "complete",
     "likes": {
-      "value": 608542,
-      "raw": "608542",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:32:12.010Z"
+      "value": 611000,
+      "raw": "611K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:17.536Z"
     },
     "comments": {
-      "value": 675,
-      "raw": "675",
+      "value": 677,
+      "raw": "677",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:32:12.010Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:17.536Z"
     },
     "views": {
-      "value": 5760561,
-      "raw": "5760561",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:32:12.010Z"
+      "value": 5800000,
+      "raw": "5.8M",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 43112,
@@ -10857,11 +10881,11 @@
       "observed_at": "2026-12-14T01:32:37.296Z"
     },
     "views": {
-      "value": 21979392,
-      "raw": "21979392",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:32:37.296Z"
+      "value": 22000000,
+      "raw": "22M",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 24311,
@@ -11233,11 +11257,11 @@
       "observed_at": "2026-12-14T01:33:28.128Z"
     },
     "views": {
-      "value": 7391682,
-      "raw": "7391682",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:33:28.128Z"
+      "value": 7400000,
+      "raw": "7.4M",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 8358,
@@ -11609,11 +11633,11 @@
       "observed_at": "2026-12-14T01:34:16.514Z"
     },
     "views": {
-      "value": 124728,
-      "raw": "124728",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:34:16.514Z"
+      "value": 125000,
+      "raw": "125K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 120,
@@ -11985,11 +12009,11 @@
       "observed_at": "2026-12-14T01:35:06.413Z"
     },
     "views": {
-      "value": 716889,
-      "raw": "716889",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:35:06.413Z"
+      "value": 721000,
+      "raw": "721K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 434,
@@ -12173,11 +12197,11 @@
       "observed_at": "2026-12-14T01:35:30.833Z"
     },
     "views": {
-      "value": 2882098,
-      "raw": "2882098",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:35:30.833Z"
+      "value": 2900000,
+      "raw": "2.9M",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 4952,
@@ -12361,11 +12385,11 @@
       "observed_at": "2026-12-14T01:35:55.783Z"
     },
     "views": {
-      "value": 43652,
-      "raw": "43652",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:35:55.783Z"
+      "value": 44100,
+      "raw": "44.1K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 17,
@@ -12543,11 +12567,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 22890,
-      "raw": "22890",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:36:20.569Z"
+      "value": 23000,
+      "raw": "23K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 20,
@@ -12754,11 +12778,11 @@
       "observed_at": "2026-12-14T01:36:44.504Z"
     },
     "views": {
-      "value": 17177,
-      "raw": "17177",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:36:44.504Z"
+      "value": 17600,
+      "raw": "17.6K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 29,
@@ -12942,11 +12966,11 @@
       "observed_at": "2026-12-14T01:37:08.502Z"
     },
     "views": {
-      "value": 266446,
-      "raw": "266446",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:37:08.502Z"
+      "value": 268000,
+      "raw": "268K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 443,
@@ -13318,11 +13342,11 @@
       "observed_at": "2026-12-14T01:37:56.929Z"
     },
     "views": {
-      "value": 3494422,
-      "raw": "3494422",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:37:56.929Z"
+      "value": 3500000,
+      "raw": "3.5M",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 11196,
@@ -13694,11 +13718,11 @@
       "observed_at": "2026-12-14T01:38:44.244Z"
     },
     "views": {
-      "value": 3735,
-      "raw": "3735",
+      "value": 4350,
+      "raw": "4,350",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T01:38:44.244Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 2,
@@ -13876,11 +13900,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 7295,
-      "raw": "7295",
+      "value": 7975,
+      "raw": "7,975",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:02:37.122Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 4,
@@ -14029,11 +14053,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 3357,
-      "raw": "3357",
+      "value": 3746,
+      "raw": "3,746",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:03:02.223Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 2,
@@ -14354,11 +14378,11 @@
       "observed_at": "2026-12-14T02:03:50.350Z"
     },
     "views": {
-      "value": 23469,
-      "raw": "23469",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:03:50.350Z"
+      "value": 24400,
+      "raw": "24.4K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 9,
@@ -14518,11 +14542,11 @@
       "observed_at": "2026-12-14T02:04:14.802Z"
     },
     "views": {
-      "value": 19585,
-      "raw": "19585",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:04:14.802Z"
+      "value": 20400,
+      "raw": "20.4K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 31,
@@ -14682,11 +14706,11 @@
       "observed_at": "2026-12-14T02:04:39.604Z"
     },
     "views": {
-      "value": 4251,
-      "raw": "4251",
+      "value": 4658,
+      "raw": "4,658",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:04:39.604Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 2,
@@ -14846,11 +14870,11 @@
       "observed_at": "2026-12-14T02:05:01.436Z"
     },
     "views": {
-      "value": 23850,
-      "raw": "23850",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:05:01.436Z"
+      "value": 24800,
+      "raw": "24.8K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 34,
@@ -15004,11 +15028,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 8071,
-      "raw": "8071",
+      "value": 8714,
+      "raw": "8,714",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:05:25.491Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 5,
@@ -15157,11 +15181,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 11041,
-      "raw": "11041",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:05:47.646Z"
+      "value": 11600,
+      "raw": "11.6K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 4,
@@ -15310,11 +15334,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 4479,
-      "raw": "4479",
+      "value": 4867,
+      "raw": "4,867",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:06:09.621Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 7,
@@ -15463,11 +15487,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 6497,
-      "raw": "6497",
+      "value": 7040,
+      "raw": "7,040",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:06:29.925Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1,
@@ -15616,11 +15640,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 6547,
-      "raw": "6547",
+      "value": 7011,
+      "raw": "7,011",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:06:50.436Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1,
@@ -15775,11 +15799,11 @@
       "observed_at": "2026-12-14T02:07:13.827Z"
     },
     "views": {
-      "value": 6085,
-      "raw": "6085",
+      "value": 6494,
+      "raw": "6,494",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:07:13.827Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 9,
@@ -15933,11 +15957,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 4175,
-      "raw": "4175",
+      "value": 4468,
+      "raw": "4,468",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:07:38.559Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1,
@@ -16086,11 +16110,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 4372,
-      "raw": "4372",
+      "value": 4797,
+      "raw": "4,797",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:08:03.402Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1,
@@ -16245,11 +16269,11 @@
       "observed_at": "2026-12-14T02:08:27.543Z"
     },
     "views": {
-      "value": 1880347,
-      "raw": "1880347",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:08:27.543Z"
+      "value": 1900000,
+      "raw": "1.9M",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 1506,
@@ -16409,11 +16433,11 @@
       "observed_at": "2026-12-14T02:08:52.917Z"
     },
     "views": {
-      "value": 39295,
-      "raw": "39295",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:08:52.917Z"
+      "value": 39800,
+      "raw": "39.8K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 30,
@@ -16573,11 +16597,11 @@
       "observed_at": "2026-12-14T02:09:18.622Z"
     },
     "views": {
-      "value": 22357,
-      "raw": "22357",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:09:18.622Z"
+      "value": 22800,
+      "raw": "22.8K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 12,
@@ -16737,11 +16761,11 @@
       "observed_at": "2026-12-14T02:09:42.650Z"
     },
     "views": {
-      "value": 33890,
-      "raw": "33890",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:09:42.650Z"
+      "value": 34100,
+      "raw": "34.1K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 18,
@@ -16901,11 +16925,11 @@
       "observed_at": "2026-12-14T02:10:06.779Z"
     },
     "views": {
-      "value": 178333,
-      "raw": "178333",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:10:06.779Z"
+      "value": 180000,
+      "raw": "180K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 366,
@@ -17065,11 +17089,11 @@
       "observed_at": "2026-12-14T02:10:30.643Z"
     },
     "views": {
-      "value": 18124,
-      "raw": "18124",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:10:30.643Z"
+      "value": 18500,
+      "raw": "18.5K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 5,
@@ -17223,11 +17247,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 76269,
-      "raw": "76269",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:10:56.216Z"
+      "value": 76800,
+      "raw": "76.8K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 18,
@@ -17382,11 +17406,11 @@
       "observed_at": "2026-12-14T02:11:20.458Z"
     },
     "views": {
-      "value": 23926,
-      "raw": "23926",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:11:20.458Z"
+      "value": 24200,
+      "raw": "24.2K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 11,
@@ -17546,11 +17570,11 @@
       "observed_at": "2026-12-14T02:11:44.456Z"
     },
     "views": {
-      "value": 194108,
-      "raw": "194108",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:11:44.456Z"
+      "value": 195000,
+      "raw": "195K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 248,
@@ -17710,11 +17734,11 @@
       "observed_at": "2026-12-14T02:12:09.062Z"
     },
     "views": {
-      "value": 109509,
-      "raw": "109509",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:12:09.062Z"
+      "value": 110000,
+      "raw": "110K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 134,
@@ -18032,11 +18056,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 6337,
-      "raw": "6337",
+      "value": 6652,
+      "raw": "6,652",
       "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:12:58.431Z"
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 8,
@@ -18191,11 +18215,11 @@
       "observed_at": "2026-12-14T02:13:22.770Z"
     },
     "views": {
-      "value": 39672,
-      "raw": "39672",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:13:22.770Z"
+      "value": 39900,
+      "raw": "39.9K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 10,
@@ -18355,11 +18379,11 @@
       "observed_at": "2026-12-14T02:13:47.583Z"
     },
     "views": {
-      "value": 5367285,
-      "raw": "5367285",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:13:47.583Z"
+      "value": 5400000,
+      "raw": "5.4M",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 6185,
@@ -18519,11 +18543,11 @@
       "observed_at": "2026-12-14T02:14:12.660Z"
     },
     "views": {
-      "value": 95577,
-      "raw": "95577",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:14:12.660Z"
+      "value": 96000,
+      "raw": "96K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 42,
@@ -18677,11 +18701,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 20504,
-      "raw": "20504",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:14:37.564Z"
+      "value": 20700,
+      "raw": "20.7K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 7,
@@ -18836,11 +18860,11 @@
       "observed_at": "2026-12-14T02:15:01.313Z"
     },
     "views": {
-      "value": 49375,
-      "raw": "49375",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:15:01.313Z"
+      "value": 49800,
+      "raw": "49.8K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 4,
@@ -19000,11 +19024,11 @@
       "observed_at": "2026-12-14T02:15:25.319Z"
     },
     "views": {
-      "value": 561417,
-      "raw": "561417",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:15:25.319Z"
+      "value": 565000,
+      "raw": "565K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 839,
@@ -19158,11 +19182,11 @@
     "likes": null,
     "comments": null,
     "views": {
-      "value": 24648,
-      "raw": "24648",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:15:50.114Z"
+      "value": 25000,
+      "raw": "25K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 2,
@@ -19481,11 +19505,11 @@
       "observed_at": "2026-12-14T02:16:39.135Z"
     },
     "views": {
-      "value": 233667,
-      "raw": "233667",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:16:39.135Z"
+      "value": 234000,
+      "raw": "234K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 303,
@@ -19809,11 +19833,11 @@
       "observed_at": "2026-12-14T02:17:28.791Z"
     },
     "views": {
-      "value": 367072,
-      "raw": "367072",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:17:28.791Z"
+      "value": 368000,
+      "raw": "368K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 299,
@@ -19973,11 +19997,11 @@
       "observed_at": "2026-12-14T02:17:53.301Z"
     },
     "views": {
-      "value": 39340,
-      "raw": "39340",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-14T02:17:53.301Z"
+      "value": 39600,
+      "raw": "39.6K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T16:14:39.332Z"
     },
     "reshares": {
       "value": 17,

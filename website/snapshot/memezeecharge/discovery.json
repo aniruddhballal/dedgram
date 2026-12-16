@@ -5,12 +5,31 @@
         "kind": "reel",
         "shortcode": "DgcN4_gBPWu",
         "url": "https://www.instagram.com/reel/DgcN4_gBPWu/",
-        "grid_views_raw": "2.4M",
-        "grid_views_issue": null
+        "grid_views_raw": "2.5M",
+        "grid_views_issue": null,
+        "grid_engagement": {
+          "likes": {
+            "value": 286000,
+            "raw": "286K",
+            "approximate": true,
+            "source": "profile_grid",
+            "observed_at": "2026-12-16T15:47:19.442Z"
+          },
+          "comments": {
+            "value": 690,
+            "raw": "690",
+            "approximate": false,
+            "source": "profile_grid",
+            "observed_at": "2026-12-16T15:47:19.442Z"
+          }
+        }
       }
     ],
     "complete": true,
     "error": "",
-    "attempted_at": "2026-12-12T04:00:04.840Z"
+    "attempted_at": "2026-12-16T15:47:23.773Z",
+    "engagement_scan_complete": true,
+    "engagement_scan_version": 2,
+    "engagement_scan_error": null
   }
 }
