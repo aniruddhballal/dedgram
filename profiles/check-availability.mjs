@@ -14,9 +14,24 @@ const unavailable = [];
 
 for (const [index, url] of urls.entries()) {
   try {
-    await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30000 });
-    const body = (await page.locator("body").innerText()).toLowerCase();
-    if (body.includes("sorry, this page isn't available") || body.includes("page isn't available")) {
+    const response = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30000 });
+    await page.waitForTimeout(1500);
+    const html = (await page.content()).toLowerCase();
+    const title = (await page.title()).toLowerCase();
+    const finalUrl = page.url().toLowerCase();
+    const unavailablePage = [
+      "sorry, this page isn't available",
+      "the link you followed may be broken",
+      "page isn't available",
+      "profile isn't available",
+      "user not found",
+      "this page is not available",
+    ].some((phrase) => html.includes(phrase));
+    const unavailableStatus = response && response.status() >= 400;
+    const unavailableTitle = /page isn't available|user not found|profile.*not found/.test(title);
+    const notLoginOrChallenge = !finalUrl.includes("/accounts/login") && !html.includes("challenge_required");
+
+    if ((unavailableStatus || unavailablePage || unavailableTitle) && notLoginOrChallenge) {
       unavailable.push(url);
     }
     console.log(`${index + 1}/${urls.length} ${url}`);
