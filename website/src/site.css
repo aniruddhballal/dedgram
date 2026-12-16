@@ -527,8 +527,6 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
   .download-links { grid-template-columns: 1fr; }
 }
 
-.reel-language-sections { display: grid; min-width: 0; gap: 32px; }
-.reel-language-sections > .bio-word-section { margin: 0; }
 .text-match-panel h2 { margin-bottom: 12px; }
 .text-match-panel th:not(:first-child), .text-match-panel td:not(:first-child) { text-align: right; }
 .text-match-panel .text-match-copy { white-space: pre-wrap; overflow-wrap: anywhere; }
