@@ -1,23 +1,25 @@
 {
-  "started_at": "2026-11-05T14:56:50.424Z",
-  "updated_at": "2026-11-05T14:58:58.922Z",
-  "status": "complete",
-  "phase": "done",
+  "started_at": "2026-12-16T14:41:21.938Z",
+  "updated_at": "2026-12-16T14:41:25.010Z",
+  "status": "blocked",
+  "phase": "profile",
   "scope": [
-    "reel"
+    "profile",
+    "reel_grid"
   ],
   "current_url": null,
-  "error": null,
+  "error": "Instagram reports this page is unavailable.",
   "progress": {
-    "task": "item_details",
-    "label": "Reel details",
-    "action": "Opening reel pages and extracting dates, captions, views, likes and comments",
-    "completed": 32,
-    "total": 32,
-    "percent": 100,
-    "remaining": 0,
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
     "current_item": null,
-    "detail": "Stage complete",
-    "updated_at": "2026-11-05T14:58:58.922Z"
-  }
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-16T14:41:25.010Z"
+  },
+  "browser_left_open": false
 }

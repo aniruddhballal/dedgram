@@ -1,20 +1,25 @@
 {
-  "started_at": "2026-11-14T09:51:08.974Z",
-  "updated_at": "2026-11-14T19:45:51.511Z",
+  "started_at": "2026-12-16T14:06:45.856Z",
+  "updated_at": "2026-12-16T14:07:03.080Z",
   "status": "complete",
   "phase": "done",
   "scope": [
-    "reel"
+    "profile",
+    "reel_grid"
   ],
   "current_url": null,
   "error": null,
   "progress": {
-    "task": "android_import",
-    "label": "Import Android reel captures",
-    "completed": 11,
-    "total": 11,
-    "detail": "All saved reels complete or resolved",
-    "updated_at": "2026-11-14T19:45:51.511Z"
+    "task": "reel_grid",
+    "label": "Reel URL discovery",
+    "action": "Finding every reel URL in the profile grid",
+    "completed": 1,
+    "total": 1,
+    "percent": 100,
+    "remaining": 0,
+    "current_item": null,
+    "detail": "Stage complete",
+    "updated_at": "2026-12-16T14:07:03.080Z"
   },
   "manual_availability_review": {
     "checked_at": "2026-11-05T18:08:25.363Z",
