@@ -9,19 +9,21 @@
   "followers_count": {
     "value": 68,
     "raw": "68",
-    "approximate": false
+    "approximate": false,
+    "source": "header_title"
   },
   "following_count": {
     "value": 1,
     "raw": "1",
-    "approximate": false
+    "approximate": false,
+    "source": "header_text"
   },
   "category": "Reel creator",
-  "profile_picture_url": "https://instagram.fblr24-2.fna.fbcdn.net/v/t51.82787-19/866336557_18106945433005333_4016018956832485983_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=6HfM3c-HgLcQ7kNvwEJ-GcF&_nc_oc=AdqNjeZh6dR5OwZBH38xisK2xanCni2Wl43UXkDgtcCJwQiYkigWs4AWOndhOY4OGqefBD1yg81FwCXeNLU9b8wg&_nc_zt=24&_nc_ht=instagram.fblr24-2.fna&_nc_gid=Be5mjoLwBYiZR988RCbIVw&_nc_ss=7f6a8&oh=00_AQTpMsqIVKAHzqKGsJ2HV0_zADfNCvk6ICRVTKvICaoBhA&oe=6AED15C6",
+  "profile_picture_url": "https://instagram.fblr24-2.fna.fbcdn.net/v/t51.82787-19/866336557_18106945433005333_4016018956832485983_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GC0-ozMVbYDCK1RAAF8yPKX2w7s3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=AU1664D4AlkQ7kNvwHCsEq8&_nc_oc=AdpEYNgKA9Lwh36dLYbpTntTCfilmzq9fvyqen2grGZWb9vrRSPKSHCHsCyFasXo2M-2UBME75_QWOJvkeyxUhUG&_nc_zt=24&_nc_ht=instagram.fblr24-2.fna&_nc_gid=vFSOsiwSI2OQh_zF9vyNaQ&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUmsvrc5X6dn7YBI1MDlZnGjMoX2_TKCX-yyHcJ1mTNZA&oe=6B286946",
   "posts_count": "1",
-  "last_fetched_at": "2026-11-29T09:52:26.749Z",
-  "profile_text": "damon.maxx\nProfile picture\ndamonmax🦇\n1posts\n1\nposts\n68followers\n68\nfollowers\n1following\n1\nfollowing\nReel creator\n#tvアニメ 箱根湯本駅からアクセスしやすい天成園は、開 放感あふれる天空露天風呂、源泉かけ流しの温泉、美しい 滝と庭園、さらに食べ放題の豪華バイキングまで楽しめる 人気宿。チェックインからチェックアウトまで館内だけで\nSee translation",
-  "about_text": "damon.maxx\nTo help keep our community authentic, we're showing information about profiles on Instagram. See why this information is important.\nSee why this information is important.\nDate joined October 2026\nDate joined\nOctober 2026\nAccount based in\nAccount based in\nIndia\nActive ads\nActive ads\nSee damon.maxx's ads in the Meta Ad Library.\nBack\nAbout this account",
+  "last_fetched_at": "2026-12-16T14:37:35.240Z",
+  "profile_text": "damon.maxx\ndamonmax🦇\n1 post\n68 followers\n1 following\nReel creator\n#tvアニメ 箱根湯本駅からアクセスしやすい天成園は、開 放感あふれる天空露天風呂、源泉かけ流しの温泉、美しい 滝と庭園、さらに食べ放題の豪華バイキングまで楽しめる 人気宿。チェックインからチェックアウトまで館内だけで\nFollow\nMessage",
+  "about_text": "About this account\ndamon.maxx\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2026\nAccount based in\nIndia\nActive ads\nSee damon.maxx's ads in the Meta Ad Library.\nClose",
   "android_capture": {
     "desktop_profile": {
       "username": "damon.maxx",
@@ -287,13 +289,13 @@
     "native_checkpoint_count": 1
   },
   "collector_sync": {
-    "profile_fetched_at": "2026-11-29T09:52:26.749Z",
+    "profile_fetched_at": "2026-12-16T14:37:35.240Z",
     "reel_grid_count": 1,
     "reel_grid_complete": true,
     "reel_grid_error": null,
-    "reel_grid_attempted_at": "2026-11-29T09:52:54.984Z",
+    "reel_grid_attempted_at": "2026-12-16T14:37:41.975Z",
     "run_status": "complete",
-    "run_updated_at": "2026-11-30T10:52:03.812Z",
+    "run_updated_at": "2026-12-16T14:37:41.988Z",
     "run_error": null
   }
 }

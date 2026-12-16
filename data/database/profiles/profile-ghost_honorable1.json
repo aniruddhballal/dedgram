@@ -7,19 +7,21 @@
   "country": "India",
   "date_joined": "November 2026",
   "followers_count": {
-    "value": 1375,
-    "raw": "1,375",
-    "approximate": false
+    "value": 2360,
+    "raw": "2,360",
+    "approximate": false,
+    "source": "header_title"
   },
   "following_count": {
     "value": 0,
     "raw": "0",
-    "approximate": false
+    "approximate": false,
+    "source": "header_text"
   },
   "posts_count": "25",
-  "last_fetched_at": "2026-12-13T16:06:24.781Z",
-  "profile_text": "ghost_honorable1\nProfile picture\n🥀\n25posts\n25\nposts\n1,375followers\n1,375\nfollowers\n0following\n0\nfollowing\n毎日楽しい瞬間と笑いをお届け！「ディズニー公式Instagram」です！\nDisney+ にて人気のニメーション作品を配信中！\nディズニー作品 デジタル配信中 / Blu-ray & DVD発売中\nTEC (S23)\nSee translation",
-  "about_text": "ghost_honorable1\nTo help keep our community authentic, we're showing information about profiles on Instagram. See why this information is important.\nSee why this information is important.\nDate joined November 2026\nDate joined\nNovember 2026\nAccount based in\nAccount based in\nIndia\nBack\nAbout this account",
+  "last_fetched_at": "2026-12-16T13:54:30.943Z",
+  "profile_text": "ghost_honorable1\n🥀\n25 posts\n2,360 followers\n0 following\n毎日楽しい瞬間と笑いをお届け！「ディズニー公式Instagram」です！\nDisney+ にて人気のニメーション作品を配信中！\nディズニー作品 デジタル配信中 / Blu-ray & DVD発売中\nTEC (S23)\nFollow\nMessage",
+  "about_text": "About this account\nghost_honorable1\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nIndia\nClose",
   "android_capture": {
     "username": "ghost_honorable1",
     "normalized_username": "ghost_honorable1",
@@ -269,13 +271,14 @@
     "native_checkpoint_count": 25
   },
   "collector_sync": {
-    "profile_fetched_at": "2026-12-13T16:06:24.781Z",
+    "profile_fetched_at": "2026-12-16T13:54:30.943Z",
     "reel_grid_count": 25,
     "reel_grid_complete": true,
-    "reel_grid_error": "Reel URL was not verified; traversal stopped. Copied reel URL could not be verified.",
-    "reel_grid_attempted_at": "2026-12-14T00:50:56.258Z",
+    "reel_grid_error": null,
+    "reel_grid_attempted_at": "2026-12-16T13:54:42.477Z",
     "run_status": "complete",
-    "run_updated_at": "2026-12-14T03:17:31.198Z",
+    "run_updated_at": "2026-12-16T13:54:42.494Z",
     "run_error": null
-  }
+  },
+  "profile_picture_url": "https://instagram.fblr1-5.fna.fbcdn.net/v/t51.82787-19/896393775_18111453770627718_1378842483792717405_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GC-ibTWGOl1wRVhAAF2mrv-uoSITbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=ogHSUiHGetEQ7kNvwFmaCbo&_nc_oc=AdobdFt-oWk_7H5j_VeDYZmQ4xjB7290btEZPP6A--AXmLpxHJceMxQFv9IT7_NHlTcCDaO5_WQD-YubbjEzwSLd&_nc_zt=24&_nc_ht=instagram.fblr1-5.fna&_nc_gid=ySijHdLgsy6GXRf9zXjFdw&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXEYt1Sk8At94kcuuOkYzPYFZZJonw_BkchFU_WXhGAhA&oe=6B288311"
 }

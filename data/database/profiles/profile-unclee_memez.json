@@ -5,14 +5,16 @@
   "bio": "✉️ DM for promotions",
   "date_joined": "October 2026",
   "followers_count": {
-    "value": 77300,
-    "raw": "77.3K",
-    "approximate": true
+    "value": 82478,
+    "raw": "82,478",
+    "approximate": false,
+    "source": "header_title"
   },
   "following_count": {
     "value": 1,
     "raw": "1",
-    "approximate": false
+    "approximate": false,
+    "source": "header_text"
   },
   "former_usernames_count": {
     "value": 1,
@@ -20,9 +22,9 @@
     "approximate": false
   },
   "posts_count": "36",
-  "last_fetched_at": "2026-12-14T02:40:00.144Z",
-  "profile_text": "unclee_memez\nProfile picture\n36posts\n36\nposts\n77.3Kfollowers\n77.3K\nfollowers\n1following\n1\nfollowing\n✉️ DM for promotions",
-  "about_text": "unclee_memez\nTo help keep our community authentic, we're showing information about profiles on Instagram. See why this information is important.\nSee why this information is important.\nDate joined October 2026\nDate joined\nOctober 2026\nAccount based in\nAccount based in\nNot shared\nFormer usernames 1\nFormer usernames\n1\nBack\nAbout this account",
+  "last_fetched_at": "2026-12-16T13:57:34.262Z",
+  "profile_text": "unclee_memez\n36 posts\n82.4K followers\n1 following\n✉️ DM for promotions\nFollow\nMessage",
+  "about_text": "About this account\nunclee_memez\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2026\nAccount based in\nNot shared\nFormer usernames\n1\nClose",
   "android_capture": {
     "username": "unclee_memez",
     "normalized_username": "unclee_memez",
@@ -293,13 +295,15 @@
     "native_checkpoint_count": 35
   },
   "collector_sync": {
-    "profile_fetched_at": "2026-12-14T02:40:00.144Z",
+    "profile_fetched_at": "2026-12-16T13:57:34.262Z",
     "reel_grid_count": 35,
     "reel_grid_complete": true,
     "reel_grid_error": null,
-    "reel_grid_attempted_at": "2026-12-14T03:15:00.448Z",
+    "reel_grid_attempted_at": "2026-12-16T13:57:52.362Z",
     "run_status": "complete",
-    "run_updated_at": "2026-12-14T03:17:31.198Z",
+    "run_updated_at": "2026-12-16T13:57:52.399Z",
     "run_error": null
-  }
+  },
+  "country": "Not shared",
+  "profile_picture_url": "https://instagram.fblr1-5.fna.fbcdn.net/v/t51.82787-19/883374835_18153464983525051_7652572716385202495_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GPM6pzS7Fsnven5AAD9x-ClXZjNqbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=gVjwpCblTnMQ7kNvwFR2A88&_nc_oc=AdoWPtDi9WQHW-SQVwP2DI292VgIFfaHGhvtrIY007oNtbd4WPbrNXUkN5hohIMh6FbXB3dXdYGQp7Iqnj2v7BbO&_nc_zt=24&_nc_ht=instagram.fblr1-5.fna&_nc_gid=U7WdpMpz0ZRCcK1zmK3B0Q&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV6qWXrTq_yJnLHUveAnhtwrGjXlCCfnEd9oalE6WHrFA&oe=6B285DF4"
 }

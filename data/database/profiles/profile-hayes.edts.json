@@ -7,14 +7,16 @@
   "country": "India",
   "date_joined": "July 2026",
   "followers_count": {
-    "value": 1923,
-    "raw": "1,923",
-    "approximate": false
+    "value": 2119,
+    "raw": "2,119",
+    "approximate": false,
+    "source": "header_title"
   },
   "following_count": {
-    "value": 1,
-    "raw": "1",
-    "approximate": false
+    "value": 3,
+    "raw": "3",
+    "approximate": false,
+    "source": "header_text"
   },
   "category": "Editor",
   "former_usernames_count": {
@@ -22,10 +24,10 @@
     "raw": "2",
     "approximate": false
   },
-  "posts_count": "12",
-  "last_fetched_at": "2026-12-13T16:26:58.405Z",
-  "profile_text": "hayes.edts\nProfile picture\nSonny\n12posts\n12\nposts\n1,923followers\n1,923\nfollowers\n1following\n1\nfollowing\nEditor\nJioHotstar is India's largest premium streaming platform more than 100000 hours of drama and movies in 17 languages, & coverage of every major global",
-  "about_text": "hayes.edts\nTo help keep our community authentic, we're showing information about profiles on Instagram. See why this information is important.\nSee why this information is important.\nDate joined July 2026\nDate joined\nJuly 2026\nAccount based in\nAccount based in\nIndia\nFormer usernames 2\nFormer usernames\n2\nBack\nAbout this account",
+  "posts_count": "13",
+  "last_fetched_at": "2026-12-16T13:54:49.863Z",
+  "profile_text": "hayes.edts\nSonny\n13 posts\n2,119 followers\n3 following\nEditor\nJioHotstar is India's largest premium streaming platform more than 100000 hours of drama and movies in 17 languages, &... \nmore\nFollow\nMessage",
+  "about_text": "About this account\nhayes.edts\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nJuly 2026\nAccount based in\nIndia\nFormer usernames\n2\nClose",
   "android_capture": {
     "username": "hayes.edts",
     "normalized_username": "hayes.edts",
@@ -216,13 +218,14 @@
     "native_checkpoint_count": 12
   },
   "collector_sync": {
-    "profile_fetched_at": "2026-12-13T16:26:58.405Z",
-    "reel_grid_count": 12,
+    "profile_fetched_at": "2026-12-16T13:54:49.863Z",
+    "reel_grid_count": 13,
     "reel_grid_complete": true,
     "reel_grid_error": null,
-    "reel_grid_attempted_at": "2026-12-13T16:31:39.288Z",
+    "reel_grid_attempted_at": "2026-12-16T13:54:58.666Z",
     "run_status": "complete",
-    "run_updated_at": "2026-12-14T00:14:38.740Z",
+    "run_updated_at": "2026-12-16T13:54:58.679Z",
     "run_error": null
-  }
+  },
+  "profile_picture_url": "https://instagram.fblr24-1.fna.fbcdn.net/v/t51.82787-19/935703672_18101173052446416_7090721831035681434_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GHi0xTfQFs-F605AAJo6-ePvTWdibmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Elqq9zm8QV4Q7kNvwFMjvcc&_nc_oc=AdqD10dBJGxFaNXfVZKqJYb3UVy-oDtdH7bKqJO2fsCoZbl3iZjC5AyOr0NqpG14R_TbajQDDyGY68kHBCzk6zsb&_nc_zt=24&_nc_ht=instagram.fblr24-1.fna&_nc_gid=2HZkoTOTozCbz88sUWm26g&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWJepI10_blzBwfrA02bakRybn9BA3el6igf0QD997vMA&oe=6B286C77"
 }

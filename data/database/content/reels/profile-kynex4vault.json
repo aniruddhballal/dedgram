@@ -99,7 +99,24 @@
       "views_count": 189201,
       "reposts_count": 1505,
       "shares_count": 3763,
-      "saves_count": 1931
+      "saves_count": 1931,
+      "grid_views_raw": "218K",
+      "grid_engagement": {
+        "likes": {
+          "value": 24600,
+          "raw": "24.6K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T13:56:48.040Z"
+        },
+        "comments": {
+          "value": 274,
+          "raw": "274",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T13:56:48.040Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DgVEOkihB94/",
@@ -200,7 +217,24 @@
       "views_count": 84282,
       "reposts_count": 329,
       "shares_count": 837,
-      "saves_count": 1149
+      "saves_count": 1149,
+      "grid_views_raw": "88.1K",
+      "grid_engagement": {
+        "likes": {
+          "value": 8199,
+          "raw": "8,199",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T13:56:48.040Z"
+        },
+        "comments": {
+          "value": 34,
+          "raw": "34",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T13:56:48.040Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DgSjgqhzQNg/",
@@ -301,7 +335,24 @@
       "views_count": 64601,
       "reposts_count": 419,
       "shares_count": 648,
-      "saves_count": 830
+      "saves_count": 830,
+      "grid_views_raw": "69.6K",
+      "grid_engagement": {
+        "likes": {
+          "value": 7171,
+          "raw": "7,171",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T13:56:48.040Z"
+        },
+        "comments": {
+          "value": 22,
+          "raw": "22",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T13:56:48.040Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/Dg47UNRzblp/",
@@ -444,7 +495,8 @@
         }
       },
       "fetch_errors": [],
-      "views_count": 67
+      "views_count": 67,
+      "grid_views_raw": "139"
     },
     {
       "url": "https://www.instagram.com/reel/DgfZW8czYOU/",
@@ -560,7 +612,8 @@
       "comments_count": 6,
       "views_count": 8558,
       "reposts_count": 32,
-      "saves_count": 61
+      "saves_count": 61,
+      "grid_views_raw": "8,665"
     },
     {
       "url": "https://www.instagram.com/reel/DdguHhiTq-2/",
@@ -670,7 +723,8 @@
       "comments_count": 1,
       "views_count": 2243,
       "reposts_count": 4,
-      "saves_count": 13
+      "saves_count": 13,
+      "grid_views_raw": "2,258"
     },
     {
       "url": "https://www.instagram.com/reel/DdWnva-TBzi/",
@@ -804,7 +858,8 @@
       },
       "fetch_errors": [],
       "views_count": 256,
-      "saves_count": 2
+      "saves_count": 2,
+      "grid_views_raw": "269"
     },
     {
       "url": "https://www.instagram.com/reel/DdO5khRzZDf/",
@@ -938,7 +993,8 @@
       },
       "fetch_errors": [],
       "views_count": 217,
-      "saves_count": 2
+      "saves_count": 2,
+      "grid_views_raw": "229"
     },
     {
       "url": "https://www.instagram.com/reel/DdJ2BrTzBDi/",
@@ -1081,7 +1137,8 @@
         }
       },
       "fetch_errors": [],
-      "views_count": 208
+      "views_count": 208,
+      "grid_views_raw": "215"
     },
     {
       "url": "https://www.instagram.com/reel/DdHU25hzS2G/",
@@ -1206,7 +1263,8 @@
       "fetch_errors": [],
       "views_count": 200,
       "reposts_count": 1,
-      "saves_count": 1
+      "saves_count": 1,
+      "grid_views_raw": "206"
     },
     {
       "url": "https://www.instagram.com/reel/Dc7vHhUTBiQ/",
@@ -1331,7 +1389,8 @@
       "fetch_errors": [],
       "views_count": 254,
       "reposts_count": 1,
-      "saves_count": 2
+      "saves_count": 2,
+      "grid_views_raw": "263"
     },
     {
       "url": "https://www.instagram.com/reel/Dc1JyV8zbpD/",
@@ -1456,7 +1515,8 @@
       "fetch_errors": [],
       "views_count": 579,
       "reposts_count": 1,
-      "saves_count": 6
+      "saves_count": 6,
+      "grid_views_raw": "583"
     },
     {
       "url": "https://www.instagram.com/reel/DcqotEhzFaQ/",
@@ -1590,7 +1650,8 @@
       },
       "fetch_errors": [],
       "comments_count": 2,
-      "views_count": 181
+      "views_count": 181,
+      "grid_views_raw": "185"
     },
     {
       "url": "https://www.instagram.com/reel/DcgWXNAzW2u/",
@@ -1715,7 +1776,8 @@
       "fetch_errors": [],
       "views_count": 290,
       "reposts_count": 1,
-      "saves_count": 1
+      "saves_count": 1,
+      "grid_views_raw": "293"
     },
     {
       "url": "https://www.instagram.com/reel/DcT2TyRTf0x/",
@@ -1840,7 +1902,8 @@
       "fetch_errors": [],
       "views_count": 534,
       "reposts_count": 1,
-      "saves_count": 4
+      "saves_count": 4,
+      "grid_views_raw": "538"
     },
     {
       "url": "https://www.instagram.com/reel/Db6BfqyzW7o/",
@@ -1965,7 +2028,8 @@
       "fetch_errors": [],
       "views_count": 1470,
       "reposts_count": 4,
-      "saves_count": 11
+      "saves_count": 11,
+      "grid_views_raw": "1,474"
     },
     {
       "url": "https://www.instagram.com/reel/Dbiux8ET28H/",
@@ -2090,7 +2154,8 @@
       "fetch_errors": [],
       "views_count": 223,
       "reposts_count": 1,
-      "saves_count": 2
+      "saves_count": 2,
+      "grid_views_raw": "229"
     },
     {
       "url": "https://www.instagram.com/reel/DbgM3ArTDYW/",
@@ -2206,7 +2271,8 @@
       "comments_count": 2,
       "views_count": 501,
       "reposts_count": 4,
-      "saves_count": 4
+      "saves_count": 4,
+      "grid_views_raw": "504"
     },
     {
       "url": "https://www.instagram.com/reel/DbfCE6Zz4es/",
@@ -2331,7 +2397,8 @@
       "fetch_errors": [],
       "views_count": 161,
       "reposts_count": 2,
-      "saves_count": 1
+      "saves_count": 1,
+      "grid_views_raw": "164"
     },
     {
       "url": "https://www.instagram.com/reel/DbZ4X9aTZV7/",
@@ -2456,7 +2523,8 @@
       "fetch_errors": [],
       "views_count": 253,
       "reposts_count": 2,
-      "saves_count": 2
+      "saves_count": 2,
+      "grid_views_raw": "260"
     }
   ]
 }
