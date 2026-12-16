@@ -7,8 +7,12 @@ const folder = path.dirname(fileURLToPath(import.meta.url));
 const input = path.join(folder, "all bots.md");
 const output = path.join(folder, "unavailable bots.md");
 const text = await fs.readFile(input, "utf8");
-const urls = [...new Set(text.match(/https?:\/\/(?:www\.)?instagram\.com\/[A-Za-z0-9._]+\/?/g) ?? [])];
-await fs.writeFile(output, "");
+const unavailableText = await fs.readFile(output, "utf8").catch(() => "");
+const allUrls = [...new Set(text.match(/https?:\/\/(?:www\.)?instagram\.com\/[A-Za-z0-9._]+\/?/g) ?? [])];
+const unavailableUrls = new Set(
+  unavailableText.match(/https?:\/\/(?:www\.)?instagram\.com\/[A-Za-z0-9._]+\/?/g) ?? [],
+);
+const urls = allUrls.filter((url) => !unavailableUrls.has(url));
 const browser = await chromium.launch({ headless: true });
 const page = await browser.newPage();
 const unavailable = [];
@@ -43,4 +47,4 @@ for (const [index, url] of urls.entries()) {
 }
 
 await browser.close();
-console.log(`Wrote ${unavailable.length} unavailable profiles to ${output}`);
+console.log(`Found ${unavailable.length} new unavailable profiles; results appended to ${output}`);
