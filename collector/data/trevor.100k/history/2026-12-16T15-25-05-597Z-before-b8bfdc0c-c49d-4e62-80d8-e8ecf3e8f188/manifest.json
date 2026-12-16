@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "trevor.100k",
+  "phase": "before",
+  "snapshot_at": "2026-12-16T15:25:05.597Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-12T06:00:42.751Z",
+  "profile_fetched_at": "2026-12-12T04:05:28.170Z",
+  "item_count": 1,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 118,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-01T05:53:10.464Z"
+    }
+  }
+}

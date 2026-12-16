@@ -1,0 +1,81 @@
+{
+  "started_at": "2026-11-13T02:53:11.105Z",
+  "updated_at": "2026-11-30T10:52:03.812Z",
+  "status": "partial",
+  "phase": "done",
+  "scope": [
+    "reel_grid"
+  ],
+  "current_url": null,
+  "error": null,
+  "progress": {
+    "task": "android_import",
+    "label": "Imported saved phone observations",
+    "completed": 16,
+    "total": null,
+    "detail": "Saved observations imported; account scan remains unfinished",
+    "updated_at": "2026-11-30T10:52:03.812Z"
+  },
+  "android_import": {
+    "imported_at": "2026-11-30T10:52:03.812Z",
+    "source": "Documents/dedgram",
+    "new_captures": 0,
+    "updated_captures": 16
+  },
+  "android_analysis": {
+    "status": "running",
+    "phase": "advancing",
+    "username": "chipmunk.46149483",
+    "started_at_epoch_ms": 1795946331656,
+    "updated_at_epoch_ms": 1795946598869,
+    "captured_count": 15,
+    "reels_with_errors": 1,
+    "profile_complete": true,
+    "scan_complete": false,
+    "total_reels": null,
+    "detail": "",
+    "captured_shortcodes": [
+      "Dfq4dR2PhiL",
+      "Dfq4Xuqvzl1",
+      "Dfq4PZ_hYTZ",
+      "Dfq4NHSAlQG",
+      "Dfq4G95uMvN",
+      "Dfq4CJeNmus",
+      "Dfq3_aAhRRJ",
+      "Dfq38oUBvGB",
+      "Dfq35vZB6-g",
+      "Dfq34OINfeT",
+      "Dfq3zJ-AmfS",
+      "Dfp4XF3zJ4L",
+      "Dfp4MoHzlOV",
+      "Dfp4KcyzIF6",
+      "Dfp4GdUTbUq"
+    ],
+    "visited_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "android_summary": {
+    "saved_reels": 16,
+    "full_data": 15,
+    "partial": 1,
+    "scan_complete": false,
+    "total_reels": null,
+    "native_status": "running",
+    "native_checkpoint_count": 15
+  }
+}

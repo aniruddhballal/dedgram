@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-16T14:47:37.377Z",
-  "updated_at": "2026-12-16T14:47:37.629Z",
+  "started_at": "2026-12-16T15:04:52.160Z",
+  "updated_at": "2026-12-16T15:04:58.563Z",
   "status": "blocked",
   "phase": "profile",
   "scope": [
@@ -8,7 +8,7 @@
     "reel_grid"
   ],
   "current_url": null,
-  "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/npcahhdiary/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/npcahhdiary/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+  "error": "Instagram reports this page is unavailable.",
   "progress": {
     "task": "profile",
     "label": "Profile details",
@@ -18,8 +18,8 @@
     "percent": 0,
     "remaining": 1,
     "current_item": null,
-    "detail": "Blocked: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/npcahhdiary/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/npcahhdiary/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "updated_at": "2026-12-16T14:47:37.629Z"
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-16T15:04:58.563Z"
   },
   "browser_left_open": false
 }

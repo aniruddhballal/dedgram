@@ -1,0 +1,72 @@
+{
+  "status": "complete",
+  "phase": "done",
+  "current_url": null,
+  "updated_at": "2026-12-16T15:27:05.775Z",
+  "android_import": {
+    "imported_at": "2026-12-12T06:00:42.751Z",
+    "source": "Documents/dedgram",
+    "new_captures": 0,
+    "updated_captures": 0
+  },
+  "android_analysis": {
+    "status": "partial",
+    "phase": "stopped",
+    "username": "xcuse.fc",
+    "started_at_epoch_ms": 1796104413033,
+    "updated_at_epoch_ms": 1796104458703,
+    "saved_count": 2,
+    "reused_count": 0,
+    "fresh_capture_count": 2,
+    "captured_count": 2,
+    "reels_with_errors": 2,
+    "profile_complete": true,
+    "scan_complete": false,
+    "total_reels": null,
+    "detail": "Capture session ended; scan is partial.",
+    "captured_shortcodes": [
+      "DgZMoNoh68Y",
+      "DgZL7hAyq2G"
+    ],
+    "visited_positions": [
+      0,
+      1
+    ],
+    "url_verified_positions": [
+      0,
+      1
+    ],
+    "boundary_skipped_positions": [],
+    "resume_blocks": [],
+    "resume_error": null,
+    "pending_resume": null,
+    "coverage_verification": "per_reel_url"
+  },
+  "android_summary": {
+    "saved_reels": 2,
+    "full_data": 0,
+    "partial": 2,
+    "scan_complete": false,
+    "total_reels": null,
+    "native_status": "partial",
+    "native_checkpoint_count": 2
+  },
+  "progress": {
+    "task": "reel_grid",
+    "label": "Reel URL discovery",
+    "action": "Finding every reel URL in the profile grid",
+    "completed": 1,
+    "total": 1,
+    "percent": 100,
+    "remaining": 0,
+    "current_item": null,
+    "detail": "Stage complete",
+    "updated_at": "2026-12-16T15:27:05.775Z"
+  },
+  "started_at": "2026-12-16T15:25:52.167Z",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "error": null
+}

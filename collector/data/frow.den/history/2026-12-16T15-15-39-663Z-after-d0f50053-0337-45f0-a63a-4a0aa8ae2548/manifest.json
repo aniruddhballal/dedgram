@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "frow.den",
+  "phase": "after",
+  "snapshot_at": "2026-12-16T15:15:39.663Z",
+  "run_status": "blocked",
+  "run_updated_at": "2026-12-16T15:15:39.655Z",
+  "profile_fetched_at": "2026-11-13T02:28:03.007Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 24,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-11-13T02:55:12.410Z"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "status": "blocked",
+  "phase": "profile",
+  "current_url": null,
+  "updated_at": "2026-12-16T15:22:44.099Z",
+  "android_import": {
+    "imported_at": "2026-11-30T10:52:03.812Z",
+    "source": "Documents/dedgram",
+    "new_captures": 9,
+    "updated_captures": 0
+  },
+  "android_analysis": {
+    "status": "partial",
+    "phase": "stopped",
+    "username": "edit.100xs",
+    "started_at_epoch_ms": 1796032545585,
+    "updated_at_epoch_ms": 1796032728360,
+    "captured_count": 9,
+    "reels_with_errors": 0,
+    "profile_complete": true,
+    "scan_complete": false,
+    "total_reels": null,
+    "detail": "Reel URL was not verified; traversal stopped.",
+    "captured_shortcodes": [
+      "DgUPo0DIFzU",
+      "DgUPd5no6m3",
+      "DgSNLCzo7Wp",
+      "DgW8ddrIdUs",
+      "DgW7tmKIMkF",
+      "DgW7VIZIv89",
+      "DgW7I3motij",
+      "DgW69T9odwz",
+      "DgW6xKVIQIW"
+    ],
+    "visited_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "android_summary": {
+    "saved_reels": 9,
+    "full_data": 9,
+    "partial": 0,
+    "scan_complete": false,
+    "total_reels": null,
+    "native_status": "partial",
+    "native_checkpoint_count": 9
+  },
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-16T15:22:44.099Z"
+  },
+  "started_at": "2026-12-16T15:22:41.623Z",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "error": "Instagram reports this page is unavailable.",
+  "browser_left_open": false
+}

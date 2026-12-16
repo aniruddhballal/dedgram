@@ -1,0 +1,104 @@
+{
+  "username": "paul.edits12",
+  "url": "https://www.instagram.com/paul.edits12/",
+  "fetched_at": "2026-12-16T15:11:27.477Z",
+  "display_name": null,
+  "bio": "Follow for football edits",
+  "posts_count": {
+    "value": 41,
+    "raw": "41",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-16T15:11:27.477Z",
+  "followers_count": {
+    "value": 7141,
+    "raw": "7,141",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 7141,
+        "raw": "7,141",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 7141,
+        "raw": "7,141",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 7138,
+        "raw": "7,138",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 41,
+        "raw": "41",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 41,
+        "raw": "41",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr1-9.fna.fbcdn.net/v/t51.82787-19/899670578_18033825287697159_4034310750704968536_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GDLinzUH8zYmqxFAAFgjT8lAwPw3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MzYuQzMifQ%3D%3D&_nc_ohc=0k3rpPLxYfEQ7kNvwFoffB-&_nc_oc=AdoMkBMn9rrWX5On9wZRriZYZGEpFPloF95OavjwHMKSsR4YU2Y3qzC0feHNya-WQ6BJ6r7myb56rFAmNhGO5294&_nc_zt=24&_nc_ht=instagram.fblr1-9.fna&_nc_gid=aeRw2vVran7L1XbZRfOTjg&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVmyc4VwfVJY_TUsPQnq8Tc7no57I_qI_tnR5_9_Chonw&oe=6B286F94",
+  "date_joined": "November 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "paul.edits12\n41 posts\n7,141 followers\n0 following\nAI-generated profile\nFollow for football edits\nFollow\nMessage",
+    "about_text": "About this account\npaul.edits12\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nIndia\nClose",
+    "description": "7,138 Followers, 0 Following, 41 Posts - @paul.edits12 on Instagram: \"Follow for football edits\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "7,141 followers",
+        "exact_title": "7,141"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "paul.edits12",
+  "username_history": [
+    {
+      "username": "paul.edits12",
+      "role": "current username",
+      "first_seen_at": "2026-11-13T02:27:16.334Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

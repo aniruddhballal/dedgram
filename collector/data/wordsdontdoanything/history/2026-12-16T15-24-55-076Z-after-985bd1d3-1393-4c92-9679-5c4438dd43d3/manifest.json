@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "wordsdontdoanything",
+  "phase": "after",
+  "snapshot_at": "2026-12-16T15:24:55.076Z",
+  "run_status": "blocked",
+  "run_updated_at": "2026-12-16T15:24:55.054Z",
+  "profile_fetched_at": "2026-11-30T14:45:47.580Z",
+  "item_count": 136,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 136,
+      "complete": true,
+      "error": "Reel URL was not verified; traversal stopped.",
+      "attempted_at": "2026-11-30T17:01:18.486Z"
+    }
+  }
+}
