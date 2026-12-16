@@ -1,5 +1,8 @@
 import { knownCountry as known } from './saved-observations.mjs';
 const numeric = metric => Number.isFinite(metric?.value) && metric.value >= 0;
+export function hasPrimaryAnalysis(item) {
+  return Boolean(item.url?.trim()) && numeric(item.views) && numeric(item.likes) && numeric(item.comments);
+}
 const complete = item => item.status === 'complete' && !item.last_error;
 const resolved = item => ['archived', 'metrics_unavailable'].includes(item.status) && !item.last_error && !item.access_review;
 export function hasCompleteReelCoverage(grid, items) {
@@ -41,5 +44,6 @@ export function summarizeProfileTable(rows) {
     countryCoverage: countries.filter(country => country.length).length, joinedCoverage: profiles.filter(profile => known(profile.date_joined)).length,
     posts: sum(profiles,'posts_count'), followers: sum(profiles,'followers_count'),
     likes: sum(observations,'likes'), comments: sum(observations,'comments'), views: sum(observations,'views'),
+    reelsPrimary: observations.filter(hasPrimaryAnalysis).length,
     reelsFound,reelsAnalyzed,reelsComplete,reelsResolved,nextToAnalyze };
 }

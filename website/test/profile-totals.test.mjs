@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { hasCompleteReelCoverage, summarizeProfileTable } from '../lib/profile-totals.mjs';
+import { hasCompleteReelCoverage, hasPrimaryAnalysis, summarizeProfileTable } from '../lib/profile-totals.mjs';
 import { mergeReelGridHistory, retainProfileObservations, savedReelRows } from '../lib/saved-observations.mjs';
 const metric=(value,approximate=false)=>({value,approximate});
 const row=(profile={},items=[],extra={})=>{
@@ -8,6 +8,16 @@ const row=(profile={},items=[],extra={})=>{
   return {profile,items:records,discovery:{reel:{items:records.map(({url})=>({url})),complete:true}},observations:records,run:{},...extra};
 };
 const reel=(status,values={})=>({kind:'reel',status,...values});
+
+test('primary analysis requires a URL and all three engagement counts, including zero',()=>{
+  const primary=reel('pending',{url:'https://www.instagram.com/reel/PRIMARY/',views:metric(1200,true),likes:metric(0),comments:metric(0)});
+  assert(hasPrimaryAnalysis(primary));
+  assert(!hasPrimaryAnalysis({...primary,url:''}));
+  assert(!hasPrimaryAnalysis({...primary,likes:null}));
+  const result=summarizeProfileTable([row({},[primary,reel('complete',{views:metric(10)})])]);
+  assert.equal(result.reelsPrimary,1);
+  assert.equal(result.reelsAnalyzed,1);
+});
 
 test('totals use readable values and keep zero, missingness and source precision distinct',()=>{
   const result=summarizeProfileTable([
