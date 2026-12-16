@@ -1,0 +1,108 @@
+{
+  "username": "cusohln",
+  "url": "https://www.instagram.com/cusohln/",
+  "fetched_at": "2026-12-16T14:42:09.767Z",
+  "display_name": "самовлюблёный далбаёбь",
+  "bio": "ⓘ Данный аккаунт находится в федеральном розыске Российской федерации",
+  "posts_count": {
+    "value": 9,
+    "raw": "9",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-16T14:42:09.767Z",
+  "followers_count": {
+    "value": 43040,
+    "raw": "43,040",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 4,
+    "raw": "4",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 43000,
+        "raw": "43K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 43040,
+        "raw": "43,040",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 43000,
+        "raw": "43K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 4,
+        "raw": "4",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 4,
+        "raw": "4",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 9,
+        "raw": "9",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 9,
+        "raw": "9",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr24-1.fna.fbcdn.net/v/t51.82787-19/951839308_18125365894941513_6018443634001669118_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GEzquzhJi5eb7GRAAP5rYRmZzoVTbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=oVIFM_f74pkQ7kNvwFUgGNq&_nc_oc=AdqTVGmc2he6obEmmZp5KoTsGnhFETX-4BFmrGAZAnZ1uivE8vuzpv2_SmiJj-FFvWJL6OFVHxVm7d2YyzprV7Vb&_nc_zt=24&_nc_ht=instagram.fblr24-1.fna&_nc_gid=Wan8unOAbRWZuIb3Ei6MiA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXNFu0yKO1um_XuwjXhDNXceuzhOMxJsrNceJkFvp18ZA&oe=6B287419",
+  "date_joined": "November 2026",
+  "account_based_in": "Not shared",
+  "former_usernames_count": {
+    "value": 2,
+    "raw": "2",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "cusohln\nсамовлюблёный далбаёбь\n9 posts\n43K followers\n4 following\nⓘ Данный аккаунт находится в федеральном розыске Российской федерации\nFollow\ncusohln",
+    "about_text": "About this account\ncusohln\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nNot shared\nFormer usernames\n2\nClose",
+    "description": "43K Followers, 4 Following, 9 Posts - самовлюблёный далбаёбь (@cusohln) on Instagram: \"ⓘ Данный аккаунт находится в федеральном розыске Российской федерации\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "43K followers",
+        "exact_title": "43,040"
+      },
+      "following": {
+        "label": "4 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "cusohln",
+  "username_history": [
+    {
+      "username": "cusohln",
+      "role": "current username",
+      "first_seen_at": "2026-11-13T02:05:41.995Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "herogram_50k",
+  "phase": "after",
+  "snapshot_at": "2026-12-16T14:41:25.027Z",
+  "run_status": "blocked",
+  "run_updated_at": "2026-12-16T14:41:25.010Z",
+  "profile_fetched_at": "2026-11-01T12:20:34.355Z",
+  "item_count": 32,
+  "complete_item_count": 32,
+  "discovery": {
+    "reel": {
+      "count": 32,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-11-01T12:20:46.881Z"
+    }
+  }
+}

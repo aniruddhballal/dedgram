@@ -1,19 +1,24 @@
 {
-  "started_at": "2026-11-14T08:57:00.012Z",
-  "updated_at": "2026-11-14T08:58:32.860Z",
+  "started_at": "2026-12-16T14:41:27.285Z",
+  "updated_at": "2026-12-16T14:42:02.939Z",
   "status": "complete",
   "phase": "done",
   "scope": [
-    "reel"
+    "profile",
+    "reel_grid"
   ],
   "current_url": null,
   "error": null,
   "progress": {
-    "task": "item_details",
-    "label": "Verify incomplete reel details",
-    "completed": 17,
-    "total": 17,
-    "detail": "All reels complete or explicitly resolved",
-    "updated_at": "2026-11-14T08:58:32.860Z"
+    "task": "reel_grid",
+    "label": "Reel URL discovery",
+    "action": "Finding every reel URL in the profile grid",
+    "completed": 1,
+    "total": 1,
+    "percent": 100,
+    "remaining": 0,
+    "current_item": null,
+    "detail": "Stage complete",
+    "updated_at": "2026-12-16T14:42:02.939Z"
   }
 }

@@ -1,0 +1,1910 @@
+[
+  {
+    "kind": "reel",
+    "shortcode": "Dg5NjV6zFZN",
+    "url": "https://www.instagram.com/reel/Dg5NjV6zFZN/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 177,
+      "raw": "177",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:15:21.978Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 1518,
+      "raw": "1518",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:15:21.978Z"
+    },
+    "reshares": {
+      "value": 7,
+      "raw": "7",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:15:21.978Z"
+    },
+    "shares": null,
+    "saves": {
+      "value": 14,
+      "raw": "14",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:15:21.978Z"
+    },
+    "caption": "Start the conversation…",
+    "fetched_at": "2026-12-13T17:15:21.978Z",
+    "last_attempt_at": "2026-12-13T17:15:21.978Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T17:15:21.978Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "mcuueditsx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T17:15:21.978Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "2 hours ago",
+      "observed_at": "2026-12-13T17:15:27.522Z",
+      "observed_at_epoch_ms": 1797182127522,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797182121993,
+        "confirmed_at": 1797182128111,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797182121993,
+        "confirmed_at": 1797182128111,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T17:15:21.978Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-mcuueditsx.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg5NjV6zFZN",
+        "url": "https://www.instagram.com/reel/Dg5NjV6zFZN/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797182123794,
+          "verified_at_epoch_ms": 1797182126362,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797182121993,
+            "confirmed_at": 1797182128111,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797182121993,
+            "confirmed_at": 1797182128111,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mcuueditsx",
+        "captured_at": "1797182121978",
+        "likes": {
+          "value": 177,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1518,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 7,
+          "error": null
+        },
+        "saves": {
+          "value": 14,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Start the conversation…",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 hours ago",
+          "observed_at": "2026-12-13T17:15:27.522Z",
+          "observed_at_epoch_ms": 1797182127522,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by mcuueditsx\nStart the conversation…\n2 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg5Ng2hTYim",
+    "url": "https://www.instagram.com/reel/Dg5Ng2hTYim/",
+    "status": "complete",
+    "likes": {
+      "value": 3337,
+      "raw": "3337",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:15:44.062Z"
+    },
+    "comments": {
+      "value": 15,
+      "raw": "15",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:15:44.062Z"
+    },
+    "views": {
+      "value": 22228,
+      "raw": "22228",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:15:44.062Z"
+    },
+    "reshares": {
+      "value": 294,
+      "raw": "294",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:15:44.062Z"
+    },
+    "shares": null,
+    "saves": {
+      "value": 205,
+      "raw": "205",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:15:44.062Z"
+    },
+    "caption": "Search · iron man armor montage",
+    "fetched_at": "2026-12-13T17:15:44.062Z",
+    "last_attempt_at": "2026-12-13T17:15:44.062Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "mcuueditsx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T17:15:44.062Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "2 hours ago",
+      "observed_at": "2026-12-13T17:15:49.704Z",
+      "observed_at_epoch_ms": 1797182149705,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797182144077,
+        "confirmed_at": 1797182150347,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T17:15:44.062Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-mcuueditsx.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg5Ng2hTYim",
+        "url": "https://www.instagram.com/reel/Dg5Ng2hTYim/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797182145671,
+          "verified_at_epoch_ms": 1797182147847,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797182144077,
+            "confirmed_at": 1797182150347,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mcuueditsx",
+        "captured_at": "1797182144062",
+        "likes": {
+          "value": 3337,
+          "error": null
+        },
+        "comments": {
+          "value": 15,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 22228,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 294,
+          "error": null
+        },
+        "saves": {
+          "value": 205,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Search · iron man armor montage",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 hours ago",
+          "observed_at": "2026-12-13T17:15:49.704Z",
+          "observed_at_epoch_ms": 1797182149705,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by mcuueditsx\nSearch · iron man armor montage\n2 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4Q4LzTmZk",
+    "url": "https://www.instagram.com/reel/Dg4Q4LzTmZk/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 30,
+      "raw": "30",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:07.666Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 370,
+      "raw": "370",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:07.666Z"
+    },
+    "reshares": {
+      "value": 3,
+      "raw": "3",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:07.666Z"
+    },
+    "shares": null,
+    "saves": {
+      "value": 2,
+      "raw": "2",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:07.666Z"
+    },
+    "caption": "Profile picture",
+    "fetched_at": "2026-12-13T17:16:07.666Z",
+    "last_attempt_at": "2026-12-13T17:16:07.666Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T17:16:07.666Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "mcuueditsx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T17:16:07.666Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "11 hours ago",
+      "observed_at": "2026-12-13T17:16:12.641Z",
+      "observed_at_epoch_ms": 1797182172641,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797182167681,
+        "confirmed_at": 1797182173259,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797182167681,
+        "confirmed_at": 1797182173259,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T17:16:07.666Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-mcuueditsx.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4Q4LzTmZk",
+        "url": "https://www.instagram.com/reel/Dg4Q4LzTmZk/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797182169255,
+          "verified_at_epoch_ms": 1797182171346,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797182167681,
+            "confirmed_at": 1797182173259,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797182167681,
+            "confirmed_at": 1797182173259,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mcuueditsx",
+        "captured_at": "1797182167666",
+        "likes": {
+          "value": 30,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 370,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "11 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Profile picture",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "11 hours ago",
+          "observed_at": "2026-12-13T17:16:12.641Z",
+          "observed_at_epoch_ms": 1797182172641,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by mcuueditsx\nProfile picture\n11 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4QekuTedM",
+    "url": "https://www.instagram.com/reel/Dg4QekuTedM/",
+    "status": "complete",
+    "likes": {
+      "value": 3762,
+      "raw": "3762",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:29.693Z"
+    },
+    "comments": {
+      "value": 11,
+      "raw": "11",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:29.693Z"
+    },
+    "views": {
+      "value": 25316,
+      "raw": "25316",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:29.693Z"
+    },
+    "reshares": {
+      "value": 289,
+      "raw": "289",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:29.693Z"
+    },
+    "shares": {
+      "value": 569,
+      "raw": "569",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:29.693Z"
+    },
+    "saves": {
+      "value": 596,
+      "raw": "596",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:29.693Z"
+    },
+    "caption": "Search · marvel cinematic universe edits",
+    "fetched_at": "2026-12-13T17:16:29.693Z",
+    "last_attempt_at": "2026-12-13T17:16:29.693Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "mcuueditsx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T17:16:29.693Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "11 hours ago",
+      "observed_at": "2026-12-13T17:16:34.895Z",
+      "observed_at_epoch_ms": 1797182194895,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T17:16:29.693Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-mcuueditsx.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4QekuTedM",
+        "url": "https://www.instagram.com/reel/Dg4QekuTedM/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797182191273,
+          "verified_at_epoch_ms": 1797182193476,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mcuueditsx",
+        "captured_at": "1797182189693",
+        "likes": {
+          "value": 3762,
+          "error": null
+        },
+        "comments": {
+          "value": 11,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 25316,
+          "error": null
+        },
+        "shares": {
+          "value": 569,
+          "error": null
+        },
+        "reposts": {
+          "value": 289,
+          "error": null
+        },
+        "saves": {
+          "value": 596,
+          "error": null
+        },
+        "date_posted": {
+          "value": "11 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Search · marvel cinematic universe edits",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "11 hours ago",
+          "observed_at": "2026-12-13T17:16:34.895Z",
+          "observed_at_epoch_ms": 1797182194895,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by mcuueditsx\nSearch · marvel cinematic universe edits\n11 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg4QVo0zPss",
+    "url": "https://www.instagram.com/reel/Dg4QVo0zPss/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 33,
+      "raw": "33",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:51.906Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 362,
+      "raw": "362",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:51.906Z"
+    },
+    "reshares": {
+      "value": 2,
+      "raw": "2",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:51.906Z"
+    },
+    "shares": null,
+    "saves": {
+      "value": 2,
+      "raw": "2",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:16:51.906Z"
+    },
+    "caption": "Add a comment for mcuueditsx",
+    "fetched_at": "2026-12-13T17:16:51.906Z",
+    "last_attempt_at": "2026-12-13T17:16:51.906Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T17:16:51.906Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "mcuueditsx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T17:16:51.906Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "11 hours ago",
+      "observed_at": "2026-12-13T17:16:56.730Z",
+      "observed_at_epoch_ms": 1797182216730,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797182211921,
+        "confirmed_at": 1797182217452,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      },
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797182211921,
+        "confirmed_at": 1797182217452,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T17:16:51.906Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-mcuueditsx.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg4QVo0zPss",
+        "url": "https://www.instagram.com/reel/Dg4QVo0zPss/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797182213442,
+          "verified_at_epoch_ms": 1797182215543,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797182211921,
+            "confirmed_at": 1797182217452,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797182211921,
+            "confirmed_at": 1797182217452,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mcuueditsx",
+        "captured_at": "1797182211906",
+        "likes": {
+          "value": 33,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 362,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "11 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Add a comment for mcuueditsx",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "11 hours ago",
+          "observed_at": "2026-12-13T17:16:56.730Z",
+          "observed_at_epoch_ms": 1797182216730,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by mcuueditsx\nAdd a comment for mcuueditsx\n11 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg2rJkDTnFR",
+    "url": "https://www.instagram.com/reel/Dg2rJkDTnFR/",
+    "status": "complete",
+    "likes": {
+      "value": 36332,
+      "raw": "36332",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:13.588Z"
+    },
+    "comments": {
+      "value": 40,
+      "raw": "40",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:13.588Z"
+    },
+    "views": {
+      "value": 180294,
+      "raw": "180294",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:13.588Z"
+    },
+    "reshares": {
+      "value": 3845,
+      "raw": "3845",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:13.588Z"
+    },
+    "shares": {
+      "value": 2110,
+      "raw": "2110",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:13.588Z"
+    },
+    "saves": {
+      "value": 2655,
+      "raw": "2655",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:13.588Z"
+    },
+    "caption": "Search · emotional movie edits",
+    "fetched_at": "2026-12-13T17:17:13.588Z",
+    "last_attempt_at": "2026-12-13T17:17:13.588Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "mcuueditsx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T17:17:13.588Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "1 day ago",
+      "observed_at": "2026-12-13T17:17:19.311Z",
+      "observed_at_epoch_ms": 1797182239312,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T17:17:13.588Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-mcuueditsx.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg2rJkDTnFR",
+        "url": "https://www.instagram.com/reel/Dg2rJkDTnFR/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797182235222,
+          "verified_at_epoch_ms": 1797182237352,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mcuueditsx",
+        "captured_at": "1797182233588",
+        "likes": {
+          "value": 36332,
+          "error": null
+        },
+        "comments": {
+          "value": 40,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 180294,
+          "error": null
+        },
+        "shares": {
+          "value": 2110,
+          "error": null
+        },
+        "reposts": {
+          "value": 3845,
+          "error": null
+        },
+        "saves": {
+          "value": 2655,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Search · emotional movie edits",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-13T17:17:19.311Z",
+          "observed_at_epoch_ms": 1797182239312,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by mcuueditsx\nSearch · emotional movie edits\n1 day ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg2qNrTTlfZ",
+    "url": "https://www.instagram.com/reel/Dg2qNrTTlfZ/",
+    "status": "complete",
+    "likes": {
+      "value": 823,
+      "raw": "823",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:35.902Z"
+    },
+    "comments": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:35.902Z"
+    },
+    "views": {
+      "value": 6003,
+      "raw": "6003",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:35.902Z"
+    },
+    "reshares": {
+      "value": 49,
+      "raw": "49",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:35.902Z"
+    },
+    "shares": {
+      "value": 81,
+      "raw": "81",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:35.902Z"
+    },
+    "saves": {
+      "value": 136,
+      "raw": "136",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:35.902Z"
+    },
+    "caption": "Go to officialmaurerpower's profile",
+    "fetched_at": "2026-12-13T17:17:35.902Z",
+    "last_attempt_at": "2026-12-13T17:17:35.902Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "mcuueditsx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T17:17:35.902Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "1 day ago",
+      "observed_at": "2026-12-13T17:17:40.941Z",
+      "observed_at_epoch_ms": 1797182260941,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T17:17:35.902Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-mcuueditsx.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg2qNrTTlfZ",
+        "url": "https://www.instagram.com/reel/Dg2qNrTTlfZ/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797182257515,
+          "verified_at_epoch_ms": 1797182259550,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mcuueditsx",
+        "captured_at": "1797182255902",
+        "likes": {
+          "value": 823,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 6003,
+          "error": null
+        },
+        "shares": {
+          "value": 81,
+          "error": null
+        },
+        "reposts": {
+          "value": 49,
+          "error": null
+        },
+        "saves": {
+          "value": 136,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Go to officialmaurerpower's profile",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-13T17:17:40.941Z",
+          "observed_at_epoch_ms": 1797182260941,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by mcuueditsx\nGo to officialmaurerpower's profile\n1 day ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dg2pzpWzBUq",
+    "url": "https://www.instagram.com/reel/Dg2pzpWzBUq/",
+    "status": "complete",
+    "likes": {
+      "value": 39536,
+      "raw": "39536",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:58.461Z"
+    },
+    "comments": {
+      "value": 31,
+      "raw": "31",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:58.461Z"
+    },
+    "views": {
+      "value": 205861,
+      "raw": "205861",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:58.461Z"
+    },
+    "reshares": {
+      "value": 3547,
+      "raw": "3547",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:58.461Z"
+    },
+    "shares": {
+      "value": 3950,
+      "raw": "3950",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:58.461Z"
+    },
+    "saves": {
+      "value": 3613,
+      "raw": "3613",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:17:58.461Z"
+    },
+    "caption": "Add a comment for mcuueditsx",
+    "fetched_at": "2026-12-13T17:17:58.461Z",
+    "last_attempt_at": "2026-12-13T17:17:58.461Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "mcuueditsx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T17:17:58.461Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "1 day ago",
+      "observed_at": "2026-12-13T17:18:03.775Z",
+      "observed_at_epoch_ms": 1797182283775,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T17:17:58.461Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-mcuueditsx.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dg2pzpWzBUq",
+        "url": "https://www.instagram.com/reel/Dg2pzpWzBUq/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797182280073,
+          "verified_at_epoch_ms": 1797182282306,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mcuueditsx",
+        "captured_at": "1797182278461",
+        "likes": {
+          "value": 39536,
+          "error": null
+        },
+        "comments": {
+          "value": 31,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 205861,
+          "error": null
+        },
+        "shares": {
+          "value": 3950,
+          "error": null
+        },
+        "reposts": {
+          "value": 3547,
+          "error": null
+        },
+        "saves": {
+          "value": 3613,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Add a comment for mcuueditsx",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-13T17:18:03.775Z",
+          "observed_at_epoch_ms": 1797182283775,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by mcuueditsx\nAdd a comment for mcuueditsx\n1 day ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dgz9xBpzZOq",
+    "url": "https://www.instagram.com/reel/Dgz9xBpzZOq/",
+    "status": "complete",
+    "likes": {
+      "value": 38712,
+      "raw": "38712",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:18:20.284Z"
+    },
+    "comments": {
+      "value": 49,
+      "raw": "49",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:18:20.284Z"
+    },
+    "views": {
+      "value": 207071,
+      "raw": "207071",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:18:20.284Z"
+    },
+    "reshares": {
+      "value": 8740,
+      "raw": "8740",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:18:20.284Z"
+    },
+    "shares": {
+      "value": 4515,
+      "raw": "4515",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:18:20.284Z"
+    },
+    "saves": {
+      "value": 3841,
+      "raw": "3841",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:18:20.284Z"
+    },
+    "caption": "Search · Peter Quill and Gamora edit",
+    "fetched_at": "2026-12-13T17:18:20.284Z",
+    "last_attempt_at": "2026-12-13T17:18:20.284Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "mcuueditsx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T17:18:20.284Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "2 days ago",
+      "observed_at": "2026-12-13T17:18:25.803Z",
+      "observed_at_epoch_ms": 1797182305803,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T17:18:20.284Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-mcuueditsx.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dgz9xBpzZOq",
+        "url": "https://www.instagram.com/reel/Dgz9xBpzZOq/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797182301886,
+          "verified_at_epoch_ms": 1797182304052,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mcuueditsx",
+        "captured_at": "1797182300284",
+        "likes": {
+          "value": 38712,
+          "error": null
+        },
+        "comments": {
+          "value": 49,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 207071,
+          "error": null
+        },
+        "shares": {
+          "value": 4515,
+          "error": null
+        },
+        "reposts": {
+          "value": 8740,
+          "error": null
+        },
+        "saves": {
+          "value": 3841,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Search · Peter Quill and Gamora edit",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-13T17:18:25.803Z",
+          "observed_at_epoch_ms": 1797182305803,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by mcuueditsx\nSearch · Peter Quill and Gamora edit\n2 days ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dgz9Kr0zZWn",
+    "url": "https://www.instagram.com/reel/Dgz9Kr0zZWn/",
+    "status": "metrics_unavailable",
+    "likes": {
+      "value": 288,
+      "raw": "288",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:18:42.662Z"
+    },
+    "comments": null,
+    "views": {
+      "value": 1820,
+      "raw": "1820",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:18:42.662Z"
+    },
+    "reshares": {
+      "value": 30,
+      "raw": "30",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:18:42.662Z"
+    },
+    "shares": {
+      "value": 58,
+      "raw": "58",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:18:42.662Z"
+    },
+    "saves": {
+      "value": 46,
+      "raw": "46",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:18:42.662Z"
+    },
+    "caption": "Start the conversation…",
+    "fetched_at": "2026-12-13T17:18:42.662Z",
+    "last_attempt_at": "2026-12-13T17:18:42.662Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-13T17:18:42.662Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "comments"
+      ]
+    },
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "mcuueditsx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T17:18:42.662Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "2 days ago",
+      "observed_at": "2026-12-13T17:18:47.391Z",
+      "observed_at_epoch_ms": 1797182327391,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "comments": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1797182322680,
+        "confirmed_at": 1797182328042,
+        "control_evidence": "visible_comment_control_without_count_before_repost",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T17:18:42.662Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-mcuueditsx.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dgz9Kr0zZWn",
+        "url": "https://www.instagram.com/reel/Dgz9Kr0zZWn/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797182324239,
+          "verified_at_epoch_ms": 1797182326242,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797182322680,
+            "confirmed_at": 1797182328042,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "mcuueditsx",
+        "captured_at": "1797182322662",
+        "likes": {
+          "value": 288,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1820,
+          "error": null
+        },
+        "shares": {
+          "value": 58,
+          "error": null
+        },
+        "reposts": {
+          "value": 30,
+          "error": null
+        },
+        "saves": {
+          "value": 46,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Start the conversation…",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-13T17:18:47.391Z",
+          "observed_at_epoch_ms": 1797182327391,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by mcuueditsx\nStart the conversation…\n2 days ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [
+      "comments"
+    ],
+    "missing_reasons": {
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    },
+    "android_capture_complete": true
+  },
+  {
+    "kind": "reel",
+    "shortcode": "Dgz4-2QzipK",
+    "url": "https://www.instagram.com/reel/Dgz4-2QzipK/",
+    "status": "complete",
+    "likes": {
+      "value": 46047,
+      "raw": "46047",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:19:04.670Z"
+    },
+    "comments": {
+      "value": 80,
+      "raw": "80",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:19:04.670Z"
+    },
+    "views": {
+      "value": 258966,
+      "raw": "258966",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:19:04.670Z"
+    },
+    "reshares": {
+      "value": 4934,
+      "raw": "4934",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:19:04.670Z"
+    },
+    "shares": {
+      "value": 6541,
+      "raw": "6541",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:19:04.670Z"
+    },
+    "saves": {
+      "value": 4695,
+      "raw": "4695",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-13T17:19:04.670Z"
+    },
+    "caption": "Search · Marvel heroes compilation",
+    "fetched_at": "2026-12-13T17:19:04.670Z",
+    "last_attempt_at": "2026-12-13T17:19:04.670Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [],
+    "mentions": [],
+    "observed_owner_username": "mcuueditsx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-13T17:19:04.670Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "2 days ago",
+      "observed_at": "2026-12-13T17:19:09.801Z",
+      "observed_at_epoch_ms": 1797182349801,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-14T00:14:38.740Z",
+      "captured_at": "2026-12-13T17:19:04.670Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-mcuueditsx.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "Dgz4-2QzipK",
+        "url": "https://www.instagram.com/reel/Dgz4-2QzipK/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797182346283,
+          "verified_at_epoch_ms": 1797182348444,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "mcuueditsx",
+        "captured_at": "1797182344670",
+        "likes": {
+          "value": 46047,
+          "error": null
+        },
+        "comments": {
+          "value": 80,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 258966,
+          "error": null
+        },
+        "shares": {
+          "value": 6541,
+          "error": null
+        },
+        "reposts": {
+          "value": 4934,
+          "error": null
+        },
+        "saves": {
+          "value": 4695,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Search · Marvel heroes compilation",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-13T17:19:09.801Z",
+          "observed_at_epoch_ms": 1797182349801,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by mcuueditsx\nSearch · Marvel heroes compilation\n2 days ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "android_capture_complete": true
+  }
+]

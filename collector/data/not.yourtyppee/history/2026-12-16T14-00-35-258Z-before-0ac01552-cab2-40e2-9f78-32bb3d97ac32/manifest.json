@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "not.yourtyppee",
+  "phase": "before",
+  "snapshot_at": "2026-12-16T14:00:35.258Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-15T14:16:04.214Z",
+  "profile_fetched_at": "2026-12-15T14:15:56.971Z",
+  "item_count": 23,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 0,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-15T14:16:04.204Z"
+    }
+  }
+}

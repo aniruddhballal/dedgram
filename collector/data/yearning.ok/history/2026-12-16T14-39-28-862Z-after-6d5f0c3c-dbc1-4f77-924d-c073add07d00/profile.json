@@ -1,0 +1,104 @@
+{
+  "username": "yearning.ok",
+  "url": "https://www.instagram.com/yearning.ok/",
+  "fetched_at": "2026-12-16T14:37:49.103Z",
+  "display_name": null,
+  "bio": "backup:@yearning.okk\ncredit's to original owner's",
+  "posts_count": {
+    "value": 397,
+    "raw": "397",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-16T14:37:49.103Z",
+  "followers_count": {
+    "value": 20665,
+    "raw": "20,665",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 10,
+    "raw": "10",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 20600,
+        "raw": "20.6K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 20665,
+        "raw": "20,665",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 21000,
+        "raw": "21K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 10,
+        "raw": "10",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 50,
+        "raw": "50",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 397,
+        "raw": "397",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 397,
+        "raw": "397",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-5.fna.fbcdn.net/v/t51.82787-19/883374888_18158485903566777_6660537986699801164_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GCg7pzS55-D1C4NAAEyyPIYC-G5cbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=OysKgTBNhpwQ7kNvwETI6f9&_nc_oc=AdrWcvcV043WERCmYRGUi9Wcb0MZFI9mTdwmgSDFaENs7YlZNTsGd2ajPZ_7Q5V_S3qRn6cNRm1HBIaS7L9Ice6W&_nc_zt=24&_nc_ht=instagram.fblr1-5.fna&_nc_gid=nTsAaWqz6a5Tefkv2Mw9OA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVodDyDWQgItmtABxBFAwOWG_8PW0GTc5guxH_CPUgJAQ&oe=6B285946",
+  "date_joined": "July 2026",
+  "account_based_in": "Not shared",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "yearning.ok\n397 posts\n20.6K followers\n10 following\nbackup:@yearning.okk\ncredit's to original owner's\nFollow\nMessage\n.",
+    "about_text": "About this account\nyearning.ok\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nJuly 2026\nAccount based in\nNot shared\nClose",
+    "description": "21K Followers, 50 Following, 397 Posts - @yearning.ok on Instagram: \"backup:@yearning.okk\ncredit's to original owner's\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "20.6K followers",
+        "exact_title": "20,665"
+      },
+      "following": {
+        "label": "10 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "yearning.ok",
+  "username_history": [
+    {
+      "username": "yearning.ok",
+      "role": "current username",
+      "first_seen_at": "2026-11-01T12:17:00.844Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

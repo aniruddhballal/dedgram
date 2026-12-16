@@ -1,0 +1,59 @@
+{
+  "started_at": "2026-12-16T14:37:30.911Z",
+  "updated_at": "2026-12-16T14:37:41.988Z",
+  "status": "complete",
+  "phase": "done",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "current_url": null,
+  "error": null,
+  "progress": {
+    "task": "reel_grid",
+    "label": "Reel URL discovery",
+    "action": "Finding every reel URL in the profile grid",
+    "completed": 1,
+    "total": 1,
+    "percent": 100,
+    "remaining": 0,
+    "current_item": null,
+    "detail": "Stage complete",
+    "updated_at": "2026-12-16T14:37:41.988Z"
+  },
+  "browser_left_open": true,
+  "android_import": {
+    "imported_at": "2026-11-30T10:52:03.812Z",
+    "source": "Documents/dedgram",
+    "new_captures": 0,
+    "updated_captures": 1
+  },
+  "android_analysis": {
+    "status": "complete",
+    "phase": "finished",
+    "username": "damon.maxx",
+    "started_at_epoch_ms": 1795945951237,
+    "updated_at_epoch_ms": 1795945974984,
+    "captured_count": 1,
+    "reels_with_errors": 0,
+    "profile_complete": true,
+    "scan_complete": true,
+    "total_reels": 1,
+    "detail": "Terminal collection position 0 of 1; every position saved; next action unavailable on repeated stable observations.",
+    "captured_shortcodes": [
+      "DfCCtM3ypuy"
+    ],
+    "visited_positions": [
+      0
+    ]
+  },
+  "android_summary": {
+    "saved_reels": 1,
+    "full_data": 1,
+    "partial": 0,
+    "scan_complete": true,
+    "total_reels": 1,
+    "native_status": "complete",
+    "native_checkpoint_count": 1
+  }
+}

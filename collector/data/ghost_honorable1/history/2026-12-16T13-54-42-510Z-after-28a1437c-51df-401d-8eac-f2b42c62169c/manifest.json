@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "ghost_honorable1",
+  "phase": "after",
+  "snapshot_at": "2026-12-16T13:54:42.510Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-16T13:54:42.494Z",
+  "profile_fetched_at": "2026-12-16T13:54:30.943Z",
+  "item_count": 25,
+  "complete_item_count": 10,
+  "discovery": {
+    "reel": {
+      "count": 25,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-16T13:54:42.477Z"
+    }
+  }
+}

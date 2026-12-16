@@ -1,0 +1,209 @@
+[
+  {
+    "kind": "reel",
+    "shortcode": "DfCCtM3ypuy",
+    "url": "https://www.instagram.com/reel/DfCCtM3ypuy/",
+    "grid_views_raw": "24.2K",
+    "grid_views_issue": null,
+    "status": "metrics_unavailable",
+    "fetched_at": "2026-11-29T09:52:37.851Z",
+    "date": "2026-10-28",
+    "date_precision": "day",
+    "caption": "\"有村架純が自分自身と向き合い、得た気づき。俳優業を通して「自分とは何なんだろう」と向き合ってきた彼女が、自分自身を知ることの大切さや、最新作『さとこはいつも』について語る。\".",
+    "hashtags": [],
+    "mentions": [],
+    "likes": null,
+    "comments": {
+      "value": 4,
+      "raw": "4",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-11-29T09:52:37.851Z"
+    },
+    "views": {
+      "value": 24288,
+      "raw": "24288",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-11-29T09:52:37.851Z"
+    },
+    "thumbnail_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.71878-15/867376823_1779056206704428_8491341009305876638_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=IcDZG1MNNTUQ7kNvwG8C6EC&_nc_oc=AdpqS5QBeq7McT9_MZZsnJOjOZgg9I2aMf6Q03nkSEy3JYN7hupxlhowOnJjAPAjHtlOGkd1OLZM8VRCD3fmAaj2&_nc_zt=23&_nc_ht=instagram.fblr1-3.fna&_nc_gid=dh9YsQ-fQIKg_uNbpw7-kA&_nc_ss=7e6a8&_nc_ct=RQosPBUKFQgAAAA&oh=00_AQTWepR4OXQW2bl8WLieJ0uxMisi4en5BAh7WHXAt-7pjA&oe=6AFE07C5",
+    "media_url": null,
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "The like control displayed no numeric like count; nearby comment or reshare counts are not likes."
+    },
+    "raw": {
+      "description": "「\"有村架純が自分自身と向き合い、得た気づき。俳優業を通して「自分とは何なんだろう」と向き合ってきた彼女が、自分自身を知ることの大切さや、最新作『さとこはいつも』について語る。\".」 - 2026年10月28日、damon.maxx",
+      "article_text": "Android reel capture by damon.maxx\n\"有村架純が自分自身と向き合い、得た気づき。俳優業を通して「自分とは何なんだろう」と向き合ってきた彼女が、自分自身を知ることの大切さや、最新作『さとこはいつも』について語る。\".\n28 October",
+      "aria_text": "damon.maxx reels\ndamon.maxx reels\nLocation\nLocation\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nraahavy_ reels\nraahavy_ reels\nAudio image\nExplicit\nAudio image\nExplicit\nVideo player\nAdjust volume\nAudio is muted\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "Instagram Android Likes and plays explicitly indicated owner-only likes",
+            "source": "instagram_android_ui"
+          }
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      },
+      "android_capture": {
+        "shortcode": "DfCCtM3ypuy",
+        "url": "https://www.instagram.com/reel/DfCCtM3ypuy/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1795945959546,
+          "verified_at_epoch_ms": 1795945961661,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1795945957867,
+            "confirmed_at": 1795945963670,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "damon.maxx",
+        "captured_at": "1795945957851",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 4,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 24288,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "28 October",
+          "error": null
+        },
+        "caption": {
+          "value": "\"有村架純が自分自身と向き合い、得た気づき。俳優業を通して「自分とは何なんだろう」と向き合ってきた彼女が、自分自身を知ることの大切さや、最新作『さとこはいつも』について語る。\".",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "28 October",
+          "observed_at": "2026-11-29T09:52:42.924Z",
+          "observed_at_epoch_ms": 1795945962925,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      }
+    },
+    "last_error": null,
+    "last_attempt_at": "2026-11-29T09:52:37.851Z",
+    "date_source": "og_description_localized",
+    "reshares": {
+      "value": 2,
+      "raw": "2",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-11-29T09:52:37.851Z"
+    },
+    "shares": null,
+    "likes_visibility": "not_shown",
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-11-29T09:52:37.851Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    },
+    "extraction_review": null,
+    "previous_analysis_resolution": {
+      "status": "resolved",
+      "source": "visible_page_capture",
+      "recorded_at": "2026-11-14T05:09:54.028Z",
+      "reason": "Reel loads, but numeric values for these fields are not exposed by the page or captured metadata. Missing values remain unknown; saved observations are retained.",
+      "unavailable_fields": [
+        "likes"
+      ],
+      "previous_status": "partial"
+    },
+    "access_review": null,
+    "saves": {
+      "value": 3,
+      "raw": "3",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-11-29T09:52:37.851Z"
+    },
+    "observed_owner_username": "damon.maxx",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-11-29T09:52:37.851Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "28 October",
+      "observed_at": "2026-11-29T09:52:42.924Z",
+      "observed_at_epoch_ms": 1795945962925,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {
+      "shares": {
+        "status": "not_exposed",
+        "source": "verified_reel_controls",
+        "samples": 2,
+        "details_capture_verified": true,
+        "first_observed_at": 1795945957867,
+        "confirmed_at": 1795945963670,
+        "control_evidence": "visible_share_control_without_count_before_save",
+        "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+      }
+    },
+    "android_import": {
+      "imported_at": "2026-11-30T10:52:03.812Z",
+      "captured_at": "2026-11-29T09:52:37.851Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels/reels-damon.maxx.json",
+      "capture_method": "android_queue"
+    },
+    "android_capture_complete": true
+  }
+]

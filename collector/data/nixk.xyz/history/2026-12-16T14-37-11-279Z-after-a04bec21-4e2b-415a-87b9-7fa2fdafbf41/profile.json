@@ -1,0 +1,104 @@
+{
+  "username": "nixk.xyz",
+  "url": "https://www.instagram.com/nixk.xyz/",
+  "fetched_at": "2026-12-16T14:26:16.975Z",
+  "display_name": null,
+  "bio": "Your daily dose of unfunny yet relatable memes 😶",
+  "posts_count": {
+    "value": 2084,
+    "raw": "2,084",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-16T14:26:16.975Z",
+  "followers_count": {
+    "value": 37548,
+    "raw": "37,548",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 37500,
+        "raw": "37.5K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 37548,
+        "raw": "37,548",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 38000,
+        "raw": "38K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 2084,
+        "raw": "2,084",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 2084,
+        "raw": "2,084",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Digital creator",
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr24-1.fna.fbcdn.net/v/t51.82787-19/842255403_18101548640257332_4898744932642229697_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GCvMMzI0RZY4Q09AAMGNYsOP1vtDbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=FuiWgL_x360Q7kNvwGX4SE5&_nc_oc=AdpIbdfQ8UMljj5Yq8j1MX-ofSHS2IoCtQVnrhOlyAJaGIEfoqMl8zOFRqAB521L4Byvto3lMQgSXYq9mZjRO4Jz&_nc_zt=24&_nc_ht=instagram.fblr24-1.fna&_nc_gid=eoWaDNYXs4A6OfZUzXL93w&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWVobsJHbFeZb8MorYi2E1UZb7hWThVEVt5T3QMo1l8uA&oe=6B285EE9",
+  "date_joined": "August 2026",
+  "account_based_in": "Not shared",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "nixk.xyz\n2,084 posts\n37.5K followers\n1 following\nAI-generated profile\nYour daily dose of unfunny yet relatable memes 😶\nFollow\nMessage\n⚠️",
+    "about_text": "About this account\nnixk.xyz\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nAugust 2026\nAccount based in\nNot shared\nClose",
+    "description": "38K Followers, 1 Following, 2,084 Posts - @nixk.xyz on Instagram: \"Your daily dose of unfunny yet relatable memes 😶\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "37.5K followers",
+        "exact_title": "37,548"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "nixk.xyz",
+  "username_history": [
+    {
+      "username": "nixk.xyz",
+      "role": "current username",
+      "first_seen_at": "2026-10-28T09:05:47.179Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

@@ -2,7 +2,7 @@
   "username": "kynex4vault",
   "url": "https://www.instagram.com/kynex4vault/",
   "current_username": "kynex4vault",
-  "fetched_at": "2026-12-14T02:29:34.813Z",
+  "fetched_at": "2026-12-16T13:56:45.437Z",
   "username_history": [
     {
       "username": "kynex4vault",
@@ -225,37 +225,57 @@
     "approximate": false
   },
   "followers_count": {
-    "value": 274,
-    "raw": "274",
-    "approximate": false
+    "value": 293,
+    "raw": "293",
+    "approximate": false,
+    "source": "header_title"
   },
   "following_count": {
     "value": 151,
     "raw": "151",
-    "approximate": false
+    "approximate": false,
+    "source": "header_text"
   },
-  "posts_count_observed_at": "2026-12-14T02:29:34.813Z",
+  "posts_count_observed_at": "2026-12-16T13:56:45.437Z",
   "former_usernames_count": {
     "value": 3,
     "raw": "3",
     "approximate": false
   },
   "raw": {
-    "header_text": "kynex4vault\nProfile picture\nKynexVault\n10posts\n10\nposts\n274followers\n274\nfollowers\n151following\n151\nfollowing\nDigital creator\n#SPRINKLES」 話題のトッピング最新情報がついに解禁思わず目を奪われてしまうカラフルな瞬間を一挙公開!\nSee translation",
-    "about_text": "kynex4vault\nTo help keep our community authentic, we're showing information about profiles on Instagram. See why this information is important.\nSee why this information is important.\nDate joined February 2024\nDate joined\nFebruary 2024\nAccount based in\nAccount based in\nIndia\nFormer usernames 3\nFormer usernames\n3\nBack\nAbout this account"
+    "header_text": "kynex4vault\nKynexVault\n10 posts\n293 followers\n151 following\nDigital creator\n#SPRINKLES」 話題のトッピング最新情報がついに解禁思わず目を奪われてしまうカラフルな瞬間を一挙公開!\nFollow\nMessage\nDoomsday",
+    "about_text": "About this account\nkynex4vault\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nFebruary 2024\nAccount based in\nIndia\nFormer usernames\n3\nClose",
+    "description": "291 Followers, 354 Following, 10 Posts - KynexVault (@kynex4vault) on Instagram: \"#SPRINKLES」 話題のトッピング最新情報がついに解禁思わず目を奪われてしまうカラフルな瞬間を一挙公開!\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "293 followers",
+        "exact_title": "293"
+      },
+      "following": {
+        "label": "151 following",
+        "exact_title": ""
+      }
+    }
   },
   "count_evidence": {
-    "posts": {
-      "header": {
-        "value": 10,
-        "raw": "10",
-        "approximate": false
-      }
-    },
     "followers": {
       "header": {
-        "value": 274,
-        "raw": "274",
+        "value": 293,
+        "raw": "293",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 293,
+        "raw": "293",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 291,
+        "raw": "291",
         "approximate": false
       }
     },
@@ -264,10 +284,32 @@
         "value": 151,
         "raw": "151",
         "approximate": false
+      },
+      "metadata": {
+        "value": 354,
+        "raw": "354",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 10,
+        "raw": "10",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 10,
+        "raw": "10",
+        "approximate": false
       }
     }
   },
   "reels_count": 20,
   "reels_count_observed_at": "2026-12-14T02:29:34.813Z",
-  "reels_count_source": "android"
+  "reels_count_source": "android",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr24-4.fna.fbcdn.net/v/t51.2885-19/486810595_1165502045584725_8210918260825638286_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GOMjBB1VfWmXBCQEAI7FR6inCvNxbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=TDTgQbWWg1UQ7kNvwHYwd22&_nc_oc=AdrbCtp3StHN8KiA7mlgEnDJ0jxQcFYGN6TwjNfQcp_byY40UAQj-dQtXJJyA_nbPIseKMlTBWv3P45xTVDf_BYu&_nc_zt=24&_nc_ht=instagram.fblr24-4.fna&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV8dJbIYYEtIvaKA1vibqI2HRLsroF5h1ZYWyK_n4A-zA&oe=6B2868B3",
+  "issues": [],
+  "username_change_observed_at": null
 }

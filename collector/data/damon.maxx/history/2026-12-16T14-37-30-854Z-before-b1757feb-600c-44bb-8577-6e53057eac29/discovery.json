@@ -1,0 +1,35 @@
+{
+  "reel": {
+    "items": [
+      {
+        "kind": "reel",
+        "shortcode": "DfCCtM3ypuy",
+        "url": "https://www.instagram.com/reel/DfCCtM3ypuy/",
+        "grid_views_raw": "24.2K",
+        "grid_views_issue": null
+      }
+    ],
+    "complete": true,
+    "error": "",
+    "attempted_at": "2026-11-29T09:52:54.984Z",
+    "android_analysis": {
+      "status": "complete",
+      "phase": "finished",
+      "username": "damon.maxx",
+      "started_at_epoch_ms": 1795945951237,
+      "updated_at_epoch_ms": 1795945974984,
+      "captured_count": 1,
+      "reels_with_errors": 0,
+      "profile_complete": true,
+      "scan_complete": true,
+      "total_reels": 1,
+      "detail": "Terminal collection position 0 of 1; every position saved; next action unavailable on repeated stable observations.",
+      "captured_shortcodes": [
+        "DfCCtM3ypuy"
+      ],
+      "visited_positions": [
+        0
+      ]
+    }
+  }
+}

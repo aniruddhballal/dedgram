@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-12-16T14:11:10.316Z",
+  "updated_at": "2026-12-16T14:11:13.170Z",
+  "status": "blocked",
+  "phase": "profile",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "current_url": null,
+  "error": "Instagram reports this page is unavailable.",
+  "progress": {
+    "task": "profile",
+    "label": "Profile details",
+    "action": "Reading the profile header, account details and exact post count",
+    "completed": 0,
+    "total": 1,
+    "percent": 0,
+    "remaining": 1,
+    "current_item": null,
+    "detail": "Blocked: Instagram reports this page is unavailable.",
+    "updated_at": "2026-12-16T14:11:13.170Z"
+  },
+  "android_import": {
+    "imported_at": "2026-11-14T19:45:51.511Z",
+    "source_batch": "data/imports/android/2026-11-14T19-45-51-511Z",
+    "updated_reels": 2
+  },
+  "previous_collection_error": "Instagram returned HTTP 429 (rate limit). URL: https://www.instagram.com/reel/DddW5GHyKy_/",
+  "browser_left_open": false
+}

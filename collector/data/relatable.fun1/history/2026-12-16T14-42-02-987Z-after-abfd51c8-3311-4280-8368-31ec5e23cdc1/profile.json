@@ -1,0 +1,104 @@
+{
+  "username": "relatable.fun1",
+  "url": "https://www.instagram.com/relatable.fun1/",
+  "fetched_at": "2026-12-16T14:41:32.212Z",
+  "display_name": null,
+  "bio": "We post, you laugh, we repeat 😂\n🔥 Memes worth sharing\n📩 DM For Promotions & Brand Deals\n🤝 Let's Collab!",
+  "posts_count": {
+    "value": 88,
+    "raw": "88",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-16T14:41:32.212Z",
+  "followers_count": {
+    "value": 16242,
+    "raw": "16,242",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 4,
+    "raw": "4",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 16200,
+        "raw": "16.2K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 16242,
+        "raw": "16,242",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 16000,
+        "raw": "16K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 4,
+        "raw": "4",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 88,
+        "raw": "88",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 88,
+        "raw": "88",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-19/891884590_18137585914674578_85036306615006923_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GC4UKTWS-YbNCXBAAMt2zAASHC4BbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=0DJq8-_ww6gQ7kNvwECbdcs&_nc_oc=AdqUJCrWZGmG1bKt77jF9BFrRSmIOdKnFkE8-uZFhxsbJlPutEQblt5o-IM8sTgxLn5wp0JQ6NI0fFzsT9pJEjEv&_nc_zt=24&_nc_ht=instagram.fblr1-3.fna&_nc_gid=1c_HyPxXqzuQZHzkOUToMg&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWHsy4KmPiM72QOBENoWmHgefSlNSuCB4WBF49YgTEeww&oe=6B28808F",
+  "date_joined": "October 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "relatable.fun1\n88 posts\n16.2K followers\n4 following\nAI-generated profile\nWe post, you laugh, we repeat 😂\n🔥 Memes worth sharing\n📩 DM For Promotions & Brand Deals\n🤝 Let's Collab!\nFollow\nMessage",
+    "about_text": "About this account\nrelatable.fun1\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2026\nAccount based in\nIndia\nClose",
+    "description": "16K Followers, 5 Following, 88 Posts - @relatable.fun1 on Instagram: \"We post, you laugh, we repeat 😂\n🔥 Memes worth sharing\n📩 DM For Promotions & Brand Deals\n🤝 Let's Collab!\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "16.2K followers",
+        "exact_title": "16,242"
+      },
+      "following": {
+        "label": "4 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "relatable.fun1",
+  "username_history": [
+    {
+      "username": "relatable.fun1",
+      "role": "current username",
+      "first_seen_at": "2026-11-05T14:53:40.906Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

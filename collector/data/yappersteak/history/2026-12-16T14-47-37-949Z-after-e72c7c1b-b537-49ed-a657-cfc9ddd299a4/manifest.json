@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "yappersteak",
+  "phase": "after",
+  "snapshot_at": "2026-12-16T14:47:37.949Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-16T14:47:37.847Z",
+  "profile_fetched_at": "2026-12-16T14:43:52.721Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 618,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-16T14:47:37.709Z"
+    }
+  }
+}

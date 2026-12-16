@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "relatable.fun1",
+  "phase": "after",
+  "snapshot_at": "2026-12-16T14:42:02.987Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-16T14:42:02.939Z",
+  "profile_fetched_at": "2026-12-16T14:41:32.212Z",
+  "item_count": 53,
+  "complete_item_count": 53,
+  "discovery": {
+    "reel": {
+      "count": 88,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-16T14:42:02.920Z"
+    }
+  }
+}

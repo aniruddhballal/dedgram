@@ -2,7 +2,7 @@
   "username": "unclee_memez",
   "url": "https://www.instagram.com/unclee_memez/",
   "current_username": "unclee_memez",
-  "fetched_at": "2026-12-14T02:40:00.144Z",
+  "fetched_at": "2026-12-16T13:57:34.262Z",
   "username_history": [
     {
       "username": "unclee_memez",
@@ -278,37 +278,57 @@
     "approximate": false
   },
   "followers_count": {
-    "value": 77300,
-    "raw": "77.3K",
-    "approximate": true
+    "value": 82478,
+    "raw": "82,478",
+    "approximate": false,
+    "source": "header_title"
   },
   "following_count": {
     "value": 1,
     "raw": "1",
-    "approximate": false
+    "approximate": false,
+    "source": "header_text"
   },
-  "posts_count_observed_at": "2026-12-14T02:40:00.144Z",
+  "posts_count_observed_at": "2026-12-16T13:57:34.262Z",
   "former_usernames_count": {
     "value": 1,
     "raw": "1",
     "approximate": false
   },
   "raw": {
-    "header_text": "unclee_memez\nProfile picture\n36posts\n36\nposts\n77.3Kfollowers\n77.3K\nfollowers\n1following\n1\nfollowing\n✉️ DM for promotions",
-    "about_text": "unclee_memez\nTo help keep our community authentic, we're showing information about profiles on Instagram. See why this information is important.\nSee why this information is important.\nDate joined October 2026\nDate joined\nOctober 2026\nAccount based in\nAccount based in\nNot shared\nFormer usernames 1\nFormer usernames\n1\nBack\nAbout this account"
+    "header_text": "unclee_memez\n36 posts\n82.4K followers\n1 following\n✉️ DM for promotions\nFollow\nMessage",
+    "about_text": "About this account\nunclee_memez\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nOctober 2026\nAccount based in\nNot shared\nFormer usernames\n1\nClose",
+    "description": "80K Followers, 1 Following, 36 Posts - @unclee_memez on Instagram: \"✉️ DM for promotions\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "82.4K followers",
+        "exact_title": "82,478"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
   },
   "count_evidence": {
-    "posts": {
-      "header": {
-        "value": 36,
-        "raw": "36",
-        "approximate": false
-      }
-    },
     "followers": {
       "header": {
-        "value": 77300,
-        "raw": "77.3K",
+        "value": 82400,
+        "raw": "82.4K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 82478,
+        "raw": "82,478",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 80000,
+        "raw": "80K",
         "approximate": true
       }
     },
@@ -317,10 +337,35 @@
         "value": 1,
         "raw": "1",
         "approximate": false
+      },
+      "metadata": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 36,
+        "raw": "36",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 36,
+        "raw": "36",
+        "approximate": false
       }
     }
   },
   "reels_count": 35,
   "reels_count_observed_at": "2026-12-14T02:40:00.144Z",
-  "reels_count_source": "android"
+  "reels_count_source": "android",
+  "display_name": null,
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-5.fna.fbcdn.net/v/t51.82787-19/883374835_18153464983525051_7652572716385202495_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GPM6pzS7Fsnven5AAD9x-ClXZjNqbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=gVjwpCblTnMQ7kNvwFR2A88&_nc_oc=AdoWPtDi9WQHW-SQVwP2DI292VgIFfaHGhvtrIY007oNtbd4WPbrNXUkN5hohIMh6FbXB3dXdYGQp7Iqnj2v7BbO&_nc_zt=24&_nc_ht=instagram.fblr1-5.fna&_nc_gid=U7WdpMpz0ZRCcK1zmK3B0Q&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV6qWXrTq_yJnLHUveAnhtwrGjXlCCfnEd9oalE6WHrFA&oe=6B285DF4",
+  "account_based_in": "Not shared",
+  "issues": [],
+  "username_change_observed_at": null
 }

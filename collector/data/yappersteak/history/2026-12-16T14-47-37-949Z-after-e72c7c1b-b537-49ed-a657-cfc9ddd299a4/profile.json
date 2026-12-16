@@ -1,0 +1,104 @@
+{
+  "username": "yappersteak",
+  "url": "https://www.instagram.com/yappersteak/",
+  "fetched_at": "2026-12-16T14:43:52.721Z",
+  "display_name": "Charlie the Steak",
+  "bio": "just posting slop",
+  "posts_count": {
+    "value": 8187,
+    "raw": "8,187",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-16T14:43:52.721Z",
+  "followers_count": {
+    "value": 187427,
+    "raw": "187,427",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 1,
+    "raw": "1",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 187000,
+        "raw": "187K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 187427,
+        "raw": "187,427",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 187000,
+        "raw": "187K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 1,
+        "raw": "1",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 2,
+        "raw": "2",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 8187,
+        "raw": "8,187",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 8187,
+        "raw": "8,187",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr24-1.fna.fbcdn.net/v/t51.82787-19/883300479_17957076810280011_3159498453783040228_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GH8YpjRLLHvA3cs-AORQIp4ay9grbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy42MDIuQzMifQ%3D%3D&_nc_ohc=UBwTfrk8dMoQ7kNvwFjwAfm&_nc_oc=Adote-rlUVgr4NpEFpUG79OEOl0ppyUTg8lX9tHASuXjve9GRCSby-NEhGsar8zMkt7UEoJ1wohzuVCusecpbUoG&_nc_zt=24&_nc_ht=instagram.fblr24-1.fna&_nc_gid=wm51woi61A9-0oqxlr9cSQ&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU5IPaRLf6gao8fiY1HXmRlV_2GNtb1FJ5aOvMfeJuBPA&oe=6B287337",
+  "date_joined": "August 2024",
+  "account_based_in": "Germany",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "yappersteak\nCharlie the Steak\n8,187 posts\n187K followers\n1 following\njust posting slop\nFollow\nMessage",
+    "about_text": "About this account\nyappersteak\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nAugust 2024\nAccount based in\nGermany\nClose",
+    "description": "187K Followers, 2 Following, 8,187 Posts - Charlie the Steak (@yappersteak) on Instagram: \"just posting slop\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "187K followers",
+        "exact_title": "187,427"
+      },
+      "following": {
+        "label": "1 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "yappersteak",
+  "username_history": [
+    {
+      "username": "yappersteak",
+      "role": "current username",
+      "first_seen_at": "2026-11-13T02:25:21.941Z"
+    }
+  ],
+  "username_change_observed_at": null
+}

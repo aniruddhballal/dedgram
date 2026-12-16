@@ -1,0 +1,99 @@
+{
+  "status": "complete",
+  "phase": "done",
+  "current_url": null,
+  "updated_at": "2026-12-16T13:55:27.662Z",
+  "android_import": {
+    "imported_at": "2026-12-14T00:14:38.740Z",
+    "source": "Documents/dedgram",
+    "new_captures": 11,
+    "updated_captures": 0
+  },
+  "android_analysis": {
+    "status": "complete",
+    "phase": "finished",
+    "username": "mcuueditsx",
+    "started_at_epoch_ms": 1797182112625,
+    "updated_at_epoch_ms": 1797182366300,
+    "saved_count": 11,
+    "reused_count": 0,
+    "fresh_capture_count": 11,
+    "captured_count": 11,
+    "reels_with_errors": 0,
+    "profile_complete": true,
+    "scan_complete": true,
+    "total_reels": 11,
+    "detail": "Terminal collection position 10 of 11; every position covered by captures or matched resume boundaries; next action unavailable on repeated stable observations.",
+    "captured_shortcodes": [
+      "Dg5NjV6zFZN",
+      "Dg5Ng2hTYim",
+      "Dg4Q4LzTmZk",
+      "Dg4QekuTedM",
+      "Dg4QVo0zPss",
+      "Dg2rJkDTnFR",
+      "Dg2qNrTTlfZ",
+      "Dg2pzpWzBUq",
+      "Dgz9xBpzZOq",
+      "Dgz9Kr0zZWn",
+      "Dgz4-2QzipK"
+    ],
+    "visited_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "url_verified_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "boundary_skipped_positions": [],
+    "resume_blocks": [],
+    "resume_error": null,
+    "pending_resume": null,
+    "coverage_verification": "per_reel_url"
+  },
+  "android_summary": {
+    "saved_reels": 11,
+    "full_data": 11,
+    "partial": 0,
+    "scan_complete": true,
+    "total_reels": 11,
+    "native_status": "complete",
+    "native_checkpoint_count": 11
+  },
+  "progress": {
+    "task": "reel_grid",
+    "label": "Reel URL discovery",
+    "action": "Finding every reel URL in the profile grid",
+    "completed": 1,
+    "total": 1,
+    "percent": 100,
+    "remaining": 0,
+    "current_item": null,
+    "detail": "Stage complete",
+    "updated_at": "2026-12-16T13:55:27.662Z"
+  },
+  "started_at": "2026-12-16T13:55:11.761Z",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "error": null
+}
