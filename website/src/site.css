@@ -532,15 +532,14 @@ a.profile-internal:hover .row-title strong { text-decoration: underline; text-un
 .text-match-panel .text-match-copy { white-space: pre-wrap; overflow-wrap: anywhere; }
 
 .reused-cover-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
-  gap: 0;
+  column-width: 110px;
+  column-gap: 0;
   margin: 16px 0 0;
   padding: 0;
   list-style: none;
 }
-.reused-cover-grid li { position: relative; aspect-ratio: 3 / 4; background: #eee; }
-.reused-cover-grid img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.reused-cover-grid li { position: relative; break-inside: avoid; }
+.reused-cover-grid img { display: block; width: 100%; height: auto; }
 .reused-cover-count {
   position: absolute;
   bottom: 6px;
