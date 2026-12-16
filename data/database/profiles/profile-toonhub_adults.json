@@ -1,15 +1,41 @@
 {
   "username": "toonhub_adults",
   "url": "https://www.instagram.com/toonhub_adults/",
-  "status": "Pending",
+  "status": "Collected",
   "collector_sync": {
-    "profile_fetched_at": null,
-    "reel_grid_count": 0,
-    "reel_grid_complete": null,
+    "profile_fetched_at": "2026-12-16T15:51:35.463Z",
+    "reel_grid_count": 19,
+    "reel_grid_complete": true,
     "reel_grid_error": null,
-    "reel_grid_attempted_at": null,
-    "run_status": "blocked",
-    "run_updated_at": "2026-12-12T04:05:22.185Z",
-    "run_error": "Instagram reports this page is unavailable."
-  }
+    "reel_grid_attempted_at": "2026-12-16T15:51:45.460Z",
+    "run_status": "complete",
+    "run_updated_at": "2026-12-16T15:51:45.467Z",
+    "run_error": null
+  },
+  "bio": "『オギー&コックローチ』 公式Instagram! ワクワクドキドキの追いかけっこをお届けします!\n『オギー&コックローチ』\nOGGY AND THE COCKROACHES",
+  "display_name": "Toon Hub",
+  "country": "Pakistan",
+  "date_joined": "December 2026",
+  "followers_count": {
+    "value": 3721,
+    "raw": "3,721",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "former_usernames_count": {
+    "value": 2,
+    "raw": "2",
+    "approximate": false
+  },
+  "profile_picture_url": "https://instagram.fblr1-8.fna.fbcdn.net/v/t51.82787-19/944948056_18050368121633172_8633258744801755076_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GFjDUjiUefTTtiBAAMR-8WEWf893bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=QO7VebvBtiIQ7kNvwELang4&_nc_oc=AdpvOabdFZKviIXXSM2xU35a8rCnyzZcKDbC7XiOh4Pbze4lRDW6ld1eQOsU4FnyoKtwhsoePBLAiBHFGW7f3GtU&_nc_zt=24&_nc_ht=instagram.fblr1-8.fna&_nc_gid=OGCC2xxKxirtpIjIz53eeA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUR43jHw3Ezg9d2wIycHQb9tmzDxZTFrk216q9n1_TFQQ&oe=6B289706",
+  "posts_count": "72",
+  "last_fetched_at": "2026-12-16T15:51:35.463Z",
+  "profile_text": "toonhub_adults\nToon Hub\n72 posts\n3,721 followers\n0 following\nAI-generated profile\n『オギー&コックローチ』 公式Instagram! ワクワクドキドキの追いかけっこをお届けします!\n『オギー&コックローチ』\nOGGY AND THE COCKROACHES\nFollow\nMessage",
+  "about_text": "About this account\ntoonhub_adults\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nAccount based in\nPakistan\nFormer usernames\n2\nAccounts with shared followers\n1\nClose"
 }
