@@ -1,3 +1,33 @@
+// Acknowledge the wide-screen layout once per tab, including profile navigation.
+(() => {
+  const narrowScreen = window.matchMedia('(max-width: 767px)');
+  const storageKey = 'dedgram-wide-screen-warning-dismissed';
+  let dismissed = false;
+  try { dismissed = sessionStorage.getItem(storageKey) === '1'; } catch {}
+  if (dismissed) return;
+  const warning = document.createElement('dialog');
+  warning.className = 'wide-screen-warning';
+  warning.setAttribute('aria-labelledby', 'wide-screen-warning-title');
+  warning.setAttribute('aria-describedby', 'wide-screen-warning-description');
+  warning.innerHTML = `<h2 id="wide-screen-warning-title">This site is designed for wide screens.</h2>
+    <p id="wide-screen-warning-description">The charts and tables aren't optimized for phones. Use a wider screen or enable “Desktop site” in your browser to make sense of the data.</p>
+    <button type="button" autofocus>Continue anyway</button>`;
+  document.body.append(warning);
+  const dismiss = () => {
+    dismissed = true;
+    try { sessionStorage.setItem(storageKey, '1'); } catch {}
+    warning.close();
+  };
+  warning.querySelector('button').addEventListener('click', dismiss);
+  warning.addEventListener('cancel', event => { event.preventDefault(); dismiss(); });
+  const update = () => {
+    if (narrowScreen.matches && !dismissed && !warning.open) warning.showModal();
+    else if (!narrowScreen.matches && warning.open) warning.close();
+  };
+  narrowScreen.addEventListener('change', update);
+  update();
+})();
+
 for (const table of document.querySelectorAll('table')) {
   const labels = [...table.querySelectorAll('thead th')].map((cell) => cell.textContent.trim());
   for (const row of table.querySelectorAll('tbody tr')) {
