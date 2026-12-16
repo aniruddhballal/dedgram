@@ -4,3 +4,11 @@ https://www.instagram.com/drezyedits/
 https://www.instagram.com/funnyramos.80k/
 https://www.instagram.com/7sky_vfx/
 https://www.instagram.com/jojo_audianc3_/
+https://www.instagram.com/wasssup665/
+https://www.instagram.com/1.fenizz/
+https://www.instagram.com/francheesssko/
+https://www.instagram.com/wtti165/
+https://www.instagram.com/nurullayev.aep/
+https://www.instagram.com/uzb28.28/
+https://www.instagram.com/anosmemees/
+https://www.instagram.com/memespec.hq/
