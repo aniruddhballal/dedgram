@@ -7,6 +7,8 @@ import json
 import os
 from pathlib import Path
 import sqlite3
+import shutil
+import tempfile
 import sys
 import time
 
@@ -34,12 +36,25 @@ else:
     profile = candidates[0]
 
 database = profile / "cookies.sqlite"
-connection = sqlite3.connect(f"file:{database.as_posix()}?mode=ro", uri=True)
-connection.row_factory = sqlite3.Row
-rows = connection.execute(
-    "SELECT name,value,host,path,expiry,isSecure,isHttpOnly,sameSite "
-    "FROM moz_cookies WHERE host = 'instagram.com' OR host LIKE '%.instagram.com'"
-).fetchall()
+# Firefox can hold an exclusive lock. Query a private snapshot instead of its
+# live database; include the WAL so recently written cookies remain available.
+with tempfile.TemporaryDirectory(prefix="dedgram-firefox-") as temporary:
+    snapshot = Path(temporary) / "cookies.sqlite"
+    shutil.copyfile(database, snapshot)
+    wal = database.with_name(database.name + "-wal")
+    try:
+        shutil.copyfile(wal, snapshot.with_name(snapshot.name + "-wal"))
+    except FileNotFoundError:
+        pass
+    connection = sqlite3.connect(snapshot)
+    connection.row_factory = sqlite3.Row
+    try:
+        rows = connection.execute(
+            "SELECT name,value,host,path,expiry,isSecure,isHttpOnly,sameSite "
+            "FROM moz_cookies WHERE host = 'instagram.com' OR host LIKE '%.instagram.com'"
+        ).fetchall()
+    finally:
+        connection.close()
 cookies = []
 for row in rows:
     expiry = row["expiry"] or 0
