@@ -1,0 +1,1 @@
+when someone visits the website on thing mobile screens, i want it to show them nothing actually, it should ask them to turn the desktop view on in their browser, and only if they do that then it should load content. is this possible to do?
