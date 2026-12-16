@@ -11,19 +11,24 @@ import sys
 import time
 
 
-def profiles_root():
+def profiles_roots():
     if sys.platform == "win32":
-        return Path(os.environ["APPDATA"]) / "Mozilla" / "Firefox" / "Profiles"
-    return Path.home() / ".mozilla" / "firefox"
+        return [Path(os.environ["APPDATA"]) / "Mozilla" / "Firefox" / "Profiles"]
+    return [
+        Path.home() / ".mozilla" / "firefox",
+        Path.home() / "snap/firefox/common/.mozilla/firefox",
+        Path.home() / ".var/app/org.mozilla.firefox/.mozilla/firefox",
+    ]
 
 
-root = profiles_root()
+roots = profiles_roots()
 if len(sys.argv) > 1:
     profile = Path(sys.argv[1]).expanduser().resolve()
-    if root.resolve() not in profile.parents:
+    if not any(root.resolve() in profile.parents for root in roots):
         raise SystemExit("Firefox profile must be inside the Firefox profiles directory")
 else:
-    candidates = [p for p in root.glob("*.default-release") if (p / "cookies.sqlite").exists()]
+    candidates = [p for root in roots for p in root.glob("*")
+                  if p.is_dir() and (p / "cookies.sqlite").exists()]
     if len(candidates) != 1:
         raise SystemExit("Specify a Firefox profile path; could not choose a unique default-release profile")
     profile = candidates[0]

@@ -91,7 +91,10 @@ async function importFirefox() {
   let lastError;
   for (const python of candidatePythons) {
     try { output = (await exec(python, [helper, ...(pathArg ? [pathArg] : [])], { maxBuffer: 1024 * 1024 })).stdout; break; }
-    catch (error) { lastError = error; }
+    catch (error) {
+      if (error.code !== 'ENOENT') throw new Error(error.stderr?.trim() || error.message);
+      lastError = error;
+    }
   }
   if (!output) throw lastError || new Error('No Firefox Instagram cookies found.');
   const cookies = JSON.parse(output);
