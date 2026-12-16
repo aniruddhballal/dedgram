@@ -6,20 +6,22 @@
   "display_name": "Mk",
   "date_joined": "November 2026",
   "followers_count": {
-    "value": 12500,
-    "raw": "12.5K",
-    "approximate": true
+    "value": 12412,
+    "raw": "12,412",
+    "approximate": false,
+    "source": "header_title"
   },
   "following_count": {
     "value": 8,
     "raw": "8",
-    "approximate": false
+    "approximate": false,
+    "source": "header_text"
   },
-  "profile_picture_url": "https://instagram.fblr1-7.fna.fbcdn.net/v/t51.82787-19/936959696_17908033944391817_8950972595620214893_n.jpg?_nc_cat=1&ig_cache_key=GNDe2DeJkOERQ58-AG34MsQmPjh8bmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=gjoYg_uoe28Q7kNvwHSpQqU&_nc_oc=AdrI1iE_QOEwdrimZMnNHYa-kMLmnV238YpLiZuin3h_CeLUNcC-IX0m7Mtvt7ZrnAA_m_HEqa2CltC5lurx5NeW&_nc_zt=24&_nc_ht=instagram.fblr1-7.fna&_nc_gid=7h0MEpY-8AMzxhfZC-1Vzw&_nc_ss=7b7a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWcxVAEq7Tmb44zQPxTAipG6GvWY-AvadZ2kpgwRmdmxw&oe=6B11E74C",
+  "profile_picture_url": "https://instagram.fblr1-7.fna.fbcdn.net/v/t51.82787-19/936959696_17908033944391817_8950972595620214893_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GNDe2DeJkOERQ58-AG34MsQmPjh8bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=lDgVWZcIJqsQ7kNvwG1yftq&_nc_oc=Adpwq2MTTiyiZWvfVGNKfCAsOW8p9ILTpcOfdIPot_54baYTQtXfSvcRSfmYLOu1mfPHvtq7nEmRvfrgIcO-v-g0&_nc_zt=24&_nc_ht=instagram.fblr1-7.fna&_nc_gid=TO0AkoTDTJq9PVyWTpkxHw&_nc_ss=7f3a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUr5NTKkFt6160kJsQyI_eWg0wV3YMABiUZEJmGC24rIA&oe=6B28890C",
   "posts_count": "58",
-  "last_fetched_at": "2026-12-01T02:43:30.523Z",
-  "profile_text": "mmk746072\nProfile picture\nNew\nMk\n58posts\n58\nposts\n12.5Kfollowers\n12.5K\nfollowers\n8following\n8\nfollowing\n「しまじろう」公式Instagramです！#みんなで楽しく遊んで学ぼう！\nSee translation",
-  "about_text": "mmk746072\nTo help keep our community authentic, we're showing information about profiles on Instagram. See why this information is important.\nSee why this information is important.\nDate joined November 2026\nDate joined\nNovember 2026\nAccount based in\nAccount based in\nYemen\nBack\nAbout this account",
+  "last_fetched_at": "2026-12-16T15:18:45.894Z",
+  "profile_text": "mmk746072\nMk\n58 posts\n12.4K followers\n8 following\n「しまじろう」公式Instagramです！#みんなで楽しく遊んで学ぼう！\nFollow\nMessage",
+  "about_text": "About this account\nmmk746072\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nYemen\nClose",
   "country": "Yemen",
   "android_capture": {
     "desktop_profile": {
@@ -468,13 +470,13 @@
     "native_checkpoint_count": 58
   },
   "collector_sync": {
-    "profile_fetched_at": "2026-12-01T02:43:30.523Z",
-    "reel_grid_count": 58,
+    "profile_fetched_at": "2026-12-16T15:18:45.894Z",
+    "reel_grid_count": 57,
     "reel_grid_complete": true,
     "reel_grid_error": null,
-    "reel_grid_attempted_at": "2026-12-01T03:00:42.929Z",
+    "reel_grid_attempted_at": "2026-12-16T15:19:05.436Z",
     "run_status": "complete",
-    "run_updated_at": "2026-12-01T05:31:58.282Z",
+    "run_updated_at": "2026-12-16T15:19:05.454Z",
     "run_error": null
   }
 }

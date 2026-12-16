@@ -7,14 +7,16 @@
   "country": "France",
   "date_joined": "December 2024",
   "followers_count": {
-    "value": 299,
-    "raw": "299",
-    "approximate": false
+    "value": 298,
+    "raw": "298",
+    "approximate": false,
+    "source": "header_title"
   },
   "following_count": {
     "value": 6,
     "raw": "6",
-    "approximate": false
+    "approximate": false,
+    "source": "header_text"
   },
   "former_usernames_count": {
     "value": 1,
@@ -22,9 +24,9 @@
     "approximate": false
   },
   "posts_count": "9",
-  "last_fetched_at": "2026-11-30T09:12:31.111Z",
-  "profile_text": "sukuna.avi\nProfile picture\njane\n9posts\n9\nposts\n299followers\n299\nfollowers\n6following\n6\nfollowing\nのハイブランドショー来場スタイル。エッジの効いたモードなスタイリングをさらりと着こなす姿は、まさに現代のファッションアイコンそのもの\nSee translation",
-  "about_text": "sukuna.avi\nTo help keep our community authentic, we're showing information about profiles on Instagram. See why this information is important.\nSee why this information is important.\nDate joined December 2024\nDate joined\nDecember 2024\nAccount based in\nAccount based in\nFrance\nFormer usernames 1\nFormer usernames\n1\nBack\nAbout this account",
+  "last_fetched_at": "2026-12-16T15:24:40.744Z",
+  "profile_text": "sukuna.avi\njane\n9 posts\n298 followers\n6 following\nのハイブランドショー来場スタイル。エッジの効いたモードなスタイリングをさらりと着こなす姿は、まさに現代のファッションアイコンそのもの\nFollow\nMessage",
+  "about_text": "About this account\nsukuna.avi\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2024\nAccount based in\nFrance\nFormer usernames\n1\nClose",
   "android_capture": {
     "username": "sukuna.avi",
     "normalized_username": "sukuna.avi",
@@ -189,13 +191,14 @@
     "native_checkpoint_count": 10
   },
   "collector_sync": {
-    "profile_fetched_at": "2026-11-30T09:12:31.111Z",
+    "profile_fetched_at": "2026-12-16T15:24:40.744Z",
     "reel_grid_count": 10,
     "reel_grid_complete": true,
     "reel_grid_error": null,
-    "reel_grid_attempted_at": "2026-11-30T09:15:52.073Z",
-    "run_status": "partial",
-    "run_updated_at": "2026-11-30T10:52:03.812Z",
+    "reel_grid_attempted_at": "2026-12-16T15:24:49.534Z",
+    "run_status": "complete",
+    "run_updated_at": "2026-12-16T15:24:49.545Z",
     "run_error": null
-  }
+  },
+  "profile_picture_url": "https://instagram.fblr1-7.fna.fbcdn.net/v/t51.82787-19/890716429_17948819142363891_2332794662751830479_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GA1BFzXzSh4dW8Q-AM8BQNdiwF8gbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=C_-n3Dq1wXcQ7kNvwFpOIWQ&_nc_oc=AdppDvPAP-rivYE7HfKi38LZ6Pew3Q6lUgLyPiDcW7-DabYKc7TiFfvsGmXS51gzN0AVNIomv4_Me4W0yidKDMLs&_nc_zt=24&_nc_ht=instagram.fblr1-7.fna&_nc_gid=MhOPQxoNio3FcDN9Pwk2pA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUviR8VL6ztrwjQPwSvS_N4tkkglaplwQyXDng2cm3BFg&oe=6B287F44"
 }

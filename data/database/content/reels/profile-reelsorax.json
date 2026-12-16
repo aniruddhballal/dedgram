@@ -284,9 +284,29 @@
       "last_fetched_at": "2026-11-13T02:26:15.277Z",
       "fetch_status": "Discovered",
       "status": "grid_only",
-      "grid_views_raw": "4.4M",
+      "grid_views_raw": "4.5M",
       "grid_views_issue": null,
-      "discovery_observed_at": "2026-11-13T02:55:39.297Z"
+      "discovery_observed_at": "2026-11-13T02:55:39.297Z",
+      "likes_count": 182000,
+      "likes_source": "profile_grid",
+      "comments_count": 1815,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 182000,
+          "raw": "182K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T15:07:24.643Z"
+        },
+        "comments": {
+          "value": 1815,
+          "raw": "1,815",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T15:07:24.643Z"
+        }
+      }
     },
     {
       "url": "https://www.instagram.com/reel/Dfh3LfsI1L4/",
@@ -299,6 +319,102 @@
       "grid_views_raw": "1.4M",
       "grid_views_issue": null,
       "discovery_observed_at": "2026-11-13T02:55:39.297Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DhAfcY6sVRj/",
+      "shortcode": "DhAfcY6sVRj",
+      "kind": "reel",
+      "account": "reelsorax",
+      "last_fetched_at": "2026-12-16T15:07:21.854Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "1,362",
+      "grid_views_issue": null,
+      "likes_count": 16,
+      "likes_source": "profile_grid",
+      "comments_count": 1,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 16,
+          "raw": "16",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T15:07:24.643Z"
+        },
+        "comments": {
+          "value": 1,
+          "raw": "1",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T15:07:24.643Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-16T15:07:28.979Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DhAd_aOMhaN/",
+      "shortcode": "DhAd_aOMhaN",
+      "kind": "reel",
+      "account": "reelsorax",
+      "last_fetched_at": "2026-12-16T15:07:21.854Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "523",
+      "grid_views_issue": null,
+      "likes_count": 1,
+      "likes_source": "profile_grid",
+      "comments_count": 1,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 1,
+          "raw": "1",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T15:07:24.643Z"
+        },
+        "comments": {
+          "value": 1,
+          "raw": "1",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T15:07:24.643Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-16T15:07:28.979Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DhAdVnosE_7/",
+      "shortcode": "DhAdVnosE_7",
+      "kind": "reel",
+      "account": "reelsorax",
+      "last_fetched_at": "2026-12-16T15:07:21.854Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "484",
+      "grid_views_issue": null,
+      "likes_count": 6,
+      "likes_source": "profile_grid",
+      "comments_count": 1,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 6,
+          "raw": "6",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T15:07:24.643Z"
+        },
+        "comments": {
+          "value": 1,
+          "raw": "1",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-16T15:07:24.643Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-16T15:07:28.979Z"
     }
   ]
 }

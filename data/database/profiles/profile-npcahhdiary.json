@@ -29,7 +29,7 @@
     "reel_grid_error": null,
     "reel_grid_attempted_at": "2026-11-13T02:56:15.305Z",
     "run_status": "blocked",
-    "run_updated_at": "2026-12-16T14:47:37.629Z",
-    "run_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/npcahhdiary/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/npcahhdiary/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    "run_updated_at": "2026-12-16T15:04:58.563Z",
+    "run_error": "Instagram reports this page is unavailable."
   }
 }
