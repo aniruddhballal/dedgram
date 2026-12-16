@@ -1,4 +1,4 @@
-import { readdir, readFile, writeFile, rename, unlink } from 'node:fs/promises';
+import { copyFile, readdir, readFile, writeFile, rename, unlink } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -17,7 +17,19 @@ export async function deduplicateCovers(snapshot) {
   };
   const previous = await readJson('media-aliases.json', {});
   const fingerprints = await readJson('cover-fingerprints.json', {});
-  const files = (await readdir(media)).filter(file => /\.jpg$/i.test(file)).sort();
+  // Profile photos are always kept as their own physical files. Restore any
+  // avatar files removed by older runs before dropping their old aliases.
+  for (const [avatar, target] of Object.entries(previous)) {
+    if (!/^avatar-[a-z0-9._]+\.jpg$/i.test(avatar)) continue;
+    try { await readFile(join(media, avatar)); }
+    catch (error) {
+      if (error.code !== 'ENOENT') throw error;
+      await copyFile(join(media, target), join(media, avatar));
+    }
+  }
+  const files = (await readdir(media))
+    .filter(file => /\.jpg$/i.test(file) && !/^avatar-[a-z0-9._]+\.jpg$/i.test(file))
+    .sort();
   const canonical = new Map();
   const targets = new Map();
   const duplicates = [];
@@ -36,6 +48,7 @@ export async function deduplicateCovers(snapshot) {
   const aliases = {};
   // Physical files take precedence when sync has refreshed a previously aliased image.
   for (const file of new Set([...Object.keys(previous), ...files])) {
+    if (/^avatar-[a-z0-9._]+\.jpg$/i.test(file)) continue;
     const target = targets.get(file) || targets.get(previous[file]);
     if (!target) throw new Error(`Missing retained image for ${file}; restore it before deduplicating.`);
     if (target !== file) aliases[file] = target;
