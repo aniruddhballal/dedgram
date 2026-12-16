@@ -1,0 +1,104 @@
+{
+  "username": "feeling.aee",
+  "url": "https://www.instagram.com/feeling.aee/",
+  "current_username": "feeling.aee",
+  "fetched_at": "2026-12-16T15:43:45.606Z",
+  "username_history": [
+    {
+      "username": "feeling.aee",
+      "role": "current username",
+      "first_seen_at": "2026-12-03T09:28:26.471Z"
+    }
+  ],
+  "display_name": null,
+  "bio": "JioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17languages, and coverage of every major",
+  "posts_count": {
+    "value": 18,
+    "raw": "18",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-16T15:43:45.606Z",
+  "followers_count": {
+    "value": 13014,
+    "raw": "13,014",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 13000,
+        "raw": "13K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 13014,
+        "raw": "13,014",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 13000,
+        "raw": "13K",
+        "approximate": true
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 18,
+        "raw": "18",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 18,
+        "raw": "18",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": true,
+  "profile_picture_url": "https://instagram.fblr1-5.fna.fbcdn.net/v/t51.82787-19/942639401_17904583722455361_5971331486736131781_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GCmJLzhB0aDAH5w-AMUmA4dZbt5SbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=0dCh_hcM27wQ7kNvwEzS_aW&_nc_oc=Adqp4EkPwa7EcLUrvWkqBp1oXcEE-beo6tVSvaPjGBizLaVaUzuoUC2doygPellDhuP-t8fq77GEBiiXGHLiz3l5&_nc_zt=24&_nc_ht=instagram.fblr1-5.fna&_nc_gid=ITS0yQyrQLawKY86yyGivg&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU2EKpDzzktWB4VwB4agjxKf_zfE4qZrud7r4wEPV0L5w&oe=6B289874",
+  "date_joined": "November 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "feeling.aee\n18 posts\n13K followers\n0 following\nAI-generated profile\nJioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17languages,... \nmore\nFollow",
+    "about_text": "About this account\nfeeling.aee\n • AI-generated profile\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nIndia\nClose",
+    "description": "13K Followers, 0 Following, 18 Posts - @feeling.aee on Instagram: \"JioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17languages, and coverage of every major\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "13K followers",
+        "exact_title": "13,014"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
+}

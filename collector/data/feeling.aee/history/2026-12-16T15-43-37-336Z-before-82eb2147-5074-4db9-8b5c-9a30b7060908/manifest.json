@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "feeling.aee",
+  "phase": "before",
+  "snapshot_at": "2026-12-16T15:43:37.336Z",
+  "run_status": "running",
+  "run_updated_at": "2026-12-16T15:29:33.290Z",
+  "profile_fetched_at": "2026-12-16T15:29:07.815Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 102,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-12T03:55:37.827Z"
+    }
+  }
+}
