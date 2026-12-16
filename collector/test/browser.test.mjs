@@ -141,3 +141,30 @@ test('a long reel grid can finish after more than 240 scroll passes', async () =
     assert.equal(result.items.length, 1);
   } finally { await browser.close(); }
 }, { timeout: 30000 });
+
+test('cover discovery pairs grid images with canonical reel URLs without reading metrics or opening reels', async () => {
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage();
+    const navigations = [];
+    const cover = 'https://test.cdninstagram.com/cover.svg';
+    await page.route(cover, route => route.fulfill({
+      contentType: 'image/svg+xml',
+      body: '<svg xmlns="http://www.w3.org/2000/svg" width="120" height="160"><rect width="120" height="160"/></svg>'
+    }));
+    await page.route('https://www.instagram.com/**', route => {
+      navigations.push(new URL(route.request().url()).pathname);
+      return route.fulfill({ contentType: 'text/html', body: `<main>
+        <a href="/example/reel/TEST1/"><img src="${cover}">800 views</a>
+        <a href="/example/reel/TEST2/">12 views</a>
+      </main>` });
+    });
+    const result = await discover(page, 'example', 'reel', async () => {}, { gridCovers: true, pauseMs: 0 });
+    assert.equal(result.complete, true);
+    assert.deepEqual(result.items, [
+      { url: 'https://www.instagram.com/reel/TEST1/', shortcode: 'TEST1', kind: 'reel', cover_url: cover },
+      { url: 'https://www.instagram.com/reel/TEST2/', shortcode: 'TEST2', kind: 'reel', cover_url: null }
+    ]);
+    assert.deepEqual(navigations, ['/example/reels/']);
+  } finally { await browser.close(); }
+});

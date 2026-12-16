@@ -629,7 +629,9 @@ const textMatchSection = ({ heading, texts, recordLabel }) => {
 };
 const bioMatchSection = textMatchSection({ heading: 'Exact bio matches', texts: profileBios, recordLabel: 'profiles' });
 const captionMatchSection = textMatchSection({ heading: 'Exact caption matches', texts: reelCaptions, recordLabel: 'reels' });
-const reusedCovers = await findReusedCovers(join(source, 'media'), publishedReelRows);
+const gridCoverRows = await readFile(join(source, 'reel-covers.json'), 'utf8')
+  .then(JSON.parse).catch(error => { if (error.code === 'ENOENT') return []; throw error; });
+const reusedCovers = await findReusedCovers(join(source, 'media'), [...gridCoverRows, ...publishedReelRows]);
 const reusedCoverTiles = reusedCovers.groups.map(({ file, reels, profiles }) =>
   `<li><img src="../media/${esc(file)}" alt="" loading="lazy" decoding="async"><span class="reused-cover-count" aria-label="${fmt(reels)} reels from ${fmt(profiles)} profiles">${fmt(reels)} (${fmt(profiles)})</span></li>`).join('');
 const reusedCoverSection = `<section class="overview-panel"><h2>Reused reel covers</h2><p class="panel-foot">Based on ${fmt(reusedCovers.scanned)} saved covers. Each tile shows the number of reels using the same or a visually similar cover, with the number of distinct profiles in parentheses.</p>${reusedCoverTiles ? `<ul class="reused-cover-grid">${reusedCoverTiles}</ul>` : '<p class="muted">No reused covers found in the saved images.</p>'}</section>`;

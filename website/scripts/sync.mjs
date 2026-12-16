@@ -359,8 +359,17 @@ await writeFile(join(snapshot, 'resolutions.json'), JSON.stringify({ schema_vers
 const mediaDir = join(snapshot, 'media');
 await mkdir(mediaDir, { recursive: true });
 const images = [];
+const gridCovers = new Map();
 for (const username of publishedProfiles) {
   const source = join(repo, 'collector', 'data', sourceUsername(username));
+  const coverRecords = await optionalJson(join(source, 'covers.json'), []);
+  for (const { shortcode, url, cover_file } of coverRecords) {
+    if (!/^[\w-]+$/.test(shortcode || '') || cover_file !== `${shortcode}.jpg`) continue;
+    const destination = join(mediaDir, cover_file);
+    try { await copyFile(join(source, 'covers', cover_file), destination); }
+    catch (error) { if (error.code === 'ENOENT') continue; throw error; }
+    gridCovers.set(shortcode, { username, shortcode, url });
+  }
   const previousProfile = await optionalJson(join(snapshot, username, 'profile.json'), null);
   const previousItems = await optionalJson(join(snapshot, username, 'items.json'), []);
   const previousGrid = (await optionalJson(join(snapshot, username, 'discovery.json'), {})).reel;
@@ -441,10 +450,17 @@ for (const username of publishedProfiles) {
 for (const previousUsername of Object.keys(usernameAliases)) {
   await rm(join(snapshot, previousUsername), { recursive: true, force: true });
 }
+const previousGridCovers = await optionalJson(join(snapshot, 'reel-covers.json'), []);
+const publishedNames = new Set(publishedProfiles);
+for (const record of previousGridCovers) {
+  if (publishedNames.has(record.username) && !gridCovers.has(record.shortcode)) gridCovers.set(record.shortcode, record);
+}
+await writeFile(join(snapshot, 'reel-covers.json'), JSON.stringify([...gridCovers.values()], null, 2) + '\n', 'utf8');
 let saved = 0;
 let failed = 0;
 for (let i = 0; !offline && i < images.length; i += 6) {
   await Promise.all(images.slice(i, i + 6).map(async ({ file, url }) => {
+    if (gridCovers.has(file.slice(0, -4))) return;
     if (!url) { failed++; return; }
     try {
       const response = await fetch(url, { signal: AbortSignal.timeout(15000) });

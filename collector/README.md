@@ -130,3 +130,9 @@ npm test
 ```
 
 The tests exercise count and metadata parsing plus the browser adapter against local HTML fixtures. Live Instagram content changes, so `run.json`, `discovery.json`, and `items.json` are the source of truth for what a real scan actually completed.
+
+### Collect reel covers from the grid
+
+Create `profiles/bots-cover.md` at the repo root with one Instagram profile URL per line. From `collector`, run `npm run batch-cover`. This uses the existing headless browser session, visits each profile's Reels grid, and saves reel URLs, cover URLs, and downloaded images in `collector/data/<username>/covers.json` and the adjacent `covers/` directory. Existing images are reused on reruns. The command leaves the regular profile and reel analysis records untouched.
+
+For profiles already published on the site, run `npm run sync` from `website` to include those saved images in the website's Reused reel covers grid.

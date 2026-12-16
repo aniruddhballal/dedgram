@@ -153,7 +153,7 @@ export async function discover(page, username, kind, onProgress,
 }
 
 async function discoverGrid(page, username, kind, onProgress,
-  { maxPasses = Infinity, maxIdleMs = 60_000, pauseMs = 850, bottomUp = false, gridEngagement = false,
+  { maxPasses = Infinity, maxIdleMs = 60_000, pauseMs = 850, bottomUp = false, gridEngagement = false, gridCovers = false,
     rateLimitWaitMs = () => 5000 + Math.floor(Math.random() * 5001), wait = pause } = {}, recovery) {
   const target = profileTarget(username);
   const url = `${target.url}${kind === 'reel' ? 'reels/' : ''}`;
@@ -172,7 +172,12 @@ async function discoverGrid(page, username, kind, onProgress,
     else window.scrollBy(0, (bottomUp ? -1 : 1) * Math.max(500, Math.floor(window.innerHeight * .8)));
   }, { seekingBottom, bottomUp: bottomUp && kind === 'reel' });
   for (let pass = 0; pass < maxPasses; pass++) {
-    const raw = seekingBottom ? [] : await page.evaluate((readEngagement) => [...document.querySelectorAll('main a[href]')].map((anchor) => {
+    const raw = seekingBottom ? [] : await page.evaluate(({ readEngagement, readCovers }) => [...document.querySelectorAll('main a[href]')].map((anchor) => {
+      if (readCovers) {
+        const img = [...anchor.querySelectorAll('img')].find(image => image.complete && image.naturalWidth >= 80 && image.naturalHeight >= 80);
+        const source = img?.currentSrc || img?.src;
+        return { href: anchor.href, cover_url: /^https:\/\//i.test(source || '') ? source : null };
+      }
       const tile = {
         href: anchor.href,
         label: anchor.getAttribute('aria-label') || '',
@@ -195,17 +200,25 @@ async function discoverGrid(page, username, kind, onProgress,
         }
       }
       return tile;
-    }), gridEngagement && kind === 'reel');
+    }), { readEngagement: gridEngagement && kind === 'reel', readCovers: gridCovers });
     if (bottomUp) raw.reverse();
     const sizeBefore = found.size;
     const observedAt = new Date().toISOString();
     let engagementChanged = false;
+    let coverChanged = false;
     for (const anchor of raw) {
       const pathname = new URL(anchor.href).pathname;
       const owner = pathname.match(/^\/([^/]+)\/(?:p|reel|reels)\//)?.[1];
       if (owner && owner.toLowerCase() !== target.username.toLowerCase()) continue;
       const item = canonicalItemUrl(anchor.href);
       if (item?.kind !== kind) continue;
+      if (gridCovers) {
+        const previous = found.get(item.url);
+        const cover_url = anchor.cover_url || previous?.cover_url || null;
+        coverChanged ||= Boolean(cover_url && cover_url !== previous?.cover_url);
+        found.set(item.url, { ...item, cover_url });
+        continue;
+      }
       const tileText = clean(anchor.label || anchor.text);
       const views = kind === 'reel' ? (anchor.views || tileText.match(/([\d,.]+\s*[KMB]?)\s*(?:views?|plays?)/i)?.[1]
         || (!anchor.likes && !anchor.comments && /^[\d,.]+\s*[KMB]?$/i.test(tileText) ? tileText : null)) : null;
@@ -223,7 +236,7 @@ async function discoverGrid(page, username, kind, onProgress,
       }
       found.set(item.url, next);
     }
-    if (found.size !== sizeBefore || engagementChanged) await onProgress([...found.values()], false);
+    if (found.size !== sizeBefore || engagementChanged || coverChanged) await onProgress([...found.values()], false);
     const state = await page.evaluate(() => ({
       y: window.scrollY,
       height: Math.max(document.body.scrollHeight, document.documentElement.scrollHeight),
@@ -263,7 +276,7 @@ async function discoverGrid(page, username, kind, onProgress,
     if (!found.size && empty) { complete = true; break; }
     const atBottom = state.y + state.viewport >= state.height - 12;
     const atEnd = bottomUp && !seekingBottom ? state.y <= 1 : atBottom;
-    stable = atEnd && state.height === lastHeight && found.size === sizeBefore && !state.loading ? stable + 1 : 0;
+    stable = atEnd && state.height === lastHeight && found.size === sizeBefore && !coverChanged && !state.loading ? stable + 1 : 0;
     if (!awaitingRecoveryProgress && stable >= 5 && (found.size > 0 || state.tiles > 0)) {
       if (seekingBottom) {
         seekingBottom = false;
