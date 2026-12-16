@@ -107,5 +107,12 @@
       "observed_at": "2026-10-23T16:29:38.140Z",
       "retained_from": "collector/history/2026-12-15T15-09-27-146Z-before-e1d2184f-1c91-4878-9037-25759d406b50"
     }
-  }
+  },
+  "country_changes": [
+    {
+      "from": "India",
+      "to": "Not shared",
+      "observed_at": "2026-12-15T15:09:30.657Z"
+    }
+  ]
 }

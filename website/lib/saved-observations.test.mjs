@@ -1,6 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { retainReelObservations, retainProfileObservations, savedReelRows } from './saved-observations.mjs';
+import { retainCountryChanges, retainReelObservations, retainProfileObservations, savedReelRows } from './saved-observations.mjs';
+
+test('country transitions keep changes to and from Not shared without duplicate entries', () => {
+  const original = { account_based_in: 'Nigeria' };
+  const hidden = { account_based_in: 'Not shared', fetched_at: '2026-12-15T06:00:00Z' };
+  const changes = retainCountryChanges(hidden, original);
+  assert.deepEqual(changes, [{ from: 'Nigeria', to: 'Not shared', observed_at: hidden.fetched_at }]);
+  const saved = { ...original, country_changes: changes };
+  assert.deepEqual(retainCountryChanges(hidden, saved), changes);
+  const next = retainCountryChanges({ account_based_in: 'India', fetched_at: '2026-12-16T06:00:00Z' }, saved);
+  assert.deepEqual(next.at(-1), { from: 'Not shared', to: 'India', observed_at: '2026-12-16T06:00:00Z' });
+  assert.deepEqual(retainCountryChanges({ account_based_in: null }, saved), changes);
+});
 
 test('missing reads retain earlier values and their actual observation time', () => {
   const prior = { likes: { value: 7, raw: '7', source: 'dom_action_control' }, comments: { value: 0, raw: '0' },
@@ -17,9 +29,9 @@ test('missing reads retain earlier values and their actual observation time', ()
     [{ record: prior, source: 'history' }]).likes.value, 7);
 });
 
-test('new valid values win and known-invalid historical likes are not resurrected', () => {
+test('highest saved counts win and known-invalid historical likes stay excluded', () => {
   const candidates = [{ record: { likes: { value: 200, raw: '200' } }, source: 'old' }];
-  assert.equal(retainReelObservations({ likes: { value: 0, raw: '0' } }, candidates).likes.value, 0);
+  assert.equal(retainReelObservations({ likes: { value: 0, raw: '0' } }, candidates).likes.value, 200);
   const corrected = retainReelObservations({ likes: null, metric_corrections: { likes: { reason: 'Incorrect count' } } }, candidates);
   assert.equal(corrected.likes, null);
   const unverified = retainReelObservations({ likes: null, missing_reasons: { likes: 'Legacy like count is unverified; it may be a comment count.' } }, candidates);

@@ -2,7 +2,7 @@ import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promi
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { normalizeReelDate } from '../lib/reel-date.mjs';
-import { mergeReelGridHistory, retainProfileObservations, retainReelObservations, savedReelRows } from '../lib/saved-observations.mjs';
+import { mergeReelGridHistory, retainCountryChanges, retainProfileObservations, retainReelObservations, savedReelRows } from '../lib/saved-observations.mjs';
 import { hasCompleteReelCoverage } from '../lib/profile-totals.mjs';
 import { writeReport } from '../../collector/src/report.mjs';
 
@@ -386,8 +386,11 @@ for (const username of publishedProfiles) {
     }
     await copyFile(join(source, file), join(snapshot, username, file));
   }
-  const profile = retainProfileObservations(JSON.parse(await readFile(join(source, 'profile.json'), 'utf8')),
+  const sourceProfile = JSON.parse(await readFile(join(source, 'profile.json'), 'utf8'));
+  const profile = retainProfileObservations(sourceProfile,
     [...history, ...snapshots].map(h => ({ record: h.profile, source: h.source })));
+  const countryChanges = retainCountryChanges(sourceProfile, previousProfile);
+  if (countryChanges.length) profile.country_changes = countryChanges;
   profile.username = username;
   await writeFile(join(snapshot, username, 'profile.json'), JSON.stringify(profile, null, 2) + '\n', 'utf8');
   const profileCsv = await readFile(join(source, 'profile.csv'), 'utf8');

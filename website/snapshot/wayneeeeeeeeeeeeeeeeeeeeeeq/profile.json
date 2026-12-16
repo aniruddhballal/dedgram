@@ -108,5 +108,12 @@
   "observed_countries": [
     "United States",
     "Netherlands"
+  ],
+  "country_changes": [
+    {
+      "from": "Netherlands",
+      "to": "United States",
+      "observed_at": "2026-12-15T15:01:43.411Z"
+    }
   ]
 }

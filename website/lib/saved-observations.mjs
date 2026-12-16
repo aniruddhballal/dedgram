@@ -65,6 +65,17 @@ export function retainProfileObservations(current, candidates = []) {
   return result;
 }
 
+export function retainCountryChanges(current, previous) {
+  const changes = previous?.country_changes || [];
+  const last = changes.at(-1);
+  const from = last?.to || previous?.account_based_in;
+  const observed = current.account_based_in?.trim();
+  const to = knownCountry(observed) ? observed : /^not shared$/i.test(observed || '') ? 'Not shared' : null;
+  if ((!knownCountry(from) && !last) || !to || from.trim().toLowerCase() === to.toLowerCase()
+    || (last?.observed_at && Date.parse(current.fetched_at) <= Date.parse(last.observed_at))) return changes;
+  return [...changes, { from, to, observed_at: current.fetched_at || null }];
+}
+
 function largestCount(initial, candidates) {
   return candidates.reduce((best, metric) => Number.isFinite(metric?.value) && metric.value >= 0
     && (!Number.isFinite(best?.value) || metric.value > best.value) ? metric : best, initial);
