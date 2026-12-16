@@ -1,8 +1,8 @@
 {
-  "status": "partial",
+  "status": "complete",
   "phase": "done",
   "current_url": null,
-  "updated_at": "2026-12-12T06:00:42.751Z",
+  "updated_at": "2026-12-16T15:27:05.775Z",
   "android_import": {
     "imported_at": "2026-12-12T06:00:42.751Z",
     "source": "Documents/dedgram",
@@ -52,14 +52,18 @@
     "native_checkpoint_count": 2
   },
   "progress": {
-    "task": "android_import",
-    "label": "Imported saved phone observations",
-    "completed": 2,
-    "total": null,
-    "detail": "Saved observations imported; account scan remains unfinished",
-    "updated_at": "2026-12-12T06:00:42.751Z"
+    "task": "reel_grid",
+    "label": "Reel URL discovery",
+    "action": "Finding every reel URL in the profile grid",
+    "completed": 1,
+    "total": 1,
+    "percent": 100,
+    "remaining": 0,
+    "current_item": null,
+    "detail": "Stage complete",
+    "updated_at": "2026-12-16T15:27:05.775Z"
   },
-  "started_at": "2026-12-12T04:07:05.957Z",
+  "started_at": "2026-12-16T15:25:52.167Z",
   "scope": [
     "profile",
     "reel_grid"

@@ -4,20 +4,26 @@
     "shortcode": "DgZMoNoh68Y",
     "url": "https://www.instagram.com/reel/DgZMoNoh68Y/",
     "status": "partial",
-    "likes": null,
-    "comments": {
-      "value": 2,
-      "raw": "2",
-      "approximate": false,
-      "source": "instagram_android_ui",
-      "observed_at": "2026-12-01T05:53:40.290Z"
-    },
-    "views": {
-      "value": 284000,
-      "raw": "284K",
+    "likes": {
+      "value": 22300,
+      "raw": "22.3K",
       "approximate": true,
       "source": "profile_grid",
-      "observed_at": "2026-12-12T04:08:17.194Z"
+      "observed_at": "2026-12-16T15:26:42.104Z"
+    },
+    "comments": {
+      "value": 525,
+      "raw": "525",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T15:26:42.104Z"
+    },
+    "views": {
+      "value": 289000,
+      "raw": "289K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-16T15:27:05.762Z"
     },
     "reshares": null,
     "shares": null,
