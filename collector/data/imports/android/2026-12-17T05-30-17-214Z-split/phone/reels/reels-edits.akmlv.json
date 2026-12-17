@@ -1,0 +1,419 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhBHT_KIAOF\/",
+      "expected_account": "edits.akmlv",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhBHT_KIAOF",
+        "url": "https:\/\/www.instagram.com\/reel\/DhBHT_KIAOF\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797475923602,
+          "verified_at_epoch_ms": 1797475925837,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "edits.akmlv",
+        "captured_at": "1797475920307",
+        "likes": {
+          "value": 3422,
+          "error": null
+        },
+        "comments": {
+          "value": 48,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 65885,
+          "error": null
+        },
+        "shares": {
+          "value": 474,
+          "error": null
+        },
+        "reposts": {
+          "value": 136,
+          "error": null
+        },
+        "saves": {
+          "value": 274,
+          "error": null
+        },
+        "date_posted": {
+          "value": "10 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "また見てね! 👀✨\n #オギーとコックローチたち #オギー #oggy",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "10 hours ago",
+          "observed_at": "2026-12-17T02:52:07.987Z",
+          "observed_at_epoch_ms": 1797475927987,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797475920307",
+      "updated_at": 1797475931973
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg_lx53I7Eo\/",
+      "expected_account": "edits.akmlv",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg_lx53I7Eo",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg_lx53I7Eo\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797475954988,
+          "verified_at_epoch_ms": 1797475957062,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "edits.akmlv",
+        "captured_at": "1797475952191",
+        "likes": {
+          "value": 341946,
+          "error": null
+        },
+        "comments": {
+          "value": 706,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 6025847,
+          "error": null
+        },
+        "shares": {
+          "value": 13863,
+          "error": null
+        },
+        "reposts": {
+          "value": 6391,
+          "error": null
+        },
+        "saves": {
+          "value": 13184,
+          "error": null
+        },
+        "date_posted": {
+          "value": "24 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あけましておめでとうございます！\n\n今年も幸せいっぱいの一年になりますように！#トムとジェリー展",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "24 hours ago",
+          "observed_at": "2026-12-17T02:52:38.991Z",
+          "observed_at_epoch_ms": 1797475958991,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797475952191",
+      "updated_at": 1797475961554
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg_lurMo95P\/",
+      "expected_account": "edits.akmlv",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg_lurMo95P",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg_lurMo95P\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797475982689,
+          "verified_at_epoch_ms": 1797475984919,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "edits.akmlv",
+        "captured_at": "1797475979890",
+        "likes": {
+          "value": 36021,
+          "error": null
+        },
+        "comments": {
+          "value": 76,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 375547,
+          "error": null
+        },
+        "shares": {
+          "value": 2147,
+          "error": null
+        },
+        "reposts": {
+          "value": 1783,
+          "error": null
+        },
+        "saves": {
+          "value": 5363,
+          "error": null
+        },
+        "date_posted": {
+          "value": "24 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "また見てね! 👀✨\n #オギーとコックローチたち #オギー #oggy",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "24 hours ago",
+          "observed_at": "2026-12-17T02:53:06.449Z",
+          "observed_at_epoch_ms": 1797475986449,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797475979890",
+      "updated_at": 1797475989812
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg7x_1yo2v4\/",
+      "expected_account": "edits.akmlv",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg7x_1yo2v4",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg7x_1yo2v4\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797476011386,
+          "verified_at_epoch_ms": 1797476013319,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "edits.akmlv",
+        "captured_at": "1797476008603",
+        "likes": {
+          "value": 147660,
+          "error": null
+        },
+        "comments": {
+          "value": 734,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1405320,
+          "error": null
+        },
+        "shares": {
+          "value": 6810,
+          "error": null
+        },
+        "reposts": {
+          "value": 8909,
+          "error": null
+        },
+        "saves": {
+          "value": 9105,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あけましておめでとうございます！\n\n今年も幸せいっぱいの一年になりますように！#トムとジェリー展",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T02:53:34.870Z",
+          "observed_at_epoch_ms": 1797476014871,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797476008603",
+      "updated_at": 1797476018247
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg7x1xVoYVT\/",
+      "expected_account": "edits.akmlv",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg7x1xVoYVT",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg7x1xVoYVT\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797476039006,
+          "verified_at_epoch_ms": 1797476041116,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "edits.akmlv",
+        "captured_at": "1797476036360",
+        "likes": {
+          "value": 3841,
+          "error": null
+        },
+        "comments": {
+          "value": 41,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 51665,
+          "error": null
+        },
+        "shares": {
+          "value": 322,
+          "error": null
+        },
+        "reposts": {
+          "value": 229,
+          "error": null
+        },
+        "saves": {
+          "value": 306,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします！今年も幸せいっぱいの一年になりますように🥺！\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T02:54:02.752Z",
+          "observed_at_epoch_ms": 1797476042752,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797476036360",
+      "updated_at": 1797476045297
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg7xySxoSlA\/",
+      "expected_account": "edits.akmlv",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg7xySxoSlA",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg7xySxoSlA\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797476067001,
+          "verified_at_epoch_ms": 1797476069176,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "edits.akmlv",
+        "captured_at": "1797476064137",
+        "likes": {
+          "value": 37027,
+          "error": null
+        },
+        "comments": {
+          "value": 1022,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 464091,
+          "error": null
+        },
+        "shares": {
+          "value": 4650,
+          "error": null
+        },
+        "reposts": {
+          "value": 2654,
+          "error": null
+        },
+        "saves": {
+          "value": 7802,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "あけましておめでとうございます！\n今年も幸せいっぱいの一年になりますように！#トムとジェリー展",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T02:54:30.926Z",
+          "observed_at_epoch_ms": 1797476070926,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797476064137",
+      "updated_at": 1797476073916
+    }
+  ]
+}

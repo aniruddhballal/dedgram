@@ -95,10 +95,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-17T05:25:19.764Z",
+      "imported_at": "2026-12-17T05:30:17.214Z",
       "captured_at": "2026-12-17T02:52:00.307Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-edits.akmlv.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -176,7 +176,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -272,10 +273,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-17T05:25:19.764Z",
+      "imported_at": "2026-12-17T05:30:17.214Z",
       "captured_at": "2026-12-17T02:52:32.191Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-edits.akmlv.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -353,7 +354,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -451,10 +453,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-17T05:25:19.764Z",
+      "imported_at": "2026-12-17T05:30:17.214Z",
       "captured_at": "2026-12-17T02:52:59.890Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-edits.akmlv.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -532,7 +534,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -628,10 +631,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-17T05:25:19.764Z",
+      "imported_at": "2026-12-17T05:30:17.214Z",
       "captured_at": "2026-12-17T02:53:28.603Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-edits.akmlv.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -709,7 +712,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -805,10 +809,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-17T05:25:19.764Z",
+      "imported_at": "2026-12-17T05:30:17.214Z",
       "captured_at": "2026-12-17T02:53:56.360Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-edits.akmlv.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -886,7 +890,8 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   },
   {
     "kind": "reel",
@@ -982,10 +987,10 @@
     },
     "metric_availability": {},
     "android_import": {
-      "imported_at": "2026-12-17T05:25:19.764Z",
+      "imported_at": "2026-12-17T05:30:17.214Z",
       "captured_at": "2026-12-17T02:54:24.137Z",
       "phone_status": "collected",
-      "source": "Documents/dedgram/reels.json",
+      "source": "Documents/dedgram/reels/reels-edits.akmlv.json",
       "capture_method": "android_queue"
     },
     "raw": {
@@ -1063,6 +1068,7 @@
       }
     },
     "missing": [],
-    "missing_reasons": {}
+    "missing_reasons": {},
+    "android_capture_complete": true
   }
 ]

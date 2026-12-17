@@ -1,6 +1,6 @@
 {
   "started_at": "2026-12-17T03:33:32.421Z",
-  "updated_at": "2026-12-17T05:25:19.764Z",
+  "updated_at": "2026-12-17T05:30:17.214Z",
   "status": "complete",
   "phase": "done",
   "scope": [
@@ -11,15 +11,26 @@
   "error": null,
   "progress": {
     "task": "android_import",
-    "label": "Import Android reel captures",
+    "label": "Imported saved phone observations",
     "completed": 30,
-    "total": 30,
-    "detail": "All saved reels complete or resolved",
-    "updated_at": "2026-12-17T05:25:19.764Z"
+    "total": null,
+    "detail": "Phone captures imported into the completed desktop grid",
+    "updated_at": "2026-12-17T05:30:17.214Z"
   },
   "android_import": {
-    "imported_at": "2026-12-17T05:25:19.764Z",
-    "source_batch": "data/imports/android/2026-12-17T05-25-19-764Z",
-    "updated_reels": 30
+    "imported_at": "2026-12-17T05:30:17.214Z",
+    "source": "Documents/dedgram",
+    "new_captures": 0,
+    "updated_captures": 30
+  },
+  "android_analysis": null,
+  "android_summary": {
+    "saved_reels": 30,
+    "full_data": 30,
+    "partial": 0,
+    "scan_complete": false,
+    "total_reels": null,
+    "native_status": null,
+    "native_checkpoint_count": null
   }
 }

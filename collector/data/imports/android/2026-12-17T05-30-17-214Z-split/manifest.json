@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "imported_at": "2026-12-17T05:30:17.214Z",
+  "source_layout": "android-split-v4",
+  "archive_mode": "changed-profile-delta",
+  "archived_source_files": [
+    "reels/reels-edits.akmlv.json",
+    "reels/reels-goteditz.json"
+  ],
+  "sha256": {
+    "reels/reels-edits.akmlv.json": "5cf2c77e809ad747a02d39fc23831e2828ea688eeecc15fb0b265c0abf72f699",
+    "reels/reels-goteditz.json": "c262333fea094cb8d74d41eeec7d2d88e5249a69f6d2dcb632ef14a552f78418"
+  },
+  "summary": {
+    "mode": "apply",
+    "source_profiles": 2,
+    "source_reels": 36,
+    "known_profiles_before": 515,
+    "known_profiles_after": 515,
+    "new_profiles": [],
+    "native_profile_captures": 0,
+    "new_reel_captures": 0,
+    "refreshed_reel_records": 36,
+    "changed_collector_profiles": [
+      "edits.akmlv",
+      "goteditz"
+    ],
+    "changed_profile_mirrors": 2,
+    "changed_reel_mirrors": 1,
+    "phone_full_data": 36,
+    "phone_partial": 0,
+    "verified_phone_scans": [],
+    "catalog_changed": false,
+    "index_changed": false
+  },
+  "profiles": [
+    {
+      "username": "edits.akmlv",
+      "saved_reels": 6,
+      "full_data": 6,
+      "partial": 0,
+      "scan_complete": false,
+      "total_reels": null,
+      "native_status": null,
+      "native_checkpoint_count": null,
+      "changed": true,
+      "new_captures": 0,
+      "refreshed_records": 6
+    },
+    {
+      "username": "goteditz",
+      "saved_reels": 30,
+      "full_data": 30,
+      "partial": 0,
+      "scan_complete": false,
+      "total_reels": null,
+      "native_status": null,
+      "native_checkpoint_count": null,
+      "changed": true,
+      "new_captures": 0,
+      "refreshed_records": 30
+    }
+  ]
+}

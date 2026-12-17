@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-12-17T03:33:32.421Z",
+  "updated_at": "2026-12-17T05:25:19.764Z",
+  "status": "complete",
+  "phase": "done",
+  "scope": [
+    "profile",
+    "reel_grid"
+  ],
+  "current_url": null,
+  "error": null,
+  "progress": {
+    "task": "android_import",
+    "label": "Import Android reel captures",
+    "completed": 30,
+    "total": 30,
+    "detail": "All saved reels complete or resolved",
+    "updated_at": "2026-12-17T05:25:19.764Z"
+  },
+  "android_import": {
+    "imported_at": "2026-12-17T05:25:19.764Z",
+    "source_batch": "data/imports/android/2026-12-17T05-25-19-764Z",
+    "updated_reels": 30
+  }
+}
