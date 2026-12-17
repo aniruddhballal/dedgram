@@ -1,0 +1,96 @@
+{
+  "records": [
+    {
+      "url": "https://www.instagram.com/reel/DhCO9G0NsCQ/",
+      "shortcode": "DhCO9G0NsCQ",
+      "kind": "reel",
+      "account": "xpxpxp_96",
+      "last_fetched_at": "2026-12-17T06:32:55.854Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "76",
+      "grid_views_issue": null,
+      "discovery_observed_at": "2026-12-17T06:33:02.741Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DhCNFoNNY2x/",
+      "shortcode": "DhCNFoNNY2x",
+      "kind": "reel",
+      "account": "xpxpxp_96",
+      "last_fetched_at": "2026-12-17T06:32:55.854Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "70",
+      "grid_views_issue": null,
+      "discovery_observed_at": "2026-12-17T06:33:02.741Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DhA6Rm1taw_/",
+      "shortcode": "DhA6Rm1taw_",
+      "kind": "reel",
+      "account": "xpxpxp_96",
+      "last_fetched_at": "2026-12-17T06:32:55.854Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "121",
+      "grid_views_issue": null,
+      "discovery_observed_at": "2026-12-17T06:33:02.741Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg_cxoqNuQZ/",
+      "shortcode": "Dg_cxoqNuQZ",
+      "kind": "reel",
+      "account": "xpxpxp_96",
+      "last_fetched_at": "2026-12-17T06:32:55.854Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "349",
+      "grid_views_issue": null,
+      "discovery_observed_at": "2026-12-17T06:33:02.741Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg-VamxN1pt/",
+      "shortcode": "Dg-VamxN1pt",
+      "kind": "reel",
+      "account": "xpxpxp_96",
+      "last_fetched_at": "2026-12-17T06:32:55.854Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "500",
+      "grid_views_issue": null,
+      "discovery_observed_at": "2026-12-17T06:33:02.741Z"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgSjmz7uF7p/",
+      "shortcode": "DgSjmz7uF7p",
+      "kind": "reel",
+      "account": "xpxpxp_96",
+      "last_fetched_at": "2026-12-17T06:32:55.854Z",
+      "fetch_status": "Discovered",
+      "status": "grid_only",
+      "grid_views_raw": "667K",
+      "grid_views_issue": null,
+      "likes_count": 74000,
+      "likes_source": "profile_grid",
+      "comments_count": 486,
+      "comments_source": "profile_grid",
+      "grid_engagement": {
+        "likes": {
+          "value": 74000,
+          "raw": "74K",
+          "approximate": true,
+          "source": "profile_grid",
+          "observed_at": "2026-12-17T06:32:58.457Z"
+        },
+        "comments": {
+          "value": 486,
+          "raw": "486",
+          "approximate": false,
+          "source": "profile_grid",
+          "observed_at": "2026-12-17T06:32:58.457Z"
+        }
+      },
+      "discovery_observed_at": "2026-12-17T06:33:02.741Z"
+    }
+  ]
+}
