@@ -1,0 +1,5 @@
+- remove the ui for the collector, clear up the collector scripts - npm run ui, npm run login, etc stuff - whatever is legacy and not being used at all right now
+
+- update readmes throughout - i might have added newer features or files within the collector folder and changed how the website shows some of the metrics, or some new features within the website folder and stuff - so yeah majorly for the website and the collector, the readme files need to be updated
+
+- flow updation in the main readme file? i think this is clsoely related to the point above; the default flow is quite different right now; phone captures are only for urgent profile saves, and reel captures; preferred method is to add new profiles to the bots.md; perform npm run batch on it, and then npm run batch-cover; this finishes collector work, and then npm run sync. this finishes data work. and then go to website folder and run npm run sync there, and then deduplicate-cover and then build and serve and test and then commit and push.
