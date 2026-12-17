@@ -5,15 +5,13 @@
       "shortcode": "DhA0SciI89x",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:34:37.024Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "8.9M",
       "grid_views_issue": null,
-      "likes_count": 529000,
-      "likes_source": "profile_grid",
-      "comments_count": 2183,
-      "comments_source": "profile_grid",
+      "likes_count": 530377,
+      "comments_count": 2190,
       "grid_engagement": {
         "likes": {
           "value": 529000,
@@ -30,22 +28,109 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Adults learning how things work by copying from others😭😂 No idea how it works\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "13 hours ago",
+        "observed_at": "2026-12-17T03:34:42.482Z",
+        "observed_at_epoch_ms": 1797478482483,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DhA0SciI89x",
+          "url": "https://www.instagram.com/reel/DhA0SciI89x/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478478738,
+            "verified_at_epoch_ms": 1797478480982,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478477024",
+          "likes": {
+            "value": 530377,
+            "error": null
+          },
+          "comments": {
+            "value": 2190,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 8916199,
+            "error": null
+          },
+          "shares": {
+            "value": 82069,
+            "error": null
+          },
+          "reposts": {
+            "value": 9049,
+            "error": null
+          },
+          "saves": {
+            "value": 20542,
+            "error": null
+          },
+          "date_posted": {
+            "value": "13 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Adults learning how things work by copying from others😭😂 No idea how it works\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "13 hours ago",
+            "observed_at": "2026-12-17T03:34:42.482Z",
+            "observed_at_epoch_ms": 1797478482483,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nAdults learning how things work by copying from others😭😂 No idea how it works\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n13 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 8916199,
+      "reposts_count": 9049,
+      "shares_count": 82069,
+      "saves_count": 20542
     },
     {
       "url": "https://www.instagram.com/reel/Dg79eHggLqI/",
       "shortcode": "Dg79eHggLqI",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:35:07.620Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "7.5M",
       "grid_views_issue": null,
-      "likes_count": 545000,
-      "likes_source": "profile_grid",
+      "likes_count": 545924,
       "comments_count": 4725,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 545000,
@@ -62,22 +147,119 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "That look 🥶😂\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:35:12.522Z",
+        "observed_at_epoch_ms": 1797478512522,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg79eHggLqI",
+          "url": "https://www.instagram.com/reel/Dg79eHggLqI/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478509182,
+            "verified_at_epoch_ms": 1797478511222,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797478507637,
+              "confirmed_at": 1797478513185,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "goteditz",
+          "captured_at": "1797478507620",
+          "likes": {
+            "value": 545924,
+            "error": null
+          },
+          "comments": {
+            "value": 4725,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 7591309,
+            "error": null
+          },
+          "shares": {
+            "value": 175220,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 40988,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "That look 🥶😂\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:35:12.522Z",
+            "observed_at_epoch_ms": 1797478512522,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nThat look 🥶😂\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 7591309,
+      "shares_count": 175220,
+      "saves_count": 40988
     },
     {
       "url": "https://www.instagram.com/reel/Dg7z6skIong/",
       "shortcode": "Dg7z6skIong",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:35:37.938Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "6.1M",
       "grid_views_issue": null,
-      "likes_count": 242000,
-      "likes_source": "profile_grid",
+      "likes_count": 242012,
       "comments_count": 1336,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 242000,
@@ -94,20 +276,118 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "A skier accidentally found under the snow🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:35:42.828Z",
+        "observed_at_epoch_ms": 1797478542828,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg7z6skIong",
+          "url": "https://www.instagram.com/reel/Dg7z6skIong/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478539457,
+            "verified_at_epoch_ms": 1797478541536,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797478537952,
+              "confirmed_at": 1797478543537,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "goteditz",
+          "captured_at": "1797478537938",
+          "likes": {
+            "value": 242012,
+            "error": null
+          },
+          "comments": {
+            "value": 1336,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 6132835,
+            "error": null
+          },
+          "shares": {
+            "value": 21823,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 9200,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "A skier accidentally found under the snow🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:35:42.828Z",
+            "observed_at_epoch_ms": 1797478542828,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nA skier accidentally found under the snow🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 6132835,
+      "shares_count": 21823,
+      "saves_count": 9200
     },
     {
       "url": "https://www.instagram.com/reel/DhCAuk-RWNu/",
       "shortcode": "DhCAuk-RWNu",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:36:05.740Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
       "grid_views_raw": "3,695",
       "grid_views_issue": null,
       "likes_count": 14,
-      "likes_source": "profile_grid",
       "comments_count": 0,
       "comments_source": "profile_grid",
       "grid_engagement": {
@@ -126,22 +406,138 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Celebrating winter😭\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 hours ago",
+        "observed_at": "2026-12-17T03:36:10.751Z",
+        "observed_at_epoch_ms": 1797478570751,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DhCAuk-RWNu",
+          "url": "https://www.instagram.com/reel/DhCAuk-RWNu/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478567424,
+            "verified_at_epoch_ms": 1797478569502,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "comments": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797478565758,
+              "confirmed_at": 1797478571365,
+              "control_evidence": "visible_comment_control_without_count_before_repost",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            },
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797478565758,
+              "confirmed_at": 1797478571365,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            },
+            "shares": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797478565758,
+              "confirmed_at": 1797478571365,
+              "control_evidence": "visible_share_control_without_count_before_save",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "goteditz",
+          "captured_at": "1797478565740",
+          "likes": {
+            "value": 14,
+            "error": null
+          },
+          "comments": {
+            "value": null,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 3739,
+            "error": null
+          },
+          "shares": {
+            "value": null,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 4,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Celebrating winter😭\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 hours ago",
+            "observed_at": "2026-12-17T03:36:10.751Z",
+            "observed_at_epoch_ms": 1797478570751,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nCelebrating winter😭\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 3739,
+      "saves_count": 4
     },
     {
       "url": "https://www.instagram.com/reel/DhB_clPRoGq/",
       "shortcode": "DhB_clPRoGq",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:36:32.624Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "5,091",
       "grid_views_issue": null,
-      "likes_count": 98,
-      "likes_source": "profile_grid",
+      "likes_count": 99,
       "comments_count": 3,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 98,
@@ -158,22 +554,119 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Anyone know sign language? I gotta know what this chimp saying 😭\n\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 hours ago",
+        "observed_at": "2026-12-17T03:36:37.691Z",
+        "observed_at_epoch_ms": 1797478597691,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DhB_clPRoGq",
+          "url": "https://www.instagram.com/reel/DhB_clPRoGq/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478594276,
+            "verified_at_epoch_ms": 1797478596378,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "shares": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797478592640,
+              "confirmed_at": 1797478598287,
+              "control_evidence": "visible_share_control_without_count_before_save",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "goteditz",
+          "captured_at": "1797478592624",
+          "likes": {
+            "value": 99,
+            "error": null
+          },
+          "comments": {
+            "value": 3,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 5239,
+            "error": null
+          },
+          "shares": {
+            "value": null,
+            "error": null
+          },
+          "reposts": {
+            "value": 7,
+            "error": null
+          },
+          "saves": {
+            "value": 22,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Anyone know sign language? I gotta know what this chimp saying 😭\n\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 hours ago",
+            "observed_at": "2026-12-17T03:36:37.691Z",
+            "observed_at_epoch_ms": 1797478597691,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nAnyone know sign language? I gotta know what this chimp saying 😭\n\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 5239,
+      "reposts_count": 7,
+      "saves_count": 22
     },
     {
       "url": "https://www.instagram.com/reel/DhA7FhNojpe/",
       "shortcode": "DhA7FhNojpe",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:37:00.328Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "5,158",
       "grid_views_issue": null,
       "likes_count": 191,
-      "likes_source": "profile_grid",
       "comments_count": 2,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 191,
@@ -190,22 +683,109 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "🥶Toji Fushiguro\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "12 hours ago",
+        "observed_at": "2026-12-17T03:37:05.198Z",
+        "observed_at_epoch_ms": 1797478625198,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DhA7FhNojpe",
+          "url": "https://www.instagram.com/reel/DhA7FhNojpe/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478621983,
+            "verified_at_epoch_ms": 1797478623920,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478620328",
+          "likes": {
+            "value": 191,
+            "error": null
+          },
+          "comments": {
+            "value": 2,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 5179,
+            "error": null
+          },
+          "shares": {
+            "value": 14,
+            "error": null
+          },
+          "reposts": {
+            "value": 18,
+            "error": null
+          },
+          "saves": {
+            "value": 70,
+            "error": null
+          },
+          "date_posted": {
+            "value": "12 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "🥶Toji Fushiguro\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "12 hours ago",
+            "observed_at": "2026-12-17T03:37:05.198Z",
+            "observed_at_epoch_ms": 1797478625198,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\n🥶Toji Fushiguro\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n12 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 5179,
+      "reposts_count": 18,
+      "shares_count": 14,
+      "saves_count": 70
     },
     {
       "url": "https://www.instagram.com/reel/DhA4lFUIihI/",
       "shortcode": "DhA4lFUIihI",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:37:28.746Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "18.8K",
       "grid_views_issue": null,
-      "likes_count": 1438,
-      "likes_source": "profile_grid",
+      "likes_count": 1443,
       "comments_count": 5,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 1438,
@@ -222,22 +802,109 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "🥶The honored one 🔥 Satorh Gojo\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "12 hours ago",
+        "observed_at": "2026-12-17T03:37:33.791Z",
+        "observed_at_epoch_ms": 1797478653791,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DhA4lFUIihI",
+          "url": "https://www.instagram.com/reel/DhA4lFUIihI/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478650435,
+            "verified_at_epoch_ms": 1797478652466,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478648746",
+          "likes": {
+            "value": 1443,
+            "error": null
+          },
+          "comments": {
+            "value": 5,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 18929,
+            "error": null
+          },
+          "shares": {
+            "value": 65,
+            "error": null
+          },
+          "reposts": {
+            "value": 69,
+            "error": null
+          },
+          "saves": {
+            "value": 257,
+            "error": null
+          },
+          "date_posted": {
+            "value": "12 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "🥶The honored one 🔥 Satorh Gojo\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "12 hours ago",
+            "observed_at": "2026-12-17T03:37:33.791Z",
+            "observed_at_epoch_ms": 1797478653791,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\n🥶The honored one 🔥 Satorh Gojo\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n12 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 18929,
+      "reposts_count": 69,
+      "shares_count": 65,
+      "saves_count": 257
     },
     {
       "url": "https://www.instagram.com/reel/DhA3I-QonrB/",
       "shortcode": "DhA3I-QonrB",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:37:57.549Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "10.5K",
       "grid_views_issue": null,
-      "likes_count": 1073,
-      "likes_source": "profile_grid",
+      "likes_count": 1075,
       "comments_count": 3,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 1073,
@@ -254,22 +921,109 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Satoru Gojo 🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "13 hours ago",
+        "observed_at": "2026-12-17T03:38:02.622Z",
+        "observed_at_epoch_ms": 1797478682622,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "DhA3I-QonrB",
+          "url": "https://www.instagram.com/reel/DhA3I-QonrB/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478679251,
+            "verified_at_epoch_ms": 1797478681303,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478677549",
+          "likes": {
+            "value": 1075,
+            "error": null
+          },
+          "comments": {
+            "value": 3,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 10554,
+            "error": null
+          },
+          "shares": {
+            "value": 113,
+            "error": null
+          },
+          "reposts": {
+            "value": 122,
+            "error": null
+          },
+          "saves": {
+            "value": 277,
+            "error": null
+          },
+          "date_posted": {
+            "value": "13 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Satoru Gojo 🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "13 hours ago",
+            "observed_at": "2026-12-17T03:38:02.622Z",
+            "observed_at_epoch_ms": 1797478682622,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nSatoru Gojo 🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n13 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 10554,
+      "reposts_count": 122,
+      "shares_count": 113,
+      "saves_count": 277
     },
     {
       "url": "https://www.instagram.com/reel/Dg_u3wwoond/",
       "shortcode": "Dg_u3wwoond",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:38:26.508Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "10.5K",
       "grid_views_issue": null,
       "likes_count": 719,
-      "likes_source": "profile_grid",
       "comments_count": 3,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 719,
@@ -286,22 +1040,109 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "🔥Youimon 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "23 hours ago",
+        "observed_at": "2026-12-17T03:38:31.419Z",
+        "observed_at_epoch_ms": 1797478711419,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg_u3wwoond",
+          "url": "https://www.instagram.com/reel/Dg_u3wwoond/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478708141,
+            "verified_at_epoch_ms": 1797478710155,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478706508",
+          "likes": {
+            "value": 719,
+            "error": null
+          },
+          "comments": {
+            "value": 3,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 10660,
+            "error": null
+          },
+          "shares": {
+            "value": 43,
+            "error": null
+          },
+          "reposts": {
+            "value": 30,
+            "error": null
+          },
+          "saves": {
+            "value": 153,
+            "error": null
+          },
+          "date_posted": {
+            "value": "23 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "🔥Youimon 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "23 hours ago",
+            "observed_at": "2026-12-17T03:38:31.419Z",
+            "observed_at_epoch_ms": 1797478711419,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\n🔥Youimon 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n23 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 10660,
+      "reposts_count": 30,
+      "shares_count": 43,
+      "saves_count": 153
     },
     {
       "url": "https://www.instagram.com/reel/Dg_tDfSI44k/",
       "shortcode": "Dg_tDfSI44k",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:38:53.224Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "20.3K",
       "grid_views_issue": null,
       "likes_count": 1401,
-      "likes_source": "profile_grid",
       "comments_count": 22,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 1401,
@@ -318,22 +1159,109 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Satoru gojo🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "24 hours ago",
+        "observed_at": "2026-12-17T03:38:58.243Z",
+        "observed_at_epoch_ms": 1797478738244,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg_tDfSI44k",
+          "url": "https://www.instagram.com/reel/Dg_tDfSI44k/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478734855,
+            "verified_at_epoch_ms": 1797478736920,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478733224",
+          "likes": {
+            "value": 1401,
+            "error": null
+          },
+          "comments": {
+            "value": 22,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 20384,
+            "error": null
+          },
+          "shares": {
+            "value": 209,
+            "error": null
+          },
+          "reposts": {
+            "value": 74,
+            "error": null
+          },
+          "saves": {
+            "value": 263,
+            "error": null
+          },
+          "date_posted": {
+            "value": "24 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Satoru gojo🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "24 hours ago",
+            "observed_at": "2026-12-17T03:38:58.243Z",
+            "observed_at_epoch_ms": 1797478738244,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nSatoru gojo🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n24 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 20384,
+      "reposts_count": 74,
+      "shares_count": 209,
+      "saves_count": 263
     },
     {
       "url": "https://www.instagram.com/reel/Dg_sXVxIaoK/",
       "shortcode": "Dg_sXVxIaoK",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:39:21.440Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "1.8M",
       "grid_views_issue": null,
-      "likes_count": 90000,
-      "likes_source": "profile_grid",
-      "comments_count": 303,
-      "comments_source": "profile_grid",
+      "likes_count": 90313,
+      "comments_count": 305,
       "grid_engagement": {
         "likes": {
           "value": 90000,
@@ -350,22 +1278,109 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Man cooked her 😭\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "24 hours ago",
+        "observed_at": "2026-12-17T03:39:26.554Z",
+        "observed_at_epoch_ms": 1797478766554,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg_sXVxIaoK",
+          "url": "https://www.instagram.com/reel/Dg_sXVxIaoK/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478763119,
+            "verified_at_epoch_ms": 1797478765216,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478761440",
+          "likes": {
+            "value": 90313,
+            "error": null
+          },
+          "comments": {
+            "value": 305,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 1822314,
+            "error": null
+          },
+          "shares": {
+            "value": 14917,
+            "error": null
+          },
+          "reposts": {
+            "value": 1148,
+            "error": null
+          },
+          "saves": {
+            "value": 4319,
+            "error": null
+          },
+          "date_posted": {
+            "value": "24 hours ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Man cooked her 😭\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "24 hours ago",
+            "observed_at": "2026-12-17T03:39:26.554Z",
+            "observed_at_epoch_ms": 1797478766554,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nMan cooked her 😭\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n24 hours ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 1822314,
+      "reposts_count": 1148,
+      "shares_count": 14917,
+      "saves_count": 4319
     },
     {
       "url": "https://www.instagram.com/reel/Dg-h9B5gFn0/",
       "shortcode": "Dg-h9B5gFn0",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:39:50.610Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "15K",
       "grid_views_issue": null,
       "likes_count": 120,
-      "likes_source": "profile_grid",
       "comments_count": 1,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 120,
@@ -382,22 +1397,109 @@
           "observed_at": "2026-12-17T03:33:38.446Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Cartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "1 day ago",
+        "observed_at": "2026-12-17T03:39:55.842Z",
+        "observed_at_epoch_ms": 1797478795842,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg-h9B5gFn0",
+          "url": "https://www.instagram.com/reel/Dg-h9B5gFn0/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478792327,
+            "verified_at_epoch_ms": 1797478794620,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478790610",
+          "likes": {
+            "value": 120,
+            "error": null
+          },
+          "comments": {
+            "value": 1,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 15109,
+            "error": null
+          },
+          "shares": {
+            "value": 37,
+            "error": null
+          },
+          "reposts": {
+            "value": 3,
+            "error": null
+          },
+          "saves": {
+            "value": 21,
+            "error": null
+          },
+          "date_posted": {
+            "value": "1 day ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Cartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "1 day ago",
+            "observed_at": "2026-12-17T03:39:55.842Z",
+            "observed_at_epoch_ms": 1797478795842,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n1 day ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 15109,
+      "reposts_count": 3,
+      "shares_count": 37,
+      "saves_count": 21
     },
     {
       "url": "https://www.instagram.com/reel/Dg-hVMpAC7V/",
       "shortcode": "Dg-hVMpAC7V",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:40:18.152Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "1.4M",
       "grid_views_issue": null,
-      "likes_count": 143000,
-      "likes_source": "profile_grid",
+      "likes_count": 143680,
       "comments_count": 366,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 143000,
@@ -414,22 +1516,109 @@
           "observed_at": "2026-12-17T03:33:39.334Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Bro really did tge impossible 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "1 day ago",
+        "observed_at": "2026-12-17T03:40:23.052Z",
+        "observed_at_epoch_ms": 1797478823052,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg-hVMpAC7V",
+          "url": "https://www.instagram.com/reel/Dg-hVMpAC7V/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478819753,
+            "verified_at_epoch_ms": 1797478821722,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478818152",
+          "likes": {
+            "value": 143680,
+            "error": null
+          },
+          "comments": {
+            "value": 366,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 1480379,
+            "error": null
+          },
+          "shares": {
+            "value": 12360,
+            "error": null
+          },
+          "reposts": {
+            "value": 3818,
+            "error": null
+          },
+          "saves": {
+            "value": 3706,
+            "error": null
+          },
+          "date_posted": {
+            "value": "1 day ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Bro really did tge impossible 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "1 day ago",
+            "observed_at": "2026-12-17T03:40:23.052Z",
+            "observed_at_epoch_ms": 1797478823052,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nBro really did tge impossible 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n1 day ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 1480379,
+      "reposts_count": 3818,
+      "shares_count": 12360,
+      "saves_count": 3706
     },
     {
       "url": "https://www.instagram.com/reel/Dg-fFqLAAJm/",
       "shortcode": "Dg-fFqLAAJm",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:40:45.781Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "28.9K",
       "grid_views_issue": null,
-      "likes_count": 2460,
-      "likes_source": "profile_grid",
+      "likes_count": 2461,
       "comments_count": 16,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 2460,
@@ -446,20 +1635,108 @@
           "observed_at": "2026-12-17T03:33:39.334Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Kai cenat with all the avengers🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "1 day ago",
+        "observed_at": "2026-12-17T03:40:50.727Z",
+        "observed_at_epoch_ms": 1797478850728,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg-fFqLAAJm",
+          "url": "https://www.instagram.com/reel/Dg-fFqLAAJm/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478847343,
+            "verified_at_epoch_ms": 1797478849340,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478845781",
+          "likes": {
+            "value": 2461,
+            "error": null
+          },
+          "comments": {
+            "value": 16,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 28955,
+            "error": null
+          },
+          "shares": {
+            "value": 215,
+            "error": null
+          },
+          "reposts": {
+            "value": 69,
+            "error": null
+          },
+          "saves": {
+            "value": 186,
+            "error": null
+          },
+          "date_posted": {
+            "value": "1 day ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Kai cenat with all the avengers🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "1 day ago",
+            "observed_at": "2026-12-17T03:40:50.727Z",
+            "observed_at_epoch_ms": 1797478850728,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nKai cenat with all the avengers🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n1 day ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 28955,
+      "reposts_count": 69,
+      "shares_count": 215,
+      "saves_count": 186
     },
     {
       "url": "https://www.instagram.com/reel/Dg-dpdEgnZF/",
       "shortcode": "Dg-dpdEgnZF",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:41:14.612Z",
+      "fetch_status": "Collected",
+      "status": "metrics_unavailable",
       "grid_views_raw": "5,004",
       "grid_views_issue": null,
       "likes_count": 90,
-      "likes_source": "profile_grid",
       "comments_count": 0,
       "comments_source": "profile_grid",
       "grid_engagement": {
@@ -478,22 +1755,129 @@
           "observed_at": "2026-12-17T03:33:39.334Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "This stream🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "1 day ago",
+        "observed_at": "2026-12-17T03:41:19.420Z",
+        "observed_at_epoch_ms": 1797478879421,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg-dpdEgnZF",
+          "url": "https://www.instagram.com/reel/Dg-dpdEgnZF/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478876251,
+            "verified_at_epoch_ms": 1797478878279,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": {
+            "comments": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797478874652,
+              "confirmed_at": 1797478880102,
+              "control_evidence": "visible_comment_control_without_count_before_repost",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            },
+            "reposts": {
+              "status": "not_exposed",
+              "source": "verified_reel_controls",
+              "samples": 2,
+              "details_capture_verified": true,
+              "first_observed_at": 1797478874652,
+              "confirmed_at": 1797478880102,
+              "control_evidence": "visible_repost_control_without_count_before_share",
+              "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+            }
+          },
+          "account": "goteditz",
+          "captured_at": "1797478874612",
+          "likes": {
+            "value": 90,
+            "error": null
+          },
+          "comments": {
+            "value": null,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 5011,
+            "error": null
+          },
+          "shares": {
+            "value": 2,
+            "error": null
+          },
+          "reposts": {
+            "value": null,
+            "error": null
+          },
+          "saves": {
+            "value": 8,
+            "error": null
+          },
+          "date_posted": {
+            "value": "1 day ago",
+            "error": null
+          },
+          "caption": {
+            "value": "This stream🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "1 day ago",
+            "observed_at": "2026-12-17T03:41:19.420Z",
+            "observed_at_epoch_ms": 1797478879421,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nThis stream🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n1 day ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 5011,
+      "shares_count": 2,
+      "saves_count": 8
     },
     {
       "url": "https://www.instagram.com/reel/Dg8m7YXROxh/",
       "shortcode": "Dg8m7YXROxh",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:41:43.406Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "3.1M",
       "grid_views_issue": null,
-      "likes_count": 215000,
-      "likes_source": "profile_grid",
+      "likes_count": 215438,
       "comments_count": 973,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 215000,
@@ -510,22 +1894,109 @@
           "observed_at": "2026-12-17T03:33:40.213Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Bruh 😭 Jason Got Caught \nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:41:48.382Z",
+        "observed_at_epoch_ms": 1797478908383,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8m7YXROxh",
+          "url": "https://www.instagram.com/reel/Dg8m7YXROxh/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478904998,
+            "verified_at_epoch_ms": 1797478906980,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478903406",
+          "likes": {
+            "value": 215438,
+            "error": null
+          },
+          "comments": {
+            "value": 973,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 3182627,
+            "error": null
+          },
+          "shares": {
+            "value": 156155,
+            "error": null
+          },
+          "reposts": {
+            "value": 4975,
+            "error": null
+          },
+          "saves": {
+            "value": 18416,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Bruh 😭 Jason Got Caught \nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:41:48.382Z",
+            "observed_at_epoch_ms": 1797478908383,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nBruh 😭 Jason Got Caught \nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 3182627,
+      "reposts_count": 4975,
+      "shares_count": 156155,
+      "saves_count": 18416
     },
     {
       "url": "https://www.instagram.com/reel/Dg8mcHER33d/",
       "shortcode": "Dg8mcHER33d",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:42:09.934Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "1.7M",
       "grid_views_issue": null,
-      "likes_count": 166000,
-      "likes_source": "profile_grid",
+      "likes_count": 166324,
       "comments_count": 2202,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 166000,
@@ -542,22 +2013,109 @@
           "observed_at": "2026-12-17T03:33:40.213Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Generational characters 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:42:14.814Z",
+        "observed_at_epoch_ms": 1797478934814,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8mcHER33d",
+          "url": "https://www.instagram.com/reel/Dg8mcHER33d/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478931485,
+            "verified_at_epoch_ms": 1797478933482,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478929934",
+          "likes": {
+            "value": 166324,
+            "error": null
+          },
+          "comments": {
+            "value": 2202,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 1764852,
+            "error": null
+          },
+          "shares": {
+            "value": 20087,
+            "error": null
+          },
+          "reposts": {
+            "value": 6998,
+            "error": null
+          },
+          "saves": {
+            "value": 25498,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Generational characters 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:42:14.814Z",
+            "observed_at_epoch_ms": 1797478934814,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nGenerational characters 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 1764852,
+      "reposts_count": 6998,
+      "shares_count": 20087,
+      "saves_count": 25498
     },
     {
       "url": "https://www.instagram.com/reel/Dg8lpaQRuIo/",
       "shortcode": "Dg8lpaQRuIo",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:42:36.893Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "219K",
       "grid_views_issue": null,
-      "likes_count": 21400,
-      "likes_source": "profile_grid",
+      "likes_count": 21435,
       "comments_count": 628,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 21400,
@@ -574,22 +2132,109 @@
           "observed_at": "2026-12-17T03:33:40.213Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Untouchable | Satoru Gojo🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:42:42.259Z",
+        "observed_at_epoch_ms": 1797478962259,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8lpaQRuIo",
+          "url": "https://www.instagram.com/reel/Dg8lpaQRuIo/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478958501,
+            "verified_at_epoch_ms": 1797478960937,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478956893",
+          "likes": {
+            "value": 21435,
+            "error": null
+          },
+          "comments": {
+            "value": 628,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 220022,
+            "error": null
+          },
+          "shares": {
+            "value": 3154,
+            "error": null
+          },
+          "reposts": {
+            "value": 1067,
+            "error": null
+          },
+          "saves": {
+            "value": 4541,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Untouchable | Satoru Gojo🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:42:42.259Z",
+            "observed_at_epoch_ms": 1797478962259,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nUntouchable | Satoru Gojo🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 220022,
+      "reposts_count": 1067,
+      "shares_count": 3154,
+      "saves_count": 4541
     },
     {
       "url": "https://www.instagram.com/reel/Dg8k4WYRVIJ/",
       "shortcode": "Dg8k4WYRVIJ",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:43:03.813Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "7,025",
       "grid_views_issue": null,
       "likes_count": 124,
-      "likes_source": "profile_grid",
       "comments_count": 1,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 124,
@@ -606,22 +2251,109 @@
           "observed_at": "2026-12-17T03:33:41.088Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Chris Hemsworth is the goat man 😭❤️\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:43:08.543Z",
+        "observed_at_epoch_ms": 1797478988543,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8k4WYRVIJ",
+          "url": "https://www.instagram.com/reel/Dg8k4WYRVIJ/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797478985448,
+            "verified_at_epoch_ms": 1797478987384,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797478983813",
+          "likes": {
+            "value": 124,
+            "error": null
+          },
+          "comments": {
+            "value": 1,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 7035,
+            "error": null
+          },
+          "shares": {
+            "value": 6,
+            "error": null
+          },
+          "reposts": {
+            "value": 6,
+            "error": null
+          },
+          "saves": {
+            "value": 11,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Chris Hemsworth is the goat man 😭❤️\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:43:08.543Z",
+            "observed_at_epoch_ms": 1797478988543,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nChris Hemsworth is the goat man 😭❤️\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 7035,
+      "reposts_count": 6,
+      "shares_count": 6,
+      "saves_count": 11
     },
     {
       "url": "https://www.instagram.com/reel/Dg8kqkrR_xC/",
       "shortcode": "Dg8kqkrR_xC",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:43:31.803Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "71.4K",
       "grid_views_issue": null,
       "likes_count": 6051,
-      "likes_source": "profile_grid",
       "comments_count": 30,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 6051,
@@ -638,22 +2370,109 @@
           "observed_at": "2026-12-17T03:33:41.088Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Kai made it in life🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:43:37.111Z",
+        "observed_at_epoch_ms": 1797479017111,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8kqkrR_xC",
+          "url": "https://www.instagram.com/reel/Dg8kqkrR_xC/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797479013443,
+            "verified_at_epoch_ms": 1797479015672,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797479011803",
+          "likes": {
+            "value": 6051,
+            "error": null
+          },
+          "comments": {
+            "value": 30,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 71498,
+            "error": null
+          },
+          "shares": {
+            "value": 310,
+            "error": null
+          },
+          "reposts": {
+            "value": 222,
+            "error": null
+          },
+          "saves": {
+            "value": 222,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Kai made it in life🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:43:37.111Z",
+            "observed_at_epoch_ms": 1797479017111,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nKai made it in life🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 71498,
+      "reposts_count": 222,
+      "shares_count": 310,
+      "saves_count": 222
     },
     {
       "url": "https://www.instagram.com/reel/Dg8eRAVxCk4/",
       "shortcode": "Dg8eRAVxCk4",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:43:59.675Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "20.2K",
       "grid_views_issue": null,
       "likes_count": 1343,
-      "likes_source": "profile_grid",
       "comments_count": 6,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 1343,
@@ -670,22 +2489,109 @@
           "observed_at": "2026-12-17T03:33:41.088Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Grandpa still got the moves 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:44:04.548Z",
+        "observed_at_epoch_ms": 1797479044549,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8eRAVxCk4",
+          "url": "https://www.instagram.com/reel/Dg8eRAVxCk4/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797479041245,
+            "verified_at_epoch_ms": 1797479043258,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797479039675",
+          "likes": {
+            "value": 1343,
+            "error": null
+          },
+          "comments": {
+            "value": 6,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 20213,
+            "error": null
+          },
+          "shares": {
+            "value": 151,
+            "error": null
+          },
+          "reposts": {
+            "value": 39,
+            "error": null
+          },
+          "saves": {
+            "value": 86,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Grandpa still got the moves 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:44:04.548Z",
+            "observed_at_epoch_ms": 1797479044549,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nGrandpa still got the moves 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 20213,
+      "reposts_count": 39,
+      "shares_count": 151,
+      "saves_count": 86
     },
     {
       "url": "https://www.instagram.com/reel/Dg8c_xNAK4A/",
       "shortcode": "Dg8c_xNAK4A",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:44:26.348Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "16.9K",
       "grid_views_issue": null,
       "likes_count": 848,
-      "likes_source": "profile_grid",
       "comments_count": 6,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 848,
@@ -702,22 +2608,109 @@
           "observed_at": "2026-12-17T03:33:41.979Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Kai Cenat really got all AVENGERS on his stream together 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:44:31.077Z",
+        "observed_at_epoch_ms": 1797479071078,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8c_xNAK4A",
+          "url": "https://www.instagram.com/reel/Dg8c_xNAK4A/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797479067860,
+            "verified_at_epoch_ms": 1797479069863,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797479066348",
+          "likes": {
+            "value": 848,
+            "error": null
+          },
+          "comments": {
+            "value": 6,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 16984,
+            "error": null
+          },
+          "shares": {
+            "value": 75,
+            "error": null
+          },
+          "reposts": {
+            "value": 34,
+            "error": null
+          },
+          "saves": {
+            "value": 81,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Kai Cenat really got all AVENGERS on his stream together 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:44:31.077Z",
+            "observed_at_epoch_ms": 1797479071078,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nKai Cenat really got all AVENGERS on his stream together 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 16984,
+      "reposts_count": 34,
+      "shares_count": 75,
+      "saves_count": 81
     },
     {
       "url": "https://www.instagram.com/reel/Dg8Y44XgWKa/",
       "shortcode": "Dg8Y44XgWKa",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:44:52.358Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "41.3K",
       "grid_views_issue": null,
-      "likes_count": 3350,
-      "likes_source": "profile_grid",
+      "likes_count": 3351,
       "comments_count": 13,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 3350,
@@ -734,22 +2727,109 @@
           "observed_at": "2026-12-17T03:33:41.979Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "The best live stream AOT🥶🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:44:58.084Z",
+        "observed_at_epoch_ms": 1797479098084,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8Y44XgWKa",
+          "url": "https://www.instagram.com/reel/Dg8Y44XgWKa/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797479093953,
+            "verified_at_epoch_ms": 1797479096799,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797479092358",
+          "likes": {
+            "value": 3351,
+            "error": null
+          },
+          "comments": {
+            "value": 13,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 41331,
+            "error": null
+          },
+          "shares": {
+            "value": 216,
+            "error": null
+          },
+          "reposts": {
+            "value": 207,
+            "error": null
+          },
+          "saves": {
+            "value": 219,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "The best live stream AOT🥶🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:44:58.084Z",
+            "observed_at_epoch_ms": 1797479098084,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nThe best live stream AOT🥶🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 41331,
+      "reposts_count": 207,
+      "shares_count": 216,
+      "saves_count": 219
     },
     {
       "url": "https://www.instagram.com/reel/Dg8WEbAgX9u/",
       "shortcode": "Dg8WEbAgX9u",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:45:21.418Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "261K",
       "grid_views_issue": null,
-      "likes_count": 27700,
-      "likes_source": "profile_grid",
+      "likes_count": 27745,
       "comments_count": 50,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 27700,
@@ -766,22 +2846,109 @@
           "observed_at": "2026-12-17T03:33:41.979Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Kai Cenat just dropped the best collab itw🥶 Avengers Doomsday🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:45:26.239Z",
+        "observed_at_epoch_ms": 1797479126239,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8WEbAgX9u",
+          "url": "https://www.instagram.com/reel/Dg8WEbAgX9u/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797479122950,
+            "verified_at_epoch_ms": 1797479124914,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797479121418",
+          "likes": {
+            "value": 27745,
+            "error": null
+          },
+          "comments": {
+            "value": 50,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 261865,
+            "error": null
+          },
+          "shares": {
+            "value": 2624,
+            "error": null
+          },
+          "reposts": {
+            "value": 972,
+            "error": null
+          },
+          "saves": {
+            "value": 1425,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Kai Cenat just dropped the best collab itw🥶 Avengers Doomsday🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:45:26.239Z",
+            "observed_at_epoch_ms": 1797479126239,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nKai Cenat just dropped the best collab itw🥶 Avengers Doomsday🔥\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 261865,
+      "reposts_count": 972,
+      "shares_count": 2624,
+      "saves_count": 1425
     },
     {
       "url": "https://www.instagram.com/reel/Dg8S2jNAY15/",
       "shortcode": "Dg8S2jNAY15",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:45:47.954Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "240K",
       "grid_views_issue": null,
-      "likes_count": 21500,
-      "likes_source": "profile_grid",
+      "likes_count": 21534,
       "comments_count": 113,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 21500,
@@ -798,22 +2965,109 @@
           "observed_at": "2026-12-17T03:33:42.873Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Anthony Edward's entry to Kai Cenat's stream 🥶AURA\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:45:52.691Z",
+        "observed_at_epoch_ms": 1797479152691,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8S2jNAY15",
+          "url": "https://www.instagram.com/reel/Dg8S2jNAY15/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797479149528,
+            "verified_at_epoch_ms": 1797479151462,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797479147954",
+          "likes": {
+            "value": 21534,
+            "error": null
+          },
+          "comments": {
+            "value": 113,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 240621,
+            "error": null
+          },
+          "shares": {
+            "value": 2062,
+            "error": null
+          },
+          "reposts": {
+            "value": 650,
+            "error": null
+          },
+          "saves": {
+            "value": 2984,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Anthony Edward's entry to Kai Cenat's stream 🥶AURA\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:45:52.691Z",
+            "observed_at_epoch_ms": 1797479152691,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nAnthony Edward's entry to Kai Cenat's stream 🥶AURA\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 240621,
+      "reposts_count": 650,
+      "shares_count": 2062,
+      "saves_count": 2984
     },
     {
       "url": "https://www.instagram.com/reel/Dg8QdJSANGZ/",
       "shortcode": "Dg8QdJSANGZ",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:46:16.080Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "2.3M",
       "grid_views_issue": null,
-      "likes_count": 112000,
-      "likes_source": "profile_grid",
+      "likes_count": 112762,
       "comments_count": 274,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 112000,
@@ -830,22 +3084,109 @@
           "observed_at": "2026-12-17T03:33:42.873Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "The way Jason cheered for Lucia in real life 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:46:21.197Z",
+        "observed_at_epoch_ms": 1797479181197,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8QdJSANGZ",
+          "url": "https://www.instagram.com/reel/Dg8QdJSANGZ/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797479177666,
+            "verified_at_epoch_ms": 1797479179901,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797479176080",
+          "likes": {
+            "value": 112762,
+            "error": null
+          },
+          "comments": {
+            "value": 274,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 2327244,
+            "error": null
+          },
+          "shares": {
+            "value": 4496,
+            "error": null
+          },
+          "reposts": {
+            "value": 2216,
+            "error": null
+          },
+          "saves": {
+            "value": 6897,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "The way Jason cheered for Lucia in real life 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:46:21.197Z",
+            "observed_at_epoch_ms": 1797479181197,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nThe way Jason cheered for Lucia in real life 🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 2327244,
+      "reposts_count": 2216,
+      "shares_count": 4496,
+      "saves_count": 6897
     },
     {
       "url": "https://www.instagram.com/reel/Dg8MkeWggBT/",
       "shortcode": "Dg8MkeWggBT",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:46:43.036Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "280K",
       "grid_views_issue": null,
-      "likes_count": 26200,
-      "likes_source": "profile_grid",
+      "likes_count": 26301,
       "comments_count": 60,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 26200,
@@ -862,22 +3203,109 @@
           "observed_at": "2026-12-17T03:33:42.873Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "The IRL >> Lucia ❤️\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:46:48.296Z",
+        "observed_at_epoch_ms": 1797479208296,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8MkeWggBT",
+          "url": "https://www.instagram.com/reel/Dg8MkeWggBT/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797479204592,
+            "verified_at_epoch_ms": 1797479206719,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797479203036",
+          "likes": {
+            "value": 26301,
+            "error": null
+          },
+          "comments": {
+            "value": 60,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 280710,
+            "error": null
+          },
+          "shares": {
+            "value": 3153,
+            "error": null
+          },
+          "reposts": {
+            "value": 823,
+            "error": null
+          },
+          "saves": {
+            "value": 3090,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "The IRL >> Lucia ❤️\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:46:48.296Z",
+            "observed_at_epoch_ms": 1797479208296,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nThe IRL >> Lucia ❤️\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 280710,
+      "reposts_count": 823,
+      "shares_count": 3153,
+      "saves_count": 3090
     },
     {
       "url": "https://www.instagram.com/reel/Dg8LfNrRlYP/",
       "shortcode": "Dg8LfNrRlYP",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:47:09.971Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "18K",
       "grid_views_issue": null,
       "likes_count": 1044,
-      "likes_source": "profile_grid",
       "comments_count": 3,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 1044,
@@ -894,22 +3322,109 @@
           "observed_at": "2026-12-17T03:33:43.754Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Kai cenat is living every marvel fans's dream🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:47:14.604Z",
+        "observed_at_epoch_ms": 1797479234604,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8LfNrRlYP",
+          "url": "https://www.instagram.com/reel/Dg8LfNrRlYP/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797479231404,
+            "verified_at_epoch_ms": 1797479233326,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797479229971",
+          "likes": {
+            "value": 1044,
+            "error": null
+          },
+          "comments": {
+            "value": 3,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 18097,
+            "error": null
+          },
+          "shares": {
+            "value": 75,
+            "error": null
+          },
+          "reposts": {
+            "value": 62,
+            "error": null
+          },
+          "saves": {
+            "value": 74,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Kai cenat is living every marvel fans's dream🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:47:14.604Z",
+            "observed_at_epoch_ms": 1797479234604,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nKai cenat is living every marvel fans's dream🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 18097,
+      "reposts_count": 62,
+      "shares_count": 75,
+      "saves_count": 74
     },
     {
       "url": "https://www.instagram.com/reel/Dg8GZsUxaFi/",
       "shortcode": "Dg8GZsUxaFi",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:47:36.858Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "7,552",
       "grid_views_issue": null,
       "likes_count": 89,
-      "likes_source": "profile_grid",
       "comments_count": 4,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 89,
@@ -926,22 +3441,109 @@
           "observed_at": "2026-12-17T03:33:43.754Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "3 birds in 1 stone 😭 \nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:47:41.712Z",
+        "observed_at_epoch_ms": 1797479261713,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8GZsUxaFi",
+          "url": "https://www.instagram.com/reel/Dg8GZsUxaFi/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797479258416,
+            "verified_at_epoch_ms": 1797479260398,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797479256858",
+          "likes": {
+            "value": 89,
+            "error": null
+          },
+          "comments": {
+            "value": 4,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 7564,
+            "error": null
+          },
+          "shares": {
+            "value": 61,
+            "error": null
+          },
+          "reposts": {
+            "value": 1,
+            "error": null
+          },
+          "saves": {
+            "value": 11,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "3 birds in 1 stone 😭 \nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:47:41.712Z",
+            "observed_at_epoch_ms": 1797479261713,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\n3 birds in 1 stone 😭 \nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 7564,
+      "reposts_count": 1,
+      "shares_count": 61,
+      "saves_count": 11
     },
     {
       "url": "https://www.instagram.com/reel/Dg8BoOJg_6G/",
       "shortcode": "Dg8BoOJg_6G",
       "kind": "reel",
       "account": "goteditz",
-      "last_fetched_at": "2026-12-17T03:33:36.254Z",
-      "fetch_status": "Discovered",
-      "status": "grid_only",
+      "last_fetched_at": "2026-12-17T03:48:04.488Z",
+      "fetch_status": "Collected",
+      "status": "complete",
       "grid_views_raw": "3.1M",
       "grid_views_issue": null,
-      "likes_count": 112000,
-      "likes_source": "profile_grid",
+      "likes_count": 112122,
       "comments_count": 1062,
-      "comments_source": "profile_grid",
       "grid_engagement": {
         "likes": {
           "value": 112000,
@@ -958,7 +3560,96 @@
           "observed_at": "2026-12-17T03:33:43.754Z"
         }
       },
-      "discovery_observed_at": "2026-12-17T03:33:48.104Z"
+      "discovery_observed_at": "2026-12-17T03:33:48.104Z",
+      "caption": "Flexing 360 while your predator chasing you🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+      "publication_observation": {
+        "raw_text": "2 days ago",
+        "observed_at": "2026-12-17T03:48:09.502Z",
+        "observed_at_epoch_ms": 1797479289503,
+        "timezone": "Asia/Kolkata",
+        "locale": "en-GB",
+        "source": "instagram_android_expanded_caption_footer",
+        "exact_publication_time": null
+      },
+      "raw": {
+        "android_capture": {
+          "shortcode": "Dg8BoOJg_6G",
+          "url": "https://www.instagram.com/reel/Dg8BoOJg_6G/",
+          "url_error": null,
+          "url_observation": {
+            "source": "instagram_android_share_copy_link",
+            "copied_at_epoch_ms": 1797479286084,
+            "verified_at_epoch_ms": 1797479288198,
+            "verification": "matching_reel_before_and_after_copy",
+            "tracking_parameters_removed": true
+          },
+          "identity_source": "instagram_copy_link_verified_reel",
+          "retained_observations": null,
+          "metric_availability": null,
+          "account": "goteditz",
+          "captured_at": "1797479284488",
+          "likes": {
+            "value": 112122,
+            "error": null
+          },
+          "comments": {
+            "value": 1062,
+            "error": null
+          },
+          "views_or_plays": {
+            "value": 3112075,
+            "error": null
+          },
+          "shares": {
+            "value": 48705,
+            "error": null
+          },
+          "reposts": {
+            "value": 2365,
+            "error": null
+          },
+          "saves": {
+            "value": 7570,
+            "error": null
+          },
+          "date_posted": {
+            "value": "2 days ago",
+            "error": null
+          },
+          "caption": {
+            "value": "Flexing 360 while your predator chasing you🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES",
+            "error": null
+          },
+          "publication_observation": {
+            "raw_text": "2 days ago",
+            "observed_at": "2026-12-17T03:48:09.502Z",
+            "observed_at_epoch_ms": 1797479289503,
+            "timezone": "Asia/Kolkata",
+            "locale": "en-GB",
+            "source": "instagram_android_expanded_caption_footer",
+            "exact_publication_time": null
+          },
+          "caption_expanded": true,
+          "navigation_error": null,
+          "capture_stage": "finished",
+          "likes_availability": "unknown"
+        },
+        "article_text": "Android reel capture by goteditz\nFlexing 360 while your predator chasing you🥶\nCartoon Networkで毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。#SPRINKLES\n2 days ago",
+        "engagement": {
+          "availability": {}
+        },
+        "capture_checks": {
+          "access_clear": true,
+          "stable": true,
+          "source": "instagram_copy_link_verified_reel",
+          "caption_expanded": true
+        }
+      },
+      "fetch_errors": [],
+      "views_count": 3112075,
+      "reposts_count": 2365,
+      "shares_count": 48705,
+      "saves_count": 7570
     }
   ]
 }
