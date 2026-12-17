@@ -1,1 +1,533 @@
-[]
+[
+  {
+    "kind": "reel",
+    "shortcode": "DhALpstsItl",
+    "url": "https://www.instagram.com/reel/DhALpstsItl/",
+    "grid_views_raw": "1,210",
+    "grid_views_issue": null,
+    "grid_engagement": {
+      "likes": {
+        "value": 72,
+        "raw": "72",
+        "approximate": false,
+        "source": "profile_grid",
+        "observed_at": "2026-12-17T01:43:06.044Z"
+      },
+      "comments": {
+        "value": 2,
+        "raw": "2",
+        "approximate": false,
+        "source": "profile_grid",
+        "observed_at": "2026-12-17T01:43:06.044Z"
+      }
+    },
+    "status": "complete",
+    "likes": {
+      "value": 70,
+      "raw": "70",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:19:57.951Z"
+    },
+    "comments": {
+      "value": 2,
+      "raw": "2",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:19:57.951Z"
+    },
+    "views": {
+      "value": 1171,
+      "raw": "1171",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:19:57.951Z"
+    },
+    "reshares": {
+      "value": 5,
+      "raw": "5",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:19:57.951Z"
+    },
+    "shares": {
+      "value": 7,
+      "raw": "7",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:19:57.951Z"
+    },
+    "saves": {
+      "value": 4,
+      "raw": "4",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:19:57.951Z"
+    },
+    "caption": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように!🥺\n\n#オギーとコキブリたち",
+    "fetched_at": "2026-12-17T01:19:57.951Z",
+    "last_attempt_at": "2026-12-17T01:19:57.951Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [
+      "#オギーとコキブリたち"
+    ],
+    "mentions": [],
+    "observed_owner_username": "cenomonz",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-17T01:19:57.951Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "17 hours ago",
+      "observed_at": "2026-12-17T01:20:05.172Z",
+      "observed_at_epoch_ms": 1797470405173,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-17T03:24:20.305Z",
+      "captured_at": "2026-12-17T01:19:57.951Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DhALpstsItl",
+        "url": "https://www.instagram.com/reel/DhALpstsItl/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797470400853,
+          "verified_at_epoch_ms": 1797470403453,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "cenomonz",
+        "captured_at": "1797470397951",
+        "likes": {
+          "value": 70,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1171,
+          "error": null
+        },
+        "shares": {
+          "value": 7,
+          "error": null
+        },
+        "reposts": {
+          "value": 5,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "17 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように!🥺\n\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "17 hours ago",
+          "observed_at": "2026-12-17T01:20:05.172Z",
+          "observed_at_epoch_ms": 1797470405173,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by cenomonz\n今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように!🥺\n\n#オギーとコキブリたち\n17 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {}
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DhALlf5PhpG",
+    "url": "https://www.instagram.com/reel/DhALlf5PhpG/",
+    "grid_views_raw": "24.1K",
+    "grid_views_issue": null,
+    "grid_engagement": {
+      "likes": {
+        "value": 1853,
+        "raw": "1,853",
+        "approximate": false,
+        "source": "profile_grid",
+        "observed_at": "2026-12-17T01:43:06.044Z"
+      },
+      "comments": {
+        "value": 5,
+        "raw": "5",
+        "approximate": false,
+        "source": "profile_grid",
+        "observed_at": "2026-12-17T01:43:06.044Z"
+      }
+    },
+    "status": "complete",
+    "likes": {
+      "value": 1711,
+      "raw": "1711",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:27.929Z"
+    },
+    "comments": {
+      "value": 5,
+      "raw": "5",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:27.929Z"
+    },
+    "views": {
+      "value": 22731,
+      "raw": "22731",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:27.929Z"
+    },
+    "reshares": {
+      "value": 63,
+      "raw": "63",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:27.929Z"
+    },
+    "shares": {
+      "value": 75,
+      "raw": "75",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:27.929Z"
+    },
+    "saves": {
+      "value": 123,
+      "raw": "123",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:27.929Z"
+    },
+    "caption": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように!🥺\n\n#オギーとコキブリたち",
+    "fetched_at": "2026-12-17T01:20:27.929Z",
+    "last_attempt_at": "2026-12-17T01:20:27.929Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [
+      "#オギーとコキブリたち"
+    ],
+    "mentions": [],
+    "observed_owner_username": "cenomonz",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-17T01:20:27.929Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "17 hours ago",
+      "observed_at": "2026-12-17T01:20:34.241Z",
+      "observed_at_epoch_ms": 1797470434241,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-17T03:24:20.305Z",
+      "captured_at": "2026-12-17T01:20:27.929Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DhALlf5PhpG",
+        "url": "https://www.instagram.com/reel/DhALlf5PhpG/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797470430662,
+          "verified_at_epoch_ms": 1797470432780,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "cenomonz",
+        "captured_at": "1797470427929",
+        "likes": {
+          "value": 1711,
+          "error": null
+        },
+        "comments": {
+          "value": 5,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 22731,
+          "error": null
+        },
+        "shares": {
+          "value": 75,
+          "error": null
+        },
+        "reposts": {
+          "value": 63,
+          "error": null
+        },
+        "saves": {
+          "value": 123,
+          "error": null
+        },
+        "date_posted": {
+          "value": "17 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように!🥺\n\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "17 hours ago",
+          "observed_at": "2026-12-17T01:20:34.241Z",
+          "observed_at_epoch_ms": 1797470434241,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by cenomonz\n今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように!🥺\n\n#オギーとコキブリたち\n17 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {}
+  },
+  {
+    "kind": "reel",
+    "shortcode": "DhALefKslKN",
+    "url": "https://www.instagram.com/reel/DhALefKslKN/",
+    "grid_views_raw": "3.3M",
+    "grid_views_issue": null,
+    "grid_engagement": {
+      "likes": {
+        "value": 302000,
+        "raw": "302K",
+        "approximate": true,
+        "source": "profile_grid",
+        "observed_at": "2026-12-17T01:43:06.044Z"
+      },
+      "comments": {
+        "value": 871,
+        "raw": "871",
+        "approximate": false,
+        "source": "profile_grid",
+        "observed_at": "2026-12-17T01:43:06.044Z"
+      }
+    },
+    "status": "complete",
+    "likes": {
+      "value": 296400,
+      "raw": "296400",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:57.284Z"
+    },
+    "comments": {
+      "value": 855,
+      "raw": "855",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:57.284Z"
+    },
+    "views": {
+      "value": 3313976,
+      "raw": "3313976",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:57.284Z"
+    },
+    "reshares": {
+      "value": 10720,
+      "raw": "10720",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:57.284Z"
+    },
+    "shares": {
+      "value": 12370,
+      "raw": "12370",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:57.284Z"
+    },
+    "saves": {
+      "value": 15129,
+      "raw": "15129",
+      "approximate": false,
+      "source": "instagram_android_ui",
+      "observed_at": "2026-12-17T01:20:57.284Z"
+    },
+    "caption": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように!🥺\n\n#オギーとコキブリたち",
+    "fetched_at": "2026-12-17T01:20:57.284Z",
+    "last_attempt_at": "2026-12-17T01:20:57.284Z",
+    "last_error": null,
+    "access_review": null,
+    "extraction_review": null,
+    "analysis_resolution": null,
+    "hashtags": [
+      "#オギーとコキブリたち"
+    ],
+    "mentions": [],
+    "observed_owner_username": "cenomonz",
+    "owner_identity_observation": {
+      "source": "instagram_copy_link_verified_reel",
+      "observed_at": "2026-12-17T01:20:57.284Z",
+      "historical_account": null,
+      "verification": null
+    },
+    "publication_observation": {
+      "raw_text": "17 hours ago",
+      "observed_at": "2026-12-17T01:21:03.818Z",
+      "observed_at_epoch_ms": 1797470463818,
+      "timezone": "Asia/Kolkata",
+      "locale": "en-GB",
+      "source": "instagram_android_expanded_caption_footer",
+      "exact_publication_time": null
+    },
+    "metric_availability": {},
+    "android_import": {
+      "imported_at": "2026-12-17T03:24:20.305Z",
+      "captured_at": "2026-12-17T01:20:57.284Z",
+      "phone_status": "collected",
+      "source": "Documents/dedgram/reels.json",
+      "capture_method": "android_queue"
+    },
+    "raw": {
+      "android_capture": {
+        "shortcode": "DhALefKslKN",
+        "url": "https://www.instagram.com/reel/DhALefKslKN/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797470459913,
+          "verified_at_epoch_ms": 1797470462183,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "cenomonz",
+        "captured_at": "1797470457284",
+        "likes": {
+          "value": 296400,
+          "error": null
+        },
+        "comments": {
+          "value": 855,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 3313976,
+          "error": null
+        },
+        "shares": {
+          "value": 12370,
+          "error": null
+        },
+        "reposts": {
+          "value": 10720,
+          "error": null
+        },
+        "saves": {
+          "value": 15129,
+          "error": null
+        },
+        "date_posted": {
+          "value": "17 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように!🥺\n\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "17 hours ago",
+          "observed_at": "2026-12-17T01:21:03.818Z",
+          "observed_at_epoch_ms": 1797470463818,
+          "timezone": "Asia/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "article_text": "Android reel capture by cenomonz\n今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように!🥺\n\n#オギーとコキブリたち\n17 hours ago",
+      "engagement": {
+        "availability": {}
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "source": "instagram_copy_link_verified_reel",
+        "caption_expanded": true
+      }
+    },
+    "missing": [],
+    "missing_reasons": {}
+  }
+]

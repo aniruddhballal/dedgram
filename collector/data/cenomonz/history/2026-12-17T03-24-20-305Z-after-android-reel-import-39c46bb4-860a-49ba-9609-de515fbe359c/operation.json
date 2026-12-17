@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "source_batch": "data/imports/android/2026-12-17T03-24-20-305Z",
+  "changes": [
+    {
+      "shortcode": "DhALpstsItl",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "cenomonz",
+      "phone_date_label": "17 hours ago"
+    },
+    {
+      "shortcode": "DhALlf5PhpG",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "cenomonz",
+      "phone_date_label": "17 hours ago"
+    },
+    {
+      "shortcode": "DhALefKslKN",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "cenomonz",
+      "phone_date_label": "17 hours ago"
+    }
+  ],
+  "before_snapshot": "data\\cenomonz\\history\\2026-12-17T03-24-20-305Z-before-android-reel-import-f6fc6613-e121-4f68-a655-2a9761e4545e",
+  "after_snapshot": "data\\cenomonz\\history\\2026-12-17T03-24-20-305Z-after-android-reel-import-39c46bb4-860a-49ba-9609-de515fbe359c"
+}

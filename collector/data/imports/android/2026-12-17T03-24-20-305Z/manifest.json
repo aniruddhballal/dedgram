@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "imported_at": "2026-12-17T03:24:20.305Z",
+  "source": "ADB Documents/dedgram",
+  "sha256": {
+    "reels": "b416c4325b4f494250e98baaa79aaaf76c08579644801b177b21a1ce0f9a2c6d",
+    "queue": "67ae35ad1ad5c8b7b2dfc735c5895de34be92dbefb0d9e164bf5bb08775b457e"
+  },
+  "changes": [
+    {
+      "profile": "cenomonz",
+      "shortcode": "DhALpstsItl",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "cenomonz",
+      "phone_date_label": "17 hours ago"
+    },
+    {
+      "profile": "cenomonz",
+      "shortcode": "DhALlf5PhpG",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "cenomonz",
+      "phone_date_label": "17 hours ago"
+    },
+    {
+      "profile": "cenomonz",
+      "shortcode": "DhALefKslKN",
+      "before_status": "pending",
+      "after_status": "complete",
+      "observed_account": "cenomonz",
+      "phone_date_label": "17 hours ago"
+    }
+  ],
+  "ignored": [],
+  "profiles": [
+    {
+      "username": "cenomonz",
+      "schema_version": 1,
+      "source_batch": "data/imports/android/2026-12-17T03-24-20-305Z",
+      "changes": [
+        {
+          "shortcode": "DhALpstsItl",
+          "before_status": "pending",
+          "after_status": "complete",
+          "observed_account": "cenomonz",
+          "phone_date_label": "17 hours ago"
+        },
+        {
+          "shortcode": "DhALlf5PhpG",
+          "before_status": "pending",
+          "after_status": "complete",
+          "observed_account": "cenomonz",
+          "phone_date_label": "17 hours ago"
+        },
+        {
+          "shortcode": "DhALefKslKN",
+          "before_status": "pending",
+          "after_status": "complete",
+          "observed_account": "cenomonz",
+          "phone_date_label": "17 hours ago"
+        }
+      ],
+      "before_snapshot": "data\\cenomonz\\history\\2026-12-17T03-24-20-305Z-before-android-reel-import-f6fc6613-e121-4f68-a655-2a9761e4545e",
+      "after_snapshot": "data\\cenomonz\\history\\2026-12-17T03-24-20-305Z-after-android-reel-import-39c46bb4-860a-49ba-9609-de515fbe359c"
+    }
+  ]
+}
