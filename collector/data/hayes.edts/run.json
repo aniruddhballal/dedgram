@@ -1,8 +1,8 @@
 {
-  "status": "complete",
+  "status": "partial",
   "phase": "done",
   "current_url": null,
-  "updated_at": "2026-12-16T13:54:58.679Z",
+  "updated_at": "2026-12-17T01:52:23.594Z",
   "android_import": {
     "imported_at": "2026-12-14T00:14:38.740Z",
     "source": "Documents/dedgram",
@@ -90,13 +90,13 @@
     "percent": 100,
     "remaining": 0,
     "current_item": null,
-    "detail": "Stage complete",
-    "updated_at": "2026-12-16T13:54:58.679Z"
+    "detail": "Stage finished with review required",
+    "updated_at": "2026-12-17T01:52:23.594Z"
   },
-  "started_at": "2026-12-16T13:54:45.220Z",
+  "started_at": "2026-12-17T01:52:20.938Z",
   "scope": [
     "profile",
     "reel_grid"
   ],
-  "error": null
+  "error": "Exact post count unavailable in the Instagram profile header."
 }

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "snow.meex",
+  "phase": "before",
+  "snapshot_at": "2026-12-17T01:46:21.834Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-12T07:16:01.691Z",
+  "profile_fetched_at": "2026-12-12T07:13:31.263Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 502,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-12T07:16:01.679Z"
+    }
+  }
+}

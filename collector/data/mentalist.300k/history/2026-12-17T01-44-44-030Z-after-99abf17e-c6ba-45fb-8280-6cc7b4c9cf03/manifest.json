@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "mentalist.300k",
+  "phase": "after",
+  "snapshot_at": "2026-12-17T01:44:44.030Z",
+  "run_status": "blocked",
+  "run_updated_at": "2026-12-17T01:44:44.021Z",
+  "profile_fetched_at": "2026-12-12T07:11:51.316Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 8,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-12T07:11:58.786Z"
+    }
+  }
+}

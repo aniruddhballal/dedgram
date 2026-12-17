@@ -1,0 +1,81 @@
+{
+  "reel": {
+    "items": [
+      {
+        "kind": "reel",
+        "shortcode": "DhALpstsItl",
+        "url": "https://www.instagram.com/reel/DhALpstsItl/",
+        "grid_views_raw": "1,210",
+        "grid_views_issue": null,
+        "grid_engagement": {
+          "likes": {
+            "value": 72,
+            "raw": "72",
+            "approximate": false,
+            "source": "profile_grid",
+            "observed_at": "2026-12-17T01:43:06.044Z"
+          },
+          "comments": {
+            "value": 2,
+            "raw": "2",
+            "approximate": false,
+            "source": "profile_grid",
+            "observed_at": "2026-12-17T01:43:06.044Z"
+          }
+        }
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DhALlf5PhpG",
+        "url": "https://www.instagram.com/reel/DhALlf5PhpG/",
+        "grid_views_raw": "24.1K",
+        "grid_views_issue": null,
+        "grid_engagement": {
+          "likes": {
+            "value": 1853,
+            "raw": "1,853",
+            "approximate": false,
+            "source": "profile_grid",
+            "observed_at": "2026-12-17T01:43:06.044Z"
+          },
+          "comments": {
+            "value": 5,
+            "raw": "5",
+            "approximate": false,
+            "source": "profile_grid",
+            "observed_at": "2026-12-17T01:43:06.044Z"
+          }
+        }
+      },
+      {
+        "kind": "reel",
+        "shortcode": "DhALefKslKN",
+        "url": "https://www.instagram.com/reel/DhALefKslKN/",
+        "grid_views_raw": "3.3M",
+        "grid_views_issue": null,
+        "grid_engagement": {
+          "likes": {
+            "value": 302000,
+            "raw": "302K",
+            "approximate": true,
+            "source": "profile_grid",
+            "observed_at": "2026-12-17T01:43:06.044Z"
+          },
+          "comments": {
+            "value": 871,
+            "raw": "871",
+            "approximate": false,
+            "source": "profile_grid",
+            "observed_at": "2026-12-17T01:43:06.044Z"
+          }
+        }
+      }
+    ],
+    "complete": true,
+    "error": "",
+    "attempted_at": "2026-12-17T01:43:10.416Z",
+    "engagement_scan_complete": true,
+    "engagement_scan_version": 2,
+    "engagement_scan_error": null
+  }
+}

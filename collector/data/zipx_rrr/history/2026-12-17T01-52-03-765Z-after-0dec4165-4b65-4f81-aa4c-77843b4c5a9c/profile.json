@@ -1,0 +1,104 @@
+{
+  "username": "zipx_rrr",
+  "url": "https://www.instagram.com/zipx_rrr/",
+  "current_username": "zipx_rrr",
+  "fetched_at": "2026-12-17T01:50:09.154Z",
+  "username_history": [
+    {
+      "username": "zipx_rrr",
+      "role": "current username",
+      "first_seen_at": "2026-12-12T06:08:41.189Z"
+    }
+  ],
+  "display_name": null,
+  "bio": "「クレヨンしんちゃん」公式 instagram!\nしんのすけと仲間たちのドタバタな毎日をお届けします!\n「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中!\nデジタル配信でも",
+  "posts_count": {
+    "value": 375,
+    "raw": "375",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-17T01:50:09.154Z",
+  "followers_count": {
+    "value": 11548,
+    "raw": "11,548",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 9,
+    "raw": "9",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 11500,
+        "raw": "11.5K",
+        "approximate": true
+      },
+      "exact_title": {
+        "value": 11548,
+        "raw": "11,548",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 9851,
+        "raw": "9,851",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 9,
+        "raw": "9",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 9,
+        "raw": "9",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 375,
+        "raw": "375",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 375,
+        "raw": "375",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://instagram.fblr1-6.fna.fbcdn.net/v/t51.82787-19/946875580_18037075712683050_4575604647290846170_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GLwscDgqLKTynxRAANq7ZSIv0H8-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=JqymOGGN9fMQ7kNvwH36Dyq&_nc_oc=AdrQY80zngfopXHNOITh9HveJLBhEZnvjcI73hFX-q3cNYzz1pkf-8STnozupkpDbN6x4ta9I4SejOkF8auFXp_g&_nc_zt=24&_nc_ht=instagram.fblr1-6.fna&_nc_gid=xps4lncsSC65vAAbFhUh5g&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVf2A697rmvsUDhi0_6FDjBbzEHYDEWUkOV32OqGE_EGQ&oe=6B29014B",
+  "date_joined": "December 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "zipx_rrr\n375 posts\n11.5K followers\n9 following\n「クレヨンしんちゃん」公式 instagram!\nしんのすけと仲間たちのドタバタな毎日をお届けします!\n「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中!\nデジタル配信でも\nFollow\nMessage",
+    "about_text": "About this account\nzipx_rrr\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nDecember 2026\nAccount based in\nIndia\nClose",
+    "description": "9,851 Followers, 9 Following, 375 Posts - @zipx_rrr on Instagram: \"「クレヨンしんちゃん」公式 instagram!\nしんのすけと仲間たちのドタバタな毎日をお届けします!\n「クレヨンしんちゃん」は、テレビ朝日にて絶賛放送中!\nデジタル配信でも\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "11.5K followers",
+        "exact_title": "11,548"
+      },
+      "following": {
+        "label": "9 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
+}

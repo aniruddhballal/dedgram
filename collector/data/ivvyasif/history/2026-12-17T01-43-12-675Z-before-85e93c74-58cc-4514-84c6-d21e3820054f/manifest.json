@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "ivvyasif",
+  "phase": "before",
+  "snapshot_at": "2026-12-17T01:43:12.675Z",
+  "run_status": "running",
+  "run_updated_at": "2026-12-16T16:18:10.872Z",
+  "profile_fetched_at": "2026-12-16T16:18:08.150Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 42,
+      "complete": false,
+      "error": null,
+      "attempted_at": "2026-12-16T16:18:10.862Z"
+    }
+  }
+}

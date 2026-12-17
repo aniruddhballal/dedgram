@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "hayes.edts",
+  "phase": "before",
+  "snapshot_at": "2026-12-17T01:52:20.881Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-16T13:54:58.679Z",
+  "profile_fetched_at": "2026-12-16T13:54:49.863Z",
+  "item_count": 12,
+  "complete_item_count": 11,
+  "discovery": {
+    "reel": {
+      "count": 13,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-16T13:54:58.666Z"
+    }
+  }
+}
