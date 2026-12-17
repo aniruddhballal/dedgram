@@ -1,0 +1,104 @@
+{
+  "username": "thronebygod",
+  "url": "https://www.instagram.com/thronebygod/",
+  "fetched_at": "2026-12-17T06:34:46.015Z",
+  "display_name": "thronebygod",
+  "bio": "Official Instagram handle of the Sony Sports Network.\nNon-stop sporting action from around the world.",
+  "posts_count": {
+    "value": 76,
+    "raw": "76",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-17T06:34:46.015Z",
+  "followers_count": {
+    "value": 5901,
+    "raw": "5,901",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 4,
+    "raw": "4",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 5901,
+        "raw": "5,901",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 5901,
+        "raw": "5,901",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 5333,
+        "raw": "5,333",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 4,
+        "raw": "4",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 4,
+        "raw": "4",
+        "approximate": false
+      },
+      "conflict": false
+    },
+    "posts": {
+      "header": {
+        "value": 76,
+        "raw": "76",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 76,
+        "raw": "76",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://scontent.cdninstagram.com/v/t51.82787-19/898982501_17926348374242534_4875913950862192056_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GGVilTXmdPc6668-ALgtg5TnuapDbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=gs5e6YGQXfoQ7kNvwEqhMyO&_nc_oc=AdrkPg-AsbvT0F8PnVC5dgC_HsqnWCfPyQILR90TGh6GmGruitHQ_Crn36yzyKxUFqk&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=EXlMBAOngE9fxnGyaUU2MA&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV4e4LfoL0rb03ERWADGTlww7-eemuMVuMJIx1XkrGSgw&oe=6B295039",
+  "date_joined": "November 2026",
+  "account_based_in": "Not shared",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "thronebygod\nthronebygod\n76 posts\n5,901 followers\n4 following\nOfficial Instagram handle of the Sony Sports Network.\nNon-stop sporting action from around the world.\nFollow\nMessage\ncredit/removals",
+    "about_text": "About this account\nthronebygod\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nNovember 2026\nAccount based in\nNot shared\nClose",
+    "description": "5,333 Followers, 4 Following, 76 Posts - @thronebygod on Instagram: \"Official Instagram handle of the Sony Sports Network.\nNon-stop sporting action from around the world.\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "5,901 followers",
+        "exact_title": "5,901"
+      },
+      "following": {
+        "label": "4 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "thronebygod",
+  "username_history": [
+    {
+      "username": "thronebygod",
+      "role": "current username",
+      "first_seen_at": "2026-12-17T06:34:46.014Z"
+    }
+  ],
+  "username_change_observed_at": null
+}
