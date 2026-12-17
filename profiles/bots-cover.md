@@ -1,7 +1,6 @@
 https://www.instagram.com/1.fenizz/
 https://www.instagram.com/2many_memes_in_my_camera_roll/
 https://www.instagram.com/41.3k/
-https://www.instagram.com/70z0dxz/
 https://www.instagram.com/black.airforce.nigga/
 https://www.instagram.com/cedrx.verse/
 https://www.instagram.com/cini.clickz/
