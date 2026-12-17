@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "edits.akmlv",
+  "phase": "before-android-reel-import",
+  "snapshot_at": "2026-12-17T05:25:19.764Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-17T03:33:25.063Z",
+  "profile_fetched_at": "2026-12-17T03:33:12.682Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 6,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-17T03:33:25.053Z"
+    }
+  }
+}
