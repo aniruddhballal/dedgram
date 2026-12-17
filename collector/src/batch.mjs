@@ -2,6 +2,7 @@ import { spawnSync } from 'node:child_process';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { paths, readJson, readProfileList, writeJson } from './store.mjs';
+import { collectProfileStages } from './batch-stages.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const repo = join(root, '..');
@@ -16,6 +17,7 @@ function isRunning(pid) {
 
 async function profileResults(job) {
   return Promise.all(job.profiles.map(async username => {
+    if (job.results) return { username, ...(job.results[username] || { status: 'queued' }) };
     const run = await readJson(paths(root, username).run);
     const startedHere = Date.parse(run?.started_at) >= Date.parse(job.started_at)
       && run?.scope?.join() === 'profile,reel_grid';
@@ -41,7 +43,7 @@ async function progress() {
   const current = results.find(result => result.status === 'running');
   const state = active ? 'running' : job.status === 'stopped' || current || pending ? 'stopped' : 'finished';
   console.log(`Profile batch (${state}): ${done}/${results.length} done, ${results.length - done} remaining, ${review} need review.`);
-  if (active && current) console.log(`Current: @${current.username}`);
+  if (active && current) console.log(`Current: @${current.username}${current.stage ? ` (${current.stage})` : ''}`);
   if (job.error) console.log(job.error);
 }
 
@@ -73,20 +75,28 @@ async function collectBatch() {
   if (previous && isRunning(previous.pid)) throw new Error('A profile batch is already running.');
   const profiles = await readProfileList(join(repo, 'profiles', 'bots.md'));
   if (!profiles.length) throw new Error('No Instagram profile links found in profiles/bots.md.');
-  const job = { profiles, started_at: new Date().toISOString(), pid: process.pid, status: 'running' };
+  const job = { profiles, started_at: new Date().toISOString(), pid: process.pid, status: 'running', results: {} };
   await writeJson(jobPath, job);
   try {
     await registerProfiles(profiles);
     for (const [index, username] of profiles.entries()) {
       console.log(`[${index + 1}/${profiles.length}] @${username}`);
-      const result = spawnSync(process.execPath, [join(root, 'src', 'cli.mjs'), 'collect',
-        '--profile-only', '--headless', `--username=${username}`], {
-        cwd: root, env: { ...process.env, DEDGRAM_STRICT_HEADLESS: '1' }, stdio: 'inherit', windowsHide: true
-      });
-      if (result.status === 0) continue;
-      const run = await readJson(paths(root, username).run, {});
-      if (['Instagram reports this page is unavailable.', 'Instagram did not show the profile header.'].includes(run.error)) continue;
-      throw new Error(`Stopped at @${username}: ${result.error?.message || run.error || 'Collector failed.'}`);
+      try {
+        await collectProfileStages({
+          runStage: stage => spawnSync(process.execPath, stage === 'profile'
+            ? [join(root, 'src', 'cli.mjs'), 'collect', '--profile-only', '--headless', `--username=${username}`]
+            : [join(root, 'src', 'batch-cover.mjs'), `--username=${username}`], {
+            cwd: root, env: { ...process.env, DEDGRAM_STRICT_HEADLESS: '1' }, stdio: 'inherit', windowsHide: true
+          }),
+          readRun: () => readJson(paths(root, username).run, {}),
+          update: async result => {
+            job.results[username] = result;
+            await writeJson(jobPath, job);
+          }
+        });
+      } catch (error) {
+        throw new Error(`Stopped at @${username}: ${error.message}`, { cause: error });
+      }
     }
     job.status = 'finished';
   } catch (error) {

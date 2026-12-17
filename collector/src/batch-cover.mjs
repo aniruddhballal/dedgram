@@ -5,7 +5,11 @@ import { discover, isRateLimitText, launch } from './browser.mjs';
 import { readJson, readProfileList, writeJson } from './store.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const listPath = join(root, '..', 'profiles', 'bots-cover.md');
+const listPath = join(root, '..', 'profiles', 'bots.md');
+const requestedUsername = process.argv.find(arg => arg.startsWith('--username='))?.slice(11);
+if (requestedUsername !== undefined && !/^[A-Za-z0-9._]{1,30}$/.test(requestedUsername)) {
+  throw new Error('Invalid Instagram username.');
+}
 
 async function downloadCover(page, url, gridResponse) {
   const host = new URL(url).hostname;
@@ -108,12 +112,12 @@ async function collectCovers(page, username) {
 }
 
 let profiles;
-try { profiles = await readProfileList(listPath); }
+try { profiles = requestedUsername ? [requestedUsername] : await readProfileList(listPath); }
 catch (error) {
   if (error.code !== 'ENOENT') throw error;
-  throw new Error('Create profiles/bots-cover.md with one Instagram profile URL per line.');
+  throw new Error('Create profiles/bots.md with one Instagram profile URL per line.');
 }
-if (!profiles.length) throw new Error('No Instagram profile URLs found in profiles/bots-cover.md.');
+if (!profiles.length) throw new Error('No Instagram profile URLs found in profiles/bots.md.');
 
 const { context, page } = await launch(root, { headless: true });
 try {

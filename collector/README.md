@@ -90,7 +90,7 @@ npm run status
 npm run report
 ```
 
-Run `npm run batch` from `collector/` to scan the profiles listed in [`profiles/bots.md`](../profiles/bots.md). In another terminal, run `npm run batch-progress` to see the saved batch counts and current profile. From the repository root, use `npm --prefix collector run batch-progress`.
+Run `npm run batch` from `collector/` to collect profile details, reel-grid data, and reel covers for the profiles listed in [`profiles/bots.md`](../profiles/bots.md). Each account completes profile/grid collection followed by cover collection before the next account starts. Unavailable accounts skip covers; other failures stop the batch. In another terminal, run `npm run batch-progress` to see the saved batch counts and current profile. From the repository root, use `npm --prefix collector run batch-progress`.
 
 Run `npm run sync` from `collector/`, or `npm --prefix collector run sync` from the repository root, to update the shared `data/` records for profiles currently listed in `profiles/bots.md`. Profiles without a saved collector record are reported as skipped. Running it again with the same saved data leaves the database files and sync timestamp unchanged.
 
@@ -133,7 +133,7 @@ The tests exercise count and metadata parsing plus the browser adapter against l
 
 ### Collect reel covers from the grid
 
-Create `profiles/bots-cover.md` at the repo root with one Instagram profile URL per line. From `collector`, run `npm run batch-cover`. This uses the existing headless browser session, visits each profile's Reels grid, and saves reel URLs, cover URLs, and downloaded images in `collector/data/<username>/covers.json` and the adjacent `covers/` directory. Existing images are reused on reruns. The command leaves the regular profile and reel analysis records untouched.
+Cover collection is included by default in `npm run batch`, using the same `profiles/bots.md` list. It visits each profile's Reels grid and saves reel URLs, cover URLs, and downloaded images in `collector/data/<username>/covers.json` and the adjacent `covers/` directory. Existing images are reused on reruns. For a cover-only rerun, `npm run batch-cover` also reads `profiles/bots.md`; `bots-cover.md` is no longer used.
 
 For profiles already published on the site, run `npm run sync` from `website` to include those saved images in the website's Reused reel covers grid.
 
@@ -143,6 +143,6 @@ Every npm script in `collector/` and `website/` saves a separate run history und
 
 Each run creates a timestamped `.jsonl` transcript of stdout, stderr, and progress messages, plus a `.json` summary with the script, working directory, start/end times, duration, exit code, and completion/failure/interruption status. Runs print a heartbeat every 15 seconds, including elapsed time and time since the last output. Heartbeats indicate that the command is still running, not that a particular operation has completed. Concurrent runs have distinct filenames.
 
-Profile/reel identifiers and outcomes printed by collection are retained, including warnings about unavailable profiles and incomplete grids. `batch-cover` also reports each newly saved reel cover. Existing structured collector records (`run.json`, discovery, items, covers, and history) remain the source for saved collection state; command logs preserve the output produced during that run, rather than independently verifying whether a profile was deleted.
+Profile/reel identifiers and outcomes printed by collection are retained, including warnings about unavailable profiles and incomplete grids. Batch cover collection also reports each newly saved reel cover. Existing structured collector records (`run.json`, discovery, items, covers, and history) remain the source for saved collection state; command logs preserve the output produced during that run, rather than independently verifying whether a profile was deleted.
 
 Cookie/token/password fields and URL query strings are redacted from captured output. Logs remain local and can contain profile data. They accumulate until you remove them. Only runs started after this change are logged; direct `node` invocations bypass the npm logger. If the process is force-killed or the machine loses power, its summary may remain `running` without an end time; the saved transcript is still available.
