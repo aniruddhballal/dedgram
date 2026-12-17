@@ -90,9 +90,9 @@ npm run status
 npm run report
 ```
 
-Run `npm run batch` from `collector/` to collect profile details, reel-grid data, and reel covers for the profiles listed in [`profiles/bots.md`](../profiles/bots.md). Each account completes profile/grid collection followed by cover collection before the next account starts. Unavailable accounts skip covers; other failures stop the batch. In another terminal, run `npm run batch-progress` to see the saved batch counts and current profile. From the repository root, use `npm --prefix collector run batch-progress`.
+Run `npm run batch` from `collector/` to collect profile details, reel-grid data, and reel covers for the profiles listed in [`profiles/batch.md`](../profiles/batch.md). Each account completes profile/grid collection followed by cover collection before the next account starts. Unavailable accounts skip covers; other failures stop the batch. In another terminal, run `npm run batch-progress` to see the saved batch counts and current profile. From the repository root, use `npm --prefix collector run batch-progress`.
 
-Run `npm run sync` from `collector/`, or `npm --prefix collector run sync` from the repository root, to update the shared `data/` records for profiles currently listed in `profiles/bots.md`. Profiles without a saved collector record are reported as skipped. Running it again with the same saved data leaves the database files and sync timestamp unchanged.
+Run `npm run sync` from `collector/`, or `npm --prefix collector run sync` from the repository root, to update the shared `data/` records for profiles currently listed in `profiles/batch.md`. Profiles without a saved collector record are reported as skipped. Running it again with the same saved data leaves the database files and sync timestamp unchanged.
 
 `collect` opens a visible browser. Use `node src/cli.mjs collect --headless` to run in the background. Add `--username=NAME` for another catalog account. `--profile-only` saves account fields and Instagram's exact post count, then reads reel URLs, views, likes and comments from the grid as they are available. The scan verifies the total at the end of the grid and does not open individual reels. It keeps Instagram's displayed precision and makes one engagement scan of previously completed grids when they lack that scan record. `--reels-only --skip-profile` uses saved profile fields and the reel grid to scan reels only. `--reels-only` alone refreshes the profile as well. A normal rerun skips grids marked complete and items with complete details, while retrying partial or failed items. Use `--refresh` to rescan grids and refresh items. `--limit=N` limits item detail attempts for a small test; discovery still runs.
 
@@ -133,7 +133,7 @@ The tests exercise count and metadata parsing plus the browser adapter against l
 
 ### Collect reel covers from the grid
 
-Cover collection is included by default in `npm run batch`, using the same `profiles/bots.md` list. It visits each profile's Reels grid and saves reel URLs, cover URLs, and downloaded images in `collector/data/<username>/covers.json` and the adjacent `covers/` directory. Existing images are reused on reruns. Cover collection lives in the batch runner; there is no separate cover command or profile list.
+Cover collection is included by default in `npm run batch`, using the same `profiles/batch.md` list. It visits each profile's Reels grid and saves reel URLs, cover URLs, and downloaded images in `collector/data/<username>/covers.json` and the adjacent `covers/` directory. Existing images are reused on reruns. Cover collection lives in the batch runner; there is no separate cover command or profile list.
 
 For profiles already published on the site, run `npm run sync` from `website` to include those saved images in the website's Reused reel covers grid.
 

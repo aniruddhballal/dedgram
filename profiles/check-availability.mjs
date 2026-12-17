@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { chromium } from "../collector/node_modules/playwright/index.mjs";
 
 const folder = path.dirname(fileURLToPath(import.meta.url));
-const input = path.join(folder, "all bots.md");
+const input = path.join(folder, "bots.md");
 const output = path.join(folder, "unavailable bots.md");
 const text = await fs.readFile(input, "utf8");
 const unavailableText = await fs.readFile(output, "utf8").catch(() => "");

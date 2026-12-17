@@ -201,8 +201,8 @@ async function registerProfiles(usernames) {
 async function collectBatch() {
   const previous = await readJson(jobPath);
   if (previous && isRunning(previous.pid)) throw new Error('A profile batch is already running.');
-  const profiles = await readProfileList(join(repo, 'profiles', 'bots.md'));
-  if (!profiles.length) throw new Error('No Instagram profile links found in profiles/bots.md.');
+  const profiles = await readProfileList(join(repo, 'profiles', 'batch.md'));
+  if (!profiles.length) throw new Error('No Instagram profile links found in profiles/batch.md.');
   const job = { profiles, started_at: new Date().toISOString(), pid: process.pid, status: 'running', results: {} };
   await writeJson(jobPath, job);
   try {

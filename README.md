@@ -22,13 +22,13 @@ The Android app, collector, shared data store, and public showcase have separate
 
 ### Headless batch to website
 
-Put one Instagram profile URL per line in [`profiles/bots.md`](profiles/bots.md), then run these steps. Keep new leads in [`profiles/new bots.md`](profiles/new%20bots.md) and accounts that need availability review in [`profiles/sus del bots.md`](profiles/sus%20del%20bots.md).
+Put one Instagram profile URL per line in [`profiles/batch.md`](profiles/batch.md), then run these steps. Keep new leads in [`profiles/new bots.md`](profiles/new%20bots.md) and accounts that need availability review in [`profiles/sus del bots.md`](profiles/sus%20del%20bots.md).
 
 | Step | Folder | Command | What it does |
 | --- | --- | --- | --- |
-| 1 | `collector/` | `npm run batch` | Reads `profiles/bots.md` and collects profile details, reel URLs and counts, grid engagement metrics, and reel cover images. |
+| 1 | `collector/` | `npm run batch` | Reads `profiles/batch.md` and collects profile details, reel URLs and counts, grid engagement metrics, and reel cover images. |
 | 2 | `collector/` | `npm run batch-progress` | Optionally checks progress from a second terminal while the batch runs. |
-| 3 | `collector/` | `npm run sync` | Updates the shared `data/` folder after the batch finishes. Keep the profiles in `profiles/bots.md` through this step. |
+| 3 | `collector/` | `npm run sync` | Updates the shared `data/` folder after the batch finishes. Keep the profiles in `profiles/batch.md` through this step. |
 | 4 | `website/` | `npm run sync` | Refreshes the website snapshot and builds the site. Wait for the `Built …` message. |
 | 5 | `website/` | `npm run serve` | Opens the local preview after the build. If the server is already running, refresh the browser. |
 
