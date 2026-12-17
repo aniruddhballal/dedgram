@@ -2,7 +2,7 @@
   "username": "hayes.edts",
   "url": "https://www.instagram.com/hayes.edts/",
   "current_username": "hayes.edts",
-  "fetched_at": "2026-12-17T01:52:23.580Z",
+  "fetched_at": "2026-12-17T02:16:03.431Z",
   "username_history": [
     {
       "username": "hayes.edts",
@@ -212,15 +212,15 @@
     "approximate": false,
     "source": "header_text"
   },
-  "posts_count_observed_at": "2026-12-17T01:52:23.580Z",
+  "posts_count_observed_at": "2026-12-17T02:16:03.431Z",
   "former_usernames_count": {
     "value": 2,
     "raw": "2",
     "approximate": false
   },
   "raw": {
-    "header_text": "hayes.edts\n2,152 followers\n3 following\nSonny\nJioHotstar is India's largest premium streaming platform more than 100000 hours of drama and movies in 17 languages, &... \nmore",
-    "about_text": "",
+    "header_text": "hayes.edts\nSonny\n15 posts\n2,152 followers\n3 following\nEditor\nJioHotstar is India's largest premium streaming platform more than 100000 hours of drama and movies in 17 languages, &... \nmore\nFollow\nMessage",
+    "about_text": "About this account\nhayes.edts\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nJuly 2026\nAccount based in\nIndia\nFormer usernames\n2\nClose",
     "description": "2,114 Followers, 6 Following, 15 Posts - Sonny (@hayes.edts) on Instagram: \"JioHotstar is India's largest premium streaming platform more than 100000 hours of drama and movies in 17 languages, & coverage of every major global\"",
     "stat_evidence": {
       "posts": {
@@ -269,7 +269,11 @@
       "conflict": true
     },
     "posts": {
-      "header": null,
+      "header": {
+        "value": 15,
+        "raw": "15",
+        "approximate": false
+      },
       "metadata": {
         "value": 15,
         "raw": "15",
@@ -281,9 +285,7 @@
   "reels_count_observed_at": "2026-12-13T16:26:58.405Z",
   "reels_count_source": "android",
   "ai_generated_profile": false,
-  "profile_picture_url": "https://scontent.cdninstagram.com/v/t51.82787-19/935703672_18101173052446416_7090721831035681434_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GHi0xTfQFs-F605AAJo6-ePvTWdibmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Elqq9zm8QV4Q7kNvwG93mv7&_nc_oc=Adox6Ss8j7IOQNpgsE2OKV7Yhfaf4r9e7uiRuTcNEGWaqJcwH-HHG_8EF8BexWzPB-8G69MqPz4Ne3JdM9TcG8Cb&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=193rsiQKOM-8-bXW6ysyQg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXbZ3Ul9pS50h3bpPOQPOdcDpi0u0XqkWjqqxnjVsxKtg&oe=6B291537",
-  "issues": [
-    "About this account unavailable"
-  ],
+  "profile_picture_url": "https://instagram.fblr24-1.fna.fbcdn.net/v/t51.82787-19/935703672_18101173052446416_7090721831035681434_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GHi0xTfQFs-F605AAJo6-ePvTWdibmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Elqq9zm8QV4Q7kNvwG93mv7&_nc_oc=Adox6Ss8j7IOQNpgsE2OKV7Yhfaf4r9e7uiRuTcNEGWaqJcwH-HHG_8EF8BexWzPB-8G69MqPz4Ne3JdM9TcG8Cb&_nc_zt=24&_nc_ht=instagram.fblr24-1.fna&_nc_gid=4WWtDtHVSuxidK9kIWuYpw&_nc_ss=7f7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUOaI65_JTlGbypcOLvSp64vy0s6ksnYdC--RLI3iQj0w&oe=6B291537",
+  "issues": [],
   "username_change_observed_at": null
 }
