@@ -7,7 +7,8 @@
     "serve": "node ../scripts/run-logged.mjs serve scripts/serve.mjs",
     "sync": "node ../scripts/run-logged.mjs sync scripts/sync.mjs",
     "deduplicate-cover": "node ../scripts/run-logged.mjs deduplicate-cover scripts/deduplicate-cover.mjs",
-    "build": "node ../scripts/run-logged.mjs build scripts/build.mjs"
+    "build": "node ../scripts/run-logged.mjs build scripts/build.mjs",
+    "test": "node ../scripts/run-logged.mjs test --test"
   },
   "dependencies": {
     "d3-geo": "^3.1.2",

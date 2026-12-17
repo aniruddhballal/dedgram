@@ -1,63 +1,104 @@
-# dedgram atlas public preview
+# dedgram website
 
-A static, self-contained Vercel site. It publishes an overall snapshot, full reel pages, profile-level pages with saved reel observations, and records excluded after initial collection for usernames that became unavailable, age-restricted, or falsely identified. An unavailable username may represent either a deleted account or a username change; the evidence and timestamps are preserved without claiming which occurred. The public Profiles view emphasizes saved data and keeps future collection candidates behind an explicit disclosure. Partial reel coverage and pending reel-detail analysis are called out on the affected profile pages. No Instagram login, collector process, database, or server function is needed to serve it.
+A static public snapshot of the research records at [dedgram.vercel.app](https://dedgram.vercel.app/). The site reads saved data and local images; it does not run collection, access Instagram, or query a backend database.
 
-## Deploy on Vercel
+## Refresh, build, and review
 
-Import this repository as a Vercel project and set **Root Directory** to `website`. The included `vercel.json` runs `npm run build` and serves `dist`. No environment variables are required. The deployment opens on the public overview at `/`; the profile directory is at `/profiles/`, and each published record has its own `/profiles/<username>/` page. `/overview/` remains available as a compatibility alias.
+First finish the collector workflow: put profiles in `profiles/batch.md`, run `npm run batch` from `collector/`, optionally import mobile reel details with `npm run app-data`, then run the collector's `npm run sync`. See the [root workflow](../README.md#current-workflow) and [collector README](../collector/README.md).
 
-The committed `snapshot/` directory is the complete input for the Vercel build. The site serves the original profile, discovery, item, and run JSON files, CSV exports, and HTML collector reports under `/downloads/<profile>/`. It also includes local copies of available profile and reel thumbnails so signed Instagram image URLs do not determine whether the site renders.
+From `website/`, after installing dependencies:
 
-## Update the snapshot
-
-From this folder, run:
-
-```powershell
+```sh
 npm run sync
+npm run deduplicate-cover
+npm run build
+npm test
+npm run serve
+```
+
+| Command | What it does |
+| --- | --- |
+| `npm run sync` | Refreshes `snapshot/` from the shared catalog/index and collector files, retaining historical observations and copying/downloading images. |
+| `npm run deduplicate-cover` | Deduplicates identical reel JPEGs, caches fingerprints, and prepares saved cover-reuse analysis. |
+| `npm run build` | Builds `dist/` from the prepared snapshot. |
+| `npm test` | Tests coverage totals, dates, reel filters, and cover deduplication. |
+| `npm run serve` | Serves the existing `dist/` through the Python preview server. |
+| `npm run dev` | Builds the existing prepared snapshot and starts the alternate Node preview server. It does not sync or prepare cover analysis. |
+
+Sync does **not** build. Each sync invalidates saved cover analysis, so run deduplication before building. Build stops with an instruction if that analysis is missing. Serve does not collect, sync, or rebuild.
+
+The regular preview command requires Python 3. It tries localhost ports 3000–3100 and prints the selected URL. Check the overview, profile records, covers, tables, downloads, and mobile layout, then stop it with Ctrl+C. Review and commit the intended snapshot changes and push to the deployment branch.
+
+To refresh without downloading from Instagram:
+
+```sh
+npm run sync -- --offline
 npm run deduplicate-cover
 npm run build
 ```
 
-`npm run sync` copies the current catalog and saved collector outputs into `snapshot/` and updates account exclusion records and thumbnails. It does not build the site. Run `npm run deduplicate-cover` to prepare images and reuse counts, then `npm run build` to generate the static site in `dist/` from the snapshot. To publish the refreshed snapshot, commit it and push to the Vercel deployment branch.
+Offline sync copies saved avatars and covers and preserves existing snapshot images. It still updates the snapshot and requires prepared cover analysis afterward.
 
-The overview keeps previously discovered reel URLs, saved analyses, and observed countries when later scans expose less data. Engagement totals use the highest saved count per reel and metric. Completed Analysis counts profiles that completed a verified reel inventory at least once. Profile pages still use the current verified inventory to show pending work.
+## Inputs and files
 
-For a local preview after building, run `npm run serve`. The Node launcher finds Python 3 (`py`, `python`, or `python3` on Windows; `python3` or `python` on Linux/macOS), then serves `dist` on localhost. It tries ports 3000 through 3100 and prints the chosen URL, so an occupied port does not require stopping another application. Ctrl+C stops the preview.
+Website sync uses `data/database/profiles/index.json` to choose the published usernames. It reads their collector records from `collector/data/<username>/` and resolution details from shared profile records. It does not read the Markdown master list or batch list. A typo corrected only in Markdown does not rename the stored catalog key.
 
-To sync using saved data and images without contacting Instagram, run `npm run sync -- --offline`. Offline sync copies locally saved profile avatars and preserves existing reel thumbnails. Profiles with only header details show reel discovery as not started; interrupted grids show their partial URL inventory without claiming a verified final reel count. The December 13 snapshot has 302 published records from 308 indexed profiles, including 272 available profiles, seven unavailable accounts with retained historical metrics, and 23 excluded records. Historical metrics for the seven retained profiles continue to contribute to engagement totals.
+| Location | Role |
+| --- | --- |
+| `snapshot/index.json` | Public copy of the indexed research records. |
+| `snapshot/<username>/` | Retained profile, discovery, items, run data, CSVs, and reports. |
+| `snapshot/resolutions.json` | Saved account exclusion/resolution evidence. |
+| `snapshot/media/` | Local avatars, reel thumbnails, and grid covers. |
+| `snapshot/reel-covers.json` | Reel-grid cover references used in reuse analysis. |
+| `snapshot/media-aliases.json` | Logical reel image names mapped to retained physical files. |
+| `snapshot/cover-fingerprints.json` | Cached image fingerprints. |
+| `snapshot/cover-analysis.json` | Prepared aliases and visual reuse groups consumed by build. |
+| `src/` | Site styles, scripts, icons, and other source assets. |
+| `lib/`, `test/` | Shared metric/date/text/image logic and its tests. |
+| `dist/` | Generated deployment output. |
 
-The Profiles page shows published accounts, with uncollected candidates available through a disclosure. Full reel pages support searches by shortcode or caption and sorting by views. Profile-level pages show saved reel observations in a table. On mobile, long tables start with five rows and offer an option to show all rows.
+All indexed profiles appear in the public directory, including complete, partial, pending, and excluded records. Publication/rendering groups are still configured in `scripts/sync.mjs` and `scripts/build-multi.mjs`: full reel pages, profile-level records, excluded accounts, and unavailable accounts whose historical metrics are retained. Review both scripts when changing a record's presentation or exclusion policy. Adding an index entry alone does not guarantee that its required collector data exists; unexpected missing `profile.json` files stop sync.
 
-To add a profile or promote one from observations to a full reel page, update both publication lists in [`scripts/sync.mjs`](scripts/sync.mjs) and [`scripts/build-multi.mjs`](scripts/build-multi.mjs), then sync and check its generated page. For example, `clipper_ceater` has 103 reels verified in the current grid and four archived URLs retained in its public record.
+## Pages and analysis
 
-Reel dates use the same parser in the collector and website. Saved metadata or a saved availability observation for the same reel fills a missing date without another request. Manually verified dates take priority, and calendar dates remain at day precision. From the repository root, `node collector/scripts/reconcile-reel-dates.mjs` repairs existing collector records and matching website snapshots using only saved evidence; it does not contact Instagram.
+| Route | Contents |
+| --- | --- |
+| `/` | Overview with coverage, engagement, geographic/activity charts, repeated content, and top reels. |
+| `/profiles/` | Searchable directory of every indexed profile and its saved collection status. |
+| `/profiles/<username>/` | Profile details, reel observations or full reel cards, evidence notes, and available downloads. |
+| `/overview/` | Compatibility route for the overview. |
+| `/downloads/<username>/` | Public JSON, CSV, and standalone report exports where saved data is available. |
 
-Website values are saved observations, not live counters. Sync fills missing fields from tracked collector history and the previous website snapshot, preserving source and observation time. Reel-grid views are displayed on profile pages and included in engagement totals even before reel-detail collection. Missing values stay unknown; saved zero values stay zero. Explicitly invalidated or corrected metric values are never restored from older snapshots. A reel whose unexposed metrics have been resolved with explicit visibility evidence or user assessment is marked `metrics_unavailable` and is not retried solely for those fields. Source JSON, CSV downloads, reports, and the public pages use the retained observations consistently.
+The overview distinguishes primary reel analysis from deep analysis. Primary analysis measures saved core engagement observations; deep analysis includes complete/resolved captures and retained prior analysis. A profile's completed-analysis history can remain recorded after a later interrupted scan. Pending work and partial current inventories remain visible on profile pages. Explicitly excluded accounts remain represented, and designated unavailable accounts retain saved historical metrics in totals.
 
-Access restrictions and uncertain extraction are counted separately as review work; readable content alone does not prove that missing metrics are hidden.
+The overview also includes profile performance, top viewed reels, country rankings/map controls, country changes, posting activity and join dates, common hashtags, bio/caption word frequencies, exact and similar text matches, saved profile photos, and reused reel covers. Word-frequency controls can omit filler words, links, mentions, and hashtags. Text-match groups use the saved 80% character-pair similarity threshold; this is a textual comparison, not proof of common ownership.
 
-The Overview headline counts published profiles, and **Completed analysis** is measured among available profiles. **Reels analyzed** includes complete and resolved reel records. The Profile performance table includes saved reel URL coverage and engagement by account. Mobile shows the summary cards in a grid; tapping a card switches between its value and description. The Top Reels table ranks saved views, shows cover images and reel details where available, and records when a reel or its profile is unavailable.
+Profile pages distinguish saved header/grid data from deep reel analysis. Full reel pages support searching by shortcode/caption, sorting by views or date, and filtering complete, resolved, pending, or review records. Long observation tables on mobile initially show five rows with an option to expand. Missing/excluded data has evidence notes rather than invented values.
 
-## Temporal and geographic coverage
+## Metric and coverage rules
 
-The timeline counts each reel once when it has a saved calendar date or an interpretable date label. It estimates relative labels from their observation timestamp and assigns the observation year to day-and-month labels. Source records preserve their original labels and precision. **Reels posted** uses daily buckets and shows how many distinct profiles posted on the selected day. **Profiles created** treats Instagram join dates as month and year. **Reels / profile** divides each day’s reel count by its distinct posting profiles and plots days with posts. The top-right count follows the selected view. Move across the chart, tap, or use the arrow keys to inspect the nearest plotted point.
+Saved observations are not live counters. Sync merges current collector data with tracked collector history and the previous website snapshot. It preserves earlier valid values and observed countries, and retains the highest saved engagement observation per reel/metric. Explicit corrections or invalidations must not be restored from older snapshots. Downloads and reports are regenerated from retained observations.
 
-The country map groups profiles by their saved account country. The count next to the selected metric covers every country in the analysis. Engagement averages divide by profiles with a saved value for that metric, including recorded zeroes. The top-seven ranking shows the corresponding profile count in parentheses for engagement metrics. On phones, the map appears above the ranking; tap a country for its value and use the zoom controls to inspect it.
+Unknown counts remain unavailable; recorded zeroes remain zero. Instagram's abbreviated labels keep their source precision and approximation metadata. Grid engagement contributes to totals before individual reel-detail capture. Complete empty grids can establish zero totals; unfinished grids cannot establish a final reel count. Access restrictions and extraction failures remain review work; readable content alone does not prove that an absent metric is hidden.
 
-### Deduplicate covers and prepare reuse counts
+Calendar dates retain their precision. Timeline estimates from relative labels use the observation timestamp; day/month labels use the observation year. Original labels stay in source records. The timeline counts each reel once, supports daily reels and monthly profile creation views, and computes daily reels per distinct posting profile. Hover/tap or arrow-key controls inspect chart points.
 
-After syncing, run `npm run deduplicate-cover`, then `npm run build`. Deduplication removes only byte-identical JPEG copies from `snapshot/media/`, including duplicate profile photos. Collector files remain untouched. Visually similar images remain separate.
+Country metrics use saved account countries and report the profile coverage for the selected value. Engagement averages include profiles with a saved metric value, including zeroes. Rankings show profile counts for engagement metrics. Summary values include full totals in tooltips; mobile summary cards can reveal their descriptions on tap.
 
-Commit the updated snapshot, including image deletions and `media-aliases.json`, `cover-fingerprints.json`, and `cover-analysis.json`. The alias map preserves each reel's original image reference; reuse counts still count reels and distinct profiles rather than physical files. Builds read the saved analysis and never recalculate image similarity. A build without prepared analysis stops with instructions to run the command.
+## Cover preparation
 
-Fingerprints are cached by image content, so unchanged images do not need decoding again. Sync restores logical image filenames before refreshing images and invalidates the saved analysis. Run deduplication again after each sync. The command also works repeatedly without syncing. It does not rewrite an existing `dist/`; run the build to regenerate deployment files.
+Collector batch already saves grid covers. Website sync copies those images; deduplication works only on the snapshot and leaves collector files untouched.
 
-## Saved command logs
+Byte-identical **reel** JPEG copies can share one retained physical image. Profile photos are kept as separate files. Visually similar covers remain separate files but may be grouped in reuse analysis. Each reused-cover tile shows reel count and distinct profile count; expanding it links to the saved profiles using that cover.
 
-Every npm script in `collector/` and `website/` saves a separate run history under the repository's `.logs/collector/` or `.logs/website/` directory. These folders are Git-ignored. The terminal prints the log path at startup.
+Fingerprints are cached by image content. Builds read the prepared analysis rather than calculating image similarity again. Sync restores logical reel image names before refreshing them and invalidates analysis. Commit media additions/deletions together with `media-aliases.json`, `cover-fingerprints.json`, and `cover-analysis.json` so saved references stay consistent.
 
-Each run creates a timestamped `.jsonl` transcript of stdout, stderr, and progress messages, plus a `.json` summary with the script, working directory, start/end times, duration, exit code, and completion/failure/interruption status. Runs print a heartbeat every 15 seconds, including elapsed time and time since the last output. Heartbeats indicate that the command is still running, not that a particular operation has completed. Concurrent runs have distinct filenames.
+## Deployment
 
-Profile/reel identifiers and outcomes printed by collection are retained, including warnings about unavailable profiles and incomplete grids. Batch cover collection also reports each newly saved reel cover. Existing structured collector records (`run.json`, discovery, items, covers, and history) remain the source for saved collection state; command logs preserve the output produced during that run, rather than independently verifying whether a profile was deleted.
+The committed `snapshot/` is the complete data input for deployment. With the Vercel project rooted at the repository root, `../vercel.json` installs website dependencies, runs the build, and serves `website/dist`. With a project rooted at `website/`, its own `vercel.json` builds and serves `dist`. No runtime environment variables or Instagram session are needed.
 
-Cookie/token/password fields and URL query strings are redacted from captured output. Logs remain local and can contain profile data. They accumulate until you remove them. Only runs started after this change are logged; direct `node` invocations bypass the npm logger. If the process is force-killed or the machine loses power, its summary may remain `running` without an end time; the saved transcript is still available.
+Pushing the updated snapshot to the connected deployment branch publishes it through Vercel. A local build or commit alone does not publish. Deployment builds do not run collection, snapshot sync, or cover preparation; prepare and commit those locally first.
+
+## Logs
+
+Npm scripts write ignored transcripts and run summaries under `.logs/website/` at the repository root, with periodic heartbeats for long commands. Run status and output help diagnose failures; the saved snapshot remains the source for public metrics. Keep credentials, browser profiles, temporary screenshots, and local logs out of commits.

@@ -2,6 +2,8 @@
 
 dedgram is a native Android companion for collecting Instagram profile details and reel metrics. Collection actions start inside dedgram and read the active Instagram accessibility tree during a temporary capture session. Automatic runs show progress and Stop controls over Instagram.
 
+For the repository workflow, desktop `npm run batch` is the default for profile/grid collection and covers. Use the phone for urgent profile saves and reel details; copy `reels-<username>.json` exports onto the Desktop and run `npm run app-data` from `collector/`. See the [main workflow](../README.md#current-workflow) and [full-workspace import](../collector/README.md#import-a-phone-workspace) before syncing shared data and publishing the website.
+
 ## Current workflow in 3.2.0
 
 Connect the existing `Documents/dedgram` folder, add profiles or import a catalog, and select the profiles you want to analyze. The workspace defaults to **Incomplete only** and **Newest added first**. Search by username or profile URL, switch to **All profiles** to see archived and completed records, and change the date-added order in **Filter**. **Run analysis** captures missing profile details, opens each profile’s Reels tab, reuses verified complete captures, and retries failed or partial reels during the scan. Complete, blocked and excluded profiles are skipped. An Instagram rate limit ends the active batch.

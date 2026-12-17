@@ -3,16 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "login": "node ../scripts/run-logged.mjs login src/cli.mjs login",
-    "import-firefox": "node ../scripts/run-logged.mjs import-firefox src/cli.mjs import-firefox",
-    "collect": "node ../scripts/run-logged.mjs collect src/cli.mjs collect",
+    "import-firefox": "node ../scripts/run-logged.mjs import-firefox scripts/import-firefox.mjs",
     "batch": "node ../scripts/run-logged.mjs batch src/batch.mjs",
     "app-data": "node ../scripts/run-logged.mjs app-data scripts/app-data.mjs",
     "batch-progress": "node ../scripts/run-logged.mjs batch-progress src/batch.mjs progress",
     "sync": "node ../scripts/run-logged.mjs sync scripts/sync-shared-data.mjs",
-    "ui": "node ../scripts/run-logged.mjs ui ui/server.mjs",
-    "status": "node ../scripts/run-logged.mjs status src/cli.mjs status",
-    "report": "node ../scripts/run-logged.mjs report src/cli.mjs report",
     "test": "node ../scripts/run-logged.mjs test --test"
   },
   "dependencies": {

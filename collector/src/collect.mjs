@@ -1,8 +1,5 @@
-import { readFile } from 'node:fs/promises';
-import { dirname, resolve, join } from 'node:path';
+import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { execFile } from 'node:child_process';
-import { promisify } from 'node:util';
 import { launch, captureProfile, discover, captureItem, saveProfilePicture } from './browser.mjs';
 import { itemAnalysisHandled, normalizeReelDate, exactPostCount, gridCount, gridCountError, itemFromSnapshot, now, postCountError, profileFromSnapshot, profileHeaderComplete, profileLevelComplete } from './model.mjs';
 import { paths, readJson, writeJson, writeSnapshot, mergeDiscoveryItems, mergeItem, mergeProfile, syncGridViews } from './store.mjs';
@@ -10,12 +7,9 @@ import { writeReport } from './report.mjs';
 import { mergeReelGridHistory } from '../../website/lib/saved-observations.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const command = process.argv[2] || 'status';
-const flags = new Set(process.argv.slice(3));
-const targetFile = await readJson(join(root, 'targets.json'));
+const flags = new Set(process.argv.slice(2));
 const index = await readJson(resolve(root, '..', 'data', 'database', 'profiles', 'index.json'));
-const targets = targetFile?.profile_keys || [];
-const requestedUsername = process.argv.find((arg) => arg.startsWith('--username='))?.slice(11) || targets[0];
+const requestedUsername = process.argv.find((arg) => arg.startsWith('--username='))?.slice(11);
 const username = index?.profile_keys?.find((key) => key.toLowerCase() === requestedUsername?.toLowerCase());
 if (!username || !/^[A-Za-z0-9._]{1,30}$/.test(username)) {
   throw new Error('Select an Instagram username present in data/database/profiles/index.json.');
@@ -23,7 +17,6 @@ if (!username || !/^[A-Za-z0-9._]{1,30}$/.test(username)) {
 const path = paths(root, username);
 const gridEngagementVersion = 2;
 const log = (value) => console.log(`[${new Date().toLocaleTimeString('en-GB')}] ${value}`);
-const exec = promisify(execFile);
 
 async function files() {
   return {
@@ -32,12 +25,6 @@ async function files() {
     items: (await readJson(path.items, [])).map(normalizeReelDate),
     run: await readJson(path.run, {})
   };
-}
-
-async function report() {
-  const data = await files();
-  await writeReport(path, data.profile, data.discovery, data.items, data.run);
-  log(`Wrote ${path.report} and ${path.csv}`);
 }
 
 async function snapshot(phase, data) {
@@ -58,64 +45,6 @@ function progressState({ task, label, action, completed = 0, total = null, curre
     remaining: boundedTotal === null ? null : Math.max(0, boundedTotal - boundedCompleted),
     current_item: currentItem, detail, updated_at: now()
   };
-}
-
-async function status() {
-  const { profile, discovery, items, run } = await files();
-  console.log(JSON.stringify({
-    username,
-    profile_fetched_at: profile?.fetched_at || null,
-    profile_issues: profile?.issues || [],
-    posts: { count: exactPostCount(profile), error: postCountError(profile) },
-    post_grid: { count: gridCount(discovery.post), error: gridCountError(discovery.post) },
-    reels: { count: gridCount(discovery.reel), error: gridCountError(discovery.reel) },
-    item_records: items.length,
-    complete_item_records: items.filter((item) => item.status === 'complete').length,
-    run
-  }, null, 2));
-}
-
-async function login() {
-  const { context, page } = await launch(root);
-  await page.goto('https://www.instagram.com/', { waitUntil: 'domcontentloaded' });
-  log('Sign in in the opened Chromium window, then close that window. The session remains in collector/.auth/browser.');
-  await new Promise((done) => context.once('close', done));
-}
-
-async function importFirefox() {
-  const helper = join(root, 'src', 'firefox-cookies.py');
-  const pathArg = process.argv.find((arg) => arg.startsWith('--profile='))?.slice(10);
-  const candidatePythons = process.env.DEDGRAM_PYTHON ? [process.env.DEDGRAM_PYTHON]
-    : [resolve(root, '..', '.venv', 'Scripts', 'python.exe'), 'python3', 'python'];
-  let output;
-  let lastError;
-  for (const python of candidatePythons) {
-    try { output = (await exec(python, [helper, ...(pathArg ? [pathArg] : [])], { maxBuffer: 1024 * 1024 })).stdout; break; }
-    catch (error) {
-      if (error.code !== 'ENOENT') throw new Error(error.stderr?.trim() || error.message);
-      lastError = error;
-    }
-  }
-  if (!output) throw lastError || new Error('No Firefox Instagram cookies found.');
-  const cookies = JSON.parse(output);
-  if (!cookies.some((cookie) => cookie.name === 'sessionid')) throw new Error('Firefox does not have a usable Instagram session cookie.');
-  const { context, page } = await launch(root, { headless: true });
-  try {
-    // Remove stale Instagram sessions first. Keeping an old cookie with the same
-    // name but a different domain/path can make Chromium send the invalid session
-    // alongside Firefox's current one.
-    for (const cookie of (await context.cookies()).filter((entry) => entry.domain.includes('instagram.com'))) {
-      await context.clearCookies({ name: cookie.name, domain: cookie.domain, path: cookie.path });
-    }
-    await context.addCookies(cookies);
-    await page.goto('https://www.instagram.com/accounts/edit/', { waitUntil: 'domcontentloaded', timeout: 45000 });
-    await page.waitForTimeout(1800);
-    const text = (await page.locator('body').innerText()).slice(0, 500);
-    if (/^Log In\s+Sign Up/i.test(text) || /\/accounts\/(?:login|challenge)/.test(page.url())) {
-      throw new Error('Imported cookies did not produce a signed in page; use npm run login instead.');
-    }
-    log(`Imported ${cookies.length} Instagram cookies into the isolated browser profile. No cookie values were printed.`);
-  } finally { await context.close(); }
 }
 
 async function collect() {
@@ -343,12 +272,7 @@ async function collect() {
 }
 
 try {
-  if (command === 'login') await login();
-  else if (command === 'import-firefox') await importFirefox();
-  else if (command === 'collect') await collect();
-  else if (command === 'status') await status();
-  else if (command === 'report') await report();
-  else throw new Error(`Unknown command: ${command}`);
+  await collect();
 } catch (error) {
   console.error(error);
   process.exitCode = 1;

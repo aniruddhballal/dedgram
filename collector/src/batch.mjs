@@ -8,7 +8,6 @@ import { paths, readJson, readProfileList, writeJson } from './store.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const repo = join(root, '..');
 const jobPath = join(root, '.auth', 'profile-batch.json');
-const uiJobPath = process.env.COLLECTOR_UI_JOB_PATH || join(root, 'data', 'ui-job.json');
 
 async function downloadCover(page, url, gridResponse) {
   const host = new URL(url).hostname;
@@ -154,15 +153,8 @@ async function profileResults(job) {
 }
 
 async function progress() {
-  const [job, ui] = await Promise.all([readJson(jobPath), readJson(uiJobPath)]);
+  const job = await readJson(jobPath);
   const active = job && isRunning(job.pid);
-  if (!active && ui && (ui.status === 'running' || !job || Date.parse(ui.started_at) > Date.parse(job.started_at))) {
-    const done = ui.profiles.filter(name => ['complete', 'skipped'].includes(ui.results[name]?.status)).length;
-    const review = ui.profiles.filter(name => ['failed', 'needs_review'].includes(ui.results[name]?.status)).length;
-    console.log(`Collector UI batch (${ui.status}): ${done}/${ui.profiles.length} done, ${ui.profiles.length - done} remaining, ${review} need review.`);
-    if (ui.current) console.log(`Current: @${ui.current}`);
-    return;
-  }
   if (!job) { console.log('No profile batch recorded.'); return; }
   const results = await profileResults(job);
   const done = results.filter(result => result.status === 'complete').length;
@@ -213,7 +205,7 @@ async function collectBatch() {
         await collectProfileStages({
           runStage: async stage => {
             if (stage === 'profile') return spawnSync(process.execPath,
-              [join(root, 'src', 'cli.mjs'), 'collect', '--profile-only', '--headless', `--username=${username}`], {
+              [join(root, 'src', 'collect.mjs'), '--profile-only', '--headless', `--username=${username}`], {
                 cwd: root, env: { ...process.env, DEDGRAM_STRICT_HEADLESS: '1' }, stdio: 'inherit', windowsHide: true
               });
             const { context, page } = await launch(root, { headless: true });
