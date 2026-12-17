@@ -84,7 +84,22 @@ export async function importAndroidData({ repo, source, apply = false }) {
     }
     phone.push(record);
   }
-  if (!phone.length) throw new Error('No split phone profiles found; expected profiles/profile-*.json and reels/reels-*.json');
+  for (const file of allFiles.filter(name => /^reels\/reels-[a-z0-9._]+\.json$/.test(name.replaceAll('\\', '/')))) {
+    const username = file.split(/[\\/]/).at(-1).slice(6, -5);
+    if (phone.some(record => record.username === username)) continue;
+    if (!await readJson(paths(collector, username).profile)) {
+      throw new Error(`Collect profile details for @${username} before importing a reel-only export.`);
+    }
+    const record = validatePhoneProfile(username, { profile: { username, normalized_username: username } },
+      await readJson(join(source, file)));
+    record.reelsOnly = true;
+    for (const entry of record.entries) {
+      if (globalCodes.has(entry.url)) throw new Error(`Reel appears under multiple profiles: ${entry.url}`);
+      globalCodes.add(entry.url);
+    }
+    phone.push(record);
+  }
+  if (!phone.length) throw new Error('No phone exports found; expected profiles/profile-*.json or reels/reels-*.json');
   const catalogPath = join(repo, 'data/dedgram-catalog.json'), indexPath = join(repo, 'data/database/profiles/index.json');
   const catalog = await readJson(catalogPath), index = await readJson(indexPath);
   if (!Array.isArray(catalog?.profiles) || !Array.isArray(index?.profile_keys)) throw new Error('Invalid repository catalog/index');

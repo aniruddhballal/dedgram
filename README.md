@@ -22,6 +22,8 @@ The Android app, collector, shared data store, and public showcase have separate
 
 ### Headless batch to website
 
+For reel details captured on mobile, copy `reels-<username>.json` exports onto your Desktop and run `npm run app-data` from `collector/`. It imports them into collector records and shared data, preserves the originals, and skips unchanged observations. See [Desktop imports](collector/README.md#import-reel-exports-from-desktop).
+
 Put one Instagram profile URL per line in [`profiles/batch.md`](profiles/batch.md), then run these steps. Keep new leads in [`profiles/new bots.md`](profiles/new%20bots.md) and accounts that need availability review in [`profiles/sus del bots.md`](profiles/sus%20del%20bots.md).
 
 | Step | Folder | Command | What it does |

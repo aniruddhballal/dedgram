@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { validatePhoneProfile, mergePhoneProfile, mergePhoneReel, planPhoneMerge, verifiedPhoneEnd } from '../src/android-data-import.mjs';
 import { importAndroidData } from '../scripts/import-android-data.mjs';
+import { importAppData } from '../scripts/app-data.mjs';
 import { writeJson } from '../src/store.mjs';
 
 const at = '2026-11-30T07:00:00.000Z', epoch = String(Date.parse(at));
@@ -21,6 +22,70 @@ function fixture() {
   return { profile, entries: [{ url: capture.url, expected_account: 'owner', captured_at: epoch, status: 'collected', capture }], username: 'owner' };
 }
 const empty = () => ({ profile: null, discovery: {}, items: [], run: {} });
+test('Desktop reel imports preserve profiles, archive exact exports, update mirrors and are repeatable', async t => {
+  const root = await mkdtemp(join(tmpdir(), 'dedgram-app-data-test-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const repo = join(root, 'repo'), source = join(root, 'Desktop'), f = fixture();
+  const profile = { username: 'owner', url: 'https://www.instagram.com/owner/',
+    fetched_at: at, posts_count: { value: 1, raw: '1', approximate: false }, bio: 'Keep desktop bio',
+    followers_count: { value: 2 }, following_count: { value: 3 }, raw: { header_text: 'owner\n1 posts' } };
+  await writeJson(join(repo, 'data/dedgram-catalog.json'), { profiles: [{ username: 'owner', normalized_username: 'owner' }] });
+  await writeJson(join(repo, 'data/database/profiles/index.json'), { profile_keys: ['owner'] });
+  await writeJson(join(repo, 'collector/data/owner/profile.json'), profile);
+  await writeJson(join(repo, 'collector/data/owner/discovery.json'), { reel: { complete: true,
+    items: [{ shortcode: 'CODE', url: f.entries[0].url }] } });
+  await writeJson(join(source, 'reels-owner.json'), { version: 4, reels: f.entries });
+  await writeJson(join(source, 'unrelated.json'), { leave: 'alone' });
+  const original = await readFile(join(source, 'reels-owner.json'), 'utf8');
+  const preview = await importAppData({ repo, source, apply: false });
+  assert.equal(preview.new_reel_captures, 1);
+  await assert.rejects(readFile(join(repo, 'collector/data/owner/items.json')), { code: 'ENOENT' });
+  const result = await importAppData({ repo, source });
+  assert.deepEqual(result.files, ['reels-owner.json']);
+  assert.equal(result.new_reel_captures, 1);
+  assert.deepEqual(JSON.parse(await readFile(join(repo, 'collector/data/owner/profile.json'))), profile);
+  const run = JSON.parse(await readFile(join(repo, 'collector/data/owner/run.json')));
+  assert.equal(run.status, 'complete');
+  assert.equal(run.android_summary.scan_complete, false); // No phone end-of-grid evidence was supplied.
+  const mirror = JSON.parse(await readFile(join(repo, 'data/database/content/reels/profile-owner.json')));
+  assert.equal(mirror.records[0].likes_count, 0);
+  assert.equal(await readFile(join(repo, result.manifest, '../phone/reels/reels-owner.json'), 'utf8'), original);
+  assert.equal(await readFile(join(source, 'reels-owner.json'), 'utf8'), original);
+  const second = await importAppData({ repo, source });
+  assert.equal(second.manifest, undefined);
+  assert.deepEqual(second.changed_collector_profiles, []);
+  assert.equal(second.changed_reel_mirrors, 0);
+  // An older Desktop export cannot replace newer saved observations.
+  f.entries[0].capture.captured_at = String(Number(epoch) - 1000);
+  f.entries[0].captured_at = f.entries[0].capture.captured_at;
+  f.entries[0].capture.likes.value = 99;
+  await writeJson(join(source, 'reels-owner.json'), { version: 4, reels: f.entries });
+  const older = await importAppData({ repo, source });
+  assert.deepEqual(older.changed_collector_profiles, []);
+});
+
+test('Desktop imports validate every export before writing any account', async t => {
+  const root = await mkdtemp(join(tmpdir(), 'dedgram-app-invalid-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const repo = join(root, 'repo'), source = join(root, 'Desktop'), f = fixture();
+  await writeJson(join(repo, 'collector/data/owner/profile.json'), { username: 'owner' });
+  await writeJson(join(source, 'reels-owner.json'), { version: 4, reels: f.entries });
+  await writeJson(join(source, 'reels-zunknown.json'), { version: 4, reels: [] });
+  await assert.rejects(importAppData({ repo, source }), /Collect profile details for @zunknown/);
+  await assert.rejects(readFile(join(repo, 'collector/data/owner/items.json')), { code: 'ENOENT' });
+  f.entries[0].capture.account = 'someone_else';
+  await writeJson(join(source, 'reels-owner.json'), { version: 4, reels: f.entries });
+  await assert.rejects(importAppData({ repo, source }), /Unverified capture identity/);
+});
+
+test('Desktop imports with no matching exports make no changes', async t => {
+  const source = await mkdtemp(join(tmpdir(), 'dedgram-app-empty-'));
+  t.after(() => rm(source, { recursive: true, force: true }));
+  await writeJson(join(source, 'unrelated.json'), {});
+  const result = await importAppData({ source, repo: join(source, 'missing-repo') });
+  assert.deepEqual(result.files, []);
+  assert.match(result.message, /Nothing changed/);
+});
 test('imports a previously unknown reel while preserving zero counts and yearless date evidence', () => {
   const f = fixture(), plan = planPhoneMerge(f, empty(), at);
   assert.equal(plan.newCaptures, 1); assert.equal(plan.items[0].likes.value, 0);

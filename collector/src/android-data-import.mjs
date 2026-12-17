@@ -1,6 +1,6 @@
 import { mergeAndroidCapture, captureTime } from './android-import.mjs';
 import { mergeProfile } from './store.mjs';
-import { itemAnalysisHandled } from './model.mjs';
+import { itemAnalysisHandled, profileLevelComplete } from './model.mjs';
 
 export const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 const identity = /^(?!\.{1,2}$)[a-z0-9._]{1,30}$/;
@@ -133,7 +133,7 @@ export function mergePhoneReel(previous, entry, username, importedAt) {
 }
 
 export function planPhoneMerge(phone, previous, importedAt) {
-  const profile = mergePhoneProfile(previous.profile, phone.profile);
+  const profile = phone.reelsOnly ? previous.profile : mergePhoneProfile(previous.profile, phone.profile);
   const saved = new Map((previous.items || []).map(item => [item.url, item]));
   const inventory = new Map((previous.discovery?.reel?.items || []).map(item => [item.url, item]));
   let newCaptures = 0, updatedCaptures = 0;
@@ -166,14 +166,17 @@ export function planPhoneMerge(phone, previous, importedAt) {
     native_status: analysis?.status || null, native_checkpoint_count: analysis?.captured_count ?? null };
   const dataChanged = !same(profile, previous.profile) || !same(items, previous.items || [])
     || !same(discovery, previous.discovery || {});
+  const scanComplete = verified || phone.reelsOnly && profileLevelComplete(profile, discovery);
   let run = previous.run || {};
   if (dataChanged && (summary.saved_reels || analysis)) run = {
-    ...run, status: verified && summary.partial === 0 && items.every(itemAnalysisHandled) ? 'complete' : 'partial',
+    ...run, status: scanComplete && summary.partial === 0 && items.every(itemAnalysisHandled) ? 'complete' : 'partial',
     phase: 'done', current_url: null, updated_at: importedAt,
     android_import: { imported_at: importedAt, source: 'Documents/dedgram', new_captures: newCaptures, updated_captures: updatedCaptures },
     android_analysis: analysis || null, android_summary: summary,
     progress: { task: 'android_import', label: 'Imported saved phone observations', completed: summary.saved_reels,
-      total: summary.total_reels, detail: verified ? 'Phone scan reached a verified end' : 'Saved observations imported; account scan remains unfinished', updated_at: importedAt } };
+      total: summary.total_reels, detail: verified ? 'Phone scan reached a verified end'
+        : scanComplete ? 'Phone captures imported into the completed desktop grid'
+        : 'Saved observations imported; account scan remains unfinished', updated_at: importedAt } };
   return { username: phone.username, ...previous, profile, discovery, items, run, summary,
     newCaptures, updatedCaptures, changed: dataChanged || !same(run, previous.run || {}) };
 }

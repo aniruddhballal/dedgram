@@ -1,5 +1,26 @@
 # Instagram collector and local workspace
 
+## Import reel exports from Desktop
+
+Copy mobile `reels-<username>.json` exports onto your Desktop, then run from `collector/`:
+
+```sh
+npm run app-data
+```
+
+This imports all matching files directly on the Desktop, independently of `profiles/batch.md`. It updates collector reel records, reports, shared database mirrors, and import metadata. Each account must already have saved collector profile details. New reel URLs are merged into its inventory; existing observations and newer data are preserved. A reel-only export cannot establish that the phone reached the end of the grid.
+
+Original exports are archived byte for byte with SHA-256 hashes under `collector/data/imports/android/`, alongside before/after collector snapshots. Desktop files stay in place. Unchanged exports make no changes on subsequent runs. All matched exports are validated before repository files are written; a malformed export or an account without saved profile details stops the import with an error.
+
+To preview or use another export folder:
+
+```sh
+npm run app-data -- --dry-run
+npm run app-data -- --source=/path/to/exports
+```
+
+Refresh the website separately after importing.
+
 ## Import the current phone data layout
 
 Copy `Documents/dedgram` from the phone. For a single-account import, copy its matching files into `profiles/` and `reels/` inside a temporary export folder. Preview and apply from the repository root.
