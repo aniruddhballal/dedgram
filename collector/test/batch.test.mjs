@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { collectProfileStages } from '../src/batch-stages.mjs';
+import { collectProfileStages } from '../src/batch.mjs';
 
 function fixture(results, error = null) {
   const stages = [];
@@ -45,8 +45,13 @@ test('failed covers leave the combined result incomplete', async () => {
   assert.equal(f.updates.at(-1).status, 'partial');
 });
 
-test('a cover process that cannot start records its error', async () => {
-  const f = fixture({ profile: { status: 0 }, covers: { status: null, error: new Error('spawn failed') } });
-  await assert.rejects(collectProfileStages(f.options), /spawn failed/);
+test('a cover collection exception records its error', async () => {
+  const f = fixture({ profile: { status: 0 } });
+  const runStage = f.options.runStage;
+  f.options.runStage = async stage => {
+    if (stage === 'covers') throw new Error('Cover browser failed');
+    return runStage(stage);
+  };
+  await assert.rejects(collectProfileStages(f.options), /Cover browser failed/);
   assert.equal(f.updates.at(-1).status, 'partial');
 });

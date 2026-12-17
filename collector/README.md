@@ -133,7 +133,7 @@ The tests exercise count and metadata parsing plus the browser adapter against l
 
 ### Collect reel covers from the grid
 
-Cover collection is included by default in `npm run batch`, using the same `profiles/bots.md` list. It visits each profile's Reels grid and saves reel URLs, cover URLs, and downloaded images in `collector/data/<username>/covers.json` and the adjacent `covers/` directory. Existing images are reused on reruns. For a cover-only rerun, `npm run batch-cover` also reads `profiles/bots.md`; `bots-cover.md` is no longer used.
+Cover collection is included by default in `npm run batch`, using the same `profiles/bots.md` list. It visits each profile's Reels grid and saves reel URLs, cover URLs, and downloaded images in `collector/data/<username>/covers.json` and the adjacent `covers/` directory. Existing images are reused on reruns. Cover collection lives in the batch runner; there is no separate cover command or profile list.
 
 For profiles already published on the site, run `npm run sync` from `website` to include those saved images in the website's Reused reel covers grid.
 
