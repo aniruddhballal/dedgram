@@ -803,7 +803,14 @@
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
     },
-    "android_capture_complete": true
+    "android_capture_complete": true,
+    "saved_observations": {
+      "comments": {
+        "source": "profile_grid",
+        "observed_at": "2026-12-17T03:33:38.446Z",
+        "retained_from": "previous_website_snapshot"
+      }
+    }
   },
   {
     "kind": "reel",
@@ -2825,7 +2832,14 @@
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
     },
-    "android_capture_complete": true
+    "android_capture_complete": true,
+    "saved_observations": {
+      "comments": {
+        "source": "profile_grid",
+        "observed_at": "2026-12-17T03:33:39.334Z",
+        "retained_from": "previous_website_snapshot"
+      }
+    }
   },
   {
     "kind": "reel",
