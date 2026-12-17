@@ -7,7 +7,7 @@ dedgram records Instagram profiles, reel inventories, engagement observations, a
 Desktop batch collection is the default for profile details, reel inventories, grid metrics, profile photos, and reel covers. The phone is used for urgent profile saves and individual reel details. Collection, shared-data sync, and website publication are separate steps.
 
 1. Add the profiles to collect to [`profiles/batch.md`](profiles/batch.md), one Instagram profile URL per line.
-2. From `collector/`, run `npm run batch`. It collects profile/grid data and every available reel cover for each account before moving to the next. Use `npm run batch-progress` in another terminal to inspect progress.
+2. From `collector/`, run `npm run batch`. It collects reel-grid metrics and covers together in one scan, verifies the saved cover files, and then moves to the next account. Use `npm run batch-progress` in another terminal to inspect progress.
 3. If you captured reel details on the phone, copy its `reels-<username>.json` files to your Desktop and run `npm run app-data` from `collector/`. It imports all matching Desktop files independently of the batch list. Each account needs saved collector profile details first. For an urgent phone profile save, use the full-workspace import described in the [collector README](collector/README.md#import-a-phone-workspace).
 4. From `collector/`, run `npm run sync` to update shared `data/` records for the profiles still listed in `batch.md`. Keep that list until this step finishes. This completes the data preparation stage.
 5. From `website/`, run `npm run sync`, then `npm run deduplicate-cover`, then `npm run build`.

@@ -4,6 +4,7 @@ import { launch, captureProfile, discover, captureItem, saveProfilePicture } fro
 import { itemAnalysisHandled, normalizeReelDate, exactPostCount, gridCount, gridCountError, itemFromSnapshot, now, postCountError, profileFromSnapshot, profileHeaderComplete, profileLevelComplete } from './model.mjs';
 import { paths, readJson, writeJson, writeSnapshot, mergeDiscoveryItems, mergeItem, mergeProfile, syncGridViews } from './store.mjs';
 import { writeReport } from './report.mjs';
+import { createCoverCollector, coverStatus } from './batch.mjs';
 import { mergeReelGridHistory } from '../../website/lib/saved-observations.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -91,12 +92,14 @@ async function collect() {
     await writeJson(path.run, run);
   };
   let context;
+  let covers;
   let profileStageComplete = skipProfile;
   try {
     const engagementScanCurrent = discovery.reel?.engagement_scan_complete === true
       && discovery.reel.engagement_scan_version === gridEngagementVersion;
+    const needsCovers = profileOnly && (await coverStatus(username, discovery.reel?.items || [])).missing.length > 0;
     const needsReelGrid = discoveryKinds.includes('reel') && (refresh || gridCount(discovery.reel) === null
-      || (profileOnly && !engagementScanCurrent));
+      || (profileOnly && !engagementScanCurrent) || needsCovers);
     const strictHeadless = process.env.DEDGRAM_STRICT_HEADLESS === '1';
     if (headless && needsReelGrid && !strictHeadless) log('Opening a visible browser so a rate-limited reel grid can remain available for manual inspection.');
     const launched = await launch(root, { headless: headless && (!needsReelGrid || strictHeadless) });
@@ -137,13 +140,14 @@ async function collect() {
         detail: profileStageComplete ? 'Profile details extracted' : 'Profile details extracted with missing fields' });
       if (!profileStageComplete) log(`Profile details are incomplete: ${postCountError(current)}`);
     } else log(`Using saved ${username} profile details`);
+    if (profileOnly) covers = await createCoverCollector(page, username);
     for (const kind of discoveryKinds) {
       run = { ...run, phase: `${kind} discovery`, updated_at: now() };
       await saveProgress({ task: `${kind}_grid`, label: `${kind === 'reel' ? 'Reel' : 'Post'} URL discovery`, action: `Finding every ${kind} URL in the profile grid`, total: 1,
         detail: 'Preparing grid scan' });
       const gridEngagement = profileOnly && kind === 'reel';
       if (gridCount(discovery[kind]) !== null && !refresh
-        && (!gridEngagement || engagementScanCurrent)) {
+        && (!gridEngagement || engagementScanCurrent) && !needsCovers) {
         await saveProgress({ task: `${kind}_grid`, label: `${kind === 'reel' ? 'Reel' : 'Post'} URL discovery`, action: `Finding every ${kind} URL in the profile grid`, completed: 1, total: 1,
           detail: `Using saved grid with ${discovery[kind].items.length} URLs` });
         log(`Using saved ${kind} grid`); continue;
@@ -175,13 +179,20 @@ async function collect() {
           discovery[kind] = mergeReelGridHistory(discovery[kind], [previousGrid]);
         }
         await writeJson(path.discovery, discovery);
+        if (covers && kind === 'reel') await covers.onProgress(found);
         await saveProgress({ task: `${kind}_grid`, label: `${kind === 'reel' ? 'Reel' : 'Post'} URL discovery`, action: `Finding every ${kind} URL in the profile grid`,
           completed: found.length, total: null, detail: error || (scan.phase === 'seeking_bottom' ? `Seeking bottom: scroll ${Math.round(scan.scroll_y)}/${Math.round(scan.scroll_height)}; URL collection deferred` : `${found.length} ${kind} URLs found so far`) });
-      }, { bottomUp, gridEngagement, ...(bottomUp ? { pauseMs: 1000 } : {}) });
+      }, { bottomUp, gridEngagement, gridCovers: Boolean(covers), ...(bottomUp ? { pauseMs: 1000 } : {}) });
       await saveProgress({ task: `${kind}_grid`, label: `${kind === 'reel' ? 'Reel' : 'Post'} URL discovery`, action: `Finding every ${kind} URL in the profile grid`, completed: 1, total: 1,
         detail: result.complete ? `Grid scan complete — ${result.items.length} ${kind} URLs found` : `${result.items.length} ${kind} URLs saved; scan incomplete` });
       log(result.complete ? `${kind}: ${result.items.length} confirmed` : `${kind} count unavailable: ${result.error}`);
       if (/\b429\b|rate limit|too many requests/i.test(result.error || '')) throw new Error(result.error);
+    }
+    if (covers) {
+      await covers.finish();
+      const status = await coverStatus(username, discovery.reel?.items || []);
+      log(`Reel covers: ${status.saved}/${status.total} saved`);
+      if (status.missing.length) throw new Error(`Reel covers missing for ${status.missing.length} of ${status.total} saved reels.`);
     }
     const queued = new Map();
     for (const kind of kinds) for (const item of discovery[kind]?.items || []) queued.set(item.url, item);
@@ -265,9 +276,12 @@ async function collect() {
     await snapshot('after', { profile, discovery, items, run });
     throw error;
   } finally {
-    if (context?.preserveReelGridOnRateLimit) {
-      log('REEL_GRID_BROWSER_LEFT_OPEN: Collection stopped. The scrolled tab is preserved for manual inspection. Close this browser before starting another collector run.');
-    } else if (context) await context.close();
+    try { if (covers) await covers.finish(); }
+    finally {
+      if (context?.preserveReelGridOnRateLimit) {
+        log('REEL_GRID_BROWSER_LEFT_OPEN: Collection stopped. The scrolled tab is preserved for manual inspection. Close this browser before starting another collector run.');
+      } else if (context) await context.close();
+    }
   }
 }
 

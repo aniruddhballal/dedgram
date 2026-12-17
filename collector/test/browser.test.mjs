@@ -5,6 +5,54 @@ import { captureProfile, captureItemOwner, discover, captureItem } from '../src/
 import { profileFromSnapshot, itemFromSnapshot } from '../src/model.mjs';
 import { mergeDiscoveryItems } from '../src/store.mjs';
 import { savedReelRows } from '../../website/lib/saved-observations.mjs';
+import { createCoverCollector, coverStatus } from '../src/batch.mjs';
+import { mkdtemp, readFile, rm, unlink } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+
+test('one grid visit saves engagement and covers together, reuses images and detects missing files', async t => {
+  const collectorRoot = await mkdtemp(join(tmpdir(), 'dedgram-grid-covers-'));
+  t.after(() => rm(collectorRoot, { recursive: true, force: true }));
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage();
+    const jpeg = await page.screenshot({ type: 'jpeg' });
+    const cover = 'https://test.cdninstagram.com/combined.jpg';
+    await page.route(cover, route => route.fulfill({ contentType: 'image/jpeg', body: jpeg }));
+    let gridVisits = 0;
+    await page.route('https://www.instagram.com/**', route => {
+      gridVisits++;
+      return route.fulfill({ contentType: 'text/html', body: `<main>
+        <a href="/example/reel/COMBINED/"><img src="${cover}" width="100" height="100">
+          <div><svg aria-label="View Count Icon"></svg>1.2M</div>
+          <ul hidden><li>103K<span class="xlsotpv xhvdbge"></span></li><li>0<span class="x100pdo0"></span></li></ul>
+        </a></main>` });
+    });
+    const covers = await createCoverCollector(page, 'example', { collectorRoot });
+    let result;
+    try {
+      result = await discover(page, 'example', 'reel', items => covers.onProgress(items),
+        { gridEngagement: true, gridCovers: true, pauseMs: 0 });
+    } finally { await covers.finish(); }
+    assert.equal(gridVisits, 1);
+    assert.equal(result.complete, true);
+    assert.equal(result.items[0].grid_views_raw, '1.2M');
+    assert.equal(result.items[0].grid_engagement.likes.value, 103000);
+    assert.equal(result.items[0].grid_engagement.comments.value, 0);
+    assert.equal(result.items[0].cover_url, cover);
+    assert.deepEqual(await coverStatus('example', result.items, collectorRoot), { total: 1, saved: 1, missing: [] });
+    const file = join(collectorRoot, 'data/example/covers/COMBINED.jpg');
+    assert.deepEqual(await readFile(file), jpeg);
+    const rerun = await createCoverCollector(page, 'example', { collectorRoot,
+      download: () => { throw new Error('Existing covers should be reused'); } });
+    await rerun.onProgress(result.items);
+    await rerun.finish();
+    assert.deepEqual(await readFile(file), jpeg);
+    assert.equal(page.listenerCount('response'), 0);
+    await unlink(file);
+    assert.deepEqual(await coverStatus('example', result.items, collectorRoot), { total: 1, saved: 0, missing: ['COMBINED'] });
+  } finally { await browser.close(); }
+});
 
 test('bottom-up discovery defers URLs until the bottom and finishes at the top', async () => {
   const browser = await chromium.launch({ headless: true });

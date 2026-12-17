@@ -2,7 +2,6 @@ import { spawnSync } from 'node:child_process';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { mkdir, readdir, rename, rm, writeFile } from 'node:fs/promises';
-import { discover, launch } from './browser.mjs';
 import { paths, readJson, readProfileList, writeJson } from './store.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -44,8 +43,8 @@ function isJpeg(bytes) {
   return bytes?.[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff;
 }
 
-async function collectCovers(page, username) {
-  const base = join(root, 'data', username);
+export async function createCoverCollector(page, username, { collectorRoot = root, download = downloadCover } = {}) {
+  const base = join(collectorRoot, 'data', username);
   const directory = join(base, 'covers');
   const manifest = join(base, 'covers.json');
   await mkdir(directory, { recursive: true });
@@ -65,7 +64,7 @@ async function collectCovers(page, username) {
     const target = join(directory, file);
     const temporary = `${target}.${process.pid}.tmp`;
     try {
-      await writeFile(temporary, await downloadCover(page, coverUrl, gridResponses.get(coverUrl)));
+      await writeFile(temporary, await download(page, coverUrl, gridResponses.get(coverUrl)));
       await rename(temporary, target);
       files.add(file);
       records.get(shortcode).cover_file = file;
@@ -77,10 +76,10 @@ async function collectCovers(page, username) {
     }
   }
 
-  let result;
   page.on('response', rememberImage);
-  try {
-    result = await discover(page, username, 'reel', async (items) => {
+  let finished;
+  return {
+    async onProgress(items) {
       for (const { shortcode, url, cover_url } of items) {
         if (!/^[\w-]+$/.test(shortcode)) continue;
         const file = `${shortcode}.jpg`;
@@ -97,16 +96,29 @@ async function collectCovers(page, username) {
         downloads.set(shortcode, task);
       }
       await writeJson(manifest, [...records.values()]);
-    }, { gridCovers: true });
-  } finally {
-    page.off('response', rememberImage);
-    await Promise.all(downloads.values());
-    await writeJson(manifest, [...records.values()]);
-  }
-  const covered = result.items.filter(({ shortcode }) => records.get(shortcode)?.cover_file).length;
-  console.log(`@${username}: ${covered}/${result.items.length} reel covers saved.`);
-  if (!result.complete) throw new Error(result.error);
-  if (covered !== result.items.length) throw new Error(`Only ${covered}/${result.items.length} reel covers were saved.`);
+    },
+    finish() {
+      if (!finished) finished = (async () => {
+        page.off('response', rememberImage);
+        await Promise.all(downloads.values());
+        await writeJson(manifest, [...records.values()]);
+      })();
+      return finished;
+    }
+  };
+}
+
+export async function coverStatus(username, items, collectorRoot = root) {
+  const base = join(collectorRoot, 'data', username);
+  const records = new Map((await readJson(join(base, 'covers.json'), [])).map(record => [record.shortcode, record]));
+  let files;
+  try { files = new Set(await readdir(join(base, 'covers'))); }
+  catch (error) { if (error.code !== 'ENOENT') throw error; files = new Set(); }
+  const missing = items.filter(item => {
+    const file = records.get(item.shortcode)?.cover_file;
+    return file !== `${item.shortcode}.jpg` || !files.has(file);
+  });
+  return { total: items.length, saved: items.length - missing.length, missing: missing.map(item => item.shortcode) };
 }
 
 const unavailableErrors = new Set([
@@ -208,15 +220,13 @@ async function collectBatch() {
               [join(root, 'src', 'collect.mjs'), '--profile-only', '--headless', `--username=${username}`], {
                 cwd: root, env: { ...process.env, DEDGRAM_STRICT_HEADLESS: '1' }, stdio: 'inherit', windowsHide: true
               });
-            const { context, page } = await launch(root, { headless: true });
-            try {
-              await collectCovers(page, username);
-              return { status: 0 };
-            } catch (error) {
-              throw new Error(context.rateLimitError || error.message, { cause: error });
-            } finally {
-              await context.close();
+            const discovery = await readJson(paths(root, username).discovery, {});
+            const status = await coverStatus(username, discovery.reel?.items || []);
+            console.log(`@${username}: ${status.saved}/${status.total} reel covers saved.`);
+            if (!discovery.reel?.complete || status.missing.length) {
+              throw new Error(`Reel cover collection incomplete: ${status.saved}/${status.total} covers saved.`);
             }
+            return { status: 0 };
           },
           readRun: () => readJson(paths(root, username).run, {}),
           update: async result => {

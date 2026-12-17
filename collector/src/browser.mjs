@@ -173,6 +173,7 @@ async function discoverGrid(page, username, kind, onProgress,
   }, { seekingBottom, bottomUp: bottomUp && kind === 'reel' });
   for (let pass = 0; pass < maxPasses; pass++) {
     const raw = seekingBottom ? [] : await page.evaluate(({ readEngagement, readCovers }) => [...document.querySelectorAll('main a[href]')].map((anchor) => {
+      let coverUrl = null;
       if (readCovers) {
         const reelPath = /\/reels?\/[\w-]+\/?$/;
         if (!reelPath.test(anchor.pathname)) return { href: anchor.href };
@@ -194,10 +195,11 @@ async function discoverGrid(page, username, kind, onProgress,
           if (match) candidates.push(match[1]);
         }
         const cover_url = candidates.find(source => /^https:\/\//i.test(source || '')) || null;
-        return { href: anchor.href, cover_url };
+        coverUrl = cover_url;
       }
       const tile = {
         href: anchor.href,
+        ...(readCovers ? { cover_url: coverUrl } : {}),
         label: anchor.getAttribute('aria-label') || '',
         text: anchor.innerText || '',
         sensitive_overlay: !!anchor.querySelector('[aria-label*="sensitive content" i]')
@@ -234,15 +236,18 @@ async function discoverGrid(page, username, kind, onProgress,
         const previous = found.get(item.url);
         const cover_url = anchor.cover_url || previous?.cover_url || null;
         coverChanged ||= Boolean(cover_url && cover_url !== previous?.cover_url);
-        found.set(item.url, { ...item, cover_url });
-        continue;
+        anchor.cover_url = cover_url;
+        if (!gridEngagement) {
+          found.set(item.url, { ...item, cover_url });
+          continue;
+        }
       }
       const tileText = clean(anchor.label || anchor.text);
       const views = kind === 'reel' ? (anchor.views || tileText.match(/([\d,.]+\s*[KMB]?)\s*(?:views?|plays?)/i)?.[1]
         || (!anchor.likes && !anchor.comments && /^[\d,.]+\s*[KMB]?$/i.test(tileText) ? tileText : null)) : null;
       const previous = found.get(item.url);
       const gridViews = views || previous?.grid_views_raw || null;
-      const next = { ...previous, ...item, grid_views_raw: gridViews,
+      const next = { ...previous, ...item, ...(gridCovers ? { cover_url: anchor.cover_url } : {}), grid_views_raw: gridViews,
         grid_views_issue: !gridViews && anchor.sensitive_overlay
           ? 'Sensitive Content overlay hides the profile grid view label; the reel page showed no readable view count.' : null };
       if (!anchor.sensitive_overlay) for (const field of ['likes', 'comments']) {
