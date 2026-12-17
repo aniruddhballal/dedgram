@@ -507,3 +507,5 @@ https://www.instagram.com/nurullayev.aep/
 https://www.instagram.com/uzb28.28/
 https://www.instagram.com/anosmemees/
 https://www.instagram.com/memespec.hq/
+https://www.instagram.com/ninjha_debote/
+https://www.instagram.com/cenomonz/
