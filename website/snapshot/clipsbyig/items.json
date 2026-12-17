@@ -205,7 +205,14 @@
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
     },
-    "android_capture_complete": true
+    "android_capture_complete": true,
+    "saved_observations": {
+      "comments": {
+        "source": "profile_grid",
+        "observed_at": "2026-12-16T16:14:01.808Z",
+        "retained_from": "previous_website_snapshot"
+      }
+    }
   },
   {
     "kind": "reel",
@@ -1456,7 +1463,14 @@
     "missing_reasons": {
       "likes": "No readable like count was found on the content page or in its metadata."
     },
-    "android_capture_complete": true
+    "android_capture_complete": true,
+    "saved_observations": {
+      "likes": {
+        "source": "profile_grid",
+        "observed_at": "2026-12-16T16:14:03.539Z",
+        "retained_from": "previous_website_snapshot"
+      }
+    }
   },
   {
     "kind": "reel",
@@ -2748,7 +2762,14 @@
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
     },
-    "android_capture_complete": true
+    "android_capture_complete": true,
+    "saved_observations": {
+      "comments": {
+        "source": "profile_grid",
+        "observed_at": "2026-12-16T16:14:05.292Z",
+        "retained_from": "previous_website_snapshot"
+      }
+    }
   },
   {
     "kind": "reel",
@@ -5811,7 +5832,14 @@
     "missing_reasons": {
       "comments": "No readable comment count was found on the content page or in its metadata."
     },
-    "android_capture_complete": true
+    "android_capture_complete": true,
+    "saved_observations": {
+      "comments": {
+        "source": "profile_grid",
+        "observed_at": "2026-12-16T16:14:09.668Z",
+        "retained_from": "previous_website_snapshot"
+      }
+    }
   },
   {
     "kind": "reel",
