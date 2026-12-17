@@ -304,7 +304,7 @@ const profileLevelProfiles = [
 ];
 const retainedMetricProfiles = ['jellyfish.m3mes', 'prxctm0l', 'coopyyz', 'extreme_laugh_07', 'dank.meemz420', 'bollyxedit.7', 'funny.exe07'];
 const retainedMetricSet = new Set(retainedMetricProfiles);
-const excludedProfiles = ['hnvx.07', 'prime_senchui', 'vlad.aep_', 'nxx._.nmercy', 'dexea.100k', 'igpostinggang', 'rzk.mp4', 'renyajichu', 'hammergag', 'caodogsfofo', 'back', '41.3k', 'short_vibesz', 'oooiway', 'zuxxie.pov', 'extreme.laugh8', 'iron_block2', 'memes.fatafat', 'waytoway__', 'luffytheegear5', 'chir.eze', 'dinosaur.24252627', 'ig_tarraaa'];
+const excludedProfiles = ['hnvx.07', 'prime_senchui', 'vlad.aep_', 'nxx._.nmercy', 'dexea.100k', 'igpostinggang', 'rzk.mp4', 'renyajichu', 'hammergag', 'caodogsfofo', 'back', '41.3k', 'short_vibesz', 'oooiway', 'zuxxie.pov', 'extreme.laugh8', 'iron_block2', 'memes.fatafat', 'waytoway__', 'luffytheegear5', 'chir.eze', 'dinosaur.24252627', 'ig_tarraaa', '7sky_vfx', 'jojo_audianc3_'];
 const profileLevelSet = new Set(profileLevelProfiles);
 const excludedSet = new Set(excludedProfiles);
 const files = ['profile.json', 'discovery.json', 'items.json', 'run.json', 'profile.csv', 'items.csv', 'report.html'];
@@ -887,7 +887,8 @@ for (const published of publishedProfiles) {
   const excludedRecord = exclusionRecords.profiles?.[published];
   if (excludedRecord && !retainedMetricSet.has(published)) {
     const recordNumber = String(publishedProfiles.indexOf(published) + 1).padStart(3, '0');
-    profilePages.push({ published, html: snapshotData.has(published) ? await excludedSnapshotPage(excludedRecord, recordNumber) : excludedProfilePage(excludedRecord, recordNumber) });
+    const hasSavedData = excludedRecord.saved_data_available && snapshotData.has(published);
+    profilePages.push({ published, html: hasSavedData ? await excludedSnapshotPage(excludedRecord, recordNumber) : excludedProfilePage(excludedRecord, recordNumber) });
     continue;
   }
   const profile = await readJson(`${published}/profile.json`);
@@ -962,7 +963,7 @@ for (const [pageIndex, page] of profilePages.entries()) {
   await mkdir(join(output, 'profiles', page.published), { recursive: true });
   await mkdir(join(output, 'downloads', page.published), { recursive: true });
   await writeFile(join(output, 'profiles', page.published, 'index.html'), publicProfileHtml(page.html));
-  if (!excludedSet.has(page.published) || snapshotData.has(page.published)) {
+  if (!excludedSet.has(page.published) || (snapshotData.has(page.published) && exclusionRecords.profiles?.[page.published]?.saved_data_available)) {
     for (const file of files) {
       const destination = join(output, 'downloads', page.published, file);
       if (file === 'items.json') await writeFile(destination, JSON.stringify(snapshotData.get(page.published).items, null, 2) + '\n');

@@ -319,7 +319,7 @@ const profileLevelProfiles = [
   'unclee_memez',
 ];
 const retainedMetricProfiles = ['jellyfish.m3mes', 'prxctm0l', 'coopyyz', 'extreme_laugh_07', 'dank.meemz420', 'bollyxedit.7', 'funny.exe07'];
-const excludedProfiles = ['hnvx.07', 'prime_senchui', 'vlad.aep_', 'nxx._.nmercy', 'dexea.100k', 'igpostinggang', 'rzk.mp4', 'renyajichu', 'hammergag', 'caodogsfofo', 'back', '41.3k', 'short_vibesz', 'oooiway', 'zuxxie.pov', 'extreme.laugh8', 'iron_block2', 'memes.fatafat', 'waytoway__', 'luffytheegear5', 'chir.eze', 'dinosaur.24252627', 'ig_tarraaa'];
+const excludedProfiles = ['hnvx.07', 'prime_senchui', 'vlad.aep_', 'nxx._.nmercy', 'dexea.100k', 'igpostinggang', 'rzk.mp4', 'renyajichu', 'hammergag', 'caodogsfofo', 'back', '41.3k', 'short_vibesz', 'oooiway', 'zuxxie.pov', 'extreme.laugh8', 'iron_block2', 'memes.fatafat', 'waytoway__', 'luffytheegear5', 'chir.eze', 'dinosaur.24252627', 'ig_tarraaa', '7sky_vfx', 'jojo_audianc3_'];
 const files = ['profile.json', 'discovery.json', 'items.json', 'run.json', 'profile.csv', 'items.csv', 'report.html'];
 const sourceCatalog = JSON.parse(await readFile(join(repo, 'data', 'database', 'profiles', 'index.json'), 'utf8'));
 const catalog = {
@@ -407,10 +407,19 @@ for (const [profileIndex, username] of publishedProfiles.entries()) {
     }
     await copyFile(join(source, file), join(snapshot, username, file));
   }
-  const sourceProfile = JSON.parse(await readFile(join(source, 'profile.json'), 'utf8'));
-  const profile = retainProfileObservations(sourceProfile,
+  const sourceProfile = await optionalJson(join(source, 'profile.json'), null);
+  if (!sourceProfile && !excludedProfiles.includes(username)) {
+    throw new Error(`Missing collector profile.json for @${username}.`);
+  }
+  const unavailableProfile = sourceProfile || {
+    username,
+    url: `https://www.instagram.com/${username}/`,
+    fetched_at: null,
+    issues: [(await optionalJson(join(source, 'run.json'), {})).error || 'Instagram profile was unavailable before profile data could be collected.']
+  };
+  const profile = retainProfileObservations(unavailableProfile,
     [...history, ...snapshots].map(h => ({ record: h.profile, source: h.source })));
-  const countryChanges = retainCountryChanges(sourceProfile, previousProfile);
+  const countryChanges = retainCountryChanges(unavailableProfile, previousProfile);
   if (countryChanges.length) profile.country_changes = countryChanges;
   profile.username = username;
   await writeFile(join(snapshot, username, 'profile.json'), JSON.stringify(profile, null, 2) + '\n', 'utf8');
