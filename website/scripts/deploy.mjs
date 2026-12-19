@@ -14,7 +14,7 @@ console.log(`Deployment mode: ${flags.checkOnly ? 'local packaging check' : flag
 const stage = await packageDeployment(site, { projectRoot: project?.projectRoot || site });
 console.log(`Verified local build packaged at ${stage}. No website rebuild needed.`);
 if (!flags.checkOnly) {
-  const args = ['vercel@69.5.1', 'deploy', '--prebuilt', '--project', project.projectId, '--scope', project.orgId];
+  const args = ['vercel@69.5.1', 'deploy', '--prebuilt', '--archive=tgz', '--project', project.projectId, '--scope', project.orgId];
   if (!flags.preview) args.push('--prod');
   if (flags.dryRun) args.push('--dry');
   const child = spawn(process.platform === 'win32' ? 'npx.cmd' : 'npx', args, {
