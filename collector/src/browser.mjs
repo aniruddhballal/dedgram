@@ -4,6 +4,7 @@ import { chromium } from 'playwright';
 import { canonicalItemUrl, clean, count } from './model.mjs';
 import { engagementFromDocument } from './reel-engagement.mjs';
 import { contentBarrier, metricPanelEvidence } from './content-access.mjs';
+import { reelOwnerFromScripts } from './reel-owner.mjs';
 
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -459,6 +460,9 @@ export async function captureItemOwner(page, item, { navigate = true } = {}) {
     if (reason) throw new Error(reason);
   }
   if (canonicalItemUrl(page.url())?.shortcode !== item.shortcode) throw new Error('Instagram redirected to a different item.');
+  const scripts = await page.locator('script[type="application/json"], script[type="application/ld+json"]').allTextContents();
+  const embeddedOwner = reelOwnerFromScripts(scripts, item.shortcode);
+  if (embeddedOwner) return { ...embeddedOwner, item_url: item.url, page_url: page.url() };
   const evidence = await page.evaluate(() => {
     const article = document.querySelector('main article, [role="dialog"] article, article') || document.querySelector('main') || document.body;
     const description = document.querySelector('meta[property="og:description"]')?.content || '';
@@ -468,7 +472,10 @@ export async function captureItemOwner(page, item, { navigate = true } = {}) {
   const descriptionMatch = evidence.description.match(/(?:likes?|comments?)[\s\S]*?[-–]\s*([A-Za-z0-9._]{1,30})(?:\s+on\b|:)/i);
   const textMatch = evidence.article_text.match(/(?:likes?|comments?)[\s\S]*?[-–]\s*([A-Za-z0-9._]{1,30})(?:\s+on\b|:)/i);
   const linkUsername = evidence.links.map((link) => {
-    try { return profileUsernameFromPath(new URL(link.href).pathname); } catch { return null; }
+    try {
+      const username = profileUsernameFromPath(new URL(link.href).pathname);
+      return username && clean(link.text).replace(/^@/, '').toLowerCase() === username.toLowerCase() ? username : null;
+    } catch { return null; }
   }).find(Boolean) || null;
   const posterUsername = descriptionMatch?.[1] || textMatch?.[1] || linkUsername;
   if (!posterUsername) throw new Error('Instagram opened the reel but no poster username was readable.');
