@@ -13,6 +13,8 @@ const unavailableUrls = new Set(
   unavailableText.match(/https?:\/\/(?:www\.)?instagram\.com\/[A-Za-z0-9._]+\/?/g) ?? [],
 );
 const urls = allUrls.filter((url) => !unavailableUrls.has(url));
+console.log(`Availability check: ${input} -> ${output}`);
+console.log(`Checking ${urls.length} profiles; skipping ${allUrls.length - urls.length} already listed as unavailable.`);
 const browser = await chromium.launch({ headless: true });
 const page = await browser.newPage();
 const unavailable = [];

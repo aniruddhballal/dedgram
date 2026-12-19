@@ -15,6 +15,9 @@ const profileUrls = [...source.matchAll(/https?:\/\/www\.instagram\.com\/([A-Za-
   .map((match) => ({ username: match[1], url: `https://www.instagram.com/${match[1]}/` }))
   .filter((entry, index, all) => all.findIndex((other) => other.username.toLowerCase() === entry.username.toLowerCase()) === index);
 
+console.log(`Deletion check: ${profileUrls.length} profiles from ${unavailablePath}.`);
+console.log(`Outputs: ${changedPath} and ${deletedPath}`);
+
 function reelsFor(username) {
   const itemsPath = join(root, 'data', username, 'items.json');
   if (!existsSync(itemsPath)) return [];

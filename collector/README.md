@@ -28,9 +28,27 @@ This reads only Instagram cookies, clears stale Instagram cookies in the collect
 | `npm run app-data` | Import mobile `reels-*.json` exports directly on the Desktop. |
 | `npm run sync` | Mirror collector records for `profiles/batch.md` into shared `data/`. |
 | `npm run import-firefox` | Restore the collector browser session from a signed-in Firefox profile. |
+| `npm run check-availability` | Check `profiles/bots.md`, skip URLs already in `profiles/unavailable bots.md`, and append newly unavailable profiles. |
+| `npm run check-deletion` | Read `profiles/unavailable bots.md` and check saved reel URLs to classify renamed or deleted profiles. |
 | `npm test` | Run the remaining collector tests. |
 
 The former UI, login, single-target collect/status/report npm commands have been retired. The browser/parser/report engine remains in use by batch and imports. Standalone maintenance and compatibility scripts remain available; being outside the everyday flow does not make them disposable.
+
+## Check availability, then deletion
+
+Run these commands from `collector/`, in order:
+
+```sh
+npm run check-availability
+# After reviewing profiles/unavailable bots.md:
+npm run check-deletion
+```
+
+The availability check starts from `profiles/bots.md` minus URLs already in `profiles/unavailable bots.md`. The unavailable list can start empty; new unavailable URLs are appended without clearing existing entries. Neither command removes entries from the master list.
+
+The deletion check uses only the unavailable list. For each profile it opens two saved reel URLs from `collector/data/<username>/items.json`. A readable reel showing a different owner supplies the new username; a redirect to the old unavailable profile supplies the deletion evidence. It writes `profiles/username changed bots.md` (old URL, new URL, then a blank line) and `profiles/deleted bots.md` (one URL per line). Each successful run replaces these two result files. Missing saved reels or inconclusive evidence stop the run rather than forcing a classification.
+
+The former `check-unavailable` and `check-unavailability` command names have been replaced by these two explicit commands.
 
 ## Collect a batch
 
