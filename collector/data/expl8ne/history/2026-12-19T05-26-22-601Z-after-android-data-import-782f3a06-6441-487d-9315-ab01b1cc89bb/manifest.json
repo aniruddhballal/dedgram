@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "expl8ne",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-19T05:26:22.601Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-19T05:26:22.601Z",
+  "profile_fetched_at": "2026-12-17T03:31:03.708Z",
+  "item_count": 62,
+  "complete_item_count": 1,
+  "discovery": {
+    "reel": {
+      "count": 372,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-17T03:32:58.747Z"
+    }
+  }
+}

@@ -1,0 +1,5067 @@
+{
+  "version": 4,
+  "reels": [
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhCLE3Xo4lE\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhCLE3Xo4lE",
+        "url": "https:\/\/www.instagram.com\/reel\/DhCLE3Xo4lE\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489225538,
+          "verified_at_epoch_ms": 1797489227941,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489223899,
+            "confirmed_at": 1797489229763,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489223899,
+            "confirmed_at": 1797489229763,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489223899,
+            "confirmed_at": 1797489229763,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489223899,
+            "confirmed_at": 1797489229763,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797489223883",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 82,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "3 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "3 hours ago",
+          "observed_at": "2026-12-17T06:33:49.141Z",
+          "observed_at_epoch_ms": 1797489229141,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797489223883",
+      "updated_at": 1797489231047
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhBYfAyohAg\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhBYfAyohAg",
+        "url": "https:\/\/www.instagram.com\/reel\/DhBYfAyohAg\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489445953,
+          "verified_at_epoch_ms": 1797489447974,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489444331",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 1458,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": null,
+          "error": "Could not read the saves count from the reel UI."
+        },
+        "date_posted": {
+          "value": "11 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "11 hours ago",
+          "observed_at": "2026-12-17T06:37:29.389Z",
+          "observed_at_epoch_ms": 1797489449389,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797489444331",
+      "updated_at": 1797489453382
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhBOdWgoDmc\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhBOdWgoDmc",
+        "url": "https:\/\/www.instagram.com\/reel\/DhBOdWgoDmc\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489475048,
+          "verified_at_epoch_ms": 1797489477786,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489473427",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 1808,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 6,
+          "error": null
+        },
+        "date_posted": {
+          "value": "12 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "12 hours ago",
+          "observed_at": "2026-12-17T06:37:59.097Z",
+          "observed_at_epoch_ms": 1797489479098,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797489473427",
+      "updated_at": 1797489481815
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhA_gnkTeTz\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhA_gnkTeTz",
+        "url": "https:\/\/www.instagram.com\/reel\/DhA_gnkTeTz\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489504198,
+          "verified_at_epoch_ms": 1797489506231,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489502518",
+        "likes": {
+          "value": 15,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 3265,
+          "error": null
+        },
+        "shares": {
+          "value": 5,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "15 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 hours ago",
+          "observed_at": "2026-12-17T06:38:27.551Z",
+          "observed_at_epoch_ms": 1797489507552,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797489502518",
+      "updated_at": 1797489509582
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhA_b8JoJfC\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhA_b8JoJfC",
+        "url": "https:\/\/www.instagram.com\/reel\/DhA_b8JoJfC\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489530651,
+          "verified_at_epoch_ms": 1797489532638,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489529120",
+        "likes": {
+          "value": 5,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 428,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "15 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 hours ago",
+          "observed_at": "2026-12-17T06:38:53.895Z",
+          "observed_at_epoch_ms": 1797489533895,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797489529120",
+      "updated_at": 1797489535938
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhA_U1joa6N\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhA_U1joa6N",
+        "url": "https:\/\/www.instagram.com\/reel\/DhA_U1joa6N\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489558923,
+          "verified_at_epoch_ms": 1797489560995,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489557460",
+        "likes": {
+          "value": 8,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 480,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": null,
+          "error": "Could not read the saves count from the reel UI."
+        },
+        "date_posted": {
+          "value": "15 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 hours ago",
+          "observed_at": "2026-12-17T06:39:22.308Z",
+          "observed_at_epoch_ms": 1797489562308,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797489557460",
+      "updated_at": 1797489564370
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhA_Q8wo9Bh\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhA_Q8wo9Bh",
+        "url": "https:\/\/www.instagram.com\/reel\/DhA_Q8wo9Bh\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489586225,
+          "verified_at_epoch_ms": 1797489588283,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489584654",
+        "likes": {
+          "value": 2,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 447,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": null,
+          "error": "Could not read the saves count from the reel UI."
+        },
+        "date_posted": {
+          "value": "15 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 hours ago",
+          "observed_at": "2026-12-17T06:39:49.574Z",
+          "observed_at_epoch_ms": 1797489589575,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797489584654",
+      "updated_at": 1797489591623
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhA_LsLo5_O\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhA_LsLo5_O",
+        "url": "https:\/\/www.instagram.com\/reel\/DhA_LsLo5_O\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489614434,
+          "verified_at_epoch_ms": 1797489616541,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489612789",
+        "likes": {
+          "value": 8,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 949,
+          "error": null
+        },
+        "shares": {
+          "value": 1,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "15 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 hours ago",
+          "observed_at": "2026-12-17T06:40:17.765Z",
+          "observed_at_epoch_ms": 1797489617765,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797489612789",
+      "updated_at": 1797489620743
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhA_Bv9oBjl\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhA_Bv9oBjl",
+        "url": "https:\/\/www.instagram.com\/reel\/DhA_Bv9oBjl\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489642452,
+          "verified_at_epoch_ms": 1797489644842,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489640921",
+        "likes": {
+          "value": 1,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 587,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": null,
+          "error": "Could not read the saves count from the reel UI."
+        },
+        "date_posted": {
+          "value": "15 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 hours ago",
+          "observed_at": "2026-12-17T06:40:46.099Z",
+          "observed_at_epoch_ms": 1797489646099,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797489640921",
+      "updated_at": 1797489647965
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhA-6aMIGbs\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhA-6aMIGbs",
+        "url": "https:\/\/www.instagram.com\/reel\/DhA-6aMIGbs\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489670270,
+          "verified_at_epoch_ms": 1797489672535,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489668609",
+        "likes": {
+          "value": 8,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 466,
+          "error": null
+        },
+        "shares": {
+          "value": 3,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "15 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 hours ago",
+          "observed_at": "2026-12-17T06:41:13.760Z",
+          "observed_at_epoch_ms": 1797489673761,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797489668609",
+      "updated_at": 1797489676517
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhA-1ctoIHf\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhA-1ctoIHf",
+        "url": "https:\/\/www.instagram.com\/reel\/DhA-1ctoIHf\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489699448,
+          "verified_at_epoch_ms": 1797489701697,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489697945",
+        "likes": {
+          "value": null,
+          "error": "Could not read the likes count from the reel UI."
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": null,
+          "error": "Could not open Likes and plays from this reel."
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": "Could not read the saves count from the reel UI."
+        },
+        "date_posted": {
+          "value": "15 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 hours ago",
+          "observed_at": "2026-12-17T06:41:42.941Z",
+          "observed_at_epoch_ms": 1797489702941,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "metrics",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797489697945",
+      "updated_at": 1797489703588
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhA-yRfIkpO\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhA-yRfIkpO",
+        "url": "https:\/\/www.instagram.com\/reel\/DhA-yRfIkpO\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489725110,
+          "verified_at_epoch_ms": 1797489727258,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489723410",
+        "likes": {
+          "value": 8,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 2222,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "15 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 hours ago",
+          "observed_at": "2026-12-17T06:42:08.445Z",
+          "observed_at_epoch_ms": 1797489728445,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797489723410",
+      "updated_at": 1797489730414
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhA-sxjoF-j\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhA-sxjoF-j",
+        "url": "https:\/\/www.instagram.com\/reel\/DhA-sxjoF-j\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489753064,
+          "verified_at_epoch_ms": 1797489755057,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489751507",
+        "likes": {
+          "value": 6,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 2174,
+          "error": null
+        },
+        "shares": {
+          "value": 6,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "15 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 hours ago",
+          "observed_at": "2026-12-17T06:42:36.239Z",
+          "observed_at_epoch_ms": 1797489756239,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797489751507",
+      "updated_at": 1797489758293
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhA-lzAIlrJ\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "DhA-lzAIlrJ",
+        "url": "https:\/\/www.instagram.com\/reel\/DhA-lzAIlrJ\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489779892,
+          "verified_at_epoch_ms": 1797489782161,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797489778371",
+        "likes": {
+          "value": 7,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 2533,
+          "error": null
+        },
+        "shares": {
+          "value": 6,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "15 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "15 hours ago",
+          "observed_at": "2026-12-17T06:43:03.334Z",
+          "observed_at_epoch_ms": 1797489783334,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797489778371",
+      "updated_at": 1797489785481
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhAZxElIm9a\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhAZxElIm9a",
+        "url": "https:\/\/www.instagram.com\/reel\/DhAZxElIm9a\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489807762,
+          "verified_at_epoch_ms": 1797489809716,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489806201,
+            "confirmed_at": 1797489811646,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797489806173",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 15,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 52790,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 78,
+          "error": null
+        },
+        "saves": {
+          "value": 189,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 hours ago",
+          "observed_at": "2026-12-17T06:43:30.981Z",
+          "observed_at_epoch_ms": 1797489810982,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797489806173",
+      "updated_at": 1797489814771
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhAZtEJTYzA\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhAZtEJTYzA",
+        "url": "https:\/\/www.instagram.com\/reel\/DhAZtEJTYzA\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489836421,
+          "verified_at_epoch_ms": 1797489840636,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489834928,
+            "confirmed_at": 1797489842784,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489834928,
+            "confirmed_at": 1797489842784,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797489834907",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1232,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 6,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 hours ago",
+          "observed_at": "2026-12-17T06:44:02.170Z",
+          "observed_at_epoch_ms": 1797489842170,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797489834907",
+      "updated_at": 1797489846349
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhAZpVCTqCn\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhAZpVCTqCn",
+        "url": "https:\/\/www.instagram.com\/reel\/DhAZpVCTqCn\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489868560,
+          "verified_at_epoch_ms": 1797489870533,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489866960,
+            "confirmed_at": 1797489872342,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797489866932",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 3,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 18969,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 6,
+          "error": null
+        },
+        "saves": {
+          "value": 25,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 hours ago",
+          "observed_at": "2026-12-17T06:44:31.693Z",
+          "observed_at_epoch_ms": 1797489871694,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797489866932",
+      "updated_at": 1797489874880
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhAZgM9osDz\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhAZgM9osDz",
+        "url": "https:\/\/www.instagram.com\/reel\/DhAZgM9osDz\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489896691,
+          "verified_at_epoch_ms": 1797489898816,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489895152,
+            "confirmed_at": 1797489900821,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797489895111",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 39920,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 11,
+          "error": null
+        },
+        "saves": {
+          "value": 78,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 hours ago",
+          "observed_at": "2026-12-17T06:45:00.169Z",
+          "observed_at_epoch_ms": 1797489900169,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797489895111",
+      "updated_at": 1797489902928
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhAZWX8Ip1H\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhAZWX8Ip1H",
+        "url": "https:\/\/www.instagram.com\/reel\/DhAZWX8Ip1H\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489924944,
+          "verified_at_epoch_ms": 1797489926926,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489923396,
+            "confirmed_at": 1797489928769,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489923396,
+            "confirmed_at": 1797489928769,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797489923379",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 30577,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 52,
+          "error": null
+        },
+        "saves": {
+          "value": 119,
+          "error": null
+        },
+        "date_posted": {
+          "value": "20 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "20 hours ago",
+          "observed_at": "2026-12-17T06:45:28.132Z",
+          "observed_at_epoch_ms": 1797489928133,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797489923379",
+      "updated_at": 1797489931165
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhAPPvfovzp\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhAPPvfovzp",
+        "url": "https:\/\/www.instagram.com\/reel\/DhAPPvfovzp\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489954890,
+          "verified_at_epoch_ms": 1797489957043,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489953257,
+            "confirmed_at": 1797489958908,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489953257,
+            "confirmed_at": 1797489958908,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489953257,
+            "confirmed_at": 1797489958908,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797489953236",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1058,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "22 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "22 hours ago",
+          "observed_at": "2026-12-17T06:45:58.270Z",
+          "observed_at_epoch_ms": 1797489958271,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797489953236",
+      "updated_at": 1797489961030
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhAH_TPoNDq\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhAH_TPoNDq",
+        "url": "https:\/\/www.instagram.com\/reel\/DhAH_TPoNDq\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797489984352,
+          "verified_at_epoch_ms": 1797489986540,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797489982764,
+            "confirmed_at": 1797489988406,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797489982731",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 3,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 19959,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 21,
+          "error": null
+        },
+        "saves": {
+          "value": 61,
+          "error": null
+        },
+        "date_posted": {
+          "value": "23 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "23 hours ago",
+          "observed_at": "2026-12-17T06:46:27.765Z",
+          "observed_at_epoch_ms": 1797489987765,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797489982731",
+      "updated_at": 1797489991434
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhAHuV_TB4J\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhAHuV_TB4J",
+        "url": "https:\/\/www.instagram.com\/reel\/DhAHuV_TB4J\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490014734,
+          "verified_at_epoch_ms": 1797490016903,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490013050,
+            "confirmed_at": 1797490018822,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490013037",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2581,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 7,
+          "error": null
+        },
+        "saves": {
+          "value": 23,
+          "error": null
+        },
+        "date_posted": {
+          "value": "23 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "23 hours ago",
+          "observed_at": "2026-12-17T06:46:58.161Z",
+          "observed_at_epoch_ms": 1797490018161,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490013037",
+      "updated_at": 1797490020716
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhAHeYBI30o\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhAHeYBI30o",
+        "url": "https:\/\/www.instagram.com\/reel\/DhAHeYBI30o\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490043829,
+          "verified_at_epoch_ms": 1797490045930,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490042293,
+            "confirmed_at": 1797490047862,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490042255",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 12,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 268953,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 249,
+          "error": null
+        },
+        "saves": {
+          "value": 241,
+          "error": null
+        },
+        "date_posted": {
+          "value": "23 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "23 hours ago",
+          "observed_at": "2026-12-17T06:47:27.188Z",
+          "observed_at_epoch_ms": 1797490047188,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490042255",
+      "updated_at": 1797490050053
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DhAHUfjoQM8\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DhAHUfjoQM8",
+        "url": "https:\/\/www.instagram.com\/reel\/DhAHUfjoQM8\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490073623,
+          "verified_at_epoch_ms": 1797490075676,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490072092,
+            "confirmed_at": 1797490077608,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490072073",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 5,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 5440,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 5,
+          "error": null
+        },
+        "saves": {
+          "value": 37,
+          "error": null
+        },
+        "date_posted": {
+          "value": "23 hours ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "23 hours ago",
+          "observed_at": "2026-12-17T06:47:56.911Z",
+          "observed_at_epoch_ms": 1797490076911,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490072073",
+      "updated_at": 1797490081194
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg_vo7VIRmS\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg_vo7VIRmS",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg_vo7VIRmS\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490103884,
+          "verified_at_epoch_ms": 1797490106134,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490102297,
+            "confirmed_at": 1797490107911,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490102279",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 4670,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 11,
+          "error": null
+        },
+        "saves": {
+          "value": 17,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-17T06:48:27.304Z",
+          "observed_at_epoch_ms": 1797490107304,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490102279",
+      "updated_at": 1797490111308
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg_vlyHoIRk\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg_vlyHoIRk",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg_vlyHoIRk\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490132211,
+          "verified_at_epoch_ms": 1797490134551,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490130660,
+            "confirmed_at": 1797490136402,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490130630",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 2609,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 42,
+          "error": null
+        },
+        "saves": {
+          "value": 43,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-17T06:48:55.739Z",
+          "observed_at_epoch_ms": 1797490135742,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490130630",
+      "updated_at": 1797490140073
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg_viDKINt7\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg_viDKINt7",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg_viDKINt7\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490163289,
+          "verified_at_epoch_ms": 1797490165317,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490161651,
+            "confirmed_at": 1797490167243,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490161637",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 219,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 110330,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 601,
+          "error": null
+        },
+        "saves": {
+          "value": 433,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-17T06:49:26.551Z",
+          "observed_at_epoch_ms": 1797490166552,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490161637",
+      "updated_at": 1797490169394
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg_veUCIzbv\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg_veUCIzbv",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg_veUCIzbv\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490192429,
+          "verified_at_epoch_ms": 1797490194511,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490190907,
+            "confirmed_at": 1797490196378,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490190885",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 177,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 159990,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 845,
+          "error": null
+        },
+        "saves": {
+          "value": 773,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-17T06:49:55.745Z",
+          "observed_at_epoch_ms": 1797490195745,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490190885",
+      "updated_at": 1797490198193
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg_vbQ1ochg\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg_vbQ1ochg",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg_vbQ1ochg\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490220707,
+          "verified_at_epoch_ms": 1797490222715,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490219223,
+            "confirmed_at": 1797490224584,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490219197",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 21,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 113624,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 63,
+          "error": null
+        },
+        "saves": {
+          "value": 455,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-17T06:50:23.967Z",
+          "observed_at_epoch_ms": 1797490223967,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490219197",
+      "updated_at": 1797490226381
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg_vVpOo8O1\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg_vVpOo8O1",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg_vVpOo8O1\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490249096,
+          "verified_at_epoch_ms": 1797490251149,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490247663,
+            "confirmed_at": 1797490252962,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490247633",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 97,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 178737,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 242,
+          "error": null
+        },
+        "saves": {
+          "value": 408,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-17T06:50:52.363Z",
+          "observed_at_epoch_ms": 1797490252363,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490247633",
+      "updated_at": 1797490256823
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg_vRIWoz2j\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg_vRIWoz2j",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg_vRIWoz2j\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490278530,
+          "verified_at_epoch_ms": 1797490280595,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490276994,
+            "confirmed_at": 1797490282383,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490276994,
+            "confirmed_at": 1797490282383,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490276966",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1299,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "1 day ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "1 day ago",
+          "observed_at": "2026-12-17T06:51:21.762Z",
+          "observed_at_epoch_ms": 1797490281763,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490276966",
+      "updated_at": 1797490285063
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg-QgaKgti5\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg-QgaKgti5",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg-QgaKgti5\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490307948,
+          "verified_at_epoch_ms": 1797490309975,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490306400,
+            "confirmed_at": 1797490311879,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490306372",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 6193,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 21,
+          "error": null
+        },
+        "saves": {
+          "value": 52,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Cartoon Networkで毎日放送中。\n 映画はデジタル配でもお楽しみいただけます。\n Blu-ray & DVDも好評発売中。 #SPRINKLES",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:51:51.258Z",
+          "observed_at_epoch_ms": 1797490311258,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490306372",
+      "updated_at": 1797490313926
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg-OOR2o1nE\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg-OOR2o1nE",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg-OOR2o1nE\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490336515,
+          "verified_at_epoch_ms": 1797490338791,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490334972,
+            "confirmed_at": 1797490340604,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490334956",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 11996,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 8,
+          "error": null
+        },
+        "saves": {
+          "value": 26,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:52:19.997Z",
+          "observed_at_epoch_ms": 1797490339998,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490334956",
+      "updated_at": 1797490343195
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg-N3UGow9m\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg-N3UGow9m",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg-N3UGow9m\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490366161,
+          "verified_at_epoch_ms": 1797490368060,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490364526,
+            "confirmed_at": 1797490369863,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490364506",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 32,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 369653,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 529,
+          "error": null
+        },
+        "saves": {
+          "value": 2398,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:52:49.233Z",
+          "observed_at_epoch_ms": 1797490369233,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490364506",
+      "updated_at": 1797490372045
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg-KuCQIkfE\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg-KuCQIkfE",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg-KuCQIkfE\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490395420,
+          "verified_at_epoch_ms": 1797490397555,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490393799,
+            "confirmed_at": 1797490399406,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490393771",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 93,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 165457,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 576,
+          "error": null
+        },
+        "saves": {
+          "value": 2091,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:53:18.752Z",
+          "observed_at_epoch_ms": 1797490398752,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490393771",
+      "updated_at": 1797490402068
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg-Ka3EzCl0\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg-Ka3EzCl0",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg-Ka3EzCl0\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490425416,
+          "verified_at_epoch_ms": 1797490428009,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490423874,
+            "confirmed_at": 1797490429857,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490423853",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 19,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 35300,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 171,
+          "error": null
+        },
+        "saves": {
+          "value": 652,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:53:49.216Z",
+          "observed_at_epoch_ms": 1797490429216,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490423853",
+      "updated_at": 1797490432182
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg-KKmNzGbh\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg-KKmNzGbh",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg-KKmNzGbh\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490455082,
+          "verified_at_epoch_ms": 1797490457221,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490453542,
+            "confirmed_at": 1797490458966,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490453542,
+            "confirmed_at": 1797490458966,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490453506",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 9940,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 17,
+          "error": null
+        },
+        "saves": {
+          "value": 67,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:54:18.373Z",
+          "observed_at_epoch_ms": 1797490458373,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490453506",
+      "updated_at": 1797490461589
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg-JmSAIlvE\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg-JmSAIlvE",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg-JmSAIlvE\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490484287,
+          "verified_at_epoch_ms": 1797490486315,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490482697,
+            "confirmed_at": 1797490488125,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490482675",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 115,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 315464,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 843,
+          "error": null
+        },
+        "saves": {
+          "value": 5614,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:54:47.523Z",
+          "observed_at_epoch_ms": 1797490487523,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490482675",
+      "updated_at": 1797490489990
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9uKvntnWj\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9uKvntnWj",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9uKvntnWj\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490513367,
+          "verified_at_epoch_ms": 1797490515473,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490511731,
+            "confirmed_at": 1797490517306,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490511717",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1452,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Cartoon Networkで毎日放送中。\n 映画はデジタル配でもお楽しみいただけます。\n Blu-ray & DVDも好評発売中。 #SPRINKLES",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:55:16.671Z",
+          "observed_at_epoch_ms": 1797490516672,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490511717",
+      "updated_at": 1797490519123
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9uEpBgT5r\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9uEpBgT5r",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9uEpBgT5r\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490541577,
+          "verified_at_epoch_ms": 1797490544134,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490540013,
+            "confirmed_at": 1797490546003,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490539987",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1728,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 5,
+          "error": null
+        },
+        "saves": {
+          "value": 8,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Cartoon Networkで毎日放送中。\n 映画はデジタル配でもお楽しみいただけます。\n Blu-ray & DVDも好評発売中。 #SPRINKLES",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:55:45.321Z",
+          "observed_at_epoch_ms": 1797490545321,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490539987",
+      "updated_at": 1797490548096
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9t9czAPV7\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9t9czAPV7",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9t9czAPV7\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490570773,
+          "verified_at_epoch_ms": 1797490572876,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490569177,
+            "confirmed_at": 1797490574661,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490569177,
+            "confirmed_at": 1797490574661,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490569152",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1260,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 2,
+          "error": null
+        },
+        "saves": {
+          "value": 5,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "Cartoon Networkで毎日放送中。\n 映画はデジタル配でもお楽しみいただけます。\n Blu-ray & DVDも好評発売中。 #SPRINKLES",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:56:14.051Z",
+          "observed_at_epoch_ms": 1797490574051,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490569152",
+      "updated_at": 1797490576923
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9c7q1t8SF\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9c7q1t8SF",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9c7q1t8SF\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490600206,
+          "verified_at_epoch_ms": 1797490602244,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490598674,
+            "confirmed_at": 1797490604119,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490598674,
+            "confirmed_at": 1797490604119,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490598674,
+            "confirmed_at": 1797490604119,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490598655",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 8798,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 1,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺! #オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:56:43.460Z",
+          "observed_at_epoch_ms": 1797490603460,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490598655",
+      "updated_at": 1797490606351
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9czAktrea\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9czAktrea",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9czAktrea\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490629856,
+          "verified_at_epoch_ms": 1797490631978,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490628282,
+            "confirmed_at": 1797490633815,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490628251",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 4,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 23363,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 99,
+          "error": null
+        },
+        "saves": {
+          "value": 110,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺! #オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:57:13.175Z",
+          "observed_at_epoch_ms": 1797490633176,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490628251",
+      "updated_at": 1797490636244
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9crzjtaRI\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9crzjtaRI",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9crzjtaRI\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490658341,
+          "verified_at_epoch_ms": 1797490660399,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490656836,
+            "confirmed_at": 1797490662225,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490656836,
+            "confirmed_at": 1797490662225,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490656802",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 869,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺! #オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:57:41.569Z",
+          "observed_at_epoch_ms": 1797490661569,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490656802",
+      "updated_at": 1797490664476
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9chF2Nm1U\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9chF2Nm1U",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9chF2Nm1U\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490687478,
+          "verified_at_epoch_ms": 1797490689615,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490685940,
+            "confirmed_at": 1797490691477,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490685940,
+            "confirmed_at": 1797490691477,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490685923",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1002,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 7,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:58:10.782Z",
+          "observed_at_epoch_ms": 1797490690782,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490685923",
+      "updated_at": 1797490694172
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9ca2DN9yO\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9ca2DN9yO",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9ca2DN9yO\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490716889,
+          "verified_at_epoch_ms": 1797490719834,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490715329,
+            "confirmed_at": 1797490721666,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490715317",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 36,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 341709,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 814,
+          "error": null
+        },
+        "saves": {
+          "value": 3697,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:58:41.046Z",
+          "observed_at_epoch_ms": 1797490721046,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490715317",
+      "updated_at": 1797490725962
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9cVqmNZj6\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9cVqmNZj6",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9cVqmNZj6\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490749166,
+          "verified_at_epoch_ms": 1797490751386,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490747603,
+            "confirmed_at": 1797490753300,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490747568",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 6,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 19257,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 30,
+          "error": null
+        },
+        "saves": {
+          "value": 183,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:59:12.648Z",
+          "observed_at_epoch_ms": 1797490752649,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490747568",
+      "updated_at": 1797490756775
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9BepJIr21\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9BepJIr21",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9BepJIr21\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490779913,
+          "verified_at_epoch_ms": 1797490782024,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490778405,
+            "confirmed_at": 1797490783875,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490778405,
+            "confirmed_at": 1797490783875,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490778405,
+            "confirmed_at": 1797490783875,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490778384",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 765,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T06:59:43.214Z",
+          "observed_at_epoch_ms": 1797490783214,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490778384",
+      "updated_at": 1797490786101
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9BXH_I4qX\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9BXH_I4qX",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9BXH_I4qX\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490807806,
+          "verified_at_epoch_ms": 1797490809863,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490806180,
+            "confirmed_at": 1797490812026,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490806180,
+            "confirmed_at": 1797490812026,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490806162",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 712,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 3,
+          "error": null
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T07:00:11.395Z",
+          "observed_at_epoch_ms": 1797490811395,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490806162",
+      "updated_at": 1797490814309
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9BQW1oN6w\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9BQW1oN6w",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9BQW1oN6w\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490836887,
+          "verified_at_epoch_ms": 1797490838980,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490835240,
+            "confirmed_at": 1797490840837,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490835240,
+            "confirmed_at": 1797490840837,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490835224",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 1046,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 2,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T07:00:40.223Z",
+          "observed_at_epoch_ms": 1797490840224,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490835224",
+      "updated_at": 1797490842586
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9BGycIeAO\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9BGycIeAO",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9BGycIeAO\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490865036,
+          "verified_at_epoch_ms": 1797490867299,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490863624,
+            "confirmed_at": 1797490869102,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490863612",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 171,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 396981,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 2522,
+          "error": null
+        },
+        "saves": {
+          "value": 4091,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T07:01:08.481Z",
+          "observed_at_epoch_ms": 1797490868482,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490863612",
+      "updated_at": 1797490871358
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9BAJEoZhN\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9BAJEoZhN",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9BAJEoZhN\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490893554,
+          "verified_at_epoch_ms": 1797490895920,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490891965,
+            "confirmed_at": 1797490897806,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490891918",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 5291,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 13,
+          "error": null
+        },
+        "saves": {
+          "value": 48,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T07:01:37.193Z",
+          "observed_at_epoch_ms": 1797490897193,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490891918",
+      "updated_at": 1797490900603
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg9AnVCIGHl\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg9AnVCIGHl",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg9AnVCIGHl\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490923681,
+          "verified_at_epoch_ms": 1797490927374,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797490922104,
+            "confirmed_at": 1797490929249,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797490922068",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 9,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 27929,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": 102,
+          "error": null
+        },
+        "saves": {
+          "value": 388,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "今年もよろしくお願いします! 今年も幸せいっぱいの一年になりますように🥺!\n#オギーとコキブリたち",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 days ago",
+          "observed_at": "2026-12-17T07:02:08.634Z",
+          "observed_at_epoch_ms": 1797490928634,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490922068",
+      "updated_at": 1797490933041
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg4gOdbz5AP\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "Dg4gOdbz5AP",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg4gOdbz5AP\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490956208,
+          "verified_at_epoch_ms": 1797490958483,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797490954669",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 4941,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": 4,
+          "error": null
+        },
+        "date_posted": {
+          "value": "4 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "clipsbyig said ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "4 days ago",
+          "observed_at": "2026-12-17T07:02:39.698Z",
+          "observed_at_epoch_ms": 1797490959699,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490954669",
+      "updated_at": 1797490962539
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg4f_qmThYU\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "Dg4f_qmThYU",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg4f_qmThYU\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797490984240,
+          "verified_at_epoch_ms": 1797490986653,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797490982641",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": 2,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 7023,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 11,
+          "error": null
+        },
+        "date_posted": {
+          "value": "4 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "clipsbyig said ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "4 days ago",
+          "observed_at": "2026-12-17T07:03:07.893Z",
+          "observed_at_epoch_ms": 1797490987893,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797490982641",
+      "updated_at": 1797490991058
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg4fzYbTXak\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "Dg4fzYbTXak",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg4fzYbTXak\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797491014545,
+          "verified_at_epoch_ms": 1797491016509,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797491012978",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 5295,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": 1,
+          "error": null
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "4 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "clipsbyig said ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "4 days ago",
+          "observed_at": "2026-12-17T07:03:37.708Z",
+          "observed_at_epoch_ms": 1797491017709,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797491012978",
+      "updated_at": 1797491020287
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg4e7UezV8G\/",
+      "expected_account": "expl8ne",
+      "status": "partial",
+      "capture": {
+        "shortcode": "Dg4e7UezV8G",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg4e7UezV8G\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797491042148,
+          "verified_at_epoch_ms": 1797491044425,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797491040598",
+        "likes": {
+          "value": null,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": "Could not read the comments count from the reel UI."
+        },
+        "views_or_plays": {
+          "value": 6505,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": "Could not read the shares count from the reel UI."
+        },
+        "reposts": {
+          "value": null,
+          "error": "Could not read the repost count from the reel UI."
+        },
+        "saves": {
+          "value": 3,
+          "error": null
+        },
+        "date_posted": {
+          "value": "4 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "clipsbyig said ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "4 days ago",
+          "observed_at": "2026-12-17T07:04:05.647Z",
+          "observed_at_epoch_ms": 1797491045647,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "owner_only"
+      },
+      "captured_at": "1797491040598",
+      "updated_at": 1797491048007
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/Dg4eQ8Fzzmw\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "Dg4eQ8Fzzmw",
+        "url": "https:\/\/www.instagram.com\/reel\/Dg4eQ8Fzzmw\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797491071933,
+          "verified_at_epoch_ms": 1797491074014,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": null,
+        "account": "expl8ne",
+        "captured_at": "1797491070276",
+        "likes": {
+          "value": 641,
+          "error": null
+        },
+        "comments": {
+          "value": 1,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 64273,
+          "error": null
+        },
+        "shares": {
+          "value": 112,
+          "error": null
+        },
+        "reposts": {
+          "value": 5,
+          "error": null
+        },
+        "saves": {
+          "value": 40,
+          "error": null
+        },
+        "date_posted": {
+          "value": "4 days ago",
+          "error": null
+        },
+        "caption": {
+          "value": "clipsbyig said ジャムおじさんが作るふわふわチョコ食パン\n\n愛知県・岡崎で地元から大人気のパン屋。\nジャムおじさんが朝から丁寧に作るふわふわのチョコ食パン。\nチョコ生地のパンの中にさらにチョコレートを入れて焼き上げた、贅沢なチョコ尽くし食パン。\n濃厚なチョコとふわふわ感と甘さが絶妙。\n\n#愛知グルメ #japanesefood #岡崎グルメ",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "4 days ago",
+          "observed_at": "2026-12-17T07:04:35.314Z",
+          "observed_at_epoch_ms": 1797491075314,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797491070276",
+      "updated_at": 1797491078518
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfOtEQvlbiA\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfOtEQvlbiA",
+        "url": "https:\/\/www.instagram.com\/reel\/DfOtEQvlbiA\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797491101489,
+          "verified_at_epoch_ms": 1797491103991,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491099952,
+            "confirmed_at": 1797491105839,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491099952,
+            "confirmed_at": 1797491105839,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491099952,
+            "confirmed_at": 1797491105839,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491099952,
+            "confirmed_at": 1797491105839,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797491099936",
+        "likes": {
+          "value": 1,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 653,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 November",
+          "observed_at": "2026-12-17T07:05:05.207Z",
+          "observed_at_epoch_ms": 1797491105207,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797491099936",
+      "updated_at": 1797491107539
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfOriFzjLke\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfOriFzjLke",
+        "url": "https:\/\/www.instagram.com\/reel\/DfOriFzjLke\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797491129843,
+          "verified_at_epoch_ms": 1797491132031,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491128341,
+            "confirmed_at": 1797491133842,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491128341,
+            "confirmed_at": 1797491133842,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491128341,
+            "confirmed_at": 1797491133842,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491128341,
+            "confirmed_at": 1797491133842,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797491128323",
+        "likes": {
+          "value": 1,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 825,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 November",
+          "observed_at": "2026-12-17T07:05:33.251Z",
+          "observed_at_epoch_ms": 1797491133251,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797491128323",
+      "updated_at": 1797491135160
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfOql2DAdBb\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfOql2DAdBb",
+        "url": "https:\/\/www.instagram.com\/reel\/DfOql2DAdBb\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797491157743,
+          "verified_at_epoch_ms": 1797491159794,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491156174,
+            "confirmed_at": 1797491161660,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491156174,
+            "confirmed_at": 1797491161660,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491156174,
+            "confirmed_at": 1797491161660,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491156174,
+            "confirmed_at": 1797491161660,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797491156139",
+        "likes": {
+          "value": 3,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 934,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 November",
+          "observed_at": "2026-12-17T07:06:01.015Z",
+          "observed_at_epoch_ms": 1797491161016,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797491156139",
+      "updated_at": 1797491163546
+    },
+    {
+      "url": "https:\/\/www.instagram.com\/reel\/DfOoJ35iQmq\/",
+      "expected_account": "expl8ne",
+      "status": "collected",
+      "capture": {
+        "shortcode": "DfOoJ35iQmq",
+        "url": "https:\/\/www.instagram.com\/reel\/DfOoJ35iQmq\/",
+        "url_error": null,
+        "url_observation": {
+          "source": "instagram_android_share_copy_link",
+          "copied_at_epoch_ms": 1797491185663,
+          "verified_at_epoch_ms": 1797491187707,
+          "verification": "matching_reel_before_and_after_copy",
+          "tracking_parameters_removed": true
+        },
+        "identity_source": "instagram_copy_link_verified_reel",
+        "retained_observations": null,
+        "metric_availability": {
+          "comments": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491184164,
+            "confirmed_at": 1797491189559,
+            "control_evidence": "visible_comment_control_without_count_before_repost",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "reposts": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491184164,
+            "confirmed_at": 1797491189559,
+            "control_evidence": "visible_repost_control_without_count_before_share",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "shares": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491184164,
+            "confirmed_at": 1797491189559,
+            "control_evidence": "visible_share_control_without_count_before_save",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          },
+          "saves": {
+            "status": "not_exposed",
+            "source": "verified_reel_controls",
+            "samples": 2,
+            "details_capture_verified": true,
+            "first_observed_at": 1797491184164,
+            "confirmed_at": 1797491189559,
+            "control_evidence": "visible_save_control_without_count_before_more",
+            "scope": "Observed Instagram Android UI; not a claim that the metric can never be exposed elsewhere"
+          }
+        },
+        "account": "expl8ne",
+        "captured_at": "1797491184148",
+        "likes": {
+          "value": 5,
+          "error": null
+        },
+        "comments": {
+          "value": null,
+          "error": null
+        },
+        "views_or_plays": {
+          "value": 552,
+          "error": null
+        },
+        "shares": {
+          "value": null,
+          "error": null
+        },
+        "reposts": {
+          "value": null,
+          "error": null
+        },
+        "saves": {
+          "value": null,
+          "error": null
+        },
+        "date_posted": {
+          "value": "2 November",
+          "error": null
+        },
+        "caption": {
+          "value": "#あらゆる追いかけっこを繰り広げる",
+          "error": null
+        },
+        "publication_observation": {
+          "raw_text": "2 November",
+          "observed_at": "2026-12-17T07:06:28.917Z",
+          "observed_at_epoch_ms": 1797491188917,
+          "timezone": "Asia\/Kolkata",
+          "locale": "en-GB",
+          "source": "instagram_android_expanded_caption_footer",
+          "exact_publication_time": null
+        },
+        "caption_expanded": true,
+        "navigation_error": null,
+        "capture_stage": "finished",
+        "likes_availability": "unknown"
+      },
+      "captured_at": "1797491184148",
+      "updated_at": 1797491191360
+    }
+  ]
+}

@@ -2,16 +2,16 @@
   "format": "dedgram-bot-account-info",
   "version": 1,
   "generated_at": "2026-10-23T07:45:04.869Z",
-  "updated_at": "2026-12-19T05:07:57.696Z",
+  "updated_at": "2026-12-19T05:26:22.601Z",
   "last_phone_import": {
-    "imported_at": "2026-12-19T05:07:57.696Z",
-    "manifest": "collector/data/imports/android/2026-12-19T05-07-57-696Z-split/manifest.json",
+    "imported_at": "2026-12-19T05:26:22.601Z",
+    "manifest": "collector/data/imports/android/2026-12-19T05-26-22-601Z-split/manifest.json",
     "phone_profiles": 1,
-    "phone_captures": 56,
-    "full_data": 54,
-    "partial": 2,
+    "phone_captures": 62,
+    "full_data": 45,
+    "partial": 17,
     "new_profiles": [],
-    "new_reel_captures": 56
+    "new_reel_captures": 62
   },
   "last_collector_sync": {
     "synced_at": "2026-12-17T07:05:30.100Z",
