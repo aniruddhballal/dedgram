@@ -11,12 +11,38 @@ import { buildInputs } from '../lib/build-context.mjs';
 import { packageDeployment } from '../lib/deployment.mjs';
 import { rankTextMatches } from '../lib/text-matches.mjs';
 import { findReusedCovers } from '../lib/reused-covers.mjs';
+import { linkedVercelProject } from '../lib/vercel-link.mjs';
 
 const image = value => jpeg.encode({ width: 24, height: 24, data: Buffer.alloc(24 * 24 * 4, value) }, 90).data;
 const temporary = async fn => {
   const root = await mkdtemp(join(tmpdir(), 'dedgram-incremental-'));
   try { await fn(root); } finally { await rm(root, { recursive: true, force: true }); }
 };
+
+test('Vercel linking supports repository metadata and prefers a direct project link', () => temporary(async root => {
+  const site = join(root, 'website');
+  await save(join(root, '.vercel/repo.json'), { projects: [
+    { id: 'prj_dedgram', orgId: 'team_one', name: 'dedgram', directory: '.' },
+    { id: 'prj_unrelated', orgId: 'team_one', name: 'another', directory: 'another' }
+  ] });
+  assert.deepEqual(await linkedVercelProject(site), { projectId: 'prj_dedgram', orgId: 'team_one', projectName: 'dedgram' });
+  await save(join(site, '.vercel/project.json'), { projectId: 'prj_direct', orgId: 'team_two' });
+  assert.deepEqual(await linkedVercelProject(site), { projectId: 'prj_direct', orgId: 'team_two' });
+}));
+
+test('Vercel linking selects the closest repository project and rejects ambiguous links', () => temporary(async root => {
+  const site = join(root, 'website');
+  await save(join(root, '.vercel/repo.json'), { projects: [
+    { id: 'prj_root', orgId: 'team_one', directory: '.' },
+    { id: 'prj_site', orgId: 'team_one', directory: 'website' }
+  ] });
+  assert.equal((await linkedVercelProject(site)).projectId, 'prj_site');
+  await save(join(root, '.vercel/repo.json'), { projects: [
+    { id: 'prj_one', orgId: 'team_one', directory: 'website' },
+    { id: 'prj_two', orgId: 'team_one', directory: 'website' }
+  ] });
+  await assert.rejects(linkedVercelProject(site), /Multiple Vercel projects/);
+}));
 
 test('replacing a shared representative preserves other reels, and equal bytes do no work', () => temporary(async root => {
   const media = join(root, 'media');

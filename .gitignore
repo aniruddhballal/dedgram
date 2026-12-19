@@ -27,3 +27,5 @@ web-dashboard/dist/
 
 # Vercel project link and prepared deployment output
 .vercel/
+.vercel
+.env*

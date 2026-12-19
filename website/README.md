@@ -116,7 +116,7 @@ npx vercel@69.5.1 login
 npx vercel@69.5.1 link
 ```
 
-Select the **existing dedgram project**, not a new project. The project link stays in ignored `.vercel/project.json`. No credentials belong in Git.
+Select the **existing dedgram project**, not a new project. Vercel may store the link in `website/.vercel/project.json` or the repository-root `.vercel/repo.json`; the deploy command accepts both and explicitly targets the resolved project and team. No credentials belong in Git.
 
 ```sh
 npm run deploy:check        # Validate and package locally; no upload
