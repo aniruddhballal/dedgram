@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "clear-firefox": "node scripts/clear-firefox.mjs",
     "import-firefox": "node ../scripts/run-logged.mjs import-firefox scripts/import-firefox.mjs",
     "batch": "node ../scripts/run-logged.mjs batch src/batch.mjs",
     "app-data": "node ../scripts/run-logged.mjs app-data scripts/app-data.mjs",
