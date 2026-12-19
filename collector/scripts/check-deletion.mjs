@@ -2,6 +2,7 @@ import { appendFile, readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { savedReelUrls } from '../src/saved-reel-urls.mjs';
+import { inspectUnavailableReel } from '../src/reel-unavailability.mjs';
 import { launch, captureItemOwner } from '../src/browser.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -38,6 +39,7 @@ try {
     }
     const owners = new Set();
     let deletedEvidence = false;
+    let unavailableReels = 0;
     const reasons = [];
     for (const reel of reels) {
       try {
@@ -52,7 +54,13 @@ try {
           continue;
         }
         if (onInstagram && /^\/(?:[A-Za-z0-9._]+\/)?reels?\/[\w-]+\/?$/i.test(final.pathname)) {
-          const owner = await captureItemOwner(page, { url: reel, shortcode: new URL(reel).pathname.split('/')[2] });
+          const unavailable = await inspectUnavailableReel(page, reel);
+          if (unavailable) {
+            unavailableReels++;
+            console.log(`${profile.username}: ${reel} confirmed unavailable reel panel at ${unavailable.final_url}: ${unavailable.message}`);
+            continue;
+          }
+          const owner = await captureItemOwner(page, { url: reel, shortcode: new URL(reel).pathname.split('/')[2] }, { navigate: false });
           if (!/^[A-Za-z0-9._]{1,30}$/.test(owner.poster_username || '')) {
             reasons.push(`${reel}: no readable poster username`);
           } else if (owner.poster_username.toLowerCase() !== profile.username.toLowerCase()) {
@@ -61,9 +69,17 @@ try {
           } else reasons.push(`${reel}: reel still reports the original owner @${owner.poster_username}`);
         } else reasons.push(`${reel}: unexpected destination ${final.href}`);
       } catch (error) {
-        reasons.push(`${reel}: ${error.message}`);
+        // An error panel can appear after the initial page render. Inspect the
+        // current page without navigating again or inferring from error text.
+        const unavailable = await inspectUnavailableReel(page, reel).catch(() => null);
+        if (unavailable) {
+          unavailableReels++;
+          console.log(`${profile.username}: ${reel} confirmed unavailable reel panel at ${unavailable.final_url}: ${unavailable.message}`);
+        } else reasons.push(`${reel}: ${error.message}; final URL: ${page.url()}`);
       }
     }
+    if (unavailableReels === reels.length) deletedEvidence = true;
+    else if (unavailableReels) reasons.push(`Only ${unavailableReels}/${reels.length} reels showed the confirmed unavailable panel.`);
     if (owners.size > 1) reasons.push(`Conflicting reel owners: ${[...owners].join(', ')}`);
     const newProfile = owners.size === 1 ? `https://www.instagram.com/${[...owners][0]}/` : null;
     for (const reason of reasons) console.warn(`${profile.username}: ${reason}`);

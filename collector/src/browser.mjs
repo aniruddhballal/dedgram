@@ -451,8 +451,13 @@ function profileUsernameFromPath(pathname) {
   return parts[0];
 }
 
-export async function captureItemOwner(page, item) {
-  await open(page, item.url);
+export async function captureItemOwner(page, item, { navigate = true } = {}) {
+  if (navigate) await open(page, item.url);
+  else {
+    const text = await page.locator('body').innerText();
+    const reason = blocked(page.url(), text.slice(0, 10000));
+    if (reason) throw new Error(reason);
+  }
   if (canonicalItemUrl(page.url())?.shortcode !== item.shortcode) throw new Error('Instagram redirected to a different item.');
   const evidence = await page.evaluate(() => {
     const article = document.querySelector('main article, [role="dialog"] article, article') || document.querySelector('main') || document.body;

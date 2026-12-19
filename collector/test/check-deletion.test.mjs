@@ -16,13 +16,15 @@ test('deletion check saves each category immediately, continues after browser er
   try {
     const source = await readFile(new URL('../scripts/check-deletion.mjs', import.meta.url), 'utf8');
     await put('collector/scripts/check-deletion.mjs', source);
+    await put('collector/src/reel-unavailability.mjs', await readFile(new URL('../src/reel-unavailability.mjs', import.meta.url), 'utf8'));
     await put('collector/src/saved-reel-urls.mjs', await readFile(new URL('../src/saved-reel-urls.mjs', import.meta.url), 'utf8'));
     await put('collector/src/browser.mjs', `
       import { readFileSync } from 'node:fs';
       export async function launch() {
-        let current;
+        let current, latePanel = false;
         return { context: { close: async () => {} }, page: {
           goto: async url => {
+            latePanel = false;
             if (url.includes('failing')) {
               for (const [file, text] of [['deleted bots.md', '/deleted/'], ['username changed bots.md', '/new_owner/'], ['not sure id renamed or deleted bots.md', '/unclear/']]) {
                 if (!readFileSync(new URL('../../profiles/' + file, import.meta.url), 'utf8').includes(text)) throw new Error('Completed result was not yet saved');
@@ -31,15 +33,27 @@ test('deletion check saves each category immediately, continues after browser er
             }
             current = url.includes('deleted') ? 'https://www.instagram.com/deleted/' : url;
           },
-          waitForTimeout: async () => {}, url: () => current
+          waitForTimeout: async () => {}, url: () => current,
+          showUnavailable: () => { latePanel = true; },
+          evaluate: async () => ({
+            final_url: current,
+            main_text: current.includes('/gone') || current.includes('/partial1') || latePanel ? "Sorry, this page isn't available. The link you followed may be broken, or the page may have been removed. Go back to Instagram." : 'Readable reel',
+            home_recovery_link: true, has_video: false, has_video_metadata: false
+          })
         } };
       }
-      export async function captureItemOwner(page, { shortcode }) {
-        return { poster_username: shortcode.startsWith('renamed') ? 'new_owner' : 'unclear' };
+      export async function captureItemOwner(page, { shortcode }, options) {
+        if (options?.navigate !== false) throw new Error('Unexpected second navigation');
+        if (shortcode.startsWith('latepanel')) {
+          page.showUnavailable();
+          throw new Error('Instagram reports this page is unavailable.');
+        }
+        if (shortcode.startsWith('false_message')) throw new Error('Instagram reports this page is unavailable.');
+        return { poster_username: shortcode.startsWith('renamed') ? 'new_owner' : shortcode.replace(/[0-9]+$/, '') };
       }
     `);
-    await put('profiles/unavailable bots.md', ['missing', 'deleted', 'renamed', 'unclear', 'failing'].map(profile).join('\n'));
-    for (const name of ['deleted', 'renamed', 'unclear', 'failing']) {
+    await put('profiles/unavailable bots.md', ['missing', 'deleted', 'renamed', 'unclear', 'gone', 'latepanel', 'partial', 'false_message', 'failing'].map(profile).join('\n'));
+    for (const name of ['deleted', 'renamed', 'unclear', 'gone', 'latepanel', 'partial', 'false_message', 'failing']) {
       await put(`collector/data/${name}/items.json`, JSON.stringify([1, 2].map(index => ({ kind: 'reel', url: `https://www.instagram.com/reel/${name}${index}/` }))));
     }
     const run = () => spawnSync(process.execPath, [join(workspace, 'collector/scripts/check-deletion.mjs')], { encoding: 'utf8' });
@@ -47,9 +61,9 @@ test('deletion check saves each category immediately, continues after browser er
     assert.equal(first.status, 0, first.stderr);
     assert.match(first.stderr, /Simulated browser failure/);
     const expected = {
-      'deleted bots.md': `${profile('deleted')}\n`,
+      'deleted bots.md': `${profile('deleted')}\n${profile('gone')}\n${profile('latepanel')}\n`,
       'username changed bots.md': `${profile('renamed')}\n${profile('new_owner')}\n\n`,
-      'not sure id renamed or deleted bots.md': `${profile('missing')}\n${profile('unclear')}\n${profile('failing')}\n`
+      'not sure id renamed or deleted bots.md': `${profile('missing')}\n${profile('unclear')}\n${profile('partial')}\n${profile('false_message')}\n${profile('failing')}\n`
     };
     for (const [file, text] of Object.entries(expected)) assert.equal(await readFile(join(workspace, 'profiles', file), 'utf8'), text);
     const second = run();
