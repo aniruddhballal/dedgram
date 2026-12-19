@@ -10,9 +10,9 @@ Desktop batch collection is the default for profile details, reel inventories, g
 2. From `collector/`, run `npm run batch`. It collects reel-grid metrics and covers together in one scan, verifies the saved cover files, and then moves to the next account. Use `npm run batch-progress` in another terminal to inspect progress.
 3. If you captured reel details on the phone, copy its `reels-<username>.json` files to your Desktop and run `npm run app-data` from `collector/`. It imports all matching Desktop files independently of the batch list. Each account needs saved collector profile details first. For an urgent phone profile save, use the full-workspace import described in the [collector README](collector/README.md#import-a-phone-workspace).
 4. From `collector/`, run `npm run sync` to update shared `data/` records for the profiles still listed in `batch.md`. Keep that list until this step finishes. This completes the data preparation stage.
-5. From `website/`, run `npm run sync`, then `npm run deduplicate-cover`, then `npm run build`.
+5. From `website/`, run `npm run sync`, then `npm run build`. Sync prepares analysis automatically and skips unchanged profiles.
 6. Run `npm run serve`, review the local site, and run the collector and website tests.
-7. Review the Git diff, commit the intended code/data/snapshot changes, and push to the deployment branch.
+7. Review the Git diff, commit the intended code/data/snapshot changes, and publish the reviewed local build with `npm run deploy` from `website/`. Git pushes skip remote builds by default.
 
 ```sh
 cd collector
@@ -24,13 +24,12 @@ npm test
 
 cd ../website
 npm run sync
-npm run deduplicate-cover
 npm run build
 npm test
 npm run serve
 ```
 
-Stop the preview with Ctrl+C after checking it, then commit and push. Website sync refreshes the snapshot; it does **not** build or deploy the site. Deduplication prepares the cover analysis required by the build. A push triggers deployment when the Vercel project is connected to that branch.
+Stop the preview with Ctrl+C after checking it, then commit your changes and run `npm run deploy`. Website sync incrementally refreshes the snapshot and prepares analysis; build reuses unchanged pages and media. Deploy uploads the validated local build without rebuilding it on Vercel. Link the existing Vercel project once as described in [website/README.md](website/README.md#deployment).
 
 ## Setup and session recovery
 
@@ -63,7 +62,7 @@ Phone imports validate account identities and capture checkpoints, preserve newe
 
 The website builds only from `website/snapshot/`; it does not collect live Instagram data. Snapshot sync retains earlier valid observations when later scans expose less data. The site includes profile/grid and deep-analysis coverage, engagement totals, geographic and activity charts, repeated text, profile photos, and reused reel covers. The [website README](website/README.md) explains metric and publication rules.
 
-`website/dist/` is generated output. Commit the refreshed snapshot, including prepared cover analysis and media changes. The root `vercel.json` installs website dependencies, builds the saved snapshot, and serves `website/dist`; `website/vercel.json` supports a Vercel project rooted in `website/`.
+`website/dist/` is generated output. Commit the refreshed snapshot, including prepared cover analysis and media changes. The normal deployment uploads the reviewed local output with `npm run deploy`. Both Vercel configurations skip Git builds by default; `DEDGRAM_GIT_BUILD=1` opts into a change-filtered remote build fallback. See [deployment instructions](website/README.md#deployment).
 
 ## Tests
 

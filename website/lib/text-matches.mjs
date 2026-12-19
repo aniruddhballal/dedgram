@@ -1,4 +1,4 @@
-﻿export function rankTextMatches(texts, { limit = 10, threshold = 0.8 } = {}) {
+﻿export function rankTextMatches(texts, { limit = 10, threshold = 0.8, cache = {} } = {}) {
   const counts = new Map();
   for (const text of texts) {
     if (typeof text !== 'string' || !text.trim()) continue;
@@ -15,25 +15,40 @@
     return { text, exact, pairs, size: Math.max(0, characters.length - 1), neighbors: [] };
   }).sort((a, b) => a.size - b.size);
 
-  for (let index = 0; index < entries.length; index++) {
-    const first = entries[index];
+  const previousTexts = cache.threshold === threshold ? (cache.texts || []) : [];
+  const known = new Set(previousTexts);
+  const byText = new Map(entries.map(entry => [entry.text, entry]));
+  const matches = [];
+  const connect = (first, second) => {
+    first.neighbors.push(second);
+    second.neighbors.push(first);
+    matches.push([first.text, second.text]);
+  };
+  for (const [firstIndex, secondIndex] of cache.threshold === threshold ? (cache.matches || []) : []) {
+    const first = byText.get(previousTexts[firstIndex]);
+    const second = byText.get(previousTexts[secondIndex]);
+    if (first && second) connect(first, second);
+  }
+  const added = entries.filter(entry => !known.has(entry.text));
+  const addedOrder = new Map(added.map((entry, index) => [entry, index]));
+  for (const first of added) {
     if (!first.size) continue;
-    for (let next = index + 1; next < entries.length; next++) {
-      const second = entries[next];
+    for (const second of entries) {
+      if (!second.size || first === second || (addedOrder.has(second) && addedOrder.get(second) <= addedOrder.get(first))) continue;
       const required = threshold * (first.size + second.size) / 2;
       if (required > first.size) break;
-
+      if (required > second.size) continue;
       let shared = 0;
       for (const [pair, count] of first.pairs) {
         shared += Math.min(count, second.pairs.get(pair) ?? 0);
-        if (shared >= required) {
-          first.neighbors.push(second);
-          second.neighbors.push(first);
-          break;
-        }
+        if (shared >= required) { connect(first, second); break; }
       }
     }
   }
+  cache.threshold = threshold;
+  cache.texts = entries.map(entry => entry.text);
+  const positions = new Map(cache.texts.map((text, index) => [text, index]));
+  cache.matches = matches.map(([first, second]) => [positions.get(first), positions.get(second)]);
 
   const ranked = [];
   const remaining = new Set(entries);

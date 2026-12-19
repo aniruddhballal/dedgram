@@ -24,3 +24,6 @@ web-dashboard/dist/
 
 # Local npm run histories (may contain private collected output)
 .logs/
+
+# Vercel project link and prepared deployment output
+.vercel/

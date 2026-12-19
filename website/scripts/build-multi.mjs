@@ -1,5 +1,7 @@
-import { rankTextMatches } from '../lib/text-matches.mjs';
-import { access, copyFile, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { coverSignature } from '../lib/cover-state.mjs';
+import { buildContext } from '../lib/build-context.mjs';
+import { digest, writeChanged, copyChanged } from '../lib/incremental.mjs';
+import { access, mkdir, readdir, readFile, rm } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { normalizeReelDate, reelTimelineDay } from '../lib/reel-date.mjs';
@@ -10,7 +12,8 @@ import { feature } from 'topojson-client';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const source = join(root, 'snapshot');
-const output = join(root, 'dist');
+const output = buildContext.output;
+if (!output) throw new Error('Use npm run build to build this website.');
 // Use the high-resolution country geometry for accurate borders while zooming.
 const worldTopology = JSON.parse(await readFile(resolve(root, 'node_modules/world-atlas/countries-50m.json'), 'utf8'));
 const worldFeatures = feature(worldTopology, worldTopology.objects.countries).features;
@@ -332,6 +335,7 @@ const date = (value, precision) => {
 };
 const field = (label, value) => `<div class="fact"><dt>${esc(label)}</dt><dd>${esc(value ?? 'Unavailable')}</dd></div>`;
 const coverAnalysis = await readJson('cover-analysis.json').catch(error => { throw new Error('Run npm run deduplicate-cover before building the website.', { cause: error }); });
+if (coverAnalysis.input_signature && coverAnalysis.input_signature !== await coverSignature(source, buildContext.previous.memo || {})) throw new Error('Cover analysis is stale. Run npm run sync or npm run deduplicate-cover before building.');
 const mediaAliases = coverAnalysis.aliases;
 const localImage = async (file) => { file = mediaAliases[file] || file; try { await access(join(source, 'media', file)); return file; } catch { return null; } };
 
@@ -624,7 +628,7 @@ const wordSection = ({ label, heading, texts, coverage }) => {
 const bioWordSection = wordSection({ label: 'BIO LANGUAGE', heading: 'Most common words in profile bios', texts: profileBios, coverage: 'profiles with saved bios' });
 const captionWordSection = wordSection({ label: 'REEL LANGUAGE', heading: 'Most common words in reel captions', texts: reelCaptions, coverage: 'reels with saved captions' });
 const textMatchSection = ({ heading, texts, recordLabel }) => {
-  const rows = rankTextMatches(texts).map(({ text, exact, similar }) =>
+  const rows = buildContext.text[recordLabel === 'profiles' ? 'bios' : 'captions'].rows.map(({ text, exact, similar }) =>
     `<tr><td class="text-match-copy">${esc(text)}</td><td>${fmt(exact)}</td><td>${fmt(similar)}</td><td><strong>${fmt(exact + similar)}</strong></td></tr>`).join('');
   return `<section class="overview-panel text-match-panel"><h2>${heading}</h2><p class="panel-foot">Up to 10 groups ranked by matching ${recordLabel}. Exact counts include the displayed text. Similar matches share at least 80% character-pair similarity with the displayed text. Each ${recordLabel === 'profiles' ? 'profile' : 'reel'} counts in one group.</p>${rows ? `<div class="table-wrap"><table aria-label="${heading}"><thead><tr><th scope="col">Saved text</th><th scope="col">Exact</th><th scope="col">80%+ similar</th><th scope="col">Total</th></tr></thead><tbody>${rows}</tbody></table></div>` : '<p class="muted">No matching saved text.</p>'}</section>`;
 };
@@ -884,6 +888,17 @@ async function zeroAwareProfileLevelPage(published, profile, discovery, items, r
 
 const profilePages = [];
 for (const published of publishedProfiles) {
+  const profileInputs = Object.entries(buildContext.inputs.snapshot).filter(([name]) => name.startsWith(`${published}/`));
+  const data = snapshotData.get(published);
+  const imageNames = new Set([`avatar-${published}.jpg`, ...(data?.items || []).map(item => `${item.shortcode}.jpg`), ...(data?.discovery.reel?.items || []).map(item => `${item.shortcode}.jpg`), ...(data?.discovery.reel?.historical_items || []).map(item => `${item.shortcode}.jpg`)]);
+  const imageInputs = [...imageNames].map(file => [file, mediaAliases[file] || file, Boolean(buildContext.inputs.snapshot[`media/${mediaAliases[file] || file}`])]);
+  const key = digest(JSON.stringify([buildContext.inputs.template, publishedProfiles.indexOf(published), profileInputs, imageInputs, exclusionRecords.profiles?.[published]]));
+  buildContext.pages[published] = key;
+  const pageFile = `profiles/${published}/index.html`;
+  if (buildContext.previous.pages?.[published] === key && buildContext.outputs[pageFile] && buildContext.outputs[pageFile] === buildContext.previous.outputs?.[pageFile]) {
+    profilePages.push({ published, cached: true });
+    continue;
+  }
   const excludedRecord = exclusionRecords.profiles?.[published];
   if (excludedRecord && !retainedMetricSet.has(published)) {
     const recordNumber = String(publishedProfiles.indexOf(published) + 1).padStart(3, '0');
@@ -891,10 +906,7 @@ for (const published of publishedProfiles) {
     profilePages.push({ published, html: hasSavedData ? await excludedSnapshotPage(excludedRecord, recordNumber) : excludedProfilePage(excludedRecord, recordNumber) });
     continue;
   }
-  const profile = await readJson(`${published}/profile.json`);
-  const discovery = await readJson(`${published}/discovery.json`);
-  const items = await readJson(`${published}/items.json`);
-  const run = await readJson(`${published}/run.json`);
+  const { profile, discovery, items, run } = snapshotData.get(published);
   if (profile.username !== published || !Array.isArray(items)) throw new Error(`Published snapshot is incomplete for ${published}.`);
   if (profileLevelSet.has(published)) {
     profilePages.push({ published, html: await zeroAwareProfileLevelPage(published, profile, discovery, items, run, String(publishedProfiles.indexOf(published) + 1).padStart(3, '0')) });
@@ -950,27 +962,40 @@ for (const published of publishedProfiles) {
   profilePages.push({ published, html: retainedNotice ? profileHtml.replace('<section class="reels-section"', retainedNotice + '<section class="reels-section"') : profileHtml });
 }
 
-await rm(output, { recursive: true, force: true });
+const desired = new Set();
+const emit = async (name, value) => { desired.add(name); await writeChanged(join(output, name), value); };
+const copy = async (name, input) => {
+  desired.add(name);
+  const sourceName = input.startsWith(source) ? input.slice(source.length + 1).replaceAll('\\', '/') : null;
+  if (sourceName && buildContext.inputs.snapshot[sourceName] === buildContext.outputs[name]) return;
+  await copyChanged(input, join(output, name));
+};
 await mkdir(join(output, 'assets'), { recursive: true });
 await mkdir(join(output, 'media'), { recursive: true });
 await mkdir(join(output, 'overview'), { recursive: true });
 await mkdir(join(output, 'profiles'), { recursive: true });
-await writeFile(join(output, 'index.html'), overviewHomeHtml);
-await writeFile(join(output, 'overview', 'index.html'), overviewWithExclusionTerminology);
-await writeFile(join(output, 'profiles', 'index.html'), publicCatalogHtml);
-for (const [pageIndex, page] of profilePages.entries()) {
-  console.log(`Writing profile ${pageIndex + 1}/${profilePages.length}: @${page.published}`);
+await emit('index.html', overviewHomeHtml);
+await emit('overview/index.html', overviewWithExclusionTerminology);
+await emit('profiles/index.html', publicCatalogHtml);
+for (const page of profilePages) {
+  if (!page.cached) console.log(`Writing changed profile @${page.published}`);
   await mkdir(join(output, 'profiles', page.published), { recursive: true });
   await mkdir(join(output, 'downloads', page.published), { recursive: true });
-  await writeFile(join(output, 'profiles', page.published, 'index.html'), publicProfileHtml(page.html));
+  if (page.cached) desired.add(`profiles/${page.published}/index.html`);
+  else await emit(`profiles/${page.published}/index.html`, publicProfileHtml(page.html));
   if (!excludedSet.has(page.published) || (snapshotData.has(page.published) && exclusionRecords.profiles?.[page.published]?.saved_data_available)) {
     for (const file of files) {
-      const destination = join(output, 'downloads', page.published, file);
-      if (file === 'items.json') await writeFile(destination, JSON.stringify(snapshotData.get(page.published).items, null, 2) + '\n');
-      else await copyFile(join(source, page.published, file), destination);
+      if (file === 'items.json') await emit(`downloads/${page.published}/${file}`, JSON.stringify(snapshotData.get(page.published).items, null, 2) + '\n');
+      else await copy(`downloads/${page.published}/${file}`, join(source, page.published, file));
     }
   }
 }
-for (const file of ['site.css', 'site.js', 'favicon.svg', 'share-card.png']) await copyFile(join(root, 'src', file), join(output, 'assets', file));
-for (const file of await readdir(join(source, 'media'))) await copyFile(join(source, 'media', file), join(output, 'media', file));
+for (const file of ['site.css', 'site.js', 'favicon.svg', 'share-card.png']) await copy(`assets/${file}`, join(root, 'src', file));
+const mediaFiles = await readdir(join(source, 'media'));
+for (let start = 0; start < mediaFiles.length; start += 12) {
+  await Promise.all(mediaFiles.slice(start, start + 12).map(file => copy(`media/${file}`, join(source, 'media', file))));
+}
 console.log(`Built ${output}: ${index.profile_keys.length} indexed profiles, ${publishedProfiles.length} published profiles.`);
+
+for (const name of Object.keys(buildContext.outputs)) if (!desired.has(name)) await rm(join(output, name), { force: true });
+console.log(`${profilePages.filter(page => !page.cached).length} profile pages rendered; ${profilePages.filter(page => page.cached).length} reused.`);

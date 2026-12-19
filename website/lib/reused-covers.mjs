@@ -38,7 +38,7 @@ function sameCover(first, second) {
   return true;
 }
 
-export async function findReusedCovers(mediaDir, reels, { aliases = {}, fingerprints = {}, onProgress = () => {} } = {}) {
+export async function findReusedCovers(mediaDir, reels, { aliases = {}, fingerprints = {}, decisions = {}, digests = {}, onProgress = () => {} } = {}) {
   const ownerByShortcode = new Map();
   for (const { shortcode, username } of reels) {
     if (shortcode && username && !ownerByShortcode.has(shortcode)) ownerByShortcode.set(shortcode, username);
@@ -48,27 +48,48 @@ export async function findReusedCovers(mediaDir, reels, { aliases = {}, fingerpr
   const files = [...new Set([...present, ...Object.keys(aliases)])].filter(file => file.endsWith('.jpg') && ownerByShortcode.has(file.slice(0, -4))).sort();
   const groups = [];
   const byDigest = new Map();
+  const oldPositions = new Map((decisions.representatives || []).map((value, index) => [value, index]));
+  const oldRecords = decisions.records || {};
+  const records = {};
+  const known = [], added = [], byRepresentative = new Map();
+  const lowerBound = value => {
+    let low = 0, high = known.length;
+    while (low < high) { const middle = (low + high) >>> 1; if (known[middle].position < value) low = middle + 1; else high = middle; }
+    return low;
+  };
   let scanned = 0;
   let processed = 0;
   for (const file of files) {
     if (++processed % 250 === 0 || processed === files.length) onProgress({ processed, total: files.length, file });
-    const bytes = await readFile(join(mediaDir, aliases[file] || file));
-    const digest = createHash('sha256').update(bytes).digest('hex');
+    const physical = aliases[file] || file;
+    let bytes;
+    const digest = digests[physical] || createHash('sha256').update(bytes = await readFile(join(mediaDir, physical))).digest('hex');
     let group = byDigest.get(digest);
     if (!group) {
       let image;
       try {
-        image = Object.hasOwn(fingerprints, digest) ? fingerprints[digest] : fingerprint(bytes);
+        image = Object.hasOwn(fingerprints, digest) ? fingerprints[digest] : fingerprint(bytes || await readFile(join(mediaDir, physical)));
         fingerprints[digest] = image;
         if (!image) continue;
       } catch {
         fingerprints[digest] = null;
         continue;
       }
-      group = groups.find(candidate => sameCover(candidate.image, image));
+      const cached = oldRecords[digest];
+      // A previous comparison remains valid even if unrelated representatives
+      // were inserted or removed. Only new or previously untested candidates
+      // need a color comparison; preserve the original greedy ordering.
+      const candidates = cached ? [...added, ...known.slice(lowerBound(cached.checked)).map(entry => entry.group), ...(byRepresentative.has(cached.matched) ? [byRepresentative.get(cached.matched)] : [])].sort((a, b) => a.index - b.index) : groups;
+      group = candidates.find(candidate => candidate.digest === cached?.matched || sameCover(candidate.image, image));
+      records[digest] = { checked: group ? group.index + 1 : groups.length, matched: group?.digest || null };
       if (!group) {
-        group = { file, image, reels: 0, profiles: new Set() };
+        group = { file, image, digest, index: groups.length, reels: 0, profiles: new Set() };
         groups.push(group);
+        byRepresentative.set(digest, group);
+        if (oldPositions.has(digest)) {
+          const position = oldPositions.get(digest);
+          known.splice(lowerBound(position), 0, { position, group });
+        } else added.push(group);
       }
       byDigest.set(digest, group);
     }
@@ -77,6 +98,8 @@ export async function findReusedCovers(mediaDir, reels, { aliases = {}, fingerpr
     scanned++;
   }
 
+  decisions.representatives = groups.map(group => group.digest);
+  decisions.records = records;
   return {
     scanned,
     groups: groups.filter(group => group.reels > 1)

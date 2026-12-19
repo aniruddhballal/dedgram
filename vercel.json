@@ -3,5 +3,6 @@
   "framework": null,
   "installCommand": "npm --prefix website install",
   "buildCommand": "npm --prefix website run build",
-  "outputDirectory": "website/dist"
+  "outputDirectory": "website/dist",
+  "ignoreCommand": "node website/scripts/ignore-build.mjs"
 }

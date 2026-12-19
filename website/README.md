@@ -10,7 +10,6 @@ From `website/`, after installing dependencies:
 
 ```sh
 npm run sync
-npm run deduplicate-cover
 npm run build
 npm test
 npm run serve
@@ -18,26 +17,27 @@ npm run serve
 
 | Command | What it does |
 | --- | --- |
-| `npm run sync` | Refreshes `snapshot/` from the shared catalog/index and collector files, retaining historical observations and copying/downloading images. |
+| `npm run sync` | Incrementally refreshes `snapshot/` from the shared catalog/index and collector files, retaining historical observations and copying/downloading images. |
 | `npm run deduplicate-cover` | Deduplicates identical reel JPEGs, caches fingerprints, and prepares saved cover-reuse analysis. |
-| `npm run build` | Builds `dist/` from the prepared snapshot. |
+| `npm run build` | Incrementally builds `dist/` from the prepared snapshot. |
+| `npm run deploy` | Publishes the validated local build without rebuilding on Vercel. |
+| `npm run deploy:check` | Validates and packages deployment output without uploading. |
 | `npm test` | Tests coverage totals, dates, reel filters, and cover deduplication. |
 | `npm run serve` | Serves the existing `dist/` through the Python preview server. |
 | `npm run dev` | Builds the existing prepared snapshot and starts the alternate Node preview server. It does not sync or prepare cover analysis. |
 
-Sync does **not** build. Each sync invalidates saved cover analysis, so run deduplication before building. Build stops with an instruction if that analysis is missing. Serve does not collect, sync, or rebuild.
+Sync detects changed collector records, history and covers, preserves image aliases, and automatically prepares cover and text analysis. It does **not** build. Unchanged profiles and images are skipped. Build reuses unchanged profile pages, cached analysis and existing media copies; an unchanged build preserves `dist/`. Serve only previews the existing output.
 
-The regular preview command requires Python 3. It tries localhost ports 3000–3100 and prints the selected URL. Check the overview, profile records, covers, tables, downloads, and mobile layout, then stop it with Ctrl+C. Review and commit the intended snapshot changes and push to the deployment branch.
+The regular preview command requires Python 3. It tries localhost ports 3000–3100 and prints the selected URL. Check the overview, profile records, covers, tables, downloads, and mobile layout, then stop it with Ctrl+C. Review and commit the intended snapshot changes. Publish the reviewed local output with `npm run deploy`; pushing alone no longer publishes by default.
 
 To refresh without downloading from Instagram:
 
 ```sh
 npm run sync -- --offline
-npm run deduplicate-cover
 npm run build
 ```
 
-Offline sync copies saved avatars and covers and preserves existing snapshot images. It still updates the snapshot and requires prepared cover analysis afterward.
+Offline sync copies saved avatars and covers and preserves existing snapshot images. It prepares analysis automatically. No separate deduplication command is required.
 
 ## Inputs and files
 
@@ -91,13 +91,44 @@ Collector batch already saves grid covers. Website sync copies those images; ded
 
 Byte-identical **reel** JPEG copies can share one retained physical image. Profile photos are kept as separate files. Visually similar covers remain separate files but may be grouped in reuse analysis. Each reused-cover tile shows reel count and distinct profile count; expanding it links to the saved profiles using that cover.
 
-Fingerprints are cached by image content. Builds read the prepared analysis rather than calculating image similarity again. Sync restores logical reel image names before refreshing them and invalidates analysis. Commit media additions/deletions together with `media-aliases.json`, `cover-fingerprints.json`, and `cover-analysis.json` so saved references stay consistent.
+Fingerprints are cached by image content. Builds read the prepared analysis rather than calculating image similarity again. Sync keeps aliases for unchanged images. Replacing a shared representative preserves the old bytes for other reels before writing the replacement. Deduplication skips unchanged inputs and reuses cached digests, fingerprints and valid similarity decisions. Commit media additions/deletions together with `media-aliases.json`, `cover-fingerprints.json`, and `cover-analysis.json` so saved references stay consistent.
+
+## Incremental updates
+
+Local cache files live in ignored `.cache/`. Losing the cache causes a cold preparation/build, never loss of snapshot data. The first run after upgrading establishes the cache and can still take time. Source JSON is content checked; unchanged binary images reuse digests while size, modification time and change time match. Collector history and manually changed snapshot files invalidate the relevant profile. New or missing images are fetched; existing remote thumbnails are retained unless explicitly refreshed.
+
+```sh
+npm run sync
+npm run build
+npm run serve
+# After reviewing the preview:
+npm run deploy
+```
+
+`npm run deduplicate-cover` remains available for manual media changes. `npm run sync -- --full` reprocesses all profiles; `--refresh-media` also requests remote image refreshes. `npm run build -- --full` renders every profile again. Shared overview/catalog pages are refreshed when build inputs change; profile pages are reused unless their data, image references, resolution, index position, template or displayed build date changes. Text-match comparison graphs retain unchanged pairs and compare added/edited texts; cached cover decisions retain prior matching and nonmatching representatives, comparing only new or previously untested candidates while preserving grouping order.
 
 ## Deployment
 
-The committed `snapshot/` is the complete data input for deployment. With the Vercel project rooted at the repository root, `../vercel.json` installs website dependencies, runs the build, and serves `website/dist`. With a project rooted at `website/`, its own `vercel.json` builds and serves `dist`. No runtime environment variables or Instagram session are needed.
+The normal path builds once locally and publishes the same `dist/` that `npm run serve` displays. One-time setup, from `website/`:
 
-Pushing the updated snapshot to the connected deployment branch publishes it through Vercel. A local build or commit alone does not publish. Deployment builds do not run collection, snapshot sync, or cover preparation; prepare and commit those locally first.
+```sh
+npx vercel@69.5.1 login
+npx vercel@69.5.1 link
+```
+
+Select the **existing dedgram project**, not a new project. The project link stays in ignored `.vercel/project.json`. No credentials belong in Git.
+
+```sh
+npm run deploy:check        # Validate and package locally; no upload
+npm run deploy             # Publish the existing build to production
+npm run deploy -- --preview # Upload a preview deployment instead
+```
+
+Deployment verifies both current website inputs and every `dist/` file against the successful build manifest. It refuses stale or edited output instead of silently rebuilding something you have not previewed. It packages static files in `.vercel/output/` using Vercel Build Output API v3 and uses `vercel deploy --prebuilt`, avoiding a second website build on Vercel. Uploading and activating the deployment still take time. Packaging copies changed files and removes obsolete files.
+
+Both Vercel configurations skip Git builds by default. This takes effect when Vercel uses the committed configuration; it does not change the live project's dashboard settings immediately. To restore remote Git builds intentionally, set `DEDGRAM_GIT_BUILD=1` in Vercel. The ignore script then builds only when website inputs or the shared npm logging wrapper changed, using `VERCEL_GIT_PREVIOUS_SHA` when available; missing Git history conservatively permits a build. Remote fallback builds need the committed snapshot and prepared cover analysis, and may be cold because the normal persistent cache lives locally.
+
+The website remains static: no runtime database, Instagram session or application server is required. A local build or commit alone does not publish anything.
 
 ## Logs
 
