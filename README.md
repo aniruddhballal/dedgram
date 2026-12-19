@@ -50,6 +50,7 @@ If the collector's Chromium session is logged out, sign in to Instagram in Firef
 | [`profiles/unavailable bots.md`](profiles/unavailable%20bots.md) | Profiles flagged for availability review. |
 | [`data/dedgram-catalog.json`](data/dedgram-catalog.json) | Shared catalog of research records. |
 | [`data/database/profiles/index.json`](data/database/profiles/index.json) | Indexed usernames used by website sync. |
+| `data/database/instagram-user-ids.json` | Numeric account ID registry and observation history, created by the collector's `npm run user-id`. |
 | [`phone data record.md`](phone%20data%20record.md) | Historical phone-data audits and import notes. |
 
 Changing a Markdown list does not rename an existing database record. Website sync reads the shared profile index and collector records, independently of `batch.md` and `bots.md`.

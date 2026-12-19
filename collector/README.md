@@ -30,6 +30,7 @@ This reads only Instagram cookies, clears stale Instagram cookies in the collect
 | `npm run import-firefox` | Restore the collector browser session from a signed-in Firefox profile. |
 | `npm run check-availability` | Check `profiles/bots.md`, skip URLs already in `profiles/unavailable bots.md`, and append newly unavailable profiles. |
 | `npm run check-deletion` | Read `profiles/unavailable bots.md` and check saved reel URLs to classify renamed or deleted profiles. |
+| `npm run user-id` | Read `profiles/batch.md` and save verified numeric account IDs to `data/database/instagram-user-ids.json`. |
 | `npm test` | Run the remaining collector tests. |
 
 The former UI, login, single-target collect/status/report npm commands have been retired. The browser/parser/report engine remains in use by batch and imports. Standalone maintenance and compatibility scripts remain available; being outside the everyday flow does not make them disposable.
@@ -49,6 +50,16 @@ The availability check starts from `profiles/bots.md` minus URLs already in `pro
 The deletion check uses only the unavailable list. For each profile it selects two distinct saved reel URLs from collector `items.json`, `discovery.json` (including historical grid items), and `covers.json`. If these do not supply two URLs, it falls back to the website snapshot and collector history. URL variants for the same reel count once; grid URLs do not require individual reel details to have been collected. A readable reel showing a different owner supplies the new username; a redirect to the old unavailable profile supplies the deletion evidence. It writes `profiles/username changed bots.md` (old URL, new URL, then a blank line), `profiles/deleted bots.md` (one URL per line), and `profiles/not sure id renamed or deleted bots.md` (one URL per line). Profiles with fewer than two saved reel URLs or inconclusive evidence go into the not-sure list, and checking continues. After the browser starts, each run clears these three result files once, then appends each classification immediately before reporting it in the terminal. Completed results survive later errors or interruptions; a new run starts fresh. Individual reel navigation and owner-extraction failures are logged and checking continues; inconclusive results remain not sure. The command prints each selected reel and its saved source, reports specific uncertainty reasons, and saves the transcript under `.logs/collector/`. After a successful run, the three profile counts add up to the input list.
 
 The former `check-unavailable` and `check-unavailability` command names have been replaced by these two explicit commands.
+
+## Collect account IDs
+
+From `collector/`, `npm run user-id` reads the same `profiles/batch.md` list as batch collection and visits each profile using the existing collector browser session. It extracts the numeric account ID from profile-page metadata, falling back to embedded user objects explicitly matching the observed username. Viewer IDs, reel IDs, mismatched profile metadata, and conflicting account IDs are not accepted. IDs are saved as strings to avoid numeric precision loss.
+
+Results live in the shared registry `data/database/instagram-user-ids.json`, separately from profile snapshots that ordinary collection can replace. `profiles` contains the latest ID and observation history for each observed username. `attempts` records the latest outcome for each requested username, including failures and redirects. If a request lands on another username, its ID is stored under that observed username; it does not overwrite the old username's known ID or automatically establish a rename.
+
+Every completed attempt is written atomically **before its progress message appears**, so earlier results survive an interruption. Repeated observations update timestamps; an ID change adds a historical observation. A failed request preserves previously known IDs. Missing IDs and unavailable profiles are reported and processing continues; login/checkpoint responses, HTTP 401/403/429, or the collector's rate-limit handler stop the batch after saving the failed attempt. A run with failures exits nonzero. Transcripts are saved under `.logs/collector/`.
+
+This command does not change `batch.md`, run the normal collector batch, sync records, or deploy the website. The registry is created when the command first saves an attempt; review it as research data before committing it.
 
 ## Collect a batch
 

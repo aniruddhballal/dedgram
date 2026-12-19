@@ -6,6 +6,7 @@
     "clear-firefox": "node scripts/clear-firefox.mjs",
     "check-availability": "node ../profiles/check-availability.mjs",
     "check-deletion": "node ../scripts/run-logged.mjs check-deletion scripts/check-deletion.mjs",
+    "user-id": "node ../scripts/run-logged.mjs user-id scripts/user-id.mjs",
     "import-firefox": "node ../scripts/run-logged.mjs import-firefox scripts/import-firefox.mjs",
     "batch": "node ../scripts/run-logged.mjs batch src/batch.mjs",
     "app-data": "node ../scripts/run-logged.mjs app-data scripts/app-data.mjs",
