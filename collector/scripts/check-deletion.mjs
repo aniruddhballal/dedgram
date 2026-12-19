@@ -1,4 +1,4 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { appendFile, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -34,10 +34,12 @@ const deleted = [];
 const unsure = [];
 const { context, page } = await launch(root, { headless: true });
 try {
+  await Promise.all([changedPath, deletedPath, unsurePath].map(path => writeFile(path, '', 'utf8')));
   for (const profile of profileUrls) {
     const reels = await reelsFor(profile.username);
     if (reels.length < 2) {
       unsure.push(profile.url);
+      await appendFile(unsurePath, `${profile.url}\n`, 'utf8');
       console.log(`${profile.username}: not sure (need two saved reel URLs; found ${reels.length})`);
       continue;
     }
@@ -59,14 +61,18 @@ try {
         } catch {}
       }
     }
-    if (newProfile) changed.push(`${profile.url}\n${newProfile}\n`);
-    else if (deletedEvidence) deleted.push(profile.url);
-    else unsure.push(profile.url);
+    if (newProfile) {
+      changed.push(`${profile.url}\n${newProfile}\n`);
+      await appendFile(changedPath, `${profile.url}\n${newProfile}\n\n`, 'utf8');
+    } else if (deletedEvidence) {
+      deleted.push(profile.url);
+      await appendFile(deletedPath, `${profile.url}\n`, 'utf8');
+    } else {
+      unsure.push(profile.url);
+      await appendFile(unsurePath, `${profile.url}\n`, 'utf8');
+    }
     console.log(`${profile.username}: ${newProfile ? 'username changed' : deletedEvidence ? 'deleted' : 'not sure (inconclusive reel evidence)'}`);
   }
 } finally { await context.close(); }
 
-await writeFile(changedPath, changed.length ? `${changed.join('\n')}\n` : '', 'utf8');
-await writeFile(deletedPath, deleted.length ? `${deleted.join('\n')}\n` : '', 'utf8');
-await writeFile(unsurePath, unsure.length ? `${unsure.join('\n')}\n` : '', 'utf8');
 console.log(`Checked ${profileUrls.length} profiles: ${changed.length} username changed, ${deleted.length} deleted, ${unsure.length} not sure.`);
