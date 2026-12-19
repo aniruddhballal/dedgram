@@ -1,4 +1,5 @@
-import { readdir, readFile, access } from 'node:fs/promises';
+import { readOriginalProfilePicture } from '../src/profile-picture.mjs';
+import { readdir, readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
@@ -19,8 +20,7 @@ const profiles = (await Promise.all(files.map(async file => JSON.parse(await rea
 const pending = [];
 for (const profile of profiles) {
   const destination = join(collectorDir, profile.username, 'profile.jpg');
-  try { await access(destination); }
-  catch (error) { if (error.code === 'ENOENT') pending.push({ profile, destination }); else throw error; }
+  if (!await readOriginalProfilePicture(destination)) pending.push({ profile, destination });
 }
 
 const context = await chromium.launchPersistentContext(join(collectorDir, '.auth', 'browser'), {
@@ -40,7 +40,7 @@ try {
         if (/sorry, this page isn't available|page may have been removed/i.test(body)) throw new Error('Instagram reports this page is unavailable.');
         if (/login|security checkpoint|try again later|too many requests|rate limit/i.test(body.slice(0, 5000))) throw new Error('Instagram showed a login, checkpoint, or rate-limit page.');
         await page.locator('main header img').first().waitFor({ state: 'visible', timeout: 8000 });
-        if (!await saveProfilePicture(page, destination)) throw new Error('Profile image was not visible for screenshot capture.');
+        if (!await saveProfilePicture(page, destination)) throw new Error('No original profile image was available.');
         result.downloaded.push(profile.username);
         completed = true;
       } catch (error) {

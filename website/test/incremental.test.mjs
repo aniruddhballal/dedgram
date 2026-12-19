@@ -8,10 +8,11 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import jpeg from 'jpeg-js';
 import { digest, json, save, tree, putMedia } from '../lib/incremental.mjs';
 import { buildInputs } from '../lib/build-context.mjs';
-import { packageDeployment } from '../lib/deployment.mjs';
+import { deploymentFlags, packageDeployment } from '../lib/deployment.mjs';
 import { rankTextMatches } from '../lib/text-matches.mjs';
 import { findReusedCovers } from '../lib/reused-covers.mjs';
 import { linkedVercelProject } from '../lib/vercel-link.mjs';
+import { writeOriginalProfilePicture } from '../../collector/src/profile-picture.mjs';
 
 const image = value => jpeg.encode({ width: 24, height: 24, data: Buffer.alloc(24 * 24 * 4, value) }, 90).data;
 const temporary = async fn => {
@@ -19,15 +20,24 @@ const temporary = async fn => {
   try { await fn(root); } finally { await rm(root, { recursive: true, force: true }); }
 };
 
+test('dry-run and preview remain safe when PowerShell/npm consumes the forwarded options', () => {
+  assert.equal(deploymentFlags([], { npm_config_dry_run: 'true' }).dryRun, true);
+  assert.equal(deploymentFlags(['--dry-run']).dryRun, true);
+  assert.equal(deploymentFlags([], { npm_config_preview: 'true' }).preview, true);
+  assert.equal(deploymentFlags(['--preview']).preview, true);
+  assert.equal(deploymentFlags([], { npm_config_dry_run: 'false' }).dryRun, false);
+  assert.equal(deploymentFlags(['--check']).checkOnly, true);
+});
+
 test('Vercel linking supports repository metadata and prefers a direct project link', () => temporary(async root => {
   const site = join(root, 'website');
   await save(join(root, '.vercel/repo.json'), { projects: [
     { id: 'prj_dedgram', orgId: 'team_one', name: 'dedgram', directory: '.' },
     { id: 'prj_unrelated', orgId: 'team_one', name: 'another', directory: 'another' }
   ] });
-  assert.deepEqual(await linkedVercelProject(site), { projectId: 'prj_dedgram', orgId: 'team_one', projectName: 'dedgram' });
+  assert.deepEqual(await linkedVercelProject(site), { projectId: 'prj_dedgram', orgId: 'team_one', projectName: 'dedgram', projectRoot: root });
   await save(join(site, '.vercel/project.json'), { projectId: 'prj_direct', orgId: 'team_two' });
-  assert.deepEqual(await linkedVercelProject(site), { projectId: 'prj_direct', orgId: 'team_two' });
+  assert.deepEqual(await linkedVercelProject(site), { projectId: 'prj_direct', orgId: 'team_two', projectRoot: site });
 }));
 
 test('Vercel linking selects the closest repository project and rejects ambiguous links', () => temporary(async root => {
@@ -105,8 +115,13 @@ test('sync skips unchanged profiles, processes a single update, and detects new 
     for (const file of ['profile.csv', 'items.csv', 'report.html']) await writeFile(join(base, file), 'saved');
   }
   await mkdir(join(site, 'snapshot'), { recursive: true });
+  await mkdir(join(site, 'snapshot/media'), { recursive: true });
+  const originalAvatar = image(70);
+  await writeFile(join(site, 'snapshot/media/avatar-alpha.jpg'), originalAvatar);
+  await writeFile(join(root, 'collector/data/alpha/profile.jpg'), image(190));
   const sync = () => execFileSync(process.execPath, [script, '--offline'], { env: { ...process.env, DEDGRAM_SITE: site }, encoding: 'utf8' });
   assert.match(sync(), /2 changed profiles; 0 unchanged/);
+  assert.ok((await readFile(join(site, 'snapshot/media/avatar-alpha.jpg'))).equals(originalAvatar), 'An unverified collector capture must not replace the existing original');
   const beta = join(site, 'snapshot/beta/profile.json');
   const before = (await stat(beta)).mtimeMs;
   assert.match(sync(), /0 changed profiles; 2 unchanged/);
@@ -117,6 +132,11 @@ test('sync skips unchanged profiles, processes a single update, and detects new 
   await save(join(root, 'collector/data/alpha/history/2026-12-01/profile.json'), { username: 'alpha', followers_count: { value: 42, raw: '42' }, fetched_at: '2026-12-01T00:00:00Z' });
   assert.match(sync(), /1 changed profiles; 1 unchanged/);
   assert.equal((await json(join(site, 'snapshot/alpha/profile.json'))).followers_count.value, 42);
+  const refreshedOriginal = image(90);
+  await writeOriginalProfilePicture(join(root, 'collector/data/alpha/profile.jpg'), refreshedOriginal);
+  assert.match(sync(), /1 changed profiles; 1 unchanged/);
+  assert.ok((await readFile(join(site, 'snapshot/media/avatar-alpha.jpg'))).equals(refreshedOriginal));
+  assert.match(sync(), /0 changed profiles; 2 unchanged/);
 }));
 
 test('incremental text graphs match fresh rankings after edits, deletions and count changes', () => {
@@ -149,4 +169,16 @@ test('Git build filter skips unrelated changes and permits relevant or unverifia
   assert.equal(check(first), 1);
   assert.equal(check('missing-commit'), 1);
   assert.equal(check(first, '0'), 0);
+}));
+
+test('prebuilt output is packaged in the repository-linked project root', () => temporary(async root => {
+  const site = join(root, 'website');
+  await save(join(site, 'snapshot/index.json'), { profile_keys: [] });
+  await save(join(site, 'dist/index.html'), 'reviewed');
+  const key = (await buildInputs(site)).key;
+  const files = await tree(join(site, 'dist'));
+  await save(join(site, '.cache/build.json'), { key, outputKey: digest(JSON.stringify(files)) });
+  const stage = await packageDeployment(site, { projectRoot: root });
+  assert.equal(stage, join(root, '.vercel/output'));
+  assert.deepEqual(await tree(join(stage, 'static')), files);
 }));

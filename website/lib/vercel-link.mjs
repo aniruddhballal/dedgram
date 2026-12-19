@@ -5,7 +5,7 @@ export async function linkedVercelProject(site) {
   site = resolve(site);
   for (let base = site; ; base = dirname(base)) {
     const direct = await json(join(base, '.vercel', 'project.json'));
-    if (direct.projectId && direct.orgId) return direct;
+    if (direct.projectId && direct.orgId) return { ...direct, projectRoot: base };
     const repo = await json(join(base, '.vercel', 'repo.json'));
     const candidates = (repo.projects || []).filter(project => {
       if (!project.id || !project.orgId || typeof project.directory !== 'string') return false;
@@ -17,7 +17,7 @@ export async function linkedVercelProject(site) {
         throw new Error('Multiple Vercel projects match this directory. Link the website folder to the intended project explicitly.');
       }
       const project = candidates[0];
-      return { projectId: project.id, orgId: project.orgId, projectName: project.name };
+      return { projectId: project.id, orgId: project.orgId, projectName: project.name, projectRoot: resolve(base, project.directory) };
     }
     if (dirname(base) === base) return null;
   }

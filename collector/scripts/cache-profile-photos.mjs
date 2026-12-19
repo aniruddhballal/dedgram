@@ -1,4 +1,5 @@
-import { readdir, readFile, mkdir, writeFile, access } from 'node:fs/promises';
+import { readOriginalProfilePicture, downloadProfilePicture, writeOriginalProfilePicture } from '../src/profile-picture.mjs';
+import { readdir, readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -24,24 +25,15 @@ for (let i = 0; i < active.length; i += 6) {
     const destinationDir = join(collectorDir, profile.username);
     const destination = join(destinationDir, 'profile.jpg');
     try {
-      await access(destination);
-      return { username: profile.username, status: 'already_present' };
+      if (await readOriginalProfilePicture(destination)) return { username: profile.username, status: 'already_present' };
     } catch (error) {
       if (error.code !== 'ENOENT') return { username: profile.username, status: 'error', error: error.message };
     }
     const url = profile.profile_picture_url;
     if (!url) return { username: profile.username, status: 'no_saved_url' };
     try {
-      const response = await fetch(url, {
-        headers: { 'user-agent': 'Mozilla/5.0', accept: 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8' },
-        signal: AbortSignal.timeout(15000)
-      });
-      const contentType = response.headers.get('content-type') || '';
-      if (!response.ok || !contentType.startsWith('image/')) {
-        return { username: profile.username, status: 'download_failed', error: `HTTP ${response.status}; ${contentType || 'no content type'}` };
-      }
-      await mkdir(destinationDir, { recursive: true });
-      await writeFile(destination, Buffer.from(await response.arrayBuffer()));
+      const bytes = await downloadProfilePicture(url);
+      await writeOriginalProfilePicture(destination, bytes, { source_url: url, acquired_via: 'profile_photo_cache_download' });
       return { username: profile.username, status: 'downloaded' };
     } catch (error) {
       return { username: profile.username, status: 'download_failed', error: error.message };

@@ -3,7 +3,16 @@ import { join } from 'node:path';
 import { buildInputs } from './build-context.mjs';
 import { copyChanged, digest, json, save, tree } from './incremental.mjs';
 
-export async function packageDeployment(site) {
+export function deploymentFlags(argv = [], env = {}) {
+  const enabled = value => ['1', 'true'].includes(String(value).toLowerCase());
+  return {
+    checkOnly: argv.includes('--check'),
+    dryRun: argv.includes('--dry-run') || enabled(env.npm_config_dry_run),
+    preview: argv.includes('--preview') || enabled(env.npm_config_preview)
+  };
+}
+
+export async function packageDeployment(site, { projectRoot = site } = {}) {
   const cache = await json(join(site, '.cache', 'build.json'));
   if (!cache.key) throw new Error('Run npm run build and review with npm run serve before deploying.');
   const packagingCache = await json(join(site, '.cache', 'deploy.json'));
@@ -14,7 +23,7 @@ export async function packageDeployment(site) {
   if (inputs.key !== cache.key || digest(JSON.stringify(files)) !== cache.outputKey) {
     throw new Error('The build is stale or dist has changed. Run npm run build, then npm run serve before deploying.');
   }
-  const stage = join(site, '.vercel', 'output');
+  const stage = join(projectRoot, '.vercel', 'output');
   const staticRoot = join(stage, 'static');
   await mkdir(staticRoot, { recursive: true });
   const staged = await tree(staticRoot, memo);

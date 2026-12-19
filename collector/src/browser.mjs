@@ -1,10 +1,10 @@
 import { join } from 'node:path';
-import { writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import { canonicalItemUrl, clean, count } from './model.mjs';
 import { engagementFromDocument } from './reel-engagement.mjs';
 import { contentBarrier, metricPanelEvidence } from './content-access.mjs';
 import { reelOwnerFromScripts } from './reel-owner.mjs';
+import { downloadProfilePicture, writeOriginalProfilePicture } from './profile-picture.mjs';
 
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -132,8 +132,9 @@ export async function captureProfile(page, username) {
 export async function saveProfilePicture(page, destination) {
   const image = page.locator('main header img').first();
   if (!await image.isVisible({ timeout: 1500 }).catch(() => false)) return false;
-  const buffer = await image.screenshot({ type: 'jpeg', quality: 88 });
-  await writeFile(destination, buffer);
+  const url = await image.evaluate(element => element.currentSrc || element.src);
+  const bytes = await downloadProfilePicture(url, { request: page.request });
+  await writeOriginalProfilePicture(destination, bytes, { source_url: url, acquired_via: 'collector_browser_image_download' });
   return true;
 }
 

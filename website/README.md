@@ -26,7 +26,7 @@ npm run serve
 | `npm run serve` | Serves the existing `dist/` through the Python preview server. |
 | `npm run dev` | Builds the existing prepared snapshot and starts the alternate Node preview server. It does not sync or prepare cover analysis. |
 
-Sync detects changed collector records, history and covers, preserves image aliases, and automatically prepares cover and text analysis. It does **not** build. Unchanged profiles and images are skipped. Build reuses unchanged profile pages, cached analysis and existing media copies; an unchanged build preserves `dist/`. Serve only previews the existing output.
+Sync detects changed collector records, history and covers, preserves image aliases, and automatically prepares cover and text analysis. Its progress states the reason a profile needs processing (missing baseline, changed sync code, source/snapshot changes, missing image, or explicit refresh). It does **not** build. Unchanged profiles and images are skipped. Build reuses unchanged profile pages, cached analysis and existing media copies; an unchanged build preserves `dist/`. Serve only previews the existing output.
 
 The regular preview command requires Python 3. It tries localhost ports 3000–3100 and prints the selected URL. Check the overview, profile records, covers, tables, downloads, and mobile layout, then stop it with Ctrl+C. Review and commit the intended snapshot changes. Publish the reviewed local output with `npm run deploy`; pushing alone no longer publishes by default.
 
@@ -37,7 +37,7 @@ npm run sync -- --offline
 npm run build
 ```
 
-Offline sync copies saved avatars and covers and preserves existing snapshot images. It prepares analysis automatically. No separate deduplication command is required.
+Offline sync copies verified original avatar bytes and saved covers, preserving existing snapshot images. A legacy collector screenshot without matching original-image provenance is never copied over a website avatar. It prepares analysis automatically. No separate deduplication command is required.
 
 ## Inputs and files
 
@@ -85,6 +85,12 @@ Calendar dates retain their precision. Timeline estimates from relative labels u
 
 Country metrics use saved account countries and report the profile coverage for the selected value. Engagement averages include profiles with a saved metric value, including zeroes. Rankings show profile counts for engagement metrics. Summary values include full totals in tooltips; mobile summary cards can reveal their descriptions on tap.
 
+## Original profile photos
+
+Profile photos must use original square image bytes, never screenshots of Instagram's circular UI. The collector downloads the loaded image URL and saves `collector/data/<username>/profile.jpg` with `profile-picture.json` provenance (source, dimensions and SHA-256). Website sync only copies a collector avatar when those bytes match the original-image provenance. Failed downloads preserve the existing image; there is no screenshot fallback. A circular avatar already baked into a legacy screenshot cannot be uncropped.
+
+`npm run restore-profile-photos` repairs existing avatars from the most recent known square CDN-sized Git snapshot, then tries saved original URLs and previous-deployment originals for missing candidates. It updates the collector cache/provenance and website avatar together, preserves already-verified originals, and reports unresolved photos in ignored `.cache/avatar-restoration.json`. This maintenance command changes images; ordinary sync does not need to run it. Unavailable accounts with expired image URLs may have only a cropped screenshot left and remain explicitly unresolved.
+
 ## Cover preparation
 
 Collector batch already saves grid covers. Website sync copies those images; deduplication works only on the snapshot and leaves collector files untouched.
@@ -121,10 +127,11 @@ Select the **existing dedgram project**, not a new project. Vercel may store the
 ```sh
 npm run deploy:check        # Validate and package locally; no upload
 npm run deploy             # Publish the existing build to production
-npm run deploy -- --preview # Upload a preview deployment instead
+npm run deploy:preview     # Upload a preview deployment instead
+npm run deploy:dry-run     # Ask Vercel CLI to validate without uploading
 ```
 
-Deployment verifies both current website inputs and every `dist/` file against the successful build manifest. It refuses stale or edited output instead of silently rebuilding something you have not previewed. It packages static files in `.vercel/output/` using Vercel Build Output API v3 and uses `vercel deploy --prebuilt`, avoiding a second website build on Vercel. Uploading and activating the deployment still take time. Packaging copies changed files and removes obsolete files.
+Deployment verifies both current website inputs and every `dist/` file against the successful build manifest. It refuses stale or edited output instead of silently rebuilding something you have not previewed. It packages static files in `.vercel/output/` at the linked project root (the repository root for a repo link with directory `.`), launches the CLI from that same root, and uses Vercel Build Output API v3 and uses `vercel deploy --prebuilt`, avoiding a second website build on Vercel. Use the dedicated preview/dry-run commands above: Windows PowerShell can consume flags forwarded through npm. The wrapper also honors npm dry-run configuration and prints the selected mode before doing any work. Uploading and activating the deployment still take time. Packaging copies changed files and removes obsolete files.
 
 Both Vercel configurations skip Git builds by default. This takes effect when Vercel uses the committed configuration; it does not change the live project's dashboard settings immediately. To restore remote Git builds intentionally, set `DEDGRAM_GIT_BUILD=1` in Vercel. The ignore script then builds only when website inputs or the shared npm logging wrapper changed, using `VERCEL_GIT_PREVIOUS_SHA` when available; missing Git history conservatively permits a build. Remote fallback builds need the committed snapshot and prepared cover analysis, and may be cold because the normal persistent cache lives locally.
 
