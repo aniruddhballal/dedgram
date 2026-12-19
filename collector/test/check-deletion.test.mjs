@@ -26,7 +26,7 @@ test('deletion check saves each category immediately, continues after browser er
           goto: async url => {
             latePanel = false;
             if (url.includes('failing')) {
-              for (const [file, text] of [['deleted bots.md', '/deleted/'], ['username changed bots.md', '/new_owner/'], ['not sure id renamed or deleted bots.md', '/unclear/']]) {
+              for (const [file, text] of [['deleted bots.md', '/deleted/'], ['username changed bots.md', '/new_owner/'], ['not sure id renamed or deleted bots.md', '/missing/'], ['username unchanged bots.md', '/unclear/']]) {
                 if (!readFileSync(new URL('../../profiles/' + file, import.meta.url), 'utf8').includes(text)) throw new Error('Completed result was not yet saved');
               }
               throw new Error('Simulated browser failure');
@@ -35,13 +35,14 @@ test('deletion check saves each category immediately, continues after browser er
             if (url.includes('/reel/redirected') || url.includes('/reel/mixed1')) current = 'https://www.instagram.com/rokymental.1114/';
             if (url.includes('/reel/placeholder')) current = 'https://www.instagram.com/__deleted__example/';
             if (url.includes('/reel/readable_redirect')) current = 'https://www.instagram.com/active.new/';
+            if (url.includes('/reel/renamed')) current = url.replace('/reel/', '/reels/');
             if (url.includes('/reel/login')) current = 'https://www.instagram.com/accounts/login/';
           },
           waitForTimeout: async () => {}, url: () => current,
           showUnavailable: () => { latePanel = true; },
           evaluate: async () => ({
             final_url: current,
-            main_text: current.includes('/gone') || current.includes('/partial1') || current.includes('/rokymental.1114/') || current.includes('/__deleted__example/') || current.includes('/mixed2') || current.includes('/accounts/login/') || latePanel ? "Sorry, this page isn't available. The link you followed may be broken, or the page may have been removed. Go back to Instagram." : 'Readable reel',
+            main_text: current.includes('/gone') || current.includes('/partial1') || current.includes('/rokymental.1114/') || current.includes('/__deleted__example/') || current.includes('/mixed2') || current.includes('/alive_partial2') || current.includes('/accounts/login/') || latePanel ? "Sorry, this page isn't available. The link you followed may be broken, or the page may have been removed. Go back to Instagram." : 'Readable reel',
             home_recovery_link: true, has_video: false, has_video_metadata: false
           })
         } };
@@ -52,22 +53,27 @@ test('deletion check saves each category immediately, continues after browser er
           page.showUnavailable();
           throw new Error('Instagram reports this page is unavailable.');
         }
+        if (shortcode === 'one_owner2') throw new Error('Simulated owner extraction failure');
+        if (shortcode === 'mixed_owners2') return { poster_username: 'different_owner' };
         if (shortcode.startsWith('false_message')) throw new Error('Instagram reports this page is unavailable.');
         return { poster_username: shortcode.startsWith('renamed') ? 'new_owner' : shortcode.replace(/[0-9]+$/, '') };
       }
     `);
-    await put('profiles/unavailable bots.md', ['missing', 'deleted', 'renamed', 'unclear', 'gone', 'latepanel', 'partial', 'false_message', 'redirected', 'placeholder', 'mixed', 'readable_redirect', 'login', 'failing'].map(profile).join('\n'));
-    for (const name of ['deleted', 'renamed', 'unclear', 'gone', 'latepanel', 'partial', 'false_message', 'redirected', 'placeholder', 'mixed', 'readable_redirect', 'login', 'failing']) {
+    await put('profiles/unavailable bots.md', ['missing', 'deleted', 'renamed', 'unclear', 'gone', 'latepanel', 'partial', 'false_message', 'redirected', 'placeholder', 'mixed', 'readable_redirect', 'login', 'mixed_owners', 'one_owner', 'alive_partial', 'failing'].map(profile).join('\n'));
+    for (const name of ['deleted', 'renamed', 'unclear', 'gone', 'latepanel', 'partial', 'false_message', 'redirected', 'placeholder', 'mixed', 'readable_redirect', 'login', 'mixed_owners', 'one_owner', 'alive_partial', 'failing']) {
       await put(`collector/data/${name}/items.json`, JSON.stringify([1, 2].map(index => ({ kind: 'reel', url: `https://www.instagram.com/reel/${name}${index}/` }))));
     }
     const run = () => spawnSync(process.execPath, [join(workspace, 'collector/scripts/check-deletion.mjs')], { encoding: 'utf8' });
     const first = run();
     assert.equal(first.status, 0, first.stderr);
     assert.match(first.stderr, /Simulated browser failure/);
+    assert.match(first.stderr, /Conflicting reel owners: mixed_owners, different_owner/);
+    assert.match(first.stdout, /1 username unchanged/);
     const expected = {
       'deleted bots.md': `${profile('deleted')}\n${profile('gone')}\n${profile('latepanel')}\n${profile('redirected')}\n${profile('placeholder')}\n${profile('mixed')}\n`,
+      'username unchanged bots.md': `${profile('unclear')}\n`,
       'username changed bots.md': `${profile('renamed')}\n${profile('new_owner')}\n\n`,
-      'not sure id renamed or deleted bots.md': `${profile('missing')}\n${profile('unclear')}\n${profile('partial')}\n${profile('false_message')}\n${profile('readable_redirect')}\n${profile('login')}\n${profile('failing')}\n`
+      'not sure id renamed or deleted bots.md': `${profile('missing')}\n${profile('partial')}\n${profile('false_message')}\n${profile('readable_redirect')}\n${profile('login')}\n${profile('mixed_owners')}\n${profile('one_owner')}\n${profile('alive_partial')}\n${profile('failing')}\n`
     };
     for (const [file, text] of Object.entries(expected)) assert.equal(await readFile(join(workspace, 'profiles', file), 'utf8'), text);
     const second = run();

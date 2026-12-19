@@ -9,6 +9,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const workspace = resolve(root, '..');
 const unavailablePath = join(workspace, 'profiles', 'unavailable bots.md');
 const changedPath = join(workspace, 'profiles', 'username changed bots.md');
+const unchangedPath = join(workspace, 'profiles', 'username unchanged bots.md');
 const deletedPath = join(workspace, 'profiles', 'deleted bots.md');
 const unsurePath = join(workspace, 'profiles', 'not sure id renamed or deleted bots.md');
 
@@ -18,14 +19,15 @@ const profileUrls = [...source.matchAll(/https?:\/\/(?:www\.)?instagram\.com\/([
   .filter((entry, index, all) => all.findIndex((other) => other.username.toLowerCase() === entry.username.toLowerCase()) === index);
 
 console.log(`Deletion check: ${profileUrls.length} profiles from ${unavailablePath}.`);
-console.log(`Outputs: ${changedPath}, ${deletedPath}, and ${unsurePath}`);
+console.log(`Outputs: ${changedPath}, ${unchangedPath}, ${deletedPath}, and ${unsurePath}`);
 
 const changed = [];
+const unchanged = [];
 const deleted = [];
 const unsure = [];
 const { context, page } = await launch(root, { headless: true });
 try {
-  await Promise.all([changedPath, deletedPath, unsurePath].map(path => writeFile(path, '', 'utf8')));
+  await Promise.all([changedPath, unchangedPath, deletedPath, unsurePath].map(path => writeFile(path, '', 'utf8')));
   for (const profile of profileUrls) {
     const { records, warnings } = await savedReelUrls(root, profile.username);
     const reels = records.map(record => record.url);
@@ -38,6 +40,7 @@ try {
       continue;
     }
     const owners = new Set();
+    let originalOwnerReels = 0;
     let deletedEvidence = false;
     let unavailableReels = 0;
     const reasons = [];
@@ -67,10 +70,11 @@ try {
           const owner = await captureItemOwner(page, { url: reel, shortcode: new URL(reel).pathname.split('/')[2] }, { navigate: false });
           if (!/^[A-Za-z0-9._]{1,30}$/.test(owner.poster_username || '')) {
             reasons.push(`${reel}: no readable poster username`);
-          } else if (owner.poster_username.toLowerCase() !== profile.username.toLowerCase()) {
+          } else {
             owners.add(owner.poster_username.toLowerCase());
+            if (owner.poster_username.toLowerCase() === profile.username.toLowerCase()) originalOwnerReels++;
             console.log(`${profile.username}: ${reel} belongs to @${owner.poster_username}`);
-          } else reasons.push(`${reel}: reel still reports the original owner @${owner.poster_username}`);
+          }
         } else reasons.push(`${reel}: unexpected destination ${final.href}`);
       } catch (error) {
         // An error panel can appear after the initial page render. Inspect the
@@ -84,11 +88,15 @@ try {
     if (unavailableReels === reels.length) deletedEvidence = true;
     else if (unavailableReels && !deletedEvidence) reasons.push(`Only ${unavailableReels}/${reels.length} reels showed the confirmed unavailable panel.`);
     if (owners.size > 1) reasons.push(`Conflicting reel owners: ${[...owners].join(', ')}`);
-    const newProfile = owners.size === 1 ? `https://www.instagram.com/${[...owners][0]}/` : null;
+    const newProfile = owners.size === 1 && !owners.has(profile.username) ? `https://www.instagram.com/${[...owners][0]}/` : null;
+    const ownerUnchanged = originalOwnerReels === reels.length && !deletedEvidence;
     for (const reason of reasons) console.warn(`${profile.username}: ${reason}`);
     if (newProfile) {
       changed.push(`${profile.url}\n${newProfile}\n`);
       await appendFile(changedPath, `${profile.url}\n${newProfile}\n\n`, 'utf8');
+    } else if (ownerUnchanged) {
+      unchanged.push(profile.url);
+      await appendFile(unchangedPath, `${profile.url}\n`, 'utf8');
     } else if (deletedEvidence && owners.size === 0) {
       deleted.push(profile.url);
       await appendFile(deletedPath, `${profile.url}\n`, 'utf8');
@@ -96,8 +104,8 @@ try {
       unsure.push(profile.url);
       await appendFile(unsurePath, `${profile.url}\n`, 'utf8');
     }
-    console.log(`${profile.username}: ${newProfile ? 'username changed' : deletedEvidence && owners.size === 0 ? 'deleted' : 'not sure (inconclusive reel evidence; see logged reasons)'}`);
+    console.log(`${profile.username}: ${newProfile ? 'username changed' : ownerUnchanged ? 'username unchanged' : deletedEvidence && owners.size === 0 ? 'deleted' : 'not sure (inconclusive reel evidence; see logged reasons)'}`);
   }
 } finally { await context.close(); }
 
-console.log(`Checked ${profileUrls.length} profiles: ${changed.length} username changed, ${deleted.length} deleted, ${unsure.length} not sure.`);
+console.log(`Checked ${profileUrls.length} profiles: ${changed.length} username changed, ${unchanged.length} username unchanged, ${deleted.length} deleted, ${unsure.length} not sure.`);
