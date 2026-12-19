@@ -151,7 +151,14 @@
       "likes": "No readable like count was found on the content page or in its metadata.",
       "views": "No readable view count was found on the reel page or profile grid."
     },
-    "android_capture_complete": false
+    "android_capture_complete": false,
+    "saved_observations": {
+      "views": {
+        "source": "profile_grid",
+        "observed_at": "2026-12-17T04:51:13.350Z",
+        "retained_from": "previous_website_snapshot"
+      }
+    }
   },
   {
     "kind": "reel",
