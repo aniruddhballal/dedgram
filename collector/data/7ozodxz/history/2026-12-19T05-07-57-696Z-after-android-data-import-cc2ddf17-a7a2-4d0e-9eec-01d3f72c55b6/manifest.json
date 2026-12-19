@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "7ozodxz",
+  "phase": "after-android-data-import",
+  "snapshot_at": "2026-12-19T05:07:57.696Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-19T05:07:57.696Z",
+  "profile_fetched_at": "2026-12-17T04:50:54.568Z",
+  "item_count": 56,
+  "complete_item_count": 36,
+  "discovery": {
+    "reel": {
+      "count": 56,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-17T04:51:13.350Z"
+    }
+  }
+}
