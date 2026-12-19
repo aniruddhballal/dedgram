@@ -9,6 +9,7 @@ const workspace = resolve(root, '..');
 const unavailablePath = join(workspace, 'profiles', 'unavailable bots.md');
 const changedPath = join(workspace, 'profiles', 'username changed bots.md');
 const deletedPath = join(workspace, 'profiles', 'deleted bots.md');
+const unsurePath = join(workspace, 'profiles', 'not sure id renamed or deleted bots.md');
 
 const source = await readFile(unavailablePath, 'utf8');
 const profileUrls = [...source.matchAll(/https?:\/\/www\.instagram\.com\/([A-Za-z0-9._]{1,30})\/?/gi)]
@@ -16,7 +17,7 @@ const profileUrls = [...source.matchAll(/https?:\/\/www\.instagram\.com\/([A-Za-
   .filter((entry, index, all) => all.findIndex((other) => other.username.toLowerCase() === entry.username.toLowerCase()) === index);
 
 console.log(`Deletion check: ${profileUrls.length} profiles from ${unavailablePath}.`);
-console.log(`Outputs: ${changedPath} and ${deletedPath}`);
+console.log(`Outputs: ${changedPath}, ${deletedPath}, and ${unsurePath}`);
 
 function reelsFor(username) {
   const itemsPath = join(root, 'data', username, 'items.json');
@@ -30,11 +31,16 @@ function reelsFor(username) {
 
 const changed = [];
 const deleted = [];
+const unsure = [];
 const { context, page } = await launch(root, { headless: true });
 try {
   for (const profile of profileUrls) {
     const reels = await reelsFor(profile.username);
-    if (reels.length < 2) throw new Error(`Need two saved reel URLs for ${profile.url}; found ${reels.length}.`);
+    if (reels.length < 2) {
+      unsure.push(profile.url);
+      console.log(`${profile.username}: not sure (need two saved reel URLs; found ${reels.length})`);
+      continue;
+    }
     let newProfile = null;
     let deletedEvidence = false;
     for (const reel of reels) {
@@ -55,11 +61,12 @@ try {
     }
     if (newProfile) changed.push(`${profile.url}\n${newProfile}\n`);
     else if (deletedEvidence) deleted.push(profile.url);
-    else throw new Error(`Could not classify ${profile.url}: neither a renamed owner nor a redirect to its unavailable profile was observed.`);
-    console.log(`${profile.username}: ${newProfile ? 'username changed' : 'deleted'}`);
+    else unsure.push(profile.url);
+    console.log(`${profile.username}: ${newProfile ? 'username changed' : deletedEvidence ? 'deleted' : 'not sure (inconclusive reel evidence)'}`);
   }
 } finally { await context.close(); }
 
 await writeFile(changedPath, changed.length ? `${changed.join('\n')}\n` : '', 'utf8');
 await writeFile(deletedPath, deleted.length ? `${deleted.join('\n')}\n` : '', 'utf8');
-console.log(`Classified ${profileUrls.length} profiles: ${changed.length} username changed, ${deleted.length} deleted.`);
+await writeFile(unsurePath, unsure.length ? `${unsure.join('\n')}\n` : '', 'utf8');
+console.log(`Checked ${profileUrls.length} profiles: ${changed.length} username changed, ${deleted.length} deleted, ${unsure.length} not sure.`);

@@ -46,7 +46,7 @@ npm run check-deletion
 
 The availability check starts from `profiles/bots.md` minus URLs already in `profiles/unavailable bots.md`. The unavailable list can start empty; new unavailable URLs are appended without clearing existing entries. Neither command removes entries from the master list.
 
-The deletion check uses only the unavailable list. For each profile it opens two saved reel URLs from `collector/data/<username>/items.json`. A readable reel showing a different owner supplies the new username; a redirect to the old unavailable profile supplies the deletion evidence. It writes `profiles/username changed bots.md` (old URL, new URL, then a blank line) and `profiles/deleted bots.md` (one URL per line). Each successful run replaces these two result files. Missing saved reels or inconclusive evidence stop the run rather than forcing a classification.
+The deletion check uses only the unavailable list. For each profile it opens two saved reel URLs from `collector/data/<username>/items.json`. A readable reel showing a different owner supplies the new username; a redirect to the old unavailable profile supplies the deletion evidence. It writes `profiles/username changed bots.md` (old URL, new URL, then a blank line), `profiles/deleted bots.md` (one URL per line), and `profiles/not sure id renamed or deleted bots.md` (one URL per line). Profiles with fewer than two saved reel URLs or inconclusive evidence go into the not-sure list, and checking continues. Each successful run replaces these three result files; their profile counts add up to the input list.
 
 The former `check-unavailable` and `check-unavailability` command names have been replaced by these two explicit commands.
 
