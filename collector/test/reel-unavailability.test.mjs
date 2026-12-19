@@ -13,14 +13,24 @@ test('recognizes the observed soft-error panel while requiring matching URL, rec
   assert.ok(unavailableReelEvidence({ ...snapshot, main_text: message.replace("isn't", 'isn\u2019t') }, reel));
   for (const changed of [
     { final_url: 'https://www.instagram.com/reel/OTHER/' },
-    { final_url: 'https://www.instagram.com/old.profile/' },
     { final_url: 'https://www.instagram.com/accounts/login/' },
+    { final_url: 'https://www.instagram.com/challenge/' },
+    { final_url: 'https://www.instagram.com/explore/' },
     { final_url: 'https://other.example/reel/EXAMPLE/' },
     { home_recovery_link: false }, { has_video: true }, { has_video_metadata: true },
     { main_text: "Sorry, this page isn't available." },
     { main_text: 'Try again later. Too many requests.' },
     { main_text: 'A caption quoting: ' + message }
   ]) assert.equal(unavailableReelEvidence({ ...snapshot, ...changed }, reel), null);
+});
+
+test('a redirected unavailable profile is deletion evidence, while a readable profile is not', () => {
+  for (const username of ['rokymental.1114', '__deleted__example']) {
+    const result = unavailableReelEvidence({ ...snapshot, final_url: `https://www.instagram.com/${username}/` }, reel);
+    assert.equal(result.destination_type, 'profile');
+    assert.equal(result.source, 'rendered_unavailable_profile_panel');
+  }
+  assert.equal(unavailableReelEvidence({ ...snapshot, final_url: 'https://www.instagram.com/new.name/', main_text: 'new.name 10 posts 100 followers', home_recovery_link: false }, reel), null);
 });
 
 test('identifies the actual rendered HTTP-200 panel in a local browser fixture', async () => {
@@ -34,6 +44,24 @@ test('identifies the actual rendered HTTP-200 panel in a local browser fixture',
     assert.equal(await inspectUnavailableReel(page, reel), null);
     await page.setContent(`<meta property="og:video" content="https://example.test/video"><main>${message}<a href="/">Go back to Instagram.</a></main>`);
     assert.equal(await inspectUnavailableReel(page, reel), null);
+  } finally { await browser.close(); }
+});
+
+test('recognizes an HTTP-200 unavailable profile after a client-side reel redirect in a local browser fixture', async () => {
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const page = await browser.newPage();
+    const destination = 'https://www.instagram.com/rokymental.1114/';
+    await page.route('https://www.instagram.com/**', route => {
+      if (route.request().url() === reel) return route.fulfill({ status: 200, contentType: 'text/html', body: `<script>location.replace(${JSON.stringify(destination)})</script>` });
+      return route.fulfill({ status: 200, contentType: 'text/html', body: `<main>${message}<a href="/">Go back to Instagram.</a></main>` });
+    });
+    assert.equal((await page.goto(reel)).status(), 200);
+    await page.waitForURL(destination, { waitUntil: 'domcontentloaded' });
+    assert.equal(page.url(), destination);
+    const evidence = await inspectUnavailableReel(page, reel);
+    assert.equal(evidence.destination_type, 'profile');
+    assert.equal(evidence.final_url, destination);
   } finally { await browser.close(); }
 });
 

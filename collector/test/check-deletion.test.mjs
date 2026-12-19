@@ -32,12 +32,16 @@ test('deletion check saves each category immediately, continues after browser er
               throw new Error('Simulated browser failure');
             }
             current = url.includes('deleted') ? 'https://www.instagram.com/deleted/' : url;
+            if (url.includes('/reel/redirected') || url.includes('/reel/mixed1')) current = 'https://www.instagram.com/rokymental.1114/';
+            if (url.includes('/reel/placeholder')) current = 'https://www.instagram.com/__deleted__example/';
+            if (url.includes('/reel/readable_redirect')) current = 'https://www.instagram.com/active.new/';
+            if (url.includes('/reel/login')) current = 'https://www.instagram.com/accounts/login/';
           },
           waitForTimeout: async () => {}, url: () => current,
           showUnavailable: () => { latePanel = true; },
           evaluate: async () => ({
             final_url: current,
-            main_text: current.includes('/gone') || current.includes('/partial1') || latePanel ? "Sorry, this page isn't available. The link you followed may be broken, or the page may have been removed. Go back to Instagram." : 'Readable reel',
+            main_text: current.includes('/gone') || current.includes('/partial1') || current.includes('/rokymental.1114/') || current.includes('/__deleted__example/') || current.includes('/mixed2') || current.includes('/accounts/login/') || latePanel ? "Sorry, this page isn't available. The link you followed may be broken, or the page may have been removed. Go back to Instagram." : 'Readable reel',
             home_recovery_link: true, has_video: false, has_video_metadata: false
           })
         } };
@@ -52,8 +56,8 @@ test('deletion check saves each category immediately, continues after browser er
         return { poster_username: shortcode.startsWith('renamed') ? 'new_owner' : shortcode.replace(/[0-9]+$/, '') };
       }
     `);
-    await put('profiles/unavailable bots.md', ['missing', 'deleted', 'renamed', 'unclear', 'gone', 'latepanel', 'partial', 'false_message', 'failing'].map(profile).join('\n'));
-    for (const name of ['deleted', 'renamed', 'unclear', 'gone', 'latepanel', 'partial', 'false_message', 'failing']) {
+    await put('profiles/unavailable bots.md', ['missing', 'deleted', 'renamed', 'unclear', 'gone', 'latepanel', 'partial', 'false_message', 'redirected', 'placeholder', 'mixed', 'readable_redirect', 'login', 'failing'].map(profile).join('\n'));
+    for (const name of ['deleted', 'renamed', 'unclear', 'gone', 'latepanel', 'partial', 'false_message', 'redirected', 'placeholder', 'mixed', 'readable_redirect', 'login', 'failing']) {
       await put(`collector/data/${name}/items.json`, JSON.stringify([1, 2].map(index => ({ kind: 'reel', url: `https://www.instagram.com/reel/${name}${index}/` }))));
     }
     const run = () => spawnSync(process.execPath, [join(workspace, 'collector/scripts/check-deletion.mjs')], { encoding: 'utf8' });
@@ -61,9 +65,9 @@ test('deletion check saves each category immediately, continues after browser er
     assert.equal(first.status, 0, first.stderr);
     assert.match(first.stderr, /Simulated browser failure/);
     const expected = {
-      'deleted bots.md': `${profile('deleted')}\n${profile('gone')}\n${profile('latepanel')}\n`,
+      'deleted bots.md': `${profile('deleted')}\n${profile('gone')}\n${profile('latepanel')}\n${profile('redirected')}\n${profile('placeholder')}\n${profile('mixed')}\n`,
       'username changed bots.md': `${profile('renamed')}\n${profile('new_owner')}\n\n`,
-      'not sure id renamed or deleted bots.md': `${profile('missing')}\n${profile('unclear')}\n${profile('partial')}\n${profile('false_message')}\n${profile('failing')}\n`
+      'not sure id renamed or deleted bots.md': `${profile('missing')}\n${profile('unclear')}\n${profile('partial')}\n${profile('false_message')}\n${profile('readable_redirect')}\n${profile('login')}\n${profile('failing')}\n`
     };
     for (const [file, text] of Object.entries(expected)) assert.equal(await readFile(join(workspace, 'profiles', file), 'utf8'), text);
     const second = run();

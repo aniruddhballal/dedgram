@@ -41,6 +41,11 @@ try {
     let deletedEvidence = false;
     let unavailableReels = 0;
     const reasons = [];
+    const recordUnavailable = (reel, evidence) => {
+      unavailableReels++;
+      if (evidence.destination_type === 'profile') deletedEvidence = true;
+      console.log(`${profile.username}: ${reel} confirmed unavailable ${evidence.destination_type} panel at ${evidence.final_url}: ${evidence.message}`);
+    };
     for (const reel of reels) {
       try {
         await page.goto(reel, { waitUntil: 'domcontentloaded', timeout: 45000 });
@@ -53,13 +58,12 @@ try {
           console.log(`${profile.username}: ${reel} redirected to old profile ${final.href}`);
           continue;
         }
+        const unavailable = await inspectUnavailableReel(page, reel);
+        if (unavailable) {
+          recordUnavailable(reel, unavailable);
+          continue;
+        }
         if (onInstagram && /^\/(?:[A-Za-z0-9._]+\/)?reels?\/[\w-]+\/?$/i.test(final.pathname)) {
-          const unavailable = await inspectUnavailableReel(page, reel);
-          if (unavailable) {
-            unavailableReels++;
-            console.log(`${profile.username}: ${reel} confirmed unavailable reel panel at ${unavailable.final_url}: ${unavailable.message}`);
-            continue;
-          }
           const owner = await captureItemOwner(page, { url: reel, shortcode: new URL(reel).pathname.split('/')[2] }, { navigate: false });
           if (!/^[A-Za-z0-9._]{1,30}$/.test(owner.poster_username || '')) {
             reasons.push(`${reel}: no readable poster username`);
@@ -73,13 +77,12 @@ try {
         // current page without navigating again or inferring from error text.
         const unavailable = await inspectUnavailableReel(page, reel).catch(() => null);
         if (unavailable) {
-          unavailableReels++;
-          console.log(`${profile.username}: ${reel} confirmed unavailable reel panel at ${unavailable.final_url}: ${unavailable.message}`);
+          recordUnavailable(reel, unavailable);
         } else reasons.push(`${reel}: ${error.message}; final URL: ${page.url()}`);
       }
     }
     if (unavailableReels === reels.length) deletedEvidence = true;
-    else if (unavailableReels) reasons.push(`Only ${unavailableReels}/${reels.length} reels showed the confirmed unavailable panel.`);
+    else if (unavailableReels && !deletedEvidence) reasons.push(`Only ${unavailableReels}/${reels.length} reels showed the confirmed unavailable panel.`);
     if (owners.size > 1) reasons.push(`Conflicting reel owners: ${[...owners].join(', ')}`);
     const newProfile = owners.size === 1 ? `https://www.instagram.com/${[...owners][0]}/` : null;
     for (const reason of reasons) console.warn(`${profile.username}: ${reason}`);

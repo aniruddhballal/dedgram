@@ -1,4 +1,13 @@
 const instagramHosts = new Set(['instagram.com', 'www.instagram.com', 'm.instagram.com']);
+const reservedPaths = new Set(['accounts', 'about', 'direct', 'explore', 'reel', 'reels', 'p', 'stories', 'web', 'challenge', 'checkpoint', 'login', 'help', 'privacy', 'legal', 'terms']);
+
+function profileDestination(value) {
+  try {
+    const url = new URL(value);
+    const username = url.pathname.match(/^\/([A-Za-z0-9._]{1,30})\/?$/)?.[1];
+    return instagramHosts.has(url.hostname.toLowerCase()) && username && !reservedPaths.has(username.toLowerCase());
+  } catch { return false; }
+}
 
 function shortcode(value) {
   try {
@@ -10,12 +19,14 @@ function shortcode(value) {
 
 export function unavailableReelEvidence(snapshot, requestedUrl) {
   const expected = shortcode(requestedUrl);
-  if (!expected || shortcode(snapshot.final_url) !== expected) return null;
+  const profile = profileDestination(snapshot.final_url);
+  if (!expected || !profile && shortcode(snapshot.final_url) !== expected) return null;
   const text = String(snapshot.main_text || '').replaceAll('\u2019', "'").replace(/\s+/g, ' ').trim();
   if (!/^Sorry, this page isn't available\./i.test(text)
     || !/The link you followed may be broken, or the page may have been removed\./i.test(text)
     || !snapshot.home_recovery_link || snapshot.has_video || snapshot.has_video_metadata) return null;
-  return { source: 'rendered_unavailable_reel_panel', final_url: snapshot.final_url, message: text.slice(0, 500) };
+  return { source: profile ? 'rendered_unavailable_profile_panel' : 'rendered_unavailable_reel_panel',
+    destination_type: profile ? 'profile' : 'reel', final_url: snapshot.final_url, message: text.slice(0, 500) };
 }
 
 export async function inspectUnavailableReel(page, requestedUrl) {
