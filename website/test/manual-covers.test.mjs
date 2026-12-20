@@ -5,6 +5,22 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { manualCoverStore } from '../lib/manual-covers.mjs';
 
+test('browsing without a reference preserves the current page and resumes it after restart', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'manual-cover-page-'));
+  try {
+    const records = Array.from({ length: 305 }, (_, i) => ({ id: `reel${i}`, username: 'one', relativeFile: `${i}.jpg` }));
+    const file = join(root, 'groups.json');
+    const store = await manualCoverStore(records, file);
+    let state = store.view();
+    state = await store.mutate({ revision: state.revision, action: 'page', page: 2 });
+    state = await store.mutate({ revision: state.revision, action: 'browse' });
+    assert.equal(state.reference, null);
+    assert.equal(state.page, 2);
+    assert.equal(JSON.parse(await readFile(file)).browsePage, 2);
+    assert.equal((await manualCoverStore(records, file)).view().page, 2);
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
 test('reference-free browsing resumes, excludes assigned covers and preserves parked drafts', async () => {
   const root = await mkdtemp(join(tmpdir(), 'manual-cover-browse-'));
   try {

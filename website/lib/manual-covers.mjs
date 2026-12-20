@@ -131,7 +131,8 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
           next.active.name = command.name.trim();
         }
         if (command.action === 'browse') {
-          park(next); next.browsing = true; next.browsePage = 0;
+          const currentPage = view().page;
+          park(next); next.browsing = true; next.browsePage = currentPage;
         } else if (command.action === 'pick-reference') {
           if (next.active || !byId.has(command.id) || assigned(next).has(command.id)) throw new Error('Choose an unassigned cover while browsing without a reference.');
           next.active = { representative: command.id, members: [command.id], page: 0 };
