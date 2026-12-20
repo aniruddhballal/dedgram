@@ -4,6 +4,7 @@ import { unlinkSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { resolve, join } from 'node:path';
 import { coverCatalog, manualCoverStore } from '../lib/manual-covers.mjs';
+import { prepareCoverSimilarity } from '../lib/cover-similarity.mjs';
 
 const repo = fileURLToPath(new URL('../../', import.meta.url));
 const port = Number(process.env.COVERS_PORT || 3100);
@@ -33,8 +34,11 @@ for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => process.exi
 console.log('Indexing saved reel covers (no images are downloaded)...');
 const catalog = await coverCatalog(repo);
 const images = new Map(catalog.map(row => [row.id, row.file]));
+console.log('Preparing visual similarity (reusing saved fingerprints; new results stay in .cache)...');
+const similarity = await prepareCoverSimilarity(catalog, join(repo, 'website/.cache/cover-similarity.json'),
+  join(repo, 'website/snapshot/cover-fingerprints.json'), progress => console.log(`Similarity cache ${progress.processed}/${progress.total}; ${progress.decoded} decoded, ${progress.reused} reused.`));
 const mappingFile = join(repo, 'data/database/manual-cover-groups.json');
-const store = await manualCoverStore(catalog, mappingFile);
+const store = await manualCoverStore(catalog, mappingFile, { similarity });
 const server = http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, 'http://localhost');

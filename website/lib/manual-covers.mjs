@@ -44,9 +44,12 @@ export async function coverCatalog(repo) {
   return [...records.values()];
 }
 
-export async function manualCoverStore(records, file) {
+export async function manualCoverStore(records, file, { similarity } = {}) {
   const byId = new Map(records.map(record => [record.id, record]));
-  let state = await json(file, { schema_version: 1, revision: 0, groups: [], active: null });
+  const existing = await json(file, null);
+  let state = existing || { schema_version: 1, revision: 0, groups: [], active: null };
+  let displayOrder = similarity ? 'similarity' : state.order || 'creator';
+  let pageOverride = null;
   if (state.schema_version !== 1 || !Array.isArray(state.groups)) throw new Error('Unsupported manual cover mapping file.');
   let queue = Promise.resolve();
   const completed = value => new Set(value.groups.flatMap(group => group.members));
@@ -76,24 +79,26 @@ export async function manualCoverStore(records, file) {
     await rename(temporary, file);
     return output;
   };
+  const hadActive = Boolean(state.active);
   choose(state);
-  state = await save(state);
+  if (!existing || !hadActive && state.active) state = await save(state);
   const view = () => {
     const done = completed(state);
     const members = new Set([...(state.active?.members || []), ...(state.active?.reviewMembers || [])]);
     let candidates = records.filter(record => !done.has(record.id) && record.id !== state.active?.representative
       && (!state.active?.membersOnly || members.has(record.id)));
     const referenceOwner = byId.get(state.active?.representative)?.username;
-    if ((state.order || 'creator') === 'creator') candidates = [
+    if (displayOrder === 'similarity' && similarity) candidates = similarity.rank(state.active?.representative, candidates);
+    if (displayOrder === 'creator') candidates = [
       ...candidates.filter(record => record.username === referenceOwner),
       ...candidates.filter(record => record.username !== referenceOwner)
     ];
     const pages = Math.max(1, Math.ceil(candidates.length / 100));
-    const page = Math.min(state.active?.page || 0, pages - 1);
+    const page = Math.min(pageOverride ?? state.active?.page ?? 0, pages - 1);
     const expose = record => record && ({ id: record.id, username: record.username, url: record.url, image: `/image/${record.id}` });
     return { revision: state.revision, total: records.length, completed: done.size, groupsDone: state.groups.length,
       remaining: records.length - done.size, selected: state.active ? state.active.members.filter(id => id !== state.active.representative) : [],
-      reference: expose(byId.get(state.active?.representative)), groupName: state.active?.name || '', membersOnly: Boolean(state.active?.membersOnly), order: state.order || 'creator', page, pages, candidates: candidates.slice(page * 100, (page + 1) * 100).map(expose),
+      reference: expose(byId.get(state.active?.representative)), groupName: state.active?.name || '', membersOnly: Boolean(state.active?.membersOnly), order: displayOrder, page, pages, candidates: candidates.slice(page * 100, (page + 1) * 100).map(expose),
       nameWarnings: state.groups.filter(group => similarName(group.name, state.active?.name)).map(group => group.name),
       history: state.groups.map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length })) };
   };
@@ -104,7 +109,13 @@ export async function manualCoverStore(records, file) {
         const disk = await json(file, null);
         if (!disk || disk.revision !== state.revision) throw Object.assign(new Error('The saved session was changed by another process. Restart this helper before saving again.'), { status: 409 });
         if (command.revision !== state.revision) throw Object.assign(new Error('This session changed in another tab. Reloading the latest saved state.'), { status: 409 });
+        if (command.action === 'order') {
+          if (!['creator', 'catalog', ...(similarity ? ['similarity'] : [])].includes(command.order)) throw new Error('Invalid sort order.');
+          displayOrder = command.order; pageOverride = 0;
+          return view();
+        }
         const next = structuredClone(state);
+        if (next.active && pageOverride !== null) next.active.page = pageOverride;
         delete next.mappings;
         if (command.name !== undefined && next.active) {
           if (typeof command.name !== 'string' || command.name.length > 160) throw new Error('Group names must be at most 160 characters.');
@@ -135,10 +146,6 @@ export async function manualCoverStore(records, file) {
           next.active.membersOnly = command.membersOnly;
           next.active.reviewMembers = [...new Set([...(next.active.reviewMembers || []), ...next.active.members])];
           next.active.page = 0;
-        } else if (command.action === 'order') {
-          if (!['creator', 'catalog'].includes(command.order)) throw new Error('Invalid sort order.');
-          next.order = command.order;
-          if (next.active) next.active.page = 0;
         } else if (command.action === 'page') {
           if (!next.active || !Number.isInteger(command.page) || command.page < 0 || command.page >= view().pages) throw new Error('Invalid page.');
           next.active.page = command.page;
@@ -177,6 +184,7 @@ export async function manualCoverStore(records, file) {
         }
         next.revision++;
         state = await save(next);
+        pageOverride = null;
         return view();
       });
       queue = operation.catch(() => {});
