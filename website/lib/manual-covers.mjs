@@ -1,0 +1,186 @@
+import { readdir, readFile, mkdir, rename, writeFile } from 'node:fs/promises';
+import { join, dirname } from 'node:path';
+import { randomUUID, randomInt } from 'node:crypto';
+
+const json = async (file, fallback) => {
+  try { return JSON.parse(await readFile(file, 'utf8')); }
+  catch (error) { if (error.code === 'ENOENT') return fallback; throw error; }
+};
+
+export const groupNameKey = name => String(name || '').normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase();
+function similarName(a, b) {
+  a = groupNameKey(a); b = groupNameKey(b);
+  if (!a || !b) return false;
+  if (a === b) return true;
+  if (Math.min(a.length, b.length) < 4) return false;
+  const pairs = value => { const result = new Map(); for (let i = 0; i < value.length - 1; i++) { const p = value.slice(i, i + 2); result.set(p, (result.get(p) || 0) + 1); } return result; };
+  const left = pairs(a), right = pairs(b);
+  let matches = 0;
+  for (const [pair, count] of left) matches += Math.min(count, right.get(pair) || 0);
+  return 2 * matches / (a.length + b.length - 2) >= 0.8;
+}
+
+export async function coverCatalog(repo) {
+  const root = join(repo, 'collector', 'data');
+  const entries = await readdir(root, { withFileTypes: true });
+  const records = new Map();
+  for (const entry of entries.sort((a, b) => a.name.localeCompare(b.name))) {
+    if (!entry.isDirectory()) continue;
+    const base = join(root, entry.name);
+    let available;
+    try { available = new Set(await readdir(join(base, 'covers'))); }
+    catch (error) { if (error.code === 'ENOENT') continue; throw error; }
+    const manifest = await json(join(base, 'covers.json'), []);
+    const known = new Map(manifest.map(row => [row.shortcode, row]));
+    for (const file of [...available].sort()) {
+      if (!/^[A-Za-z0-9_-]+\.jpg$/.test(file)) continue;
+      const id = file.slice(0, -4);
+      if (records.has(id)) continue;
+      records.set(id, { id, username: entry.name, url: `https://www.instagram.com/reel/${id}/`,
+        sourceUrl: known.get(id)?.cover_url || null,
+        file: join(base, 'covers', file), relativeFile: `collector/data/${entry.name}/covers/${file}` });
+    }
+  }
+  return [...records.values()];
+}
+
+export async function manualCoverStore(records, file) {
+  const byId = new Map(records.map(record => [record.id, record]));
+  let state = await json(file, { schema_version: 1, revision: 0, groups: [], active: null });
+  if (state.schema_version !== 1 || !Array.isArray(state.groups)) throw new Error('Unsupported manual cover mapping file.');
+  let queue = Promise.resolve();
+  const completed = value => new Set(value.groups.flatMap(group => group.members));
+  const choose = value => {
+    if (value.active) return;
+    const done = completed(value);
+    const deferred = new Set(value.deferred || []);
+    const first = records.find(record => !done.has(record.id) && !deferred.has(record.id))
+      || records.find(record => !done.has(record.id));
+    if (first) value.active = { representative: first.id, members: [first.id], page: 0 };
+  };
+  const save = async value => {
+    const mappings = {};
+    for (const group of [...value.groups, ...(value.active ? [value.active] : [])]) {
+      const representative = byId.get(group.representative);
+      for (const id of group.members) mappings[id] = {
+        reel_url: byId.get(id)?.url || `https://www.instagram.com/reel/${id}/`,
+        representative: group.representative, representative_reel_url: representative?.url || `https://www.instagram.com/reel/${group.representative}/`,
+        cover_file: representative?.relativeFile || null,
+        group_name: group.name || '', status: group === value.active ? 'in_progress' : 'done'
+      };
+    }
+    const output = { ...value, updated_at: new Date().toISOString(), mappings };
+    await mkdir(dirname(file), { recursive: true });
+    const temporary = `${file}.${randomUUID()}.tmp`;
+    await writeFile(temporary, JSON.stringify(output, null, 2) + '\n');
+    await rename(temporary, file);
+    return output;
+  };
+  choose(state);
+  state = await save(state);
+  const view = () => {
+    const done = completed(state);
+    const members = new Set([...(state.active?.members || []), ...(state.active?.reviewMembers || [])]);
+    let candidates = records.filter(record => !done.has(record.id) && record.id !== state.active?.representative
+      && (!state.active?.membersOnly || members.has(record.id)));
+    const referenceOwner = byId.get(state.active?.representative)?.username;
+    if ((state.order || 'creator') === 'creator') candidates = [
+      ...candidates.filter(record => record.username === referenceOwner),
+      ...candidates.filter(record => record.username !== referenceOwner)
+    ];
+    const pages = Math.max(1, Math.ceil(candidates.length / 100));
+    const page = Math.min(state.active?.page || 0, pages - 1);
+    const expose = record => record && ({ id: record.id, username: record.username, url: record.url, image: `/image/${record.id}` });
+    return { revision: state.revision, total: records.length, completed: done.size, groupsDone: state.groups.length,
+      remaining: records.length - done.size, selected: state.active ? state.active.members.filter(id => id !== state.active.representative) : [],
+      reference: expose(byId.get(state.active?.representative)), groupName: state.active?.name || '', membersOnly: Boolean(state.active?.membersOnly), order: state.order || 'creator', page, pages, candidates: candidates.slice(page * 100, (page + 1) * 100).map(expose),
+      nameWarnings: state.groups.filter(group => similarName(group.name, state.active?.name)).map(group => group.name),
+      history: state.groups.map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length })) };
+  };
+  return {
+    view,
+    mutate(command) {
+      const operation = queue.then(async () => {
+        const disk = await json(file, null);
+        if (!disk || disk.revision !== state.revision) throw Object.assign(new Error('The saved session was changed by another process. Restart this helper before saving again.'), { status: 409 });
+        if (command.revision !== state.revision) throw Object.assign(new Error('This session changed in another tab. Reloading the latest saved state.'), { status: 409 });
+        const next = structuredClone(state);
+        delete next.mappings;
+        if (command.name !== undefined && next.active) {
+          if (typeof command.name !== 'string' || command.name.length > 160) throw new Error('Group names must be at most 160 characters.');
+          next.active.name = command.name.trim();
+        }
+        if (command.action === 'name-group') {
+          const group = next.groups.find(group => group.representative === command.id);
+          if (!group || typeof command.groupName !== 'string' || command.groupName.length > 160) throw new Error('Invalid group or name.');
+          group.name = command.groupName.trim();
+        } else if (command.action === 'rename') {
+          if (!next.active) throw new Error('No active group to name.');
+        } else if (command.action === 'select-page') {
+          const visible = new Set(view().candidates.map(record => record.id));
+          if (!next.active || !Array.isArray(command.ids) || command.ids.length > 100
+            || command.ids.some(id => !visible.has(id))) throw new Error('Select only covers on the current page.');
+          next.active.members = [...new Set([...next.active.members.filter(id => !visible.has(id)), ...command.ids])];
+        } else if (command.action === 'toggle') {
+          const id = command.id;
+          if (!next.active || !byId.has(id) || completed(next).has(id) || id === next.active.representative) throw new Error('This cover is not available for selection.');
+          const index = next.active.members.indexOf(id);
+          if (index < 0) next.active.members.push(id); else next.active.members.splice(index, 1);
+        } else if (command.action === 'set-reference') {
+          if (!next.active?.members.includes(command.id) || !byId.has(command.id)) throw new Error('Choose a selected member of this group as its reference.');
+          next.active.representative = command.id;
+          next.active.page = 0;
+        } else if (command.action === 'scope') {
+          if (!next.active || typeof command.membersOnly !== 'boolean') throw new Error('Invalid group view.');
+          next.active.membersOnly = command.membersOnly;
+          next.active.reviewMembers = [...new Set([...(next.active.reviewMembers || []), ...next.active.members])];
+          next.active.page = 0;
+        } else if (command.action === 'order') {
+          if (!['creator', 'catalog'].includes(command.order)) throw new Error('Invalid sort order.');
+          next.order = command.order;
+          if (next.active) next.active.page = 0;
+        } else if (command.action === 'page') {
+          if (!next.active || !Number.isInteger(command.page) || command.page < 0 || command.page >= view().pages) throw new Error('Invalid page.');
+          next.active.page = command.page;
+        } else if (command.action === 'skip' || command.action === 'random') {
+          if (!next.active) throw new Error('No active cover.');
+          if (next.active.members.length > 1 || next.active.name) throw new Error('Finish this group or clear its name and selected matches before changing the reference.');
+          const done = completed(next);
+          const candidates = records.filter(record => !done.has(record.id) && record.id !== next.active.representative);
+          if (!candidates.length) throw new Error('There are no other unfinished covers.');
+          next.deferred = [...new Set([...(next.deferred || []), next.active.representative])];
+          const available = candidates.filter(record => !next.deferred.includes(record.id));
+          const selected = command.action === 'random' ? candidates[randomInt(candidates.length)] : (available[0] || candidates[0]);
+          next.active = { representative: selected.id, members: [selected.id], page: 0 };
+        } else if (command.action === 'done') {
+          if (!next.active) throw new Error('No active cover.');
+          delete next.active.reviewMembers;
+          delete next.active.membersOnly;
+          next.groups.push({ ...next.active, completed_at: new Date().toISOString() });
+          next.active = null;
+          choose(next);
+        } else if (command.action === 'reopen') {
+          if (next.active?.members.length > 1 || next.active?.name) throw new Error('Finish your current group before reopening a completed group.');
+          const index = next.groups.findIndex(group => group.representative === command.id);
+          if (index < 0) throw new Error('Group not found.');
+          next.active = next.groups.splice(index, 1)[0];
+          next.active.page = 0;
+          next.active.membersOnly = true;
+          next.active.reviewMembers = [...next.active.members];
+        } else throw new Error('Unknown action.');
+        const named = new Map();
+        for (const group of [...next.groups, ...(next.active ? [next.active] : [])]) {
+          const key = groupNameKey(group.name);
+          if (!key) continue;
+          if (named.has(key)) throw Object.assign(new Error(`A group named "${named.get(key)}" already exists. Choose a different name.`), { status: 422 });
+          named.set(key, group.name);
+        }
+        next.revision++;
+        state = await save(next);
+        return view();
+      });
+      queue = operation.catch(() => {});
+      return operation;
+    }
+  };
+}

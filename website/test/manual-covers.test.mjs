@@ -1,0 +1,143 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { manualCoverStore } from '../lib/manual-covers.mjs';
+
+test('group titles reject normalized duplicates and warn about similar names without blocking them', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'manual-cover-names-'));
+  try {
+    const records = ['a', 'b', 'c'].map(id => ({ id, url: `https://www.instagram.com/reel/${id}/`, relativeFile: `${id}.jpg` }));
+    const file = join(root, 'groups.json');
+    const store = await manualCoverStore(records, file);
+    let state = store.view();
+    const action = async command => state = await store.mutate({ revision: state.revision, ...command });
+    await action({ action: 'rename', name: 'Lamine Yamal' });
+    await action({ action: 'rename', name: 'Lamine Yamal' });
+    await action({ action: 'done' });
+    const before = await readFile(file, 'utf8');
+    await assert.rejects(action({ action: 'rename', name: '  LAMINE   yamal  ' }), /already exists/);
+    assert.equal(await readFile(file, 'utf8'), before);
+    await action({ action: 'rename', name: 'Lamine Yamall' });
+    assert.deepEqual(state.nameWarnings, ['Lamine Yamal']);
+    await assert.rejects(action({ action: 'name-group', id: 'a', groupName: 'lamine yamall' }), /already exists/);
+    await action({ action: 'rename', name: '' });
+    assert.deepEqual(state.nameWarnings, []);
+    await action({ action: 'done' });
+    await action({ action: 'rename', name: '' });
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test('same-profile sorting and replacing a group reference preserve all members and its name', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'manual-cover-reference-'));
+  try {
+    const records = [['a', 'one'], ['b', 'two'], ['c', 'one'], ['d', 'three']].map(([id, username]) => ({ id, username,
+      url: `https://www.instagram.com/reel/${id}/`, relativeFile: `${id}.jpg` }));
+    const file = join(root, 'groups.json');
+    const store = await manualCoverStore(records, file);
+    let state = store.view();
+    const action = async command => state = await store.mutate({ revision: state.revision, ...command });
+    assert.deepEqual(state.candidates.map(row => row.id), ['c', 'b', 'd']);
+    await action({ action: 'order', order: 'catalog' });
+    assert.deepEqual(state.candidates.map(row => row.id), ['b', 'c', 'd']);
+    await action({ action: 'toggle', id: 'b' });
+    await action({ action: 'toggle', id: 'c' });
+    await action({ action: 'rename', name: 'Example group' });
+    await action({ action: 'done' });
+    await action({ action: 'reopen', id: 'a' });
+    assert.equal(state.membersOnly, true);
+    assert.deepEqual(state.candidates.map(row => row.id), ['b', 'c']);
+    await action({ action: 'set-reference', id: 'b' });
+    assert.equal(state.reference.id, 'b');
+    assert.equal(state.groupName, 'Example group');
+    assert.deepEqual(new Set(state.selected), new Set(['a', 'c']));
+    const saved = JSON.parse(await readFile(file));
+    for (const id of ['a', 'b', 'c']) assert.equal(saved.mappings[id].representative, 'b');
+    await assert.rejects(action({ action: 'set-reference', id: 'd' }), /selected member/);
+    await action({ action: 'toggle', id: 'c' });
+    assert.ok(state.candidates.some(row => row.id === 'c'), 'Deselected members stay visible for undo while reviewing');
+    await action({ action: 'done' });
+    assert.equal(state.history[0].representative, 'b');
+    assert.equal(state.history[0].count, 2);
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test('skip and random change only unfinished references and never discard a group in progress', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'manual-cover-skip-'));
+  try {
+    const records = ['a', 'b', 'c', 'd'].map(id => ({ id, url: `https://www.instagram.com/reel/${id}/`, relativeFile: `${id}.jpg` }));
+    const file = join(root, 'groups.json');
+    let store = await manualCoverStore(records, file);
+    let state = store.view();
+    const action = async command => state = await store.mutate({ revision: state.revision, ...command });
+    await action({ action: 'skip' });
+    assert.equal(state.reference.id, 'b');
+    assert.ok(state.candidates.some(row => row.id === 'a'));
+    assert.equal(state.completed, 0);
+    await action({ action: 'done' });
+    assert.equal(state.reference.id, 'c');
+    await action({ action: 'random' });
+    assert.ok(['a', 'd'].includes(state.reference.id));
+    assert.equal(state.completed, 1);
+    const chosen = state.reference.id;
+    store = await manualCoverStore(records, file); state = store.view();
+    assert.equal(state.reference.id, chosen);
+    await action({ action: 'rename', name: 'Keep this draft' });
+    await assert.rejects(action({ action: 'skip' }), /Finish this group/);
+    assert.equal(store.view().groupName, 'Keep this draft');
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test('manual matching saves immediately, resumes pages and selections, excludes done groups and supports undo', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'manual-covers-'));
+  try {
+    const records = Array.from({ length: 205 }, (_, i) => ({ id: `reel${i}`, username: 'example',
+      url: `https://www.instagram.com/reel/reel${i}/`, relativeFile: `covers/reel${i}.jpg` }));
+    const file = join(root, 'groups.json');
+    let store = await manualCoverStore(records, file);
+    let state = store.view();
+    assert.equal(state.reference.id, 'reel0');
+    assert.equal(state.candidates.length, 100);
+    const action = async command => state = await store.mutate({ revision: state.revision, ...command });
+    await action({ action: 'rename', name: '  Sunglasses cover  ' });
+    assert.equal(JSON.parse(await readFile(file)).active.name, 'Sunglasses cover');
+    await action({ action: 'toggle', id: 'reel1' });
+    assert.equal(JSON.parse(await readFile(file)).mappings.reel1.representative, 'reel0');
+    await action({ action: 'toggle', id: 'reel1' });
+    assert.equal(JSON.parse(await readFile(file)).mappings.reel1, undefined);
+    const pageIds = state.candidates.map(row => row.id);
+    await action({ action: 'select-page', ids: pageIds });
+    assert.equal(state.selected.length, 100);
+    await action({ action: 'page', page: 1 });
+    const otherId = state.candidates[0].id;
+    await action({ action: 'select-page', ids: [otherId] });
+    assert.equal(state.selected.length, 101);
+    await action({ action: 'select-page', ids: [] });
+    assert.equal(state.selected.length, 100, 'Clearing a page preserves selections on other pages');
+    await assert.rejects(action({ action: 'select-page', ids: [pageIds[0]] }), /current page/);
+    await action({ action: 'page', page: 0 });
+    await action({ action: 'select-page', ids: [] });
+    await action({ action: 'toggle', id: 'reel1' });
+    await action({ action: 'page', page: 1 });
+    store = await manualCoverStore(records, file); state = store.view();
+    assert.equal(state.page, 1);
+    assert.equal(state.groupName, 'Sunglasses cover');
+    assert.deepEqual(state.selected, ['reel1']);
+    await action({ action: 'done' });
+    assert.equal(state.reference.id, 'reel2');
+    assert.equal(state.completed, 2);
+    assert.equal(state.history[0].name, 'Sunglasses cover');
+    await action({ action: 'name-group', id: 'reel0', groupName: 'Renamed saved group' });
+    assert.equal(state.history[0].name, 'Renamed saved group');
+    assert.equal(JSON.parse(await readFile(file)).mappings.reel1.group_name, 'Renamed saved group');
+    assert.ok(state.candidates.every(row => !['reel0', 'reel1', 'reel2'].includes(row.id)));
+    await assert.rejects(store.mutate({ revision: state.revision - 1, action: 'done' }), /another tab/);
+    await action({ action: 'reopen', id: 'reel0' });
+    assert.equal(state.groupName, 'Renamed saved group');
+    assert.deepEqual(state.selected, ['reel1']);
+    assert.equal(state.completed, 0);
+    await action({ action: 'toggle', id: 'reel1' });
+    assert.equal(JSON.parse(await readFile(file)).mappings.reel1, undefined);
+  } finally { await rm(root, { recursive: true, force: true }); }
+});

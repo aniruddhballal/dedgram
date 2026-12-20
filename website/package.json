@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "node ../scripts/run-logged.mjs dev scripts/dev.mjs",
     "serve": "node ../scripts/run-logged.mjs serve scripts/serve.mjs",
+    "covers": "node ../scripts/run-logged.mjs covers scripts/covers.mjs",
     "sync": "node ../scripts/run-logged.mjs sync scripts/sync.mjs",
     "deduplicate-cover": "node ../scripts/run-logged.mjs deduplicate-cover scripts/deduplicate-cover.mjs",
     "build": "node ../scripts/run-logged.mjs build scripts/build.mjs",
