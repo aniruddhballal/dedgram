@@ -48,7 +48,9 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
   const byId = new Map(records.map(record => [record.id, record]));
   const existing = await json(file, null);
   let state = existing || { schema_version: 1, revision: 0, groups: [], active: null };
-  let displayOrder = similarity ? 'similarity' : state.order || 'creator';
+  const savedBrowseOrder = state.browsing ? state.browseContext?.order : null;
+  let displayOrder = savedBrowseOrder && ['catalog', 'creator', ...(similarity ? ['similarity'] : [])].includes(savedBrowseOrder)
+    ? savedBrowseOrder : similarity ? 'similarity' : state.order || 'creator';
   let pageOverride = null;
   if (state.schema_version !== 1 || !Array.isArray(state.groups)) throw new Error('Unsupported manual cover mapping file.');
   let queue = Promise.resolve();
@@ -95,18 +97,25 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
     const members = new Set([...(state.active?.members || []), ...(state.active?.reviewMembers || [])]);
     let candidates = records.filter(record => !unavailable.has(record.id) && record.id !== state.active?.representative
       && (!state.active?.membersOnly || members.has(record.id)));
-    const referenceOwner = byId.get(state.active?.representative)?.username;
-    if (state.active && displayOrder === 'similarity' && similarity) candidates = similarity.rank(state.active.representative, candidates);
-    if (state.active && displayOrder === 'creator') candidates = [
+    const rankingReference = state.active?.representative || (state.browsing ? state.browseContext?.reference : null);
+    const referenceOwner = byId.get(rankingReference)?.username;
+    if (rankingReference && displayOrder === 'similarity' && similarity) candidates = similarity.rank(rankingReference, candidates);
+    if (rankingReference && displayOrder === 'creator') candidates = [
       ...candidates.filter(record => record.username === referenceOwner),
       ...candidates.filter(record => record.username !== referenceOwner)
+    ];
+    // Return the cleared reference to the end, rather than inserting it ahead
+    // of the catalogue and shifting every existing page by one image.
+    if (!state.active && state.browsing && rankingReference) candidates = [
+      ...candidates.filter(record => record.id !== rankingReference),
+      ...candidates.filter(record => record.id === rankingReference)
     ];
     const pages = Math.max(1, Math.ceil(candidates.length / 100));
     const page = Math.min(pageOverride ?? state.active?.page ?? state.browsePage ?? 0, pages - 1);
     const expose = record => record && ({ id: record.id, username: record.username, url: record.url, image: `/image/${record.id}` });
     return { revision: state.revision, total: records.length, completed: done.size, groupsDone: state.groups.length,
       remaining: records.length - done.size, draftsCount: state.drafts?.length || 0, selected: state.active ? state.active.members.filter(id => id !== state.active.representative) : [],
-      reference: expose(byId.get(state.active?.representative)) || null, browsing: Boolean(state.browsing), groupName: state.active?.name || '', membersOnly: Boolean(state.active?.membersOnly), order: state.active ? displayOrder : 'catalog', page, pages, candidates: candidates.slice(page * 100, (page + 1) * 100).map(expose),
+      reference: expose(byId.get(state.active?.representative)) || null, browsing: Boolean(state.browsing), groupName: state.active?.name || '', membersOnly: Boolean(state.active?.membersOnly), order: rankingReference ? displayOrder : 'catalog', page, pages, candidates: candidates.slice(page * 100, (page + 1) * 100).map(expose),
       nameWarnings: [...state.groups, ...(state.drafts || [])].filter(group => similarName(group.name, state.active?.name)).map(group => group.name),
       history: [...state.groups.map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length, draft: false })),
         ...(state.drafts || []).map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length, draft: true }))] };
@@ -131,8 +140,9 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
           next.active.name = command.name.trim();
         }
         if (command.action === 'browse') {
-          const currentPage = view().page;
-          park(next); next.browsing = true; next.browsePage = currentPage;
+          const currentView = view();
+          next.browseContext = { reference: next.active?.representative || next.browseContext?.reference, order: currentView.order };
+          park(next); next.browsing = true; next.browsePage = currentView.page;
         } else if (command.action === 'pick-reference') {
           if (next.active || !byId.has(command.id) || assigned(next).has(command.id)) throw new Error('Choose an unassigned cover while browsing without a reference.');
           next.active = { representative: command.id, members: [command.id], page: 0 };

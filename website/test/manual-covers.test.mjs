@@ -5,6 +5,34 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { manualCoverStore } from '../lib/manual-covers.mjs';
 
+test('clearing the reference preserves similarity, profile and catalog ordering, including after restart', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'manual-cover-browse-order-'));
+  try {
+    const records = Array.from({ length: 305 }, (_, i) => ({ id: `reel${i}`, username: i % 2 ? 'other' : 'one', relativeFile: `${i}.jpg` }));
+    const similarity = { rank: (reference, rows) => {
+      assert.equal(reference, 'reel0');
+      return [...rows].sort((a, b) => Number(b.id.slice(4)) - Number(a.id.slice(4)));
+    } };
+    for (const order of ['similarity', 'creator', 'catalog']) {
+      const file = join(root, `${order}.json`);
+      let store = await manualCoverStore(records, file, { similarity });
+      let state = store.view();
+      state = await store.mutate({ revision: state.revision, action: 'order', order });
+      state = await store.mutate({ revision: state.revision, action: 'page', page: 2 });
+      const before = state.candidates.map(row => row.id);
+      state = await store.mutate({ revision: state.revision, action: 'browse' });
+      assert.equal(state.reference, null);
+      assert.equal(state.page, 2);
+      assert.equal(state.order, order);
+      assert.deepEqual(state.candidates.map(row => row.id), before);
+      store = await manualCoverStore(records, file, { similarity });
+      assert.equal(store.view().order, order);
+      assert.deepEqual(store.view().candidates.map(row => row.id), before);
+      assert.equal(JSON.parse(await readFile(file)).mappings.reel0, undefined);
+    }
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
 test('browsing without a reference preserves the current page and resumes it after restart', async () => {
   const root = await mkdtemp(join(tmpdir(), 'manual-cover-page-'));
   try {

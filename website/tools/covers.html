@@ -56,7 +56,10 @@ function render() {
  }
  selectionLabel();
  $('page').value = s.page + 1; $('page').max = s.pages; $('pages').textContent = `/ ${s.pages.toLocaleString()}`;
- const grid = $('grid'); grid.replaceChildren();
+ const grid = $('grid');
+ const samePage = grid.children.length === s.candidates.length && [...grid.children].every((tile, index) => tile.dataset.id === s.candidates[index].id);
+ if (!samePage) {
+ grid.replaceChildren();
  for (const [index, row] of s.candidates.entries()) {
   const button = document.createElement('button'); button.className = 'tile'; button.dataset.id = row.id; button.tabIndex = index === 0 ? 0 : -1;
   button.classList.toggle('selected', selected.has(row.id)); button.setAttribute('aria-pressed', String(selected.has(row.id)));
@@ -78,6 +81,7 @@ function render() {
   };
   grid.append(button);
  }
+ } else paintSelection();
  filterGroups(); controls();
 }
 function focusTile(index) {
