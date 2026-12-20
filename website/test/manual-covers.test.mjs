@@ -5,6 +5,47 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { manualCoverStore } from '../lib/manual-covers.mjs';
 
+test('miscellaneous review preserves individual covers, resumes and supports restoring or regrouping', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'manual-cover-misc-'));
+  try {
+    const records = ['a', 'b', 'c', 'd'].map(id => ({ id, username: 'one', url: `https://www.instagram.com/reel/${id}/`, relativeFile: `original/${id}.jpg` }));
+    const file = join(root, 'groups.json');
+    let store = await manualCoverStore(records, file), state = store.view();
+    const action = async command => state = await store.mutate({ revision: state.revision, ...command });
+    await action({ action: 'toggle', id: 'b' });
+    await action({ action: 'review-misc' });
+    assert.equal(state.reference, null);
+    assert.equal(state.miscellaneousCount, 2);
+    assert.equal(state.groupsDone, 0);
+    assert.equal(state.completed, 2);
+    assert.ok(state.candidates.every(row => !['a', 'b'].includes(row.id)));
+    const saved = JSON.parse(await readFile(file));
+    for (const id of ['a', 'b']) {
+      assert.equal(saved.mappings[id].representative, id);
+      assert.equal(saved.mappings[id].cover_file, `original/${id}.jpg`);
+      assert.equal(saved.mappings[id].status, 'reviewed_miscellaneous');
+    }
+    store = await manualCoverStore(records, file); state = store.view();
+    await action({ action: 'reopen', id: '__miscellaneous__' });
+    assert.equal(state.reviewingMisc, true);
+    assert.deepEqual(state.candidates.map(row => row.id), ['a', 'b']);
+    await action({ action: 'restore-misc', id: 'b' });
+    assert.equal(state.miscellaneousCount, 1);
+    assert.equal(JSON.parse(await readFile(file)).mappings.b, undefined);
+    await assert.rejects(action({ action: 'restore-misc', id: 'd' }), /reviewed miscellaneous/);
+    await action({ action: 'browse' });
+    assert.ok(state.candidates.some(row => row.id === 'b'));
+    await action({ action: 'reopen', id: '__miscellaneous__' });
+    await action({ action: 'pick-misc-reference', id: 'a' });
+    assert.equal(state.reference.id, 'a');
+    assert.equal(state.miscellaneousCount, 0);
+    await action({ action: 'toggle', id: 'b' });
+    await action({ action: 'done' });
+    assert.equal(state.groupsDone, 1);
+    assert.equal(JSON.parse(await readFile(file)).mappings.b.representative, 'a');
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
 test('finishing a group clears the reference and replaces only assigned slots without losing catalogue entries', async () => {
   const root = await mkdtemp(join(tmpdir(), 'manual-cover-done-layout-'));
   try {

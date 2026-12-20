@@ -54,7 +54,7 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
   let pageOverride = null;
   if (state.schema_version !== 1 || !Array.isArray(state.groups)) throw new Error('Unsupported manual cover mapping file.');
   let queue = Promise.resolve();
-  const completed = value => new Set(value.groups.flatMap(group => group.members));
+  const completed = value => new Set([...value.groups.flatMap(group => group.members), ...(value.miscellaneous || []).map(row => row.id)]);
   const assigned = value => new Set([...completed(value), ...(value.drafts || []).flatMap(group => group.members)]);
   const park = value => {
     if (value.active && (value.active.name || value.active.members.length > 1)) {
@@ -81,6 +81,12 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
         group_name: group.name || '', status: value.groups.includes(group) ? 'done' : 'in_progress'
       };
     }
+    for (const item of value.miscellaneous || []) {
+      const original = byId.get(item.id);
+      mappings[item.id] = { reel_url: original?.url || `https://www.instagram.com/reel/${item.id}/`,
+        representative: item.id, representative_reel_url: original?.url || `https://www.instagram.com/reel/${item.id}/`,
+        cover_file: original?.relativeFile || null, group_name: '', status: 'reviewed_miscellaneous' };
+    }
     const output = { ...value, updated_at: new Date().toISOString(), mappings };
     await mkdir(dirname(file), { recursive: true });
     const temporary = `${file}.${randomUUID()}.tmp`;
@@ -97,6 +103,10 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
     const members = new Set([...(state.active?.members || []), ...(state.active?.reviewMembers || [])]);
     let candidates = records.filter(record => !unavailable.has(record.id) && record.id !== state.active?.representative
       && (!state.active?.membersOnly || members.has(record.id)));
+    if (state.reviewingMisc) {
+      const reviewed = new Set((state.miscellaneous || []).map(row => row.id));
+      candidates = records.filter(record => reviewed.has(record.id));
+    }
     const rankingReference = state.active?.representative || (state.browsing ? state.browseContext?.reference : null);
     const referenceOwner = byId.get(rankingReference)?.username;
     if (rankingReference && displayOrder === 'similarity' && similarity) candidates = similarity.rank(rankingReference, candidates);
@@ -106,11 +116,11 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
     ];
     // Return the cleared reference to the end, rather than inserting it ahead
     // of the catalogue and shifting every existing page by one image.
-    if (!state.active && state.browsing && rankingReference) candidates = [
+    if (!state.active && state.browsing && !state.reviewingMisc && rankingReference) candidates = [
       ...candidates.filter(record => record.id !== rankingReference),
       ...candidates.filter(record => record.id === rankingReference)
     ];
-    if (!state.active && state.browsing && state.browseContext?.slots && candidates.length) {
+    if (!state.active && state.browsing && !state.reviewingMisc && state.browseContext?.slots && candidates.length) {
       const offset = Math.min(state.browseContext.page || 0, Math.floor((candidates.length - 1) / 100)) * 100;
       const length = Math.min(100, candidates.length - offset);
       const available = new Map(candidates.map(record => [record.id, record]));
@@ -125,11 +135,12 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
     const page = Math.min(pageOverride ?? state.active?.page ?? state.browsePage ?? 0, pages - 1);
     const expose = record => record && ({ id: record.id, username: record.username, url: record.url, image: `/image/${record.id}` });
     return { revision: state.revision, total: records.length, completed: done.size, groupsDone: state.groups.length,
-      remaining: records.length - done.size, draftsCount: state.drafts?.length || 0, selected: state.active ? state.active.members.filter(id => id !== state.active.representative) : [],
+      remaining: records.length - done.size, miscellaneousCount: state.miscellaneous?.length || 0, reviewingMisc: Boolean(state.reviewingMisc), draftsCount: state.drafts?.length || 0, selected: state.active ? state.active.members.filter(id => id !== state.active.representative) : [],
       reference: expose(byId.get(state.active?.representative)) || null, browsing: Boolean(state.browsing), groupName: state.active?.name || '', membersOnly: Boolean(state.active?.membersOnly), order: rankingReference ? displayOrder : 'catalog', page, pages, candidates: candidates.slice(page * 100, (page + 1) * 100).map(expose),
       nameWarnings: [...state.groups, ...(state.drafts || [])].filter(group => similarName(group.name, state.active?.name)).map(group => group.name),
       history: [...state.groups.map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length, draft: false })),
-        ...(state.drafts || []).map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length, draft: true }))] };
+        ...(state.drafts || []).map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length, draft: true })),
+        ...(state.miscellaneous?.length ? [{ representative: '__miscellaneous__', name: 'Reviewed - miscellaneous', count: state.miscellaneous.length, miscellaneous: true }] : [])] };
   };
   return {
     view,
@@ -153,11 +164,29 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
         if (command.action === 'browse') {
           const currentView = view();
           next.browseContext = { reference: next.active?.representative || next.browseContext?.reference, order: currentView.order };
-          park(next); next.browsing = true; next.browsePage = currentView.page;
+          park(next); next.browsing = true; next.reviewingMisc = false; next.browsePage = currentView.page;
+        } else if (command.action === 'review-misc') {
+          if (!next.active) throw new Error('Choose a reference and select covers to mark as miscellaneous.');
+          const currentView = view();
+          const reviewedAt = new Date().toISOString();
+          const previous = new Map((next.miscellaneous || []).map(item => [item.id, item]));
+          for (const id of next.active.members) previous.set(id, { id, reviewed_at: reviewedAt });
+          next.miscellaneous = [...previous.values()];
+          next.browseContext = { reference: next.active.representative, order: currentView.order,
+            page: currentView.page, slots: currentView.candidates.map(record => record.id) };
+          next.browsePage = currentView.page;
+          next.active = null; next.browsing = true; next.reviewingMisc = false;
+        } else if (command.action === 'restore-misc' || command.action === 'pick-misc-reference') {
+          if (!next.reviewingMisc || !(next.miscellaneous || []).some(item => item.id === command.id)) throw new Error('Choose a reviewed miscellaneous cover.');
+          next.miscellaneous = next.miscellaneous.filter(item => item.id !== command.id);
+          if (command.action === 'pick-misc-reference') {
+            next.active = { representative: command.id, members: [command.id], page: 0 };
+            next.browsing = false; next.reviewingMisc = false;
+          }
         } else if (command.action === 'pick-reference') {
           if (next.active || !byId.has(command.id) || assigned(next).has(command.id)) throw new Error('Choose an unassigned cover while browsing without a reference.');
           next.active = { representative: command.id, members: [command.id], page: 0 };
-          next.browsing = false;
+          next.browsing = false; next.reviewingMisc = false;
         } else if (command.action === 'name-group') {
           const group = next.groups.find(group => group.representative === command.id);
           if (!group || typeof command.groupName !== 'string' || command.groupName.length > 160) throw new Error('Invalid group or name.');
@@ -208,15 +237,20 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
           next.active = null;
           next.browsing = true;
         } else if (command.action === 'reopen') {
+          if (command.id === '__miscellaneous__') {
+            if (!next.miscellaneous?.length) throw new Error('No miscellaneous covers to review.');
+            park(next); next.browsing = true; next.reviewingMisc = true; next.browsePage = 0;
+          } else {
           const index = next.groups.findIndex(group => group.representative === command.id);
           const draftIndex = (next.drafts || []).findIndex(group => group.representative === command.id);
           if (index < 0 && draftIndex < 0) throw new Error('Group not found.');
           const reopened = index >= 0 ? next.groups.splice(index, 1)[0] : next.drafts.splice(draftIndex, 1)[0];
           park(next);
-          next.active = reopened; next.browsing = false;
+          next.active = reopened; next.browsing = false; next.reviewingMisc = false;
           next.active.page = 0;
           next.active.membersOnly = true;
           next.active.reviewMembers = [...next.active.members];
+          }
         } else throw new Error('Unknown action.');
         const named = new Map();
         for (const group of [...next.groups, ...(next.drafts || []), ...(next.active ? [next.active] : [])]) {
