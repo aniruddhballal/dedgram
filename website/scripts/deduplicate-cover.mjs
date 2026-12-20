@@ -15,7 +15,7 @@ export async function deduplicateCovers(snapshot) {
   const signature = () => coverSignature(snapshot, memo);
   const input = await signature();
   const prepared = await json(join(snapshot, 'cover-analysis.json'), null);
-  if (cache.input === input && prepared && cache.analysis === digest(JSON.stringify(prepared))) {
+  if (cache.version === version && cache.input === input && prepared && cache.analysis === digest(JSON.stringify(prepared))) {
     console.log('Cover analysis unchanged; no hashing, similarity analysis or deletion needed.');
     return { aliases: prepared.aliases, reusedCovers: prepared.reusedCovers, removed: 0 };
   }
@@ -73,7 +73,7 @@ export async function deduplicateCovers(snapshot) {
     reels.push(...savedReelRows(discovery, items, { includeHistory: true }).map(item => ({ username, ...item })));
   }
   console.log(`Analysing ${files.length} image files; ${duplicates.length} exact duplicates. ${Object.keys(fingerprints).length} cached fingerprints available.`);
-  const reusedCovers = await findReusedCovers(media, reels, { aliases, fingerprints, decisions, digests: Object.fromEntries(files.map(file => [file, memo[join(media, file)].hash])), onProgress: ({ processed, total, file }) => console.log(`Similarity ${processed}/${total}: ${file}`) });
+  const reusedCovers = await findReusedCovers(media, reels, { aliases, fingerprints, decisions, digests: Object.fromEntries(files.map(file => [file, memo[join(media, file)].hash])), onProgress: ({ processed, total, file }) => console.log(`Exact cover grouping ${processed}/${total}: ${file}`) });
   // Persist references before removing duplicates, so interruption cannot lose reel mappings.
   await saveJson('media-aliases.json', aliases);
   await saveJson('cover-fingerprints.json', fingerprints);

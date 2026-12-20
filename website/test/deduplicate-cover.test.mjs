@@ -25,7 +25,7 @@ test('exact duplicates share a file while counts survive repeated runs and sync 
     assert.deepEqual(first.reusedCovers.groups[0].usernames, ['one', 'two']);
     assert.deepEqual(await readdir(join(root, 'media')), ['a.jpg', 'c.jpg']);
     assert.equal(first.aliases['b.jpg'], 'a.jpg');
-    assert.deepEqual(first.reusedCovers.groups.map(({ reels, profiles }) => ({ reels, profiles })), [{ reels: 3, profiles: 2 }]);
+    assert.deepEqual(first.reusedCovers.groups.map(({ reels, profiles }) => ({ reels, profiles })), [{ reels: 2, profiles: 2 }]);
     const second = await deduplicateCovers(root);
     assert.equal(second.removed, 0);
     assert.deepEqual(second.reusedCovers, first.reusedCovers);
@@ -34,7 +34,7 @@ test('exact duplicates share a file while counts survive repeated runs and sync 
     const third = await deduplicateCovers(root);
     assert.equal(third.aliases['b.jpg'], undefined);
     assert.equal(third.reusedCovers.scanned, 3);
-    assert.equal(third.reusedCovers.groups[0].reels, 2);
+    assert.deepEqual(third.reusedCovers.groups, []);
     assert.equal(JSON.parse(await readFile(join(root, 'cover-analysis.json'))).reusedCovers.scanned, 3);
   } finally { await rm(root, { recursive: true, force: true }); }
 });

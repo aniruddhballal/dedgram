@@ -68,7 +68,22 @@ test('replacing a shared representative preserves other reels, and equal bytes d
   assert.deepEqual(await json(join(root, 'media-aliases.json')), aliases);
 }));
 
-test('cached cover decisions agree with a fresh analysis after insertion and replacement', () => temporary(async media => {
+test('cover reuse groups only identical bytes and ignores legacy visual matches', () => temporary(async media => {
+  const exact = image(80);
+  await writeFile(join(media, 'a.jpg'), exact);
+  await writeFile(join(media, 'b.jpg'), exact);
+  await writeFile(join(media, 'c.jpg'), image(82));
+  await writeFile(join(media, 'd.jpg'), Buffer.concat([exact, Buffer.from('metadata variation')]));
+  const reels = ['a', 'b', 'c', 'd', 'e'].map(shortcode => ({ shortcode, username: shortcode }));
+  const result = await findReusedCovers(media, reels, {
+    aliases: { 'e.jpg': 'a.jpg' },
+    decisions: { records: { [digest(image(82))]: { matched: digest(exact), checked: 1 } } }
+  });
+  assert.equal(result.scanned, 5);
+  assert.deepEqual(result.groups, [{ file: 'a.jpg', reels: 3, profiles: 3, usernames: ['a', 'b', 'e'] }]);
+}));
+
+test('cover grouping agrees with a fresh analysis after insertion and replacement', () => temporary(async media => {
   const reels = ['b', 'd', 'f'].map(shortcode => ({ shortcode, username: shortcode }));
   for (const [file, value] of [['b', 80], ['d', 82], ['f', 200]]) await writeFile(join(media, `${file}.jpg`), image(value));
   const decisions = {}, fingerprints = {};

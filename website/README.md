@@ -95,9 +95,9 @@ Profile photos must use original square image bytes, never screenshots of Instag
 
 Collector batch already saves grid covers. Website sync copies those images; deduplication works only on the snapshot and leaves collector files untouched.
 
-Byte-identical **reel** JPEG copies can share one retained physical image. Profile photos are kept as separate files. Visually similar covers remain separate files but may be grouped in reuse analysis. Each reused-cover tile shows reel count and distinct profile count; expanding it links to the saved profiles using that cover.
+Byte-identical **reel** JPEG copies can share one retained physical image. Profile photos are kept as separate files. Visually similar covers with different bytes remain separate and are never grouped together. Each reused-cover tile shows reel count and distinct profile count; expanding it links to the saved profiles using that cover.
 
-Fingerprints are cached by image content. Builds read the prepared analysis rather than calculating image similarity again. Sync keeps aliases for unchanged images. Replacing a shared representative preserves the old bytes for other reels before writing the replacement. Deduplication skips unchanged inputs and reuses cached digests, fingerprints and valid similarity decisions. Commit media additions/deletions together with `media-aliases.json`, `cover-fingerprints.json`, and `cover-analysis.json` so saved references stay consistent.
+Cover reuse is grouped by exact file-content digests, with no visual similarity threshold. Builds read the prepared analysis. Sync keeps aliases for unchanged images. Replacing a shared representative preserves the old bytes for other reels before writing the replacement. Deduplication skips unchanged inputs and reuses cached digests. Changes to the grouping implementation invalidate old analysis, including legacy visual matches. Commit media additions/deletions together with `media-aliases.json`, `cover-fingerprints.json`, and `cover-analysis.json` so saved references stay consistent.
 
 ## Incremental updates
 
