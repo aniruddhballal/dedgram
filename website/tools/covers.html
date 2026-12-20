@@ -57,10 +57,12 @@ function render() {
  selectionLabel();
  $('page').value = s.page + 1; $('page').max = s.pages; $('pages').textContent = `/ ${s.pages.toLocaleString()}`;
  const grid = $('grid');
+ const oldTiles = new Map([...grid.children].map(tile => [tile.dataset.id, tile]));
  const samePage = grid.children.length === s.candidates.length && [...grid.children].every((tile, index) => tile.dataset.id === s.candidates[index].id);
  if (!samePage) {
- grid.replaceChildren();
+ const nextTiles = [];
  for (const [index, row] of s.candidates.entries()) {
+  if (oldTiles.has(row.id)) { nextTiles.push(oldTiles.get(row.id)); continue; }
   const button = document.createElement('button'); button.className = 'tile'; button.dataset.id = row.id; button.tabIndex = index === 0 ? 0 : -1;
   button.classList.toggle('selected', selected.has(row.id)); button.setAttribute('aria-pressed', String(selected.has(row.id)));
   button.title = `@${row.username}\n${row.url}`; button.setAttribute('aria-label', `Select ${row.id} from @${row.username}`);
@@ -70,18 +72,22 @@ function render() {
   refLink.onclick = event => { event.preventDefault(); event.stopPropagation(); act({ action: state.reference ? 'set-reference' : 'pick-reference', id: row.id }); }; button.append(refLink);
   button.onclick = event => {
    if (navigationBusy) return;
-   focusTile(index);
+   const tileIndex = [...grid.children].indexOf(button);
+   focusTile(tileIndex);
    if (!state.reference) { act({ action: 'pick-reference', id: row.id }); return; }
-   if (event.shiftKey) selectRange(index);
+   if (event.shiftKey) selectRange(tileIndex);
    else {
-    anchor = index; rangeBase = null;
+    anchor = tileIndex; rangeBase = null;
     if (selected.has(row.id)) selected.delete(row.id); else selected.add(row.id);
     paintSelection(); act({ action: 'toggle', id: row.id });
    }
   };
-  grid.append(button);
+  nextTiles.push(button);
  }
- } else paintSelection();
+ grid.replaceChildren(...nextTiles);
+ }
+ [...grid.children].forEach((tile, index) => tile.tabIndex = index === 0 ? 0 : -1);
+ paintSelection();
  filterGroups(); controls();
 }
 function focusTile(index) {

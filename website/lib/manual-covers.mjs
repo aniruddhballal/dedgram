@@ -110,6 +110,17 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
       ...candidates.filter(record => record.id !== rankingReference),
       ...candidates.filter(record => record.id === rankingReference)
     ];
+    if (!state.active && state.browsing && state.browseContext?.slots && candidates.length) {
+      const offset = Math.min(state.browseContext.page || 0, Math.floor((candidates.length - 1) / 100)) * 100;
+      const length = Math.min(100, candidates.length - offset);
+      const available = new Map(candidates.map(record => [record.id, record]));
+      const slots = state.browseContext.slots.slice(0, length).map(id => available.get(id) || null);
+      const pinned = new Set(slots.filter(Boolean).map(record => record.id));
+      const rest = candidates.filter(record => !pinned.has(record.id));
+      let cursor = offset;
+      const pageRows = Array.from({ length }, (_, index) => slots[index] || rest[cursor++]);
+      candidates = [...rest.slice(0, offset), ...pageRows, ...rest.slice(cursor)];
+    }
     const pages = Math.max(1, Math.ceil(candidates.length / 100));
     const page = Math.min(pageOverride ?? state.active?.page ?? state.browsePage ?? 0, pages - 1);
     const expose = record => record && ({ id: record.id, username: record.username, url: record.url, image: `/image/${record.id}` });
@@ -187,11 +198,15 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
           next.active = { representative: selected.id, members: [selected.id], page: 0 };
         } else if (command.action === 'done') {
           if (!next.active) throw new Error('No active cover.');
+          const currentView = view();
+          next.browseContext = { reference: next.active.representative, order: currentView.order,
+            page: currentView.page, slots: currentView.candidates.map(record => record.id) };
+          next.browsePage = currentView.page;
           delete next.active.reviewMembers;
           delete next.active.membersOnly;
           next.groups.push({ ...next.active, completed_at: new Date().toISOString() });
           next.active = null;
-          choose(next);
+          next.browsing = true;
         } else if (command.action === 'reopen') {
           const index = next.groups.findIndex(group => group.representative === command.id);
           const draftIndex = (next.drafts || []).findIndex(group => group.representative === command.id);

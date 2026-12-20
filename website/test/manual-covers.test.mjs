@@ -5,6 +5,45 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { manualCoverStore } from '../lib/manual-covers.mjs';
 
+test('finishing a group clears the reference and replaces only assigned slots without losing catalogue entries', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'manual-cover-done-layout-'));
+  try {
+    const records = Array.from({ length: 505 }, (_, i) => ({ id: `reel${i}`, username: 'one', relativeFile: `${i}.jpg` }));
+    const similarity = { rank: (_, rows) => [...rows].reverse() };
+    const file = join(root, 'groups.json');
+    let store = await manualCoverStore(records, file, { similarity }), state = store.view();
+    const action = async command => state = await store.mutate({ revision: state.revision, ...command });
+    const earlierPageId = state.candidates[0].id;
+    await action({ action: 'toggle', id: earlierPageId });
+    await action({ action: 'page', page: 2 });
+    const before = state.candidates.map(row => row.id);
+    const selectedSlots = [0, 20, 99];
+    for (const index of selectedSlots) await action({ action: 'toggle', id: before[index] });
+    const assigned = new Set(['reel0', earlierPageId, ...selectedSlots.map(index => before[index])]);
+    await action({ action: 'done' });
+    assert.equal(state.reference, null);
+    assert.equal(state.page, 2);
+    assert.equal(state.order, 'similarity');
+    assert.equal(state.completed, assigned.size);
+    const after = state.candidates.map(row => row.id);
+    for (let index = 0; index < 100; index++) {
+      if (!selectedSlots.includes(index)) assert.equal(after[index], before[index]);
+      assert.ok(!assigned.has(after[index]));
+    }
+    store = await manualCoverStore(records, file, { similarity }); state = store.view();
+    assert.equal(state.reference, null);
+    assert.deepEqual(state.candidates.map(row => row.id), after);
+    const all = [];
+    for (let page = 0; page < state.pages; page++) {
+      await action({ action: 'page', page });
+      all.push(...state.candidates.map(row => row.id));
+    }
+    assert.equal(all.length, records.length - assigned.size);
+    assert.equal(new Set(all).size, all.length);
+    for (const record of records) assert.equal(all.includes(record.id), !assigned.has(record.id));
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
 test('clearing the reference preserves similarity, profile and catalog ordering, including after restart', async () => {
   const root = await mkdtemp(join(tmpdir(), 'manual-cover-browse-order-'));
   try {
@@ -80,7 +119,7 @@ test('reference-free browsing resumes, excludes assigned covers and preserves pa
     assert.equal(state.groupName, 'Saved draft');
     assert.deepEqual(state.selected, ['b']);
     await action({ action: 'done' });
-    assert.equal(state.reference.id, 'e');
+    assert.equal(state.reference, null);
     assert.equal(state.completed, 2);
     await action({ action: 'browse' });
     assert.deepEqual(state.candidates.map(row => row.id), ['e']);
@@ -101,6 +140,7 @@ test('group titles reject normalized duplicates and warn about similar names wit
     await action({ action: 'rename', name: 'Lamine Yamal' });
     await action({ action: 'rename', name: 'Lamine Yamal' });
     await action({ action: 'done' });
+    await action({ action: 'pick-reference', id: 'b' });
     const before = await readFile(file, 'utf8');
     await assert.rejects(action({ action: 'rename', name: '  LAMINE   yamal  ' }), /already exists/);
     assert.equal(await readFile(file, 'utf8'), before);
@@ -110,6 +150,7 @@ test('group titles reject normalized duplicates and warn about similar names wit
     await action({ action: 'rename', name: '' });
     assert.deepEqual(state.nameWarnings, []);
     await action({ action: 'done' });
+    await action({ action: 'pick-reference', id: 'c' });
     await action({ action: 'rename', name: '' });
   } finally { await rm(root, { recursive: true, force: true }); }
 });
@@ -161,7 +202,8 @@ test('skip and random change only unfinished references and never discard a grou
     assert.ok(state.candidates.some(row => row.id === 'a'));
     assert.equal(state.completed, 0);
     await action({ action: 'done' });
-    assert.equal(state.reference.id, 'c');
+    assert.equal(state.reference, null);
+    await action({ action: 'pick-reference', id: 'c' });
     await action({ action: 'random' });
     assert.ok(['a', 'd'].includes(state.reference.id));
     assert.equal(state.completed, 1);
@@ -210,13 +252,13 @@ test('manual matching saves immediately, resumes pages and selections, excludes 
     assert.equal(state.groupName, 'Sunglasses cover');
     assert.deepEqual(state.selected, ['reel1']);
     await action({ action: 'done' });
-    assert.equal(state.reference.id, 'reel2');
+    assert.equal(state.reference, null);
     assert.equal(state.completed, 2);
     assert.equal(state.history[0].name, 'Sunglasses cover');
     await action({ action: 'name-group', id: 'reel0', groupName: 'Renamed saved group' });
     assert.equal(state.history[0].name, 'Renamed saved group');
     assert.equal(JSON.parse(await readFile(file)).mappings.reel1.group_name, 'Renamed saved group');
-    assert.ok(state.candidates.every(row => !['reel0', 'reel1', 'reel2'].includes(row.id)));
+    assert.ok(state.candidates.every(row => !['reel0', 'reel1'].includes(row.id)));
     await assert.rejects(store.mutate({ revision: state.revision - 1, action: 'done' }), /another tab/);
     await action({ action: 'reopen', id: 'reel0' });
     assert.equal(state.groupName, 'Renamed saved group');
