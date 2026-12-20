@@ -53,9 +53,16 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
   if (state.schema_version !== 1 || !Array.isArray(state.groups)) throw new Error('Unsupported manual cover mapping file.');
   let queue = Promise.resolve();
   const completed = value => new Set(value.groups.flatMap(group => group.members));
+  const assigned = value => new Set([...completed(value), ...(value.drafts || []).flatMap(group => group.members)]);
+  const park = value => {
+    if (value.active && (value.active.name || value.active.members.length > 1)) {
+      value.drafts = [...(value.drafts || []), value.active];
+    }
+    value.active = null;
+  };
   const choose = value => {
-    if (value.active) return;
-    const done = completed(value);
+    if (value.active || value.browsing) return;
+    const done = assigned(value);
     const deferred = new Set(value.deferred || []);
     const first = records.find(record => !done.has(record.id) && !deferred.has(record.id))
       || records.find(record => !done.has(record.id));
@@ -63,13 +70,13 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
   };
   const save = async value => {
     const mappings = {};
-    for (const group of [...value.groups, ...(value.active ? [value.active] : [])]) {
+    for (const group of [...value.groups, ...(value.drafts || []), ...(value.active ? [value.active] : [])]) {
       const representative = byId.get(group.representative);
       for (const id of group.members) mappings[id] = {
         reel_url: byId.get(id)?.url || `https://www.instagram.com/reel/${id}/`,
         representative: group.representative, representative_reel_url: representative?.url || `https://www.instagram.com/reel/${group.representative}/`,
         cover_file: representative?.relativeFile || null,
-        group_name: group.name || '', status: group === value.active ? 'in_progress' : 'done'
+        group_name: group.name || '', status: value.groups.includes(group) ? 'done' : 'in_progress'
       };
     }
     const output = { ...value, updated_at: new Date().toISOString(), mappings };
@@ -84,23 +91,25 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
   if (!existing || !hadActive && state.active) state = await save(state);
   const view = () => {
     const done = completed(state);
+    const unavailable = assigned(state);
     const members = new Set([...(state.active?.members || []), ...(state.active?.reviewMembers || [])]);
-    let candidates = records.filter(record => !done.has(record.id) && record.id !== state.active?.representative
+    let candidates = records.filter(record => !unavailable.has(record.id) && record.id !== state.active?.representative
       && (!state.active?.membersOnly || members.has(record.id)));
     const referenceOwner = byId.get(state.active?.representative)?.username;
-    if (displayOrder === 'similarity' && similarity) candidates = similarity.rank(state.active?.representative, candidates);
-    if (displayOrder === 'creator') candidates = [
+    if (state.active && displayOrder === 'similarity' && similarity) candidates = similarity.rank(state.active.representative, candidates);
+    if (state.active && displayOrder === 'creator') candidates = [
       ...candidates.filter(record => record.username === referenceOwner),
       ...candidates.filter(record => record.username !== referenceOwner)
     ];
     const pages = Math.max(1, Math.ceil(candidates.length / 100));
-    const page = Math.min(pageOverride ?? state.active?.page ?? 0, pages - 1);
+    const page = Math.min(pageOverride ?? state.active?.page ?? state.browsePage ?? 0, pages - 1);
     const expose = record => record && ({ id: record.id, username: record.username, url: record.url, image: `/image/${record.id}` });
     return { revision: state.revision, total: records.length, completed: done.size, groupsDone: state.groups.length,
-      remaining: records.length - done.size, selected: state.active ? state.active.members.filter(id => id !== state.active.representative) : [],
-      reference: expose(byId.get(state.active?.representative)), groupName: state.active?.name || '', membersOnly: Boolean(state.active?.membersOnly), order: displayOrder, page, pages, candidates: candidates.slice(page * 100, (page + 1) * 100).map(expose),
-      nameWarnings: state.groups.filter(group => similarName(group.name, state.active?.name)).map(group => group.name),
-      history: state.groups.map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length })) };
+      remaining: records.length - done.size, draftsCount: state.drafts?.length || 0, selected: state.active ? state.active.members.filter(id => id !== state.active.representative) : [],
+      reference: expose(byId.get(state.active?.representative)) || null, browsing: Boolean(state.browsing), groupName: state.active?.name || '', membersOnly: Boolean(state.active?.membersOnly), order: state.active ? displayOrder : 'catalog', page, pages, candidates: candidates.slice(page * 100, (page + 1) * 100).map(expose),
+      nameWarnings: [...state.groups, ...(state.drafts || [])].filter(group => similarName(group.name, state.active?.name)).map(group => group.name),
+      history: [...state.groups.map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length, draft: false })),
+        ...(state.drafts || []).map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length, draft: true }))] };
   };
   return {
     view,
@@ -121,7 +130,13 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
           if (typeof command.name !== 'string' || command.name.length > 160) throw new Error('Group names must be at most 160 characters.');
           next.active.name = command.name.trim();
         }
-        if (command.action === 'name-group') {
+        if (command.action === 'browse') {
+          park(next); next.browsing = true; next.browsePage = 0;
+        } else if (command.action === 'pick-reference') {
+          if (next.active || !byId.has(command.id) || assigned(next).has(command.id)) throw new Error('Choose an unassigned cover while browsing without a reference.');
+          next.active = { representative: command.id, members: [command.id], page: 0 };
+          next.browsing = false;
+        } else if (command.action === 'name-group') {
           const group = next.groups.find(group => group.representative === command.id);
           if (!group || typeof command.groupName !== 'string' || command.groupName.length > 160) throw new Error('Invalid group or name.');
           group.name = command.groupName.trim();
@@ -134,7 +149,7 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
           next.active.members = [...new Set([...next.active.members.filter(id => !visible.has(id)), ...command.ids])];
         } else if (command.action === 'toggle') {
           const id = command.id;
-          if (!next.active || !byId.has(id) || completed(next).has(id) || id === next.active.representative) throw new Error('This cover is not available for selection.');
+          if (!next.active || !byId.has(id) || assigned(next).has(id) || id === next.active.representative) throw new Error('This cover is not available for selection.');
           const index = next.active.members.indexOf(id);
           if (index < 0) next.active.members.push(id); else next.active.members.splice(index, 1);
         } else if (command.action === 'set-reference') {
@@ -147,12 +162,12 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
           next.active.reviewMembers = [...new Set([...(next.active.reviewMembers || []), ...next.active.members])];
           next.active.page = 0;
         } else if (command.action === 'page') {
-          if (!next.active || !Number.isInteger(command.page) || command.page < 0 || command.page >= view().pages) throw new Error('Invalid page.');
-          next.active.page = command.page;
+          if (!Number.isInteger(command.page) || command.page < 0 || command.page >= view().pages) throw new Error('Invalid page.');
+          if (next.active) next.active.page = command.page; else next.browsePage = command.page;
         } else if (command.action === 'skip' || command.action === 'random') {
           if (!next.active) throw new Error('No active cover.');
           if (next.active.members.length > 1 || next.active.name) throw new Error('Finish this group or clear its name and selected matches before changing the reference.');
-          const done = completed(next);
+          const done = assigned(next);
           const candidates = records.filter(record => !done.has(record.id) && record.id !== next.active.representative);
           if (!candidates.length) throw new Error('There are no other unfinished covers.');
           next.deferred = [...new Set([...(next.deferred || []), next.active.representative])];
@@ -167,16 +182,18 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
           next.active = null;
           choose(next);
         } else if (command.action === 'reopen') {
-          if (next.active?.members.length > 1 || next.active?.name) throw new Error('Finish your current group before reopening a completed group.');
           const index = next.groups.findIndex(group => group.representative === command.id);
-          if (index < 0) throw new Error('Group not found.');
-          next.active = next.groups.splice(index, 1)[0];
+          const draftIndex = (next.drafts || []).findIndex(group => group.representative === command.id);
+          if (index < 0 && draftIndex < 0) throw new Error('Group not found.');
+          const reopened = index >= 0 ? next.groups.splice(index, 1)[0] : next.drafts.splice(draftIndex, 1)[0];
+          park(next);
+          next.active = reopened; next.browsing = false;
           next.active.page = 0;
           next.active.membersOnly = true;
           next.active.reviewMembers = [...next.active.members];
         } else throw new Error('Unknown action.');
         const named = new Map();
-        for (const group of [...next.groups, ...(next.active ? [next.active] : [])]) {
+        for (const group of [...next.groups, ...(next.drafts || []), ...(next.active ? [next.active] : [])]) {
           const key = groupNameKey(group.name);
           if (!key) continue;
           if (named.has(key)) throw Object.assign(new Error(`A group named "${named.get(key)}" already exists. Choose a different name.`), { status: 422 });

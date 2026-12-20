@@ -4,13 +4,13 @@
 <link rel="stylesheet" href="/assets/site.css">
 <style>
 html,body{height:100%;overflow:hidden}body{font-size:13px}header{height:72px;display:flex;align-items:center;gap:28px;padding:0 24px;border-bottom:1px solid #000;background:#fff}header .brand-icon{width:34px;height:34px;flex-basis:34px}header .tool-label{font-size:10px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;border:1px solid #000;padding:6px 10px;white-space:nowrap}#progress{margin-left:auto;font-size:11px;color:#555;font-variant-numeric:tabular-nums}#status{font-size:10px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;min-width:65px;text-align:right}
-main{height:calc(100dvh - 72px);max-width:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,30fr) minmax(0,70fr);grid-template-rows:minmax(0,1fr);overflow:hidden}.reference{min-height:0;min-width:0;padding:20px;display:flex;flex-direction:column;gap:12px;border-right:1px solid #000;overflow:hidden}.reference h2{font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;margin:0}.reference>img{width:100%;height:0;min-height:0;flex:1 1 0;object-fit:contain;background:#f5f5f5;border:1px solid #dedede}.reference>a{font-size:11px;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.reference p{margin:0}.note{font-size:11px;line-height:1.5;color:#555}#selection{font-size:13px;font-weight:750}.reference footer{display:flex;flex-direction:column;gap:6px;border-top:1px solid #dedede;padding-top:12px}.reference footer label{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}#error{color:#9a2020;font-size:12px}
+main{height:calc(100dvh - 72px);max-width:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,30fr) minmax(0,70fr);grid-template-rows:minmax(0,1fr);overflow:hidden}.reference{min-height:0;min-width:0;padding:20px;display:flex;flex-direction:column;gap:12px;border-right:1px solid #000;overflow:hidden}.reference h2{font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;margin:0}#reference-empty{flex:1;min-height:90px;display:flex;align-items:center;justify-content:center;text-align:center;border:1px dashed #aaa;background:#fafafa;color:#555;padding:18px}.reference>img{width:100%;height:0;min-height:0;flex:1 1 0;object-fit:contain;background:#f5f5f5;border:1px solid #dedede}.reference>a{font-size:11px;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.reference p{margin:0}.note{font-size:11px;line-height:1.5;color:#555}#selection{font-size:13px;font-weight:750}.reference footer{display:flex;flex-direction:column;gap:6px;border-top:1px solid #dedede;padding-top:12px}.reference footer label{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}#error{color:#9a2020;font-size:12px}
 .reference-actions{display:flex;gap:8px}.reference-actions button{flex:1}
-button,select,input{border:1px solid #000;border-radius:0;background:#fff;color:#000;font:inherit;padding:7px 10px}button{cursor:pointer;font-size:11px;font-weight:700}button:hover{background:#f2f2f2}button:disabled{opacity:.35;cursor:default}#done{background:#000;color:#fff;padding:11px 14px;text-align:left}#done:hover{background:#333}.candidates{min-height:0;min-width:0;display:flex;flex-direction:column;padding:12px;gap:10px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-shrink:0;font-size:11px}.toolbar input{width:65px;padding:5px}#grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));grid-template-rows:repeat(10,minmax(0,1fr));gap:4px;overflow:hidden}.tile{position:relative;min-width:0;min-height:0;padding:0;overflow:hidden;border:1px solid #dedede;background:#f4f4f4}.tile img{display:block;height:100%;width:100%;object-fit:contain}.tile:focus-visible{box-shadow:inset 0 0 0 3px #777;outline:2px dashed #000;outline-offset:-2px}.tile.selected{outline:3px solid #000;outline-offset:-3px}.tile.selected:after{content:'?';position:absolute;right:0;top:0;background:#000;color:#fff;padding:0 4px;font-size:12px;font-weight:bold}.tile .make-reference{display:none;position:absolute;top:0;left:0;background:#fff;color:#000;padding:2px 3px;font-size:10px;z-index:1}.tile.selected .make-reference{display:block}.tile .open{position:absolute;bottom:0;right:0;background:#fff;color:#000;padding:0 4px;border-top:1px solid #dedede;border-left:1px solid #dedede;font-size:11px;line-height:16px}.candidates>.note{margin:0;flex-shrink:0}#history,#group-name,#group-search{width:100%;font-size:11px}header .brand{font-family:inherit}
+button,select,input{border:1px solid #000;border-radius:0;background:#fff;color:#000;font:inherit;padding:7px 10px}button{cursor:pointer;font-size:11px;font-weight:700}button:hover{background:#f2f2f2}button:disabled{opacity:.35;cursor:default}#done{background:#000;color:#fff;padding:11px 14px;text-align:left}#done:hover{background:#333}.candidates{min-height:0;min-width:0;display:flex;flex-direction:column;padding:12px;gap:10px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-shrink:0;font-size:11px}.toolbar input{width:65px;padding:5px}#grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));grid-template-rows:repeat(10,minmax(0,1fr));gap:4px;overflow:hidden}.tile{position:relative;min-width:0;min-height:0;padding:0;overflow:hidden;border:1px solid #dedede;background:#f4f4f4}.tile img{display:block;height:100%;width:100%;object-fit:contain}.tile:focus-visible{box-shadow:inset 0 0 0 3px #777;outline:2px dashed #000;outline-offset:-2px}.tile.selected{outline:3px solid #000;outline-offset:-3px}.tile.selected:after{content:'?';position:absolute;right:0;top:0;background:#000;color:#fff;padding:0 4px;font-size:12px;font-weight:bold}.tile .make-reference{display:none;position:absolute;top:0;left:0;background:#fff;color:#000;padding:2px 3px;font-size:10px;z-index:1}.tile.selected .make-reference,.browsing .make-reference{display:block}.tile .open{position:absolute;bottom:0;right:0;background:#fff;color:#000;padding:0 4px;border-top:1px solid #dedede;border-left:1px solid #dedede;font-size:11px;line-height:16px}.candidates>.note{margin:0;flex-shrink:0}#history,#group-name,#group-search{width:100%;font-size:11px}header .brand{font-family:inherit}
 @media(max-width:850px){header{gap:10px;padding:0 12px}#progress{font-size:10px}.reference{padding:12px;gap:8px}.reference .note{font-size:10px}header .tool-label{display:none}}
 </style>
 <header><a class="brand" href="/" aria-label="dedgram cover matcher"><img class="brand-icon" src="/assets/favicon.svg" alt=""><span>dedgram</span></a><span class="tool-label">Cover matching</span><span id="progress">Loading saved session?</span><span id="status" role="status">Loading?</span></header>
-<main><aside class="reference"><h2>Reference cover</h2><div class="reference-actions"><button id="skip" title="Defer this reference; it stays available for matching">Skip reference</button><button id="random" title="Choose another unfinished reference">Random reference</button></div><label class="overline" for="group-name">Group name</label><input id="group-name" maxlength="160" placeholder="Name this group?" autocomplete="off"><p id="name-warning" class="note" role="status"></p><img id="reference" alt="Reference reel cover"><a id="reference-url" target="_blank" rel="noreferrer"></a><p id="selection"></p><p class="note">Click matching covers on the right. Click again to undo. Every selection saves immediately.</p><button id="done">Mark group done →</button><footer><label for="history">Reopen a completed group</label><input id="group-search" type="search" placeholder="Search groups by name or reel?" aria-label="Search completed groups"><select id="history"><option value="">Choose a group…</option></select><p class="note">Completed groups leave the queue. Reopen one to correct its selections.</p><span id="error" role="alert"></span></footer></aside>
+<main><aside class="reference"><h2>Reference cover</h2><div class="reference-actions"><button id="skip" title="Defer this reference; it stays available for matching">Skip reference</button><button id="random" title="Choose another unfinished reference">Random reference</button></div><button id="browse">Browse without reference</button><label class="overline" for="group-name">Group name</label><input id="group-name" maxlength="160" placeholder="Name this group?" autocomplete="off"><p id="name-warning" class="note" role="status"></p><img id="reference" alt="Reference reel cover"><div id="reference-empty" hidden>No reference selected.<br>Pick a cover on the right to begin.</div><a id="reference-url" target="_blank" rel="noreferrer"></a><p id="selection"></p><p class="note" id="matching-hint">Click matching covers on the right. Click again to undo. Every selection saves immediately.</p><button id="done">Mark group done →</button><footer><label for="history">Open a saved group or draft</label><input id="group-search" type="search" placeholder="Search groups by name or reel?" aria-label="Search completed groups"><select id="history"><option value="">Choose a group…</option></select><p class="note">Completed groups leave the queue. Reopen one to correct its selections.</p><span id="error" role="alert"></span></footer></aside>
 <section class="candidates"><div class="toolbar"><select id="sort" aria-label="Candidate order"><option value="similarity">Closest visual match</option><option value="creator">Same profile first</option><option value="catalog">Catalog order</option></select><button id="scope">Show selected group</button><button id="prev">← Previous</button><span><label for="page">Page</label> <input id="page" type="number" min="1"> <span id="pages"></span> <button id="go">Go</button></span><button id="next">Next →</button></div><div id="grid" aria-label="Reel cover selection grid"></div><p class="note">Arrows: focus ? Space: toggle ? Shift+arrow/click: range ? Ctrl+A: select page ? Ctrl+Shift+A: clear page · hover for reel URL · ↗ opens the reel · images keep their original proportions</p></section></main>
 <script type="module">
 const $ = id => document.getElementById(id);
@@ -23,13 +23,14 @@ function filterGroups() {
  const query = $('group-search').value.trim().toLowerCase();
  const groups = state.history.filter(g => `${g.name || ''} ${g.representative}`.toLowerCase().includes(query));
  $('history').replaceChildren(new Option(groups.length ? 'Choose a group...' : 'No matching groups', ''),
-  ...groups.map(g => new Option(`${g.name || 'Untitled group'} - ${g.count} reels - ${g.representative}`, g.representative)));
+  ...groups.map(g => new Option(`${g.draft ? '[Draft] ' : ''}${g.name || 'Untitled group'} - ${g.count} reels - ${g.representative}`, g.representative)));
 }
 function controls() {
- for (const id of ['prev', 'next', 'go', 'page', 'done', 'history', 'skip', 'random', 'sort', 'scope']) $(id).disabled = navigationBusy;
+ for (const id of ['prev', 'next', 'go', 'page', 'done', 'history', 'skip', 'random', 'sort', 'scope', 'browse']) $(id).disabled = navigationBusy;
  $('prev').disabled ||= state.page === 0;
  $('next').disabled ||= state.page + 1 >= state.pages;
  $('done').disabled ||= !state.reference;
+ $('browse').disabled ||= !state.reference; $('sort').disabled ||= !state.reference; $('scope').disabled ||= !state.reference;
  $('skip').disabled ||= !state.reference || state.remaining < 2; $('random').disabled ||= !state.reference || state.remaining < 2;
  $('group-name').disabled = navigationBusy || !state.reference;
 }
@@ -40,15 +41,18 @@ function render() {
  $('group-name').value = s.groupName || '';
  nameWarning();
  $('sort').value = s.order; $('scope').textContent = s.membersOnly ? 'Show all unfinished' : 'Show selected group';
- $('progress').textContent = `${s.total.toLocaleString()} reels - ${s.completed.toLocaleString()} finished - ${s.groupsDone} groups - ${s.remaining.toLocaleString()} remaining`;
- $('reference').hidden = !s.reference;
+ $('progress').textContent = `${s.total.toLocaleString()} reels - ${s.completed.toLocaleString()} finished - ${s.groupsDone} groups - ${s.draftsCount || 0} drafts - ${s.remaining.toLocaleString()} remaining`;
+ $('reference').hidden = !s.reference; $('reference-empty').hidden = Boolean(s.reference);
+ $('grid').classList.toggle('browsing', !s.reference);
+ $('matching-hint').textContent = s.reference ? 'Click matching covers to select; click again to undo. Every selection saves immediately.' : 'Browse unassigned covers. Click a cover or Use as ref to begin a group. Saved drafts can be resumed below.';
  if (s.reference) {
   if ($('reference').getAttribute('src') !== s.reference.image) $('reference').src = s.reference.image;
   $('reference-url').href = s.reference.url;
   $('reference-url').textContent = `@${s.reference.username} - ${s.reference.url}`;
  } else {
   $('reference-url').removeAttribute('href');
-  $('reference-url').textContent = 'All covers reviewed. Reopen a group below to make corrections.';
+  $('reference').removeAttribute('src');
+  $('reference-url').textContent = s.candidates.length ? 'Only unassigned covers are shown.' : 'No unassigned covers remain. Open a saved group or draft below.';
  }
  selectionLabel();
  $('page').value = s.page + 1; $('page').max = s.pages; $('pages').textContent = `/ ${s.pages.toLocaleString()}`;
@@ -60,10 +64,11 @@ function render() {
   const img = document.createElement('img'); img.src = row.image; img.alt = row.id; img.decoding = 'async'; button.append(img);
   const link = document.createElement('a'); link.className = 'open'; link.href = row.url; link.target = '_blank'; link.rel = 'noreferrer'; link.textContent = '\u2197'; link.setAttribute('aria-label', 'Open reel'); link.onclick = e => e.stopPropagation(); button.append(link);
   const refLink = document.createElement('a'); refLink.className = 'make-reference'; refLink.href = '#'; refLink.textContent = 'Use as ref'; refLink.title = 'Use this selected cover as the group reference';
-  refLink.onclick = event => { event.preventDefault(); event.stopPropagation(); act({ action: 'set-reference', id: row.id }); }; button.append(refLink);
+  refLink.onclick = event => { event.preventDefault(); event.stopPropagation(); act({ action: state.reference ? 'set-reference' : 'pick-reference', id: row.id }); }; button.append(refLink);
   button.onclick = event => {
    if (navigationBusy) return;
    focusTile(index);
+   if (!state.reference) { act({ action: 'pick-reference', id: row.id }); return; }
    if (event.shiftKey) selectRange(index);
    else {
     anchor = index; rangeBase = null;
@@ -92,6 +97,7 @@ function savePageSelection() {
  act({ action: 'select-page', ids: state.candidates.filter(row => selected.has(row.id)).map(row => row.id) });
 }
 function selectRange(index) {
+ if (!state.reference) return;
  if (!rangeBase) rangeBase = new Set(selected);
  selected = new Set(rangeBase);
  for (let i = Math.min(anchor, index); i <= Math.max(anchor, index); i++) selected.add(state.candidates[i].id);
@@ -106,7 +112,7 @@ $('grid').onkeydown = event => {
   event.preventDefault();
   let next = step !== undefined ? index + step : event.key === 'Home' ? (event.ctrlKey || event.metaKey ? 0 : Math.floor(index / 10) * 10) : (event.ctrlKey || event.metaKey ? tiles.length - 1 : Math.floor(index / 10) * 10 + 9);
   next = Math.max(0, Math.min(tiles.length - 1, next));
-  if (event.shiftKey) { if (!rangeBase) anchor = index; selectRange(next); }
+  if (event.shiftKey && state.reference) { if (!rangeBase) anchor = index; selectRange(next); }
   else { anchor = next; rangeBase = null; }
   focusTile(next);
  } else if (event.key === ' ') {
@@ -117,7 +123,7 @@ $('grid').onkeyup = event => { if (event.key === 'Shift') rangeBase = null; };
 // Leave Ctrl+A in text inputs alone; otherwise it targets this page of covers.
  document.addEventListener('keydown', event => {
   if (!(event.ctrlKey || event.metaKey) || event.key.toLowerCase() !== 'a' || event.target.closest('input,textarea,select,[contenteditable]')) return;
-  event.preventDefault(); if (navigationBusy) return;
+  event.preventDefault(); if (navigationBusy || !state.reference) return;
   for (const row of state.candidates) { if (event.shiftKey) selected.delete(row.id); else selected.add(row.id); }
   rangeBase = null; savePageSelection();
  });
@@ -126,7 +132,7 @@ async function load() {
  state = await r.json(); render(); $('status').textContent = 'Saved';
 }
 function act(command) {
- const navigation = ['page', 'done', 'reopen', 'skip', 'random', 'sort', 'scope'].includes(command.action);
+ const navigation = ['page', 'done', 'reopen', 'skip', 'random', 'scope', 'order', 'set-reference', 'browse', 'pick-reference'].includes(command.action);
  if (navigationBusy) return;
  clearTimeout(nameTimer); nameTimer = null;
  const name = $('group-name').value;
@@ -164,6 +170,7 @@ $('go').onclick = () => act({ action: 'page', page: Number($('page').value) - 1 
 $('page').onkeydown = e => { if (e.key === 'Enter') $('go').click(); };
 $('sort').onchange = () => act({ action: 'order', order: $('sort').value });
 $('scope').onclick = () => act({ action: 'scope', membersOnly: !state.membersOnly });
+$('browse').onclick = () => act({ action: 'browse' });
 $('skip').onclick = () => act({ action: 'skip' });
 $('random').onclick = () => act({ action: 'random' });
 $('done').onclick = () => act({ action: 'done' });

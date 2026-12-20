@@ -5,6 +5,47 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { manualCoverStore } from '../lib/manual-covers.mjs';
 
+test('reference-free browsing resumes, excludes assigned covers and preserves parked drafts', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'manual-cover-browse-'));
+  try {
+    const records = ['a', 'b', 'c', 'd', 'e'].map(id => ({ id, username: 'one',
+      url: `https://www.instagram.com/reel/${id}/`, relativeFile: `${id}.jpg` }));
+    const file = join(root, 'groups.json');
+    let store = await manualCoverStore(records, file), state = store.view();
+    const action = async command => state = await store.mutate({ revision: state.revision, ...command });
+    await action({ action: 'rename', name: 'Saved draft' });
+    await action({ action: 'toggle', id: 'b' });
+    await action({ action: 'browse' });
+    assert.equal(state.reference, null);
+    assert.deepEqual(state.candidates.map(row => row.id), ['c', 'd', 'e']);
+    assert.equal(state.draftsCount, 1);
+    assert.equal(state.history[0].draft, true);
+    assert.equal(JSON.parse(await readFile(file)).mappings.b.status, 'in_progress');
+    const before = await readFile(file, 'utf8');
+    store = await manualCoverStore(records, file); state = store.view();
+    assert.equal(state.reference, null);
+    assert.equal(await readFile(file, 'utf8'), before);
+    await action({ action: 'page', page: 0 });
+    await assert.rejects(action({ action: 'pick-reference', id: 'a' }), /unassigned cover/);
+    await action({ action: 'pick-reference', id: 'c' });
+    assert.equal(state.reference.id, 'c');
+    await action({ action: 'toggle', id: 'd' });
+    await action({ action: 'browse' });
+    assert.deepEqual(state.candidates.map(row => row.id), ['e']);
+    await action({ action: 'reopen', id: 'a' });
+    assert.equal(state.groupName, 'Saved draft');
+    assert.deepEqual(state.selected, ['b']);
+    await action({ action: 'done' });
+    assert.equal(state.reference.id, 'e');
+    assert.equal(state.completed, 2);
+    await action({ action: 'browse' });
+    assert.deepEqual(state.candidates.map(row => row.id), ['e']);
+    assert.equal(JSON.parse(await readFile(file)).mappings.e, undefined);
+    await action({ action: 'reopen', id: 'c' });
+    assert.deepEqual(state.selected, ['d']);
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
 test('group titles reject normalized duplicates and warn about similar names without blocking them', async () => {
   const root = await mkdtemp(join(tmpdir(), 'manual-cover-names-'));
   try {
