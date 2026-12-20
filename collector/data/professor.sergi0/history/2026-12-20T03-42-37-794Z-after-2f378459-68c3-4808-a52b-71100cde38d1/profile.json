@@ -1,0 +1,108 @@
+{
+  "username": "professor.sergi0",
+  "url": "https://www.instagram.com/professor.sergi0/",
+  "current_username": "professor.sergi0",
+  "fetched_at": "2026-12-20T03:42:08.822Z",
+  "username_history": [
+    {
+      "username": "professor.sergi0",
+      "role": "current username",
+      "first_seen_at": "2026-12-08T11:38:44.912Z"
+    }
+  ],
+  "display_name": "Professor",
+  "bio": "SPRINKLES 話題のトッピング最新情報がついに解禁 Unintentionally captivating moments of Kufur are now revealed all at once",
+  "posts_count": {
+    "value": 87,
+    "raw": "87",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-20T03:42:08.822Z",
+  "followers_count": {
+    "value": 3142,
+    "raw": "3,142",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 0,
+    "raw": "0",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 3142,
+        "raw": "3,142",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 3142,
+        "raw": "3,142",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 2991,
+        "raw": "2,991",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 0,
+        "raw": "0",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 13,
+        "raw": "13",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 87,
+        "raw": "87",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 87,
+        "raw": "87",
+        "approximate": false
+      }
+    }
+  },
+  "category": null,
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://scontent.cdninstagram.com/v/t51.82787-19/944230886_18058170959816045_3977737511462774574_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GObRRzhtZVqRzydAAC4nfBQxwzM3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=9Oq4o7zHYrYQ7kNvwED8Oc4&_nc_oc=Adqn5u2kwNre9jKZC17utiznl5YfQ-ToHHNEZmByTYcNox9WlnFlsOgalJPvu6wg4k8_O_2qgrqIWxZxlerJyYSC&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=lsAJ11_uKwnXgnestg7M8w&_nc_ss=7f7a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUS26EAAwQ_i8fhvFCK435LeuSdI82HTyo2xq2VlEliqA&oe=6B2D0EB5",
+  "date_joined": "August 2022",
+  "account_based_in": "Pakistan",
+  "former_usernames_count": {
+    "value": 3,
+    "raw": "3",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "professor.sergi0\nProfessor\n87 posts\n3,142 followers\n0 following\nSPRINKLES 話題のトッピング最新情報がついに解禁 Unintentionally captivating moments of Kufur are now revealed all at once\nFollow\nMessage",
+    "about_text": "About this account\nprofessor.sergi0\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nAugust 2022\nAccount based in\nPakistan\nFormer usernames\n3\nClose",
+    "description": "2,991 Followers, 13 Following, 87 Posts - Professor (@professor.sergi0) on Instagram: \"SPRINKLES 話題のトッピング最新情報がついに解禁 Unintentionally captivating moments of Kufur are now revealed all at once\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "3,142 followers",
+        "exact_title": "3,142"
+      },
+      "following": {
+        "label": "0 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "username_change_observed_at": null
+}
