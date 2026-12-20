@@ -217,7 +217,7 @@ async function collectBatch() {
         await collectProfileStages({
           runStage: async stage => {
             if (stage === 'profile') return spawnSync(process.execPath,
-              [join(root, 'src', 'collect.mjs'), '--profile-only', '--headless', `--username=${username}`], {
+              [join(root, 'src', 'collect.mjs'), '--profile-only', '--refresh', '--headless', `--username=${username}`], {
                 cwd: root, env: { ...process.env, DEDGRAM_STRICT_HEADLESS: '1' }, stdio: 'inherit', windowsHide: true
               });
             const discovery = await readJson(paths(root, username).discovery, {});
