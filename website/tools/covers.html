@@ -9,16 +9,26 @@ main{height:calc(100dvh - 72px);max-width:none;margin:0;padding:0;display:grid;g
 button,select,input{border:1px solid #000;border-radius:0;background:#fff;color:#000;font:inherit;padding:7px 10px}button{cursor:pointer;font-size:11px;font-weight:700}button:hover{background:#f2f2f2}button:disabled{opacity:.35;cursor:default}#done{background:#000;color:#fff;padding:11px 14px;text-align:left}#done:hover{background:#333}.candidates{min-height:0;min-width:0;display:flex;flex-direction:column;padding:12px;gap:10px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-shrink:0;font-size:11px}.toolbar input{width:65px;padding:5px}#grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));grid-template-rows:repeat(10,minmax(0,1fr));gap:4px;overflow:hidden}.tile{position:relative;min-width:0;min-height:0;padding:0;overflow:hidden;border:1px solid #dedede;background:#f4f4f4}.tile img{display:block;height:100%;width:100%;object-fit:contain}.tile:focus-visible{box-shadow:inset 0 0 0 3px #777;outline:2px dashed #000;outline-offset:-2px}.tile.selected{outline:3px solid #000;outline-offset:-3px}.tile.selected:after{content:'?';position:absolute;right:0;top:0;background:#000;color:#fff;padding:0 4px;font-size:12px;font-weight:bold}.tile .make-reference{display:none;position:absolute;top:0;left:0;background:#fff;color:#000;padding:2px 3px;font-size:10px;z-index:1}.tile.selected .make-reference,.browsing .make-reference{display:block}.tile .restore-misc{display:none;position:absolute;bottom:0;left:0;background:#fff;color:#000;font-size:10px;padding:1px 3px;z-index:1}.misc .restore-misc{display:block}.tile .open{position:absolute;bottom:0;right:0;background:#fff;color:#000;padding:0 4px;border-top:1px solid #dedede;border-left:1px solid #dedede;font-size:11px;line-height:16px}.candidates>.note{margin:0;flex-shrink:0}#history,#group-name,#group-search{width:100%;font-size:11px}header .brand{font-family:inherit}
 @media(max-width:850px){header{gap:10px;padding:0 12px}#progress{font-size:10px}.reference{padding:12px;gap:8px}.reference .note{font-size:10px}header .tool-label{display:none}}
 dialog{width:min(1100px,94vw);max-height:90dvh;padding:20px;border:1px solid #000}dialog::backdrop{background:#0008}.album-tools{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.album-tools input{flex:1;min-width:160px}#album-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;max-height:55dvh;overflow:auto}.album-card{border:1px solid #ccc;padding:10px;display:flex;flex-direction:column;gap:8px}.album-card img{width:100%;height:145px;object-fit:contain;background:#f5f5f5}.album-card h3{margin:0;font-size:14px;overflow-wrap:anywhere}.album-card select{width:100%}#album-error{color:#9a2020}#album-manager h2{margin:0}
+#album-manager{width:96vw;max-width:1500px;height:92dvh;max-height:94dvh;box-sizing:border-box;overflow:hidden}#album-manager[open]{display:flex;flex-direction:column;gap:12px}.album-layout{display:grid;grid-template-columns:minmax(220px,27fr) minmax(0,73fr);flex:1;min-height:0;gap:20px}.superalbum-sidebar{display:flex;flex-direction:column;gap:10px;min-height:0;border-right:1px solid #ccc;padding-right:16px}.superalbum-sidebar .album-tools{margin:0}.superalbum-sidebar input{width:100%;min-width:0;box-sizing:border-box}#superalbum-list{overflow:auto;display:flex;flex-direction:column;gap:8px;min-height:0;flex:1}.superalbum-card{display:flex;align-items:center;text-align:left;gap:10px;width:100%;padding:8px;border:1px solid #ccc}.superalbum-card[aria-pressed="true"]{border:2px solid #000;background:#eee}.superalbum-card img{width:58px;height:66px;object-fit:contain;background:#f5f5f5}.superalbum-card span{overflow-wrap:anywhere}.superalbum-card small{display:block;color:#555;font-weight:400;margin-top:5px}.album-content{min-height:0;display:flex;flex-direction:column}#album-list{flex:1;min-height:0;max-height:none;align-content:start}#album-empty{padding:24px;border:1px dashed #aaa}#superalbum-empty{font-size:12px;color:#555}.album-content h3{margin:0}.album-content .album-tools{margin-top:10px}#album-error:empty{display:none}
+@media(max-width:650px){.album-layout{grid-template-columns:minmax(130px,34fr) minmax(0,66fr);gap:10px}.superalbum-sidebar{padding-right:8px}.superalbum-card{flex-direction:column;align-items:flex-start}#album-list{grid-template-columns:1fr}.album-tools button{white-space:normal}}
 </style>
 <header><a class="brand" href="/" aria-label="dedgram cover matcher"><img class="brand-icon" src="/assets/favicon.svg" alt=""><span>dedgram</span></a><span class="tool-label">Cover matching</span><button id="open-albums">Albums &amp; superalbums</button><span id="progress">Loading saved session?</span><span id="status" role="status">Loading?</span></header>
 <main><aside class="reference"><h2>Reference cover</h2><div class="reference-actions"><button id="skip" title="Defer this reference; it stays available for matching">Skip reference</button><button id="random" title="Choose another unfinished reference">Random reference</button></div><button id="browse">Browse without reference</button><label class="overline" for="group-name">Group name</label><input id="group-name" maxlength="160" placeholder="Name this group?" autocomplete="off"><p id="name-warning" class="note" role="status"></p><img id="reference" alt="Reference reel cover"><div id="reference-empty" hidden>No reference selected.<br>Pick a cover on the right to begin.</div><a id="reference-url" target="_blank" rel="noreferrer"></a><p id="selection"></p><p class="note" id="matching-hint">Click matching covers on the right. Click again to undo. Every selection saves immediately.</p><button id="done">Mark group done →</button><button id="misc" title="Review the reference and selections without sharing their covers">Mark as miscellaneous</button><footer><label for="history">Open a saved group or draft</label><input id="group-search" type="search" placeholder="Search groups by name or reel?" aria-label="Search completed groups"><select id="history"><option value="">Choose a group…</option></select><p class="note">Completed groups leave the queue. Reopen one to correct its selections.</p><span id="error" role="alert"></span></footer></aside>
 <section class="candidates"><div class="toolbar"><select id="sort" aria-label="Candidate order"><option value="similarity">Closest visual match</option><option value="creator">Same profile first</option><option value="catalog">Catalog order</option></select><button id="scope">Show selected group</button><button id="prev">← Previous</button><span><label for="page">Page</label> <input id="page" type="number" min="1"> <span id="pages"></span> <button id="go">Go</button></span><button id="next">Next →</button></div><div id="grid" aria-label="Reel cover selection grid"></div><p class="note">Arrows: focus ? Space: toggle ? Shift+arrow/click: range ? Ctrl+A: select page ? Ctrl+Shift+A: clear page · hover for reel URL · ↗ opens the reel · images keep their original proportions</p></section></main>
 <dialog id="album-manager" aria-labelledby="albums-heading">
 <div class="toolbar"><h2 id="albums-heading">Albums &amp; superalbums</h2><button id="close-albums">Back to matching</button></div>
-<p class="note">Browse saved albums and drafts. Each album can belong to one superalbum. Changes save immediately.</p>
-<div class="album-tools"><input id="album-search" type="search" placeholder="Search album names…" aria-label="Search album names"><select id="album-filter" aria-label="Filter by superalbum"></select><select id="album-status" aria-label="Filter by album status"><option value="">All statuses</option><option value="done">Completed</option><option value="draft">Drafts</option><option value="active">Active</option></select></div>
-<div class="album-tools"><input id="superalbum-name" maxlength="160" placeholder="Superalbum name" aria-label="Superalbum name"><button id="create-superalbum">Create superalbum</button><button id="rename-superalbum">Rename filtered superalbum</button><button id="delete-superalbum">Remove filtered superalbum</button></div>
-<p id="album-error" role="alert"></p><p id="album-count" class="note"></p><div id="album-list"></div>
+<div class="album-layout">
+<aside class="superalbum-sidebar" aria-label="Superalbums">
+<label for="superalbum-search">Superalbums</label><input id="superalbum-search" type="search" placeholder="Find a superalbum…">
+<nav id="superalbum-list" aria-label="Choose a superalbum"></nav><p id="superalbum-empty" hidden>No matching superalbums.</p>
+<label for="superalbum-name">Superalbum name</label><input id="superalbum-name" maxlength="160" placeholder="Superalbum name">
+<div class="album-tools"><button id="create-superalbum">Create</button><button id="rename-superalbum">Rename selected</button><button id="delete-superalbum">Remove selected</button></div>
+<p class="note">Removing a superalbum keeps its albums. Use an album's dropdown to move it.</p>
+</aside>
+<section class="album-content" aria-labelledby="selected-superalbum"><h3 id="selected-superalbum">All albums</h3>
+<div class="album-tools"><input id="album-search" type="search" placeholder="Search album names…" aria-label="Search album names"><select id="album-filter" aria-label="Filter by superalbum" hidden></select><select id="album-status" aria-label="Filter by album status"><option value="">All statuses</option><option value="done">Completed</option><option value="draft">Drafts</option><option value="active">Active</option></select></div>
+<p id="album-error" role="alert"></p><p id="album-count" class="note" role="status"></p><p id="album-empty" hidden></p><div id="album-list" aria-label="Albums in selected superalbum"></div>
+</section></div>
 </dialog>
 <script type="module">
 const $ = id => document.getElementById(id);
@@ -39,11 +49,30 @@ function renderAlbums() {
  filter.replaceChildren(new Option('All superalbums', ''), new Option('Without a superalbum', '__unassigned__'),
   ...(state.superalbums || []).map(album => new Option(album.name, album.id)));
  if ([...filter.options].some(option => option.value === previous)) filter.value = previous;
+ const allAlbums = state.albums || [];
+ const superQuery = albumKey($('superalbum-search').value);
+ const parents = [{ id: '', name: 'All albums' }, { id: '__unassigned__', name: 'Without a superalbum' },
+  ...(state.superalbums || []).slice().sort((a,b) => a.name.localeCompare(b.name))];
+ const visibleParents = parents.filter(parent => !parent.id || parent.id === '__unassigned__' || albumKey(parent.name).includes(superQuery));
+ $('superalbum-list').replaceChildren(...visibleParents.map(parent => {
+  const members = allAlbums.filter(album => !parent.id || (parent.id === '__unassigned__' ? !album.superalbumId : album.superalbumId === parent.id));
+  const button = document.createElement('button'); button.className = 'superalbum-card'; button.setAttribute('aria-pressed', String(filter.value === parent.id));
+  const cover = members.find(album => album.image);
+  if (cover) { const img = document.createElement('img'); img.src = cover.image; img.alt = ''; img.loading = 'lazy'; button.append(img); }
+  const name = document.createElement('span'); name.textContent = parent.name;
+  const count = document.createElement('small'); count.textContent = `${members.length} album${members.length === 1 ? '' : 's'}`; name.append(count); button.append(name);
+  button.onclick = () => { filter.value = parent.id; $('superalbum-name').value = state.superalbums.find(album => album.id === parent.id)?.name || ''; renderAlbums(); };
+  return button;
+ }));
+ $('superalbum-empty').hidden = !superQuery || visibleParents.some(parent => parent.id && parent.id !== '__unassigned__');
+ $('selected-superalbum').textContent = parents.find(parent => parent.id === filter.value)?.name || 'All albums';
  const query = albumKey($('album-search').value), parent = filter.value, status = $('album-status').value;
  const albums = (state.albums || []).filter(album => albumKey(album.name).includes(query)
   && (!parent || (parent === '__unassigned__' ? !album.superalbumId : album.superalbumId === parent))
   && (!status || album.status === status));
  albums.sort((a,b) => a.name.localeCompare(b.name));
+ $('album-empty').hidden = albums.length > 0;
+ $('album-empty').textContent = query || status ? 'No albums match these filters.' : parent && parent !== '__unassigned__' ? 'This superalbum is empty. Select All albums and use an album’s dropdown to add it here.' : 'No albums here yet.';
  $('album-count').textContent = `${albums.length} of ${state.albums?.length || 0} albums · ${state.superalbums?.length || 0} superalbums`;
  const cards = albums.map(album => {
   const card = document.createElement('article'); card.className = 'album-card';
@@ -65,7 +94,7 @@ function albumControls() {
  const parent = (state.superalbums || []).find(album => album.id === $('album-filter').value);
  for (const id of ['create-superalbum', 'album-filter', 'album-status', 'superalbum-name', 'open-albums']) $(id).disabled = navigationBusy;
  $('rename-superalbum').disabled = $('delete-superalbum').disabled = navigationBusy || !parent;
- for (const element of $('album-list').querySelectorAll('select,button')) element.disabled = navigationBusy;
+ for (const element of $('album-manager').querySelectorAll('#album-list select,#album-list button,#superalbum-list button')) element.disabled = navigationBusy;
 }
 function controls() {
  albumControls();
@@ -224,6 +253,7 @@ $('group-name').oninput = () => {
 $('open-albums').onclick = () => { renderAlbums(); $('album-manager').showModal(); };
 $('close-albums').onclick = () => $('album-manager').close();
 $('album-search').oninput = renderAlbums;
+$('superalbum-search').oninput = renderAlbums;
 $('album-filter').onchange = () => { $('superalbum-name').value = state.superalbums.find(album => album.id === $('album-filter').value)?.name || ''; renderAlbums(); };
 $('album-status').onchange = renderAlbums;
 $('create-superalbum').onclick = () => act({ action: 'create-superalbum', title: $('superalbum-name').value });
