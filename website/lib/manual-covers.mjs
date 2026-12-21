@@ -72,6 +72,7 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
   };
   const save = async value => {
     const mappings = {};
+    for (const group of [...value.groups, ...(value.drafts || []), ...(value.active ? [value.active] : [])]) group.id ||= randomUUID();
     for (const group of [...value.groups, ...(value.drafts || []), ...(value.active ? [value.active] : [])]) {
       const representative = byId.get(group.representative);
       for (const id of group.members) mappings[id] = {
@@ -138,6 +139,12 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
       remaining: records.length - done.size, miscellaneousCount: state.miscellaneous?.length || 0, reviewingMisc: Boolean(state.reviewingMisc), draftsCount: state.drafts?.length || 0, selected: state.active ? state.active.members.filter(id => id !== state.active.representative) : [],
       reference: expose(byId.get(state.active?.representative)) || null, browsing: Boolean(state.browsing), groupName: state.active?.name || '', membersOnly: Boolean(state.active?.membersOnly), order: rankingReference ? displayOrder : 'catalog', page, pages, candidates: candidates.slice(page * 100, (page + 1) * 100).map(expose),
       nameWarnings: [...state.groups, ...(state.drafts || [])].filter(group => similarName(group.name, state.active?.name)).map(group => group.name),
+      superalbums: state.superalbums || [],
+      albums: [...state.groups, ...(state.drafts || []), ...(state.active ? [state.active] : [])].map(group => ({
+        id: group.id || group.representative, representative: group.representative, name: group.name || '',
+        count: group.members.length, image: byId.has(group.representative) ? `/image/${group.representative}` : null,
+        superalbumId: group.superalbum_id || '', status: group === state.active ? 'active' : state.groups.includes(group) ? 'done' : 'draft'
+      })),
       history: [...state.groups.map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length, draft: false })),
         ...(state.drafts || []).map(group => ({ representative: group.representative, name: group.name || '', count: group.members.length, draft: true })),
         ...(state.miscellaneous?.length ? [{ representative: '__miscellaneous__', name: 'Reviewed - miscellaneous', count: state.miscellaneous.length, miscellaneous: true }] : [])] };
@@ -157,11 +164,33 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
         const next = structuredClone(state);
         if (next.active && pageOverride !== null) next.active.page = pageOverride;
         delete next.mappings;
+        const albums = [...next.groups, ...(next.drafts || []), ...(next.active ? [next.active] : [])];
+        for (const group of albums) group.id ||= group.representative;
+        next.superalbums ||= [];
         if (command.name !== undefined && next.active) {
           if (typeof command.name !== 'string' || command.name.length > 160) throw new Error('Group names must be at most 160 characters.');
           next.active.name = command.name.trim();
         }
-        if (command.action === 'browse') {
+        if (['create-superalbum', 'rename-superalbum'].includes(command.action)) {
+          if (typeof command.title !== 'string' || !groupNameKey(command.title) || command.title.length > 160) throw new Error('Superalbum names must contain 1–160 characters.');
+          if (next.superalbums.some(album => album.id !== command.id && groupNameKey(album.name) === groupNameKey(command.title))) throw new Error('A superalbum with this name already exists.');
+          if (command.action === 'create-superalbum') next.superalbums.push({ id: randomUUID(), name: command.title.trim() });
+          else {
+            const album = next.superalbums.find(album => album.id === command.id);
+            if (!album) throw new Error('Superalbum not found.');
+            album.name = command.title.trim();
+          }
+        } else if (command.action === 'delete-superalbum') {
+          if (!next.superalbums.some(album => album.id === command.id)) throw new Error('Superalbum not found.');
+          next.superalbums = next.superalbums.filter(album => album.id !== command.id);
+          for (const group of albums) if (group.superalbum_id === command.id) delete group.superalbum_id;
+        } else if (command.action === 'assign-superalbum') {
+          const album = albums.find(group => group.id === command.id);
+          if (!album) throw new Error('Album not found.');
+          if (command.superalbumId !== '' && !next.superalbums.some(parent => parent.id === command.superalbumId)) throw new Error('Superalbum not found.');
+          if (command.superalbumId) album.superalbum_id = command.superalbumId;
+          else delete album.superalbum_id;
+        } else if (command.action === 'browse') {
           const currentView = view();
           next.browseContext = { reference: next.active?.representative || next.browseContext?.reference, order: currentView.order };
           park(next); next.browsing = true; next.reviewingMisc = false; next.browsePage = currentView.page;

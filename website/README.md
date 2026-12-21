@@ -149,6 +149,10 @@ Browse without reference clears the left panel and shows only unassigned covers,
 
 Reviewed - miscellaneous is separate from matching groups: select unrelated covers and use Mark as miscellaneous to review the reference plus the selections, keeping each reel mapped to its own original cover. Reviewed covers leave the unassigned queue and appear in the miscellaneous entry in the saved-group picker. Restore returns a cover to the queue; Use as ref removes it from miscellaneous and starts a matching group. Decisions save immediately and resume after restarting.
 
+Use **Albums & superalbums** in the header to browse named album cards (the existing matching groups), search album names, and filter by superalbum or completion status. Open a card to review its reels. Create a superalbum, then use each card's dropdown to assign or move that album; choose **Without a superalbum** to remove the assignment. To rename or remove a superalbum, select it in the filter first. Removing a superalbum preserves its albums and their reels.
+
+This adds one level: **superalbum → album → reels**. The hierarchy saves immediately in `data/database/manual-cover-groups.json`: `superalbums` contains `{ id, name }` records, and each assigned group has a `superalbum_id`. Albums receive stable `id` values so changing a reference cover or reopening a group preserves its parent. Completed albums, drafts and the active album all support assignments. Existing files load without a migration command; the new fields are written on the next saved change. Superalbum organization is currently used by this local helper.
+
 The resumable session and explicit reel-to-cover mappings live in `data/database/manual-cover-groups.json`. Each mapping includes the reel URL, representative reel URL and local cover path. One catalog entry is shown per distinct reel shortcode; repeated captures of the same reel across collector folders do not create extra entries. This version records manual decisions separately; public website build/sync do not consume them yet. Original image files are preserved. The helper binds to the loopback interface and is not part of the deployed website.
 
 ## Logs

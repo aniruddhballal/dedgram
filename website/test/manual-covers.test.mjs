@@ -309,3 +309,45 @@ test('manual matching saves immediately, resumes pages and selections, excludes 
     assert.equal(JSON.parse(await readFile(file)).mappings.reel1, undefined);
   } finally { await rm(root, { recursive: true, force: true }); }
 });
+
+test('superalbums persist across reopening, reference changes and restarts; removal keeps albums', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'manual-superalbums-'));
+  try {
+    const records = ['a', 'b', 'c'].map(id => ({ id, username: 'one', relativeFile: `${id}.jpg` }));
+    const file = join(root, 'groups.json');
+    let store = await manualCoverStore(records, file), state = store.view();
+    const action = async command => state = await store.mutate({ revision: state.revision, ...command });
+    await action({ action: 'rename', name: 'Cats' });
+    await action({ action: 'toggle', id: 'b' });
+    await action({ action: 'done' });
+    const albumId = state.albums[0].id;
+    await action({ action: 'create-superalbum', title: 'Animals' });
+    const parent = state.superalbums[0].id;
+    await assert.rejects(action({ action: 'create-superalbum', title: '  ANIMALS  ' }), /already exists/);
+    await assert.rejects(action({ action: 'create-superalbum', title: ' ' }), /1–160/);
+    await assert.rejects(action({ action: 'assign-superalbum', id: albumId, superalbumId: 'missing' }), /not found/);
+    await action({ action: 'assign-superalbum', id: albumId, superalbumId: parent });
+    await action({ action: 'reopen', id: 'a' });
+    await action({ action: 'set-reference', id: 'b' });
+    assert.equal(state.albums[0].id, albumId);
+    assert.equal(state.albums[0].superalbumId, parent);
+    await action({ action: 'done' });
+    store = await manualCoverStore(records, file); state = store.view();
+    assert.equal(state.albums[0].superalbumId, parent);
+    await action({ action: 'rename-superalbum', id: parent, title: 'Pets' });
+    assert.equal(state.superalbums[0].name, 'Pets');
+    await action({ action: 'assign-superalbum', id: albumId, superalbumId: '' });
+    assert.equal(state.albums[0].superalbumId, '');
+    await action({ action: 'assign-superalbum', id: albumId, superalbumId: parent });
+    await action({ action: 'delete-superalbum', id: parent });
+    assert.equal(state.albums.length, 1);
+    assert.equal(state.albums[0].superalbumId, '');
+    const saved = JSON.parse(await readFile(file));
+    assert.equal(saved.groups[0].name, 'Cats');
+    assert.equal(saved.groups[0].members.length, 2);
+    assert.equal(saved.mappings.a.representative, 'b');
+    assert.deepEqual(saved.superalbums, []);
+    store = await manualCoverStore(records, file);
+    assert.equal(store.view().albums[0].superalbumId, '');
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
