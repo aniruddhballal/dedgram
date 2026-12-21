@@ -334,10 +334,12 @@ const date = (value, precision) => {
   return Number.isNaN(parsed.valueOf()) ? value : new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone }).format(parsed);
 };
 const field = (label, value) => `<div class="fact"><dt>${esc(label)}</dt><dd>${esc(value ?? 'Unavailable')}</dd></div>`;
-const coverAnalysis = await readJson('cover-analysis.json').catch(error => { throw new Error('Run npm run deduplicate-cover before building the website.', { cause: error }); });
-if (coverAnalysis.input_signature && coverAnalysis.input_signature !== await coverSignature(source, buildContext.previous.memo || {})) throw new Error('Cover analysis is stale. Run npm run sync or npm run deduplicate-cover before building.');
-const mediaAliases = coverAnalysis.aliases;
-const localImage = async (file) => { file = mediaAliases[file] || file; try { await access(join(source, 'media', file)); return file; } catch { return null; } };
+const coverCollections = await readJson('cover-collections.json').catch(error => { throw new Error('Run npm run publish-covers before building the website.', { cause: error }); });
+if (coverCollections.input_signature && coverCollections.input_signature !== await coverSignature(source, buildContext.previous.memo || {})) throw new Error('Cover analysis is stale. Run npm run sync or npm run publish-covers before building.');
+if (coverCollections.mode !== 'manual_collections') throw new Error('Run npm run sync to replace legacy cover publication with manual collections.');
+const mediaAliases = coverCollections.aliases;
+const publishedCoverFiles = new Set(coverCollections.groups.map(group => group.file));
+const localImage = async (file) => { if (!file.startsWith('avatar-') && !Object.hasOwn(mediaAliases, file) && !publishedCoverFiles.has(file)) return null; file = mediaAliases[file] || file; if (!file.startsWith('avatar-') && !publishedCoverFiles.has(file)) return null; try { await access(join(source, 'media', file)); return file; } catch { return null; } };
 
 const index = await readJson('index.json');
 if (!Array.isArray(index.profile_keys)) throw new Error('The profile catalog must contain a profile_keys array.');
@@ -644,16 +646,16 @@ const profilePhotoTiles = profilePhotoFiles.map(file => {
   return `<li>${savedProfileNames.has(username) ? `<a href="../profiles/${encodeURIComponent(username)}/">${photo}</a>` : photo}</li>`;
 }).join('');
 const profilePhotoSection = `<section class="overview-panel"><h2>Profile photos</h2><p class="panel-foot">${fmt(profilePhotoFiles.length)} saved profile photos.</p>${profilePhotoTiles ? `<ul class="profile-photo-grid">${profilePhotoTiles}</ul>` : '<p class="muted">No saved profile photos.</p>'}</section>`;
-const reusedCovers = coverAnalysis.reusedCovers;
-const reusedCoverTiles = (await Promise.all(reusedCovers.groups.map(async ({ file, reels, profiles, usernames }, tileIndex) => {
-  if (!Array.isArray(usernames)) throw new Error('Cover profile links require refreshed analysis. Run npm run deduplicate-cover, then npm run build.');
+const coverGroups = coverCollections;
+const reusedCoverTiles = (await Promise.all(coverGroups.groups.map(async ({ file, name, reels, profiles, usernames }, tileIndex) => {
+  if (!Array.isArray(usernames)) throw new Error('Cover profile links require refreshed analysis. Run npm run publish-covers, then npm run build.');
   const owners = await Promise.all(usernames.filter(username => savedProfileNames.has(username)).map(async username => {
     const avatar = await localImage(`avatar-${username}.jpg`);
     return `<a class="cover-owner" href="../profiles/${encodeURIComponent(username)}/">${avatar ? `<img src="../media/${esc(avatar)}" alt="" loading="lazy" decoding="async">` : '<span class="cover-owner-fallback" aria-hidden="true">@</span>'}<span>@${esc(username)}</span></a>`;
   }));
-  return `<li class="reused-cover-tile"><button class="cover-owner-trigger" type="button" aria-expanded="false" aria-controls="cover-owners-${tileIndex}" aria-label="Show ${fmt(profiles)} profiles using this cover"><img src="../media/${esc(mediaAliases[file] || file)}" alt="" loading="lazy" decoding="async"><span class="reused-cover-count">${fmt(reels)} (${fmt(profiles)})</span></button><div class="cover-owners" id="cover-owners-${tileIndex}" hidden><div class="cover-owner-list">${owners.join('')}</div></div></li>`;
+  return `<li class="reused-cover-tile" title="${esc(name || 'Untitled collection')}"><button class="cover-owner-trigger" type="button" aria-expanded="false" aria-controls="cover-owners-${tileIndex}" aria-label="Show ${fmt(profiles)} profiles using this cover"><img src="../media/${esc(mediaAliases[file] || file)}" alt="" loading="lazy" decoding="async"><span class="reused-cover-count">${fmt(reels)} (${fmt(profiles)})</span></button><div class="cover-owners" id="cover-owners-${tileIndex}" hidden><div class="cover-owner-list">${owners.join('')}</div></div></li>`;
 }))).join('');
-const reusedCoverSection = `<section class="overview-panel"><h2>Reused reel covers</h2><p class="panel-foot">Based on ${fmt(reusedCovers.scanned)} saved covers. Each tile shows the number of reels using the byte-identical cover, with the number of distinct profiles in parentheses.</p>${reusedCoverTiles ? `<ul class="reused-cover-grid">${reusedCoverTiles}</ul>` : '<p class="muted">No reused covers found in the saved images.</p>'}</section>`;
+const reusedCoverSection = `<section class="overview-panel"><h2>Reel cover collections</h2><p class="panel-foot">${fmt(coverGroups.groups.length)} completed manual collections covering ${fmt(coverGroups.scanned)} reels. Each collection shares one reference image. Miscellaneous and unreviewed covers are not published. Counts show reels and distinct profiles.</p>${reusedCoverTiles ? `<ul class="reused-cover-grid">${reusedCoverTiles}</ul>` : '<p class="muted">No reused covers found in the saved images.</p>'}</section>`;
 const countryChanges = profileTableData.flatMap(({ username, profile }) =>
   (profile.country_changes || []).map(change => ({ username, ...change })))
   .sort((a, b) => (b.observed_at || '').localeCompare(a.observed_at || '') || a.username.localeCompare(b.username));
@@ -991,7 +993,7 @@ for (const page of profilePages) {
   }
 }
 for (const file of ['site.css', 'site.js', 'favicon.svg', 'share-card.png']) await copy(`assets/${file}`, join(root, 'src', file));
-const mediaFiles = await readdir(join(source, 'media'));
+const mediaFiles = (await readdir(join(source, 'media'))).filter(file => file.startsWith('avatar-') || publishedCoverFiles.has(file));
 for (let start = 0; start < mediaFiles.length; start += 12) {
   await Promise.all(mediaFiles.slice(start, start + 12).map(file => copy(`media/${file}`, join(source, 'media', file))));
 }

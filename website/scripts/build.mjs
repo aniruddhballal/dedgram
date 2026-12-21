@@ -1,3 +1,4 @@
+import { verifyCollectionPublication } from '../lib/collection-publication.mjs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildContext, buildInputs } from '../lib/build-context.mjs';
@@ -5,6 +6,7 @@ import { digest, json, save, tree } from '../lib/incremental.mjs';
 import { prepareText } from './prepare-text.mjs';
 
 const site = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+await verifyCollectionPublication(site);
 const output = resolve(process.env.DEDGRAM_OUTPUT || join(site, 'dist'));
 const cacheFile = resolve(process.env.DEDGRAM_BUILD_CACHE || join(site, '.cache', 'build.json'));
 const previous = await json(cacheFile);

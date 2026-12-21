@@ -2,6 +2,7 @@ import { mkdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { buildInputs } from './build-context.mjs';
 import { copyChanged, digest, json, save, tree } from './incremental.mjs';
+import { verifyCollectionPublication } from './collection-publication.mjs';
 
 export function deploymentFlags(argv = [], env = {}) {
   const enabled = value => ['1', 'true'].includes(String(value).toLowerCase());
@@ -13,6 +14,7 @@ export function deploymentFlags(argv = [], env = {}) {
 }
 
 export async function packageDeployment(site, { projectRoot = site } = {}) {
+  if ((await json(join(site, 'snapshot/manual-cover-publication.json'))).mode === 'manual_collections') await verifyCollectionPublication(site);
   const cache = await json(join(site, '.cache', 'build.json'));
   if (!cache.key) throw new Error('Run npm run build and review with npm run serve before deploying.');
   const packagingCache = await json(join(site, '.cache', 'deploy.json'));

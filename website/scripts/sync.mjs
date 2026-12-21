@@ -1,3 +1,4 @@
+import { collectionPlan, publishCollections } from '../lib/collection-publication.mjs';
 import { digest, json, save, tree, putMedia } from '../lib/incremental.mjs';
 import { readOriginalProfilePicture, downloadProfilePicture, writeOriginalProfilePicture } from '../../collector/src/profile-picture.mjs';
 import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
@@ -30,6 +31,7 @@ async function savedHistory(directory) {
 
 const site = resolve(process.env.DEDGRAM_SITE || resolve(dirname(fileURLToPath(import.meta.url)), '..'));
 const repo = resolve(site, '..');
+const manualCoverPlan = await collectionPlan(repo);
 const snapshot = join(site, 'snapshot');
 const offline = process.argv.includes('--offline');
 const force = process.argv.includes('--full');
@@ -390,8 +392,6 @@ for (const [profileIndex, username] of publishedProfiles.entries()) {
   const coverRecords = await optionalJson(join(source, 'covers.json'), []);
   for (const { shortcode, url, cover_file } of coverRecords) {
     if (!/^[\w-]+$/.test(shortcode || '') || cover_file !== `${shortcode}.jpg`) continue;
-    try { await putMedia(mediaDir, cover_file, await readFile(join(source, 'covers', cover_file)), mediaAliases); }
-    catch (error) { if (error.code === 'ENOENT') continue; throw error; }
     gridCovers.set(shortcode, { username, shortcode, url });
   }
   const previousProfile = await optionalJson(join(snapshot, username, 'profile.json'), null);
@@ -475,9 +475,7 @@ for (const [profileIndex, username] of publishedProfiles.entries()) {
   images.push({ file: `avatar-${username}.jpg`, url: profile.profile_picture_url, avatarUsername: username });
   const originalPhoto = await readOriginalProfilePicture(join(source, 'profile.jpg'));
   if (originalPhoto) await putMedia(mediaDir, `avatar-${username}.jpg`, originalPhoto.bytes, mediaAliases);
-  images.push(...items.filter((item) => item.kind === 'reel' && /^[\w-]+$/.test(item.shortcode))
-    .map((item) => ({ file: `${item.shortcode}.jpg`, url: item.thumbnail_url })));
-  nextProfiles[username] = { input, images: [...coverRecords.map(record => record.cover_file).filter(file => /^[\w-]+\.jpg$/.test(file || '')), ...(profile.profile_picture_url ? [`avatar-${username}.jpg`] : []), ...items.filter(item => item.thumbnail_url && /^[\w-]+$/.test(item.shortcode)).map(item => `${item.shortcode}.jpg`)], output: digest(JSON.stringify(await tree(join(snapshot, username), memo))) };
+  nextProfiles[username] = { input, images: profile.profile_picture_url ? [`avatar-${username}.jpg`] : [], output: digest(JSON.stringify(await tree(join(snapshot, username), memo))) };
 }
 for (const previousUsername of Object.keys(usernameAliases)) {
   await rm(join(snapshot, previousUsername), { recursive: true, force: true });
@@ -492,7 +490,7 @@ let saved = 0;
 let failed = 0;
 for (let i = 0; !offline && i < images.length; i += 6) {
   await Promise.all(images.slice(i, i + 6).map(async ({ file, url, avatarUsername }) => {
-    if (gridCovers.has(file.slice(0, -4))) return;
+    if (!avatarUsername) return;
     if (!refreshMedia) {
       try { await readFile(join(mediaDir, mediaAliases[file] || file)); return; }
       catch (error) { if (error.code !== 'ENOENT') throw error; }
@@ -507,10 +505,7 @@ for (let i = 0; !offline && i < images.length; i += 6) {
         saved++;
         return;
       }
-      const response = await fetch(url, { signal: AbortSignal.timeout(15000) });
-      if (!response.ok || !response.headers.get('content-type')?.startsWith('image/')) throw new Error(`HTTP ${response.status}`);
-      await putMedia(mediaDir, file, Buffer.from(await response.arrayBuffer()), mediaAliases);
-      saved++;
+
     } catch (error) {
       failed++;
       console.warn(`Could not refresh ${file}: ${error.message}`);
@@ -519,11 +514,9 @@ for (let i = 0; !offline && i < images.length; i += 6) {
 }
 console.log(`Snapshot updated: ${catalog.profile_keys.length} profiles, ${publishedProfiles.length} published records (${excludedProfiles.length} excluded after initial collection), ${saved} images saved, ${failed} unavailable.`);
 
-await save(join(snapshot, 'media-aliases.json'), mediaAliases);
+await publishCollections(site, repo, manualCoverPlan);
 await save(cacheFile, { implementation, profiles: nextProfiles, memo });
-console.log(`${updated} changed profiles; ${publishedProfiles.length - updated} unchanged. Preparing cover analysis.`);
-const { deduplicateCovers } = await import('./deduplicate-cover.mjs');
-await deduplicateCovers(snapshot);
+console.log(`${updated} changed profiles; ${publishedProfiles.length - updated} unchanged. Manual collections published.`);
 const { prepareText } = await import('./prepare-text.mjs');
 await prepareText(site);
 console.log('Next: npm run build, then npm run serve.');

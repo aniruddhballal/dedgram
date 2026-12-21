@@ -111,7 +111,6 @@ Then run from `website/`:
 
 ```sh
 npm run sync
-npm run deduplicate-cover
 npm run build
 npm test
 npm run serve

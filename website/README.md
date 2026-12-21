@@ -17,16 +17,16 @@ npm run serve
 
 | Command | What it does |
 | --- | --- |
-| `npm run sync` | Incrementally refreshes `snapshot/` from the shared catalog/index and collector files, retaining historical observations and copying/downloading images. |
-| `npm run deduplicate-cover` | Deduplicates identical reel JPEGs, caches fingerprints, and prepares saved cover-reuse analysis. |
+| `npm run sync` | Incrementally refreshes `snapshot/` from the shared catalog/index and collector files, retaining historical observations and publishing completed manual cover references. |
+| `npm run publish-covers` | Publishes one reference per completed manual collection and removes obsolete website covers. Sync already runs this publication step. |
 | `npm run build` | Incrementally builds `dist/` from the prepared snapshot. |
 | `npm run deploy` | Publishes the validated local build without rebuilding on Vercel. |
 | `npm run deploy:check` | Validates and packages deployment output without uploading. |
-| `npm test` | Tests coverage totals, dates, reel filters, and cover deduplication. |
+| `npm test` | Tests coverage totals, dates, reel filters, and manual cover publication. |
 | `npm run serve` | Serves the existing `dist/` through the Python preview server. |
 | `npm run dev` | Builds the existing prepared snapshot and starts the alternate Node preview server. It does not sync or prepare cover analysis. |
 
-Sync detects changed collector records, history and covers, preserves image aliases, and automatically prepares cover and text analysis. Its progress states the reason a profile needs processing (missing baseline, changed sync code, source/snapshot changes, missing image, or explicit refresh). It does **not** build. Unchanged profiles and images are skipped. Build reuses unchanged profile pages, cached analysis and existing media copies; an unchanged build preserves `dist/`. Serve only previews the existing output.
+Sync detects changed collector records and history, publishes completed manual cover collections, cleans obsolete cover copies, and prepares text analysis. Its progress states the reason a profile needs processing (missing baseline, changed sync code, source/snapshot changes, missing image, or explicit refresh). It does **not** build. Unchanged profiles and images are skipped. Build reuses unchanged profile pages, cached analysis and existing media copies; an unchanged build preserves `dist/`. Serve only previews the existing output.
 
 The regular preview command requires Python 3. It tries localhost ports 3000–3100 and prints the selected URL. Check the overview, profile records, covers, tables, downloads, and mobile layout, then stop it with Ctrl+C. Review and commit the intended snapshot changes. Publish the reviewed local output with `npm run deploy`; pushing alone no longer publishes by default.
 
@@ -37,7 +37,7 @@ npm run sync -- --offline
 npm run build
 ```
 
-Offline sync copies verified original avatar bytes and saved covers, preserving existing snapshot images. A legacy collector screenshot without matching original-image provenance is never copied over a website avatar. It prepares analysis automatically. No separate deduplication command is required.
+Offline sync publishes completed manual reference covers from collector storage and cleans obsolete website covers. It also copies verified original avatar bytes. A legacy collector screenshot without matching original-image provenance is never copied over a website avatar. It prepares analysis automatically. No separate deduplication command is required.
 
 ## Inputs and files
 
@@ -51,8 +51,9 @@ Website sync uses `data/database/profiles/index.json` to choose the published us
 | `snapshot/media/` | Local avatars, reel thumbnails, and grid covers. |
 | `snapshot/reel-covers.json` | Reel-grid cover references used in reuse analysis. |
 | `snapshot/media-aliases.json` | Logical reel image names mapped to retained physical files. |
-| `snapshot/cover-fingerprints.json` | Cached image fingerprints. |
-| `snapshot/cover-analysis.json` | Prepared aliases and visual reuse groups consumed by build. |
+| `.cache/cover-similarity.json` | Local-only matching-helper fingerprints; not website publication data. |
+| `snapshot/manual-cover-publication.json` | Completed collection membership and validated reference image digests. |
+| `snapshot/cover-collections.json` | Completed manual collections and shared reference mappings consumed by build. |
 | `src/` | Site styles, scripts, icons, and other source assets. |
 | `lib/`, `test/` | Shared metric/date/text/image logic and its tests. |
 | `dist/` | Generated deployment output. |
@@ -91,13 +92,14 @@ Profile photos must use original square image bytes, never screenshots of Instag
 
 `npm run restore-profile-photos` repairs existing avatars from the most recent known square CDN-sized Git snapshot, then tries saved original URLs and previous-deployment originals for missing candidates. It updates the collector cache/provenance and website avatar together, preserves already-verified originals, and reports unresolved photos in ignored `.cache/avatar-restoration.json`. This maintenance command changes images; ordinary sync does not need to run it. Unavailable accounts with expired image URLs may have only a cropped screenshot left and remain explicitly unresolved.
 
-## Cover preparation
+## Manual cover publication
 
-Collector batch already saves grid covers. Website sync copies those images; deduplication works only on the snapshot and leaves collector files untouched.
+`data/database/manual-cover-groups.json` is the source of truth. Only completed entries in `groups` contribute reel-cover images to the website. Miscellaneous, unreviewed, active and draft covers stay exclusively in collector storage. Every collector original is retained.
 
-Byte-identical **reel** JPEG copies can share one retained physical image. Profile photos are kept as separate files. Visually similar covers with different bytes remain separate and are never grouped together. Each reused-cover tile shows reel count and distinct profile count; expanding it links to the saved profiles using that cover.
+`npm run sync` copies one original reference per completed collection to `snapshot/media/collection-<reference>.jpg`, writes the member-to-reference mappings in `media-aliases.json`, and writes `manual-cover-publication.json` and `cover-collections.json`. All member reels use the same reference wherever the site displays a cover. Singleton completed collections also publish one image. Separate collections retain separate references even if their bytes match. The website no longer downloads individual reel thumbnails or copies individual collector covers. Obsolete website covers, legacy cover analysis and legacy fingerprint metadata are removed after validating every reference source.
 
-Cover reuse is grouped by exact file-content digests, with no visual similarity threshold. Builds read the prepared analysis. Sync keeps aliases for unchanged images. Replacing a shared representative preserves the old bytes for other reels before writing the replacement. Deduplication skips unchanged inputs and reuses cached digests. Changes to the grouping implementation invalidate old analysis, including legacy visual matches. Commit media additions/deletions together with `media-aliases.json`, `cover-fingerprints.json`, and `cover-analysis.json` so saved references stay consistent.
+`npm run build` verifies the completed decisions against the published manifest and refuses stale references or mappings. It copies only the allowed references into `dist/` and removes obsolete output. If completed groups change, run sync before building. Edits limited to miscellaneous or in-progress work do not invalidate publication. `npm run publish-covers` can republish decisions without reprocessing profile records. The old `deduplicate-cover` command and automatic grouping implementation have been removed. Sorting suggestions in the localhost matching helper remain independent of website publication.
+
 
 ## Incremental updates
 
@@ -111,7 +113,7 @@ npm run serve
 npm run deploy
 ```
 
-`npm run deduplicate-cover` remains available for manual media changes. `npm run sync -- --full` reprocesses all profiles; `--refresh-media` also requests remote image refreshes. `npm run build -- --full` renders every profile again. Shared overview/catalog pages are refreshed when build inputs change; profile pages are reused unless their data, image references, resolution, index position, template or displayed build date changes. Text-match comparison graphs retain unchanged pairs and compare added/edited texts; cached cover decisions retain prior matching and nonmatching representatives, comparing only new or previously untested candidates while preserving grouping order.
+`npm run publish-covers` republishes completed manual decisions without reprocessing profiles. `npm run sync -- --full` reprocesses all profiles; `--refresh-media` also requests remote image refreshes. `npm run build -- --full` renders every profile again. Shared overview/catalog pages are refreshed when build inputs change; profile pages are reused unless their data, image references, resolution, index position, template or displayed build date changes. Text-match comparison graphs retain unchanged pairs and compare added/edited texts; completed manual collections determine published reference images and their reel mappings.
 
 ## Deployment
 

@@ -7,7 +7,7 @@
     "serve": "node ../scripts/run-logged.mjs serve scripts/serve.mjs",
     "covers": "node ../scripts/run-logged.mjs covers scripts/covers.mjs",
     "sync": "node ../scripts/run-logged.mjs sync scripts/sync.mjs",
-    "deduplicate-cover": "node ../scripts/run-logged.mjs deduplicate-cover scripts/deduplicate-cover.mjs",
+    "publish-covers": "node ../scripts/run-logged.mjs publish-covers scripts/publish-covers.mjs",
     "build": "node ../scripts/run-logged.mjs build scripts/build.mjs",
     "test": "node ../scripts/run-logged.mjs test --test",
     "deploy": "node ../scripts/run-logged.mjs deploy scripts/deploy.mjs",

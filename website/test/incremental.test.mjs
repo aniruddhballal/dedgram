@@ -10,7 +10,6 @@ import { digest, json, save, tree, putMedia } from '../lib/incremental.mjs';
 import { buildInputs } from '../lib/build-context.mjs';
 import { deploymentFlags, packageDeployment } from '../lib/deployment.mjs';
 import { rankTextMatches } from '../lib/text-matches.mjs';
-import { findReusedCovers } from '../lib/reused-covers.mjs';
 import { linkedVercelProject } from '../lib/vercel-link.mjs';
 import { writeOriginalProfilePicture } from '../../collector/src/profile-picture.mjs';
 
@@ -68,32 +67,6 @@ test('replacing a shared representative preserves other reels, and equal bytes d
   assert.deepEqual(await json(join(root, 'media-aliases.json')), aliases);
 }));
 
-test('cover reuse groups only identical bytes and ignores legacy visual matches', () => temporary(async media => {
-  const exact = image(80);
-  await writeFile(join(media, 'a.jpg'), exact);
-  await writeFile(join(media, 'b.jpg'), exact);
-  await writeFile(join(media, 'c.jpg'), image(82));
-  await writeFile(join(media, 'd.jpg'), Buffer.concat([exact, Buffer.from('metadata variation')]));
-  const reels = ['a', 'b', 'c', 'd', 'e'].map(shortcode => ({ shortcode, username: shortcode }));
-  const result = await findReusedCovers(media, reels, {
-    aliases: { 'e.jpg': 'a.jpg' },
-    decisions: { records: { [digest(image(82))]: { matched: digest(exact), checked: 1 } } }
-  });
-  assert.equal(result.scanned, 5);
-  assert.deepEqual(result.groups, [{ file: 'a.jpg', reels: 3, profiles: 3, usernames: ['a', 'b', 'e'] }]);
-}));
-
-test('cover grouping agrees with a fresh analysis after insertion and replacement', () => temporary(async media => {
-  const reels = ['b', 'd', 'f'].map(shortcode => ({ shortcode, username: shortcode }));
-  for (const [file, value] of [['b', 80], ['d', 82], ['f', 200]]) await writeFile(join(media, `${file}.jpg`), image(value));
-  const decisions = {}, fingerprints = {};
-  await findReusedCovers(media, reels, { decisions, fingerprints });
-  await writeFile(join(media, 'a.jpg'), image(84));
-  await writeFile(join(media, 'd.jpg'), image(210));
-  reels.push({ shortcode: 'a', username: 'a' });
-  assert.deepEqual(await findReusedCovers(media, reels, { decisions, fingerprints }), await findReusedCovers(media, reels));
-}));
-
 test('prebuilt packaging preserves exact output, removes obsolete files and rejects stale builds', () => temporary(async root => {
   await save(join(root, 'snapshot', 'index.json'), { profile_keys: [] });
   await save(join(root, 'dist', 'index.html'), 'reviewed');
@@ -117,6 +90,7 @@ test('prebuilt packaging preserves exact output, removes obsolete files and reje
 test('sync skips unchanged profiles, processes a single update, and detects new collector history', () => temporary(async root => {
   const site = join(root, 'website');
   const script = fileURLToPath(new URL('../scripts/sync.mjs', import.meta.url));
+  await save(join(root, 'data/database/manual-cover-groups.json'), { schema_version: 1, groups: [], mappings: {} });
   const sourceCode = await readFile(script, 'utf8');
   const names = ['excludedProfiles', 'retainedMetricProfiles'].flatMap(name => JSON.parse(sourceCode.match(new RegExp(`const ${name} = (\\[[\\s\\S]*?\\]);`))[1].replaceAll("'", '"')));
   for (const name of names) await save(join(root, 'data/database/profiles', `profile-${name}.json`), { username: name });
@@ -134,8 +108,20 @@ test('sync skips unchanged profiles, processes a single update, and detects new 
   const originalAvatar = image(70);
   await writeFile(join(site, 'snapshot/media/avatar-alpha.jpg'), originalAvatar);
   await writeFile(join(root, 'collector/data/alpha/profile.jpg'), image(190));
+  const covers = join(root, 'collector/data/alpha/covers');
+  await mkdir(covers, { recursive: true });
+  for (const id of ['A', 'B', 'C', 'D']) await writeFile(join(covers, `${id}.jpg`), image(50));
+  await save(join(root, 'collector/data/alpha/covers.json'), ['A', 'B', 'C', 'D'].map(shortcode => ({ shortcode, cover_file: `${shortcode}.jpg`, url: `https://www.instagram.com/reel/${shortcode}/` })));
+  const manual = { schema_version: 1, groups: [{ representative: 'A', members: ['A', 'B'] }],
+    miscellaneous: [{ id: 'C' }], active: { representative: 'D', members: ['D'] },
+    mappings: { A: { cover_file: 'collector/data/alpha/covers/A.jpg' } } };
+  await save(join(root, 'data/database/manual-cover-groups.json'), manual);
+  await writeFile(join(site, 'snapshot/media/C.jpg'), image(50));
   const sync = () => execFileSync(process.execPath, [script, '--offline'], { env: { ...process.env, DEDGRAM_SITE: site }, encoding: 'utf8' });
   assert.match(sync(), /2 changed profiles; 0 unchanged/);
+  assert.ok((await readFile(join(site, 'snapshot/media/collection-A.jpg'))).equals(image(50)));
+  assert.deepEqual((await json(join(site, 'snapshot/media-aliases.json'))), { 'A.jpg': 'collection-A.jpg', 'B.jpg': 'collection-A.jpg' });
+  await assert.rejects(readFile(join(site, 'snapshot/media/C.jpg')), { code: 'ENOENT' });
   assert.ok((await readFile(join(site, 'snapshot/media/avatar-alpha.jpg'))).equals(originalAvatar), 'An unverified collector capture must not replace the existing original');
   const beta = join(site, 'snapshot/beta/profile.json');
   const before = (await stat(beta)).mtimeMs;
