@@ -54,7 +54,7 @@ const server = http.createServer(async (req, res) => {
       if (req.headers.origin && req.headers.origin !== `http://${req.headers.host}`) return reply(403, { error: 'Local session only.' });
       if (!req.headers['content-type']?.startsWith('application/json')) return reply(415, { error: 'JSON required.' });
       let body = '';
-      for await (const chunk of req) { body += chunk; if (body.length > 4096) return reply(413, { error: 'Request too large.' }); }
+      for await (const chunk of req) { body += chunk; if (body.length > 1024 * 1024) return reply(413, { error: 'Request too large.' }); }
       reply(200, await store.mutate(JSON.parse(body)));
     } else if (req.method === 'GET' && url.pathname.startsWith('/image/')) {
       const file = images.get(url.pathname.slice(7));

@@ -184,6 +184,22 @@ export async function manualCoverStore(records, file, { similarity } = {}) {
           if (!next.superalbums.some(album => album.id === command.id)) throw new Error('Superalbum not found.');
           next.superalbums = next.superalbums.filter(album => album.id !== command.id);
           for (const group of albums) if (group.superalbum_id === command.id) delete group.superalbum_id;
+        } else if (command.action === 'assign-superalbums') {
+          if (!Array.isArray(command.ids) || !command.ids.length || command.ids.some(id => typeof id !== 'string')) throw new Error('Select at least one album.');
+          const selectedIds = new Set(command.ids);
+          const selectedAlbums = albums.filter(album => selectedIds.has(album.id));
+          if (selectedAlbums.length !== selectedIds.size) throw new Error('An album was not found. Reload and select again.');
+          let parentId = command.superalbumId;
+          if (command.newTitle !== undefined) {
+            if (typeof command.newTitle !== 'string' || !groupNameKey(command.newTitle) || command.newTitle.length > 160) throw new Error('Superalbum names must contain 1–160 characters.');
+            if (next.superalbums.some(parent => groupNameKey(parent.name) === groupNameKey(command.newTitle))) throw new Error('A superalbum with this name already exists.');
+            parentId = randomUUID();
+            next.superalbums.push({ id: parentId, name: command.newTitle.trim() });
+          } else if (parentId !== '' && !next.superalbums.some(parent => parent.id === parentId)) throw new Error('Choose a destination superalbum.');
+          for (const album of selectedAlbums) {
+            if (parentId) album.superalbum_id = parentId;
+            else delete album.superalbum_id;
+          }
         } else if (command.action === 'assign-superalbum') {
           const album = albums.find(group => group.id === command.id);
           if (!album) throw new Error('Album not found.');

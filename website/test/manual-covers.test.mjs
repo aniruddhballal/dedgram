@@ -351,3 +351,36 @@ test('superalbums persist across reopening, reference changes and restarts; remo
     assert.equal(store.view().albums[0].superalbumId, '');
   } finally { await rm(root, { recursive: true, force: true }); }
 });
+
+test('bulk assignment creates a parent and moves selected albums atomically', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'manual-bulk-albums-'));
+  try {
+    const file = join(root, 'groups.json');
+    const records = ['a', 'b', 'c'].map(id => ({ id, username: 'one', relativeFile: `${id}.jpg` }));
+    let store = await manualCoverStore(records, file), state = store.view();
+    const action = async command => state = await store.mutate({ revision: state.revision, ...command });
+    await action({ action: 'rename', name: 'Ronaldo goal' });
+    await action({ action: 'done' });
+    await action({ action: 'pick-reference', id: 'b' });
+    await action({ action: 'rename', name: 'Ronaldo interview' });
+    await action({ action: 'done' });
+    await action({ action: 'pick-reference', id: 'c' });
+    const ids = state.albums.filter(album => album.name.includes('Ronaldo')).map(album => album.id);
+    const before = await readFile(file, 'utf8');
+    await assert.rejects(action({ action: 'assign-superalbums', ids: [...ids, 'missing'], newTitle: 'Football' }), /not found/);
+    assert.equal(await readFile(file, 'utf8'), before);
+    await action({ action: 'assign-superalbums', ids, newTitle: 'Football' });
+    const parent = state.superalbums[0].id;
+    assert.ok(state.albums.filter(album => ids.includes(album.id)).every(album => album.superalbumId === parent));
+    assert.equal(state.albums.find(album => album.representative === 'c').superalbumId, '');
+    store = await manualCoverStore(records, file); state = store.view();
+    assert.ok(state.albums.filter(album => ids.includes(album.id)).every(album => album.superalbumId === parent));
+    await assert.rejects(action({ action: 'assign-superalbums', ids, superalbumId: 'missing' }), /destination/);
+    await assert.rejects(action({ action: 'assign-superalbums', ids: [], superalbumId: parent }), /at least one/);
+    await assert.rejects(action({ action: 'assign-superalbums', ids, newTitle: 'FOOTBALL' }), /already exists/);
+    await action({ action: 'assign-superalbums', ids, superalbumId: '' });
+    assert.ok(state.albums.every(album => !album.superalbumId));
+    await action({ action: 'assign-superalbums', ids, superalbumId: parent });
+    assert.ok(state.albums.filter(album => ids.includes(album.id)).every(album => album.superalbumId === parent));
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
