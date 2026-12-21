@@ -646,7 +646,8 @@ const profilePhotoTiles = profilePhotoFiles.map(file => {
   return `<li>${savedProfileNames.has(username) ? `<a href="../profiles/${encodeURIComponent(username)}/">${photo}</a>` : photo}</li>`;
 }).join('');
 const profilePhotoSection = `<section class="overview-panel"><h2>Profile photos</h2><p class="panel-foot">${fmt(profilePhotoFiles.length)} saved profile photos.</p>${profilePhotoTiles ? `<ul class="profile-photo-grid">${profilePhotoTiles}</ul>` : '<p class="muted">No saved profile photos.</p>'}</section>`;
-const coverGroups = coverCollections;
+const coverGroups = { ...coverCollections,
+  groups: [...coverCollections.groups].sort((a, b) => b.reels - a.reels || a.file.localeCompare(b.file)) };
 const reusedCoverTiles = (await Promise.all(coverGroups.groups.map(async ({ file, name, reels, profiles, usernames }, tileIndex) => {
   if (!Array.isArray(usernames)) throw new Error('Cover profile links require refreshed analysis. Run npm run publish-covers, then npm run build.');
   const owners = await Promise.all(usernames.filter(username => savedProfileNames.has(username)).map(async username => {
