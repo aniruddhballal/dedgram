@@ -23,6 +23,21 @@ async function fixture(fn) {
   finally { await rm(repo, { recursive: true, force: true }); }
 }
 
+test('publication carries superalbum membership and detects assignment changes', () => fixture(async f => {
+  f.document.superalbums = [{ id: 'parent', name: 'Animals' }];
+  f.document.groups[0].superalbum_id = 'parent';
+  f.document.active.superalbum_id = 'parent';
+  f.document.drafts = [{ representative: 'e', members: ['e'], superalbum_id: 'parent' }];
+  await save(f.decisions, f.document);
+  await publishCollections(f.site, f.repo);
+  const manifest = await json(join(f.site, 'snapshot/manual-cover-publication.json'));
+  assert.deepEqual(manifest.superalbums, [{ id: 'parent', name: 'Animals', members: ['a', 'b', 'd', 'e'] }]);
+  await verifyCollectionPublication(f.site, f.repo);
+  delete f.document.active.superalbum_id;
+  await save(f.decisions, f.document);
+  await assert.rejects(verifyCollectionPublication(f.site, f.repo), /changed/);
+}));
+
 test('publication retains only completed references, maps all members and preserves every collector original', () => fixture(async f => {
   for (const id of ['a', 'b', 'c', 'd', 'e']) await writeFile(join(f.media, `${id}.jpg`), 'old copy');
   await writeFile(join(f.media, 'avatar-example.jpg'), 'existing non-cover');

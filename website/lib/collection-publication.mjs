@@ -27,7 +27,12 @@ export async function collectionPlan(repo) {
       file: `collection-${group.representative}.jpg`, image_digest: digest(bytes), bytes });
   }
   collections.sort((a, b) => a.representative.localeCompare(b.representative));
-  const manifest = { schema_version: 1, mode: 'manual_collections', collections: collections.map(({ bytes, ...record }) => record) };
+  const superalbums = (document.superalbums || []).map(parent => ({
+    id: parent.id, name: parent.name,
+    members: [...new Set([...document.groups, ...(document.drafts || []), ...(document.active ? [document.active] : [])]
+      .filter(group => group.superalbum_id === parent.id).flatMap(group => group.members))].sort()
+  }));
+  const manifest = { schema_version: 1, mode: 'manual_collections', superalbums, collections: collections.map(({ bytes, ...record }) => record) };
   manifest.source_digest = digest(JSON.stringify(manifest));
   return { ...manifest, images: collections };
 }
@@ -44,7 +49,7 @@ export async function publishCollections(site, repo = resolve(site, '..'), prepa
     const usernames = [...new Set(group.members.map(id => ownership.get(id)).filter(Boolean))].sort();
     return { file: group.file, name: group.name, representative: group.representative, reels: group.members.length, profiles: usernames.length, usernames };
   });
-  await save(join(snapshot, 'manual-cover-publication.json'), { schema_version: 1, mode: plan.mode, source_digest: plan.source_digest, collections: plan.collections });
+  await save(join(snapshot, 'manual-cover-publication.json'), { schema_version: 1, mode: plan.mode, source_digest: plan.source_digest, superalbums: plan.superalbums, collections: plan.collections });
   await save(join(snapshot, 'media-aliases.json'), aliases);
   let removed = 0;
   for (const entry of await readdir(media, { withFileTypes: true })) {
