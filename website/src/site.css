@@ -37,6 +37,10 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .hero-copy > p { max-width: 610px; margin: 0; font-size: 17px; line-height: 1.55; }
 .hero-copy > p a { text-decoration: underline; text-underline-offset: 3px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
+.analysis-period { display: flex; flex-direction: column; justify-content: center; gap: 4px; padding-left: 14px; border-left: 1px solid var(--line); }
+.analysis-period > span { font-size: 9px; font-weight: 800; letter-spacing: .1em; color: var(--muted); }
+.analysis-period strong { font-size: 12px; }
+.analysis-period small { font-size: 10px; color: var(--muted); }
 .hero-count { display: flex; flex-direction: column; align-items: flex-end; gap: 28px; line-height: 1; padding-bottom: 5px; }
 .hero-count strong { font-size: clamp(80px, 11vw, 150px); letter-spacing: -.09em; font-weight: 750; }
 .hero-count span { font-size: 10px; font-weight: 800; letter-spacing: .1em; white-space: nowrap; }

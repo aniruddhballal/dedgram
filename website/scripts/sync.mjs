@@ -1,4 +1,5 @@
 import { collectionPlan, publishCollections } from '../lib/collection-publication.mjs';
+import { syncAnalysisPeriod } from '../lib/analysis-period.mjs';
 import { digest, json, save, tree, putMedia } from '../lib/incremental.mjs';
 import { readOriginalProfilePicture, downloadProfilePicture, writeOriginalProfilePicture } from '../../collector/src/profile-picture.mjs';
 import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
@@ -342,6 +343,7 @@ const catalog = {
 if (!Array.isArray(catalog.profile_keys)) throw new Error('The profile catalog must contain a profile_keys array.');
 const publishedProfiles = catalog.profile_keys;
 await save(join(snapshot, 'index.json'), catalog);
+await syncAnalysisPeriod(site, repo);
 const excludedRecords = {};
 for (const username of [...excludedProfiles, ...retainedMetricProfiles]) {
   const profile = JSON.parse(await readFile(join(repo, 'data', 'database', 'profiles', `profile-${username}.json`), 'utf8'));

@@ -1,5 +1,6 @@
 import { coverSignature } from '../lib/cover-state.mjs';
 import { summarizeSuperalbums } from '../lib/superalbum-totals.mjs';
+import { analysisPeriod } from '../lib/analysis-period.mjs';
 import { buildContext } from '../lib/build-context.mjs';
 import { digest, writeChanged, copyChanged } from '../lib/incremental.mjs';
 import { access, mkdir, readdir, readFile, rm } from 'node:fs/promises';
@@ -784,8 +785,14 @@ const collectedMetricsHtml = `<section class="stat-strip overview-stat-strip sec
 ].join('')}</section>`;
 const overviewAccountTotals = `<tfoot><tr><th scope="row">TOTALS<small class="cell-note">${fmt(tableTotals.profiles)} profiles</small></th><td>${fmt(tableTotals.countries)} countries<small class="cell-note">${fmt(tableTotals.countryCoverage)} profiles with a shared country</small></td><td>${fmt(tableTotals.joinedCoverage)} saved<small class="cell-note">Join-date records</small></td><td>${fmt(tableTotals.posts.value)}</td><td>${fmt(tableTotals.reelsFound)}</td><td>${fmt(tableTotals.reelsPrimary)}</td><td>${fmt(tableTotals.reelsAnalyzed)}</td><td>${profileTotalMetric(tableTotals.likes,'Total reel likes')}</td><td>${profileTotalMetric(tableTotals.comments,'Total reel comments')}</td><td>${profileTotalMetric(tableTotals.views,'Total reel views')}</td><td>${profileTotalMetric(tableTotals.followers,'Total followers')}</td></tr></tfoot>`;
 
+const period = analysisPeriod((await readJson('analysis-period.json').catch(error => {
+  if (error.code === 'ENOENT') return {};
+  throw error;
+})).latest_batch_at);
+const periodDate = value => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(value));
+const analysisPeriodLabel = period ? `<div class="analysis-period"><span>ANALYSIS PERIOD</span><strong><time datetime="${period.started_on}">${periodDate(period.started_on)}</time> &ndash; <time datetime="${period.ended_on}">${periodDate(period.ended_on)}</time></strong><small>${fmt(period.days)} calendar days · through the latest batch</small></div>` : '';
 const overviewHtml = shell({ title: 'How dead is the internet? One reel at a time. · dedgram', description: 'Bot networks manufacture popularity by repeating the same content until it becomes reality.', base: '../', active: 'overview', content: `
-  <section class="hero overview-hero"><div class="hero-copy"><div class="eyebrow">BOT CULTURE / PUBLIC SNAPSHOT</div><h1><span class="headline-line">How dead is the <em>internet?</em></span><br><span class="headline-line"><em>One reel at a time.</em></span></h1><p>Bot networks manufacture popularity by repeating the same content until it becomes reality. Buy the farm, choose the content or idea, and push it until it becomes public opinion.</p><div class="hero-actions"><a class="button primary" href="../profiles/">View all profiles</a></div></div><div class="hero-count" aria-label="${fmt(overview.publicRecords)} profiles on record"><strong>${fmt(overview.publicRecords)}</strong><span>PROFILES ON RECORD</span></div></section>
+  <section class="hero overview-hero"><div class="hero-copy"><div class="eyebrow">BOT CULTURE / PUBLIC SNAPSHOT</div><h1><span class="headline-line">How dead is the <em>internet?</em></span><br><span class="headline-line"><em>One reel at a time.</em></span></h1><p>Bot networks manufacture popularity by repeating the same content until it becomes reality. Buy the farm, choose the content or idea, and push it until it becomes public opinion.</p><div class="hero-actions"><a class="button primary" href="../profiles/">View all profiles</a>${analysisPeriodLabel}</div></div><div class="hero-count" aria-label="${fmt(overview.publicRecords)} profiles on record"><strong>${fmt(overview.publicRecords)}</strong><span>PROFILES ON RECORD</span></div></section>
   <div class="overview-jump" role="navigation" aria-label="Overview sections"><a href="#geography">Geography</a><a href="#activity">Activity</a><a href="#performance">Profile performance</a></div>
   <section class="metric-note"><span class="overline">ACTUAL STORED NUMBERS</span><h2>Saved profile and reel totals</h2><p>These totals cover the profiles in the performance table below. Hover over a compact total for the full stored number. Counts retain the precision captured from Instagram.</p></section>
   ${collectedMetricsHtml}
