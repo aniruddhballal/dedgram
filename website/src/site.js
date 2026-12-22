@@ -37,6 +37,28 @@ for (const table of document.querySelectorAll('table')) {
   }
 }
 
+for (const table of document.querySelectorAll('[data-superalbum-table]')) {
+  const body = table.tBodies[0];
+  const buttons = [...table.querySelectorAll('[data-sort-column]')];
+  for (const button of buttons) button.addEventListener('click', () => {
+    const heading = button.closest('th');
+    const ascending = heading.getAttribute('aria-sort') === 'descending';
+    const column = Number(button.dataset.sortColumn);
+    const rows = [...body.rows].filter(row => row.cells[column]?.hasAttribute('data-value'));
+    rows.sort((a, b) => {
+      const left = a.cells[column].dataset.value, right = b.cells[column].dataset.value;
+      if (left === '' || right === '') return left === right ? 0 : left === '' ? 1 : -1;
+      return (Number(left) - Number(right)) * (ascending ? 1 : -1)
+        || a.cells[0].textContent.localeCompare(b.cells[0].textContent);
+    });
+    if (rows.length) body.replaceChildren(...rows);
+    for (const control of buttons) {
+      control.closest('th').setAttribute('aria-sort', control === button ? (ascending ? 'ascending' : 'descending') : 'none');
+      control.querySelector('span').textContent = control === button ? (ascending ? ' ↑' : ' ↓') : ' ↕';
+    }
+  });
+}
+
 const catalogSearch = document.querySelector('#catalog-search');
 if (catalogSearch) {
   const rows = [...document.querySelectorAll('[data-catalog-row]')];
