@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "hantz_00",
+  "phase": "after",
+  "snapshot_at": "2026-12-24T15:27:07.314Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-24T15:27:07.291Z",
+  "profile_fetched_at": "2026-12-24T15:26:56.580Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 23,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-24T15:27:07.263Z"
+    }
+  }
+}
