@@ -1,0 +1,108 @@
+{
+  "username": "zivoque",
+  "url": "https://www.instagram.com/zivoque/",
+  "fetched_at": "2026-12-24T15:28:53.353Z",
+  "display_name": "ziv",
+  "bio": "JioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17 languages, and coverage of every major",
+  "posts_count": {
+    "value": 19,
+    "raw": "19",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-24T15:28:53.353Z",
+  "followers_count": {
+    "value": 569,
+    "raw": "569",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 71,
+    "raw": "71",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 569,
+        "raw": "569",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 569,
+        "raw": "569",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 490,
+        "raw": "490",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 71,
+        "raw": "71",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 99,
+        "raw": "99",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 19,
+        "raw": "19",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 19,
+        "raw": "19",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Editor",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://scontent.cdninstagram.com/v/t51.82787-19/958292600_18083768471770181_1165670970736955174_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GHhiHjlF1PVzFz9AACbPwmeSSy0QbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=NgJcDf1z-hYQ7kNvwHYwxTH&_nc_oc=AdqWy-TZFIjxjvaphDuVjS4S1exTM7DGNrmNNveNOWA7mrkQORrRi5t6ptZwThoXfe8Hokj5IIKwB_bClwVBdzEG&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=7GkYhOBjrfHB7PKRETtKlA&_nc_ss=7f7a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUP7CQHGTaXWGIXv2VKpyxXc59vDtX67R2TBrb3EAauSQ&oe=6B3316F2",
+  "date_joined": "May 2022",
+  "account_based_in": "India",
+  "former_usernames_count": {
+    "value": 2,
+    "raw": "2",
+    "approximate": false
+  },
+  "raw": {
+    "header_text": "zivoque\nziv\n19 posts\n569 followers\n71 following\nEditor\nJioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17... \nmore\nFollow\nMessage",
+    "about_text": "About this account\nzivoque\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nMay 2022\nAccount based in\nIndia\nFormer usernames\n2\nClose",
+    "description": "490 Followers, 99 Following, 19 Posts - ziv (@zivoque) on Instagram: \"JioHotstar is India's largest premium streaming platform with more than 100000 hours of drama and movies in 17 languages, and coverage of every major\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "569 followers",
+        "exact_title": "569"
+      },
+      "following": {
+        "label": "71 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "zivoque",
+  "username_history": [
+    {
+      "username": "zivoque",
+      "role": "current username",
+      "first_seen_at": "2026-12-24T15:28:53.347Z"
+    }
+  ],
+  "username_change_observed_at": null
+}
