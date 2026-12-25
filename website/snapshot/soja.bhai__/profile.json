@@ -1,0 +1,104 @@
+{
+  "username": "soja.bhai__",
+  "url": "https://www.instagram.com/soja.bhai__/",
+  "fetched_at": "2026-12-25T04:32:19.175Z",
+  "display_name": null,
+  "bio": "chamaak chalo💃🕺\nDm for paid promotions",
+  "posts_count": {
+    "value": 8,
+    "raw": "8",
+    "approximate": false
+  },
+  "posts_count_observed_at": "2026-12-25T04:32:19.175Z",
+  "followers_count": {
+    "value": 420,
+    "raw": "420",
+    "approximate": false,
+    "source": "header_title"
+  },
+  "following_count": {
+    "value": 23,
+    "raw": "23",
+    "approximate": false,
+    "source": "header_text"
+  },
+  "count_evidence": {
+    "followers": {
+      "header": {
+        "value": 420,
+        "raw": "420",
+        "approximate": false
+      },
+      "exact_title": {
+        "value": 420,
+        "raw": "420",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 416,
+        "raw": "416",
+        "approximate": false
+      }
+    },
+    "following": {
+      "header": {
+        "value": 23,
+        "raw": "23",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 27,
+        "raw": "27",
+        "approximate": false
+      },
+      "conflict": true
+    },
+    "posts": {
+      "header": {
+        "value": 8,
+        "raw": "8",
+        "approximate": false
+      },
+      "metadata": {
+        "value": 8,
+        "raw": "8",
+        "approximate": false
+      }
+    }
+  },
+  "category": "Digital creator",
+  "ai_generated_profile": false,
+  "profile_picture_url": "https://scontent.cdninstagram.com/v/t51.82787-19/794327928_18071374532539980_8882021443035360206_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GHh7WC9Mdp3D0TNAAM5rhodxR0N7bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=rlDgAnVmp7wQ7kNvwFvwkR2&_nc_oc=AdqnTEswc-2Fo2Ai8QFuxFP1Vz8IYIAjMtuZhG1fCiesTDK0MBmYz1Sf3pEsD6IhRZjvoHCPCCad4TNJrl79ZPYE&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=34bhh9XcXugbaK39CcLBtw&_nc_ss=7f7a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUqWAu2zE2vV_JJfuSiBg2ekCQpK4l3c4mCqTKx_zycfQ&oe=6B33D65B",
+  "date_joined": "February 2026",
+  "account_based_in": "India",
+  "former_usernames_count": null,
+  "raw": {
+    "header_text": "soja.bhai__\n8 posts\n420 followers\n23 following\nDigital creator\nchamaak chalo💃🕺\nDm for paid promotions\nFollow\nMessage",
+    "about_text": "About this account\nsoja.bhai__\nTo help keep our community authentic, we’re showing information about profiles on Instagram. See why this information is important.\nDate joined\nFebruary 2026\nAccount based in\nIndia\nClose",
+    "description": "416 Followers, 27 Following, 8 Posts - @soja.bhai__ on Instagram: \"chamaak chalo💃🕺\nDm for paid promotions\"",
+    "stat_evidence": {
+      "posts": {
+        "label": "",
+        "exact_title": ""
+      },
+      "followers": {
+        "label": "420 followers",
+        "exact_title": "420"
+      },
+      "following": {
+        "label": "23 following",
+        "exact_title": ""
+      }
+    }
+  },
+  "issues": [],
+  "current_username": "soja.bhai__",
+  "username_history": [
+    {
+      "username": "soja.bhai__",
+      "role": "current username",
+      "first_seen_at": "2026-12-25T04:32:19.167Z"
+    }
+  ],
+  "username_change_observed_at": null
+}
