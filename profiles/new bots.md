@@ -5,7 +5,6 @@ https://www.instagram.com/arhamch8igaram/
 https://www.instagram.com/zano10_1998/
 https://www.instagram.com/samgmx08/
 https://www.instagram.com/univerz.edit/
-https://www.instagram.com/echoicreels/
 https://www.instagram.com/boltaboyevv.73/
 https://www.instagram.com/moonslade/
 https://www.instagram.com/neptune.3k/
