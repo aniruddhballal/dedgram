@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "vision.mkv",
+  "phase": "after",
+  "snapshot_at": "2026-12-26T06:49:15.688Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-26T06:49:15.650Z",
+  "profile_fetched_at": "2026-12-26T06:48:41.255Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 101,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-26T06:49:15.629Z"
+    }
+  }
+}
