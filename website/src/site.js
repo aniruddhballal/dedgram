@@ -175,6 +175,8 @@ if (overviewStats) {
     const title = card.querySelector('.summary-face span').textContent;
     const value = card.querySelector('strong').textContent;
     const description = card.querySelector('.summary-description');
+    const benchmark = card.querySelector('[data-benchmark-range]');
+    if (benchmark) description.prepend(`Reference: ${benchmark.dataset.benchmarkReference}. Range: ${benchmark.dataset.benchmarkRange}. The reference is the geometric midpoint of the bounds, not predicted earnings. `);
     const control = document.createElement('button');
     control.type = 'button';
     control.className = 'summary-card-control';

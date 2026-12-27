@@ -87,9 +87,13 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .combined-stats-heading { grid-column: 1 / -1; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 2px; }
 .combined-stats-heading h2 { margin: 7px 0 2px; font-size: 22px; font-weight: 740; letter-spacing: -.03em; }
 .combined-stats-heading p { margin: 0; color: var(--muted); font-size: 12px; }
-.stat-strip strong .economic-value, .stat-strip .economic-range-endpoint { font: inherit; letter-spacing: inherit; }
-.economic-range-endpoint { display: block; white-space: nowrap; }
-.stat-strip .economic-range-divider { font: inherit; font-size: .5em; vertical-align: middle; margin-right: .15em; }
+.stat-strip strong .economic-value { font: inherit; letter-spacing: inherit; white-space: nowrap; }
+.stat-strip .economic-reference-label { display: block; margin-top: 5px; color: var(--muted); font-size: 11px; font-weight: 500; letter-spacing: 0; line-height: 1.4; }
+@media (min-width: 761px) and (max-width: 1279px) {
+  .combined-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .combined-stats.has-card-controls .economic-card .summary-description { left: 12px; right: auto; }
+  .combined-stats.has-card-controls .economic-card:nth-child(3n + 1) .summary-description { left: auto; right: 12px; }
+}
 .combined-stats > .economic-card { position: relative; justify-content: flex-start; }
 .economic-card .summary-face > span { min-height: 30px; }
 .economic-card .summary-description { display: none; }
@@ -107,6 +111,7 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .combined-stats > .economic-methodology { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--line); padding: 16px 0; color: var(--muted); font-size: 12px; }
 .economic-methodology p { margin: 10px 0; }
 .economic-methodology h3 { font-size: 12px; margin: 12px 0; }
+.economic-methodology strong { font: inherit; font-weight: 650; letter-spacing: 0; margin: 0; }
 .economic-methodology details { width: 100%; }
 .economic-methodology summary { cursor: pointer; color: var(--ink); font-weight: 650; }
 .economic-methodology ul { padding-left: 20px; margin-bottom: 0; }
