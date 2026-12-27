@@ -183,12 +183,35 @@ if (overviewStats) {
     control.setAttribute('aria-controls', description.id);
     control.setAttribute('aria-expanded', 'false');
     control.addEventListener('click', () => {
+      if (card.classList.contains('economic-card')) {
+        overviewStats.querySelectorAll('.economic-card.is-revealed').forEach(other => {
+          if (other === card) return;
+          other.classList.remove('is-revealed');
+          other.querySelector('.summary-card-control').setAttribute('aria-expanded', 'false');
+          other.querySelector('.summary-card-control').removeAttribute('aria-describedby');
+        });
+      }
       const revealed = card.classList.toggle('is-revealed');
       control.setAttribute('aria-expanded', String(revealed));
       if (revealed) control.setAttribute('aria-describedby', description.id);
       else control.removeAttribute('aria-describedby');
     });
     card.append(control);
+  });
+  const closeEconomicDetails = () => overviewStats.querySelectorAll('.economic-card.is-revealed').forEach(card => {
+    card.classList.remove('is-revealed');
+    const control = card.querySelector('.summary-card-control');
+    control.setAttribute('aria-expanded', 'false');
+    control.removeAttribute('aria-describedby');
+  });
+  document.addEventListener('click', event => {
+    if (!event.target.closest('.economic-card')) closeEconomicDetails();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      closeEconomicDetails();
+      if (document.activeElement?.closest('.economic-card')) document.activeElement.blur();
+    }
   });
   overviewStats.classList.add('has-card-controls');
   const hint = document.createElement('p');
