@@ -121,22 +121,29 @@ const countryMetric = document.querySelector('#country-metric');
 const countryProfileCount = (node, metric) => Number(metric === 'profiles'
   ? node.dataset.profiles
   : node.dataset[`${metric.replace(/_total$/, '')}Count`]) || 0;
+const isPayoutMetric = metric => metric === 'earnings' || metric === 'earnings_total';
+const formatCountryMetric = (node, metric) => {
+  if (isPayoutMetric(metric)) {
+    const money = value => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', notation: 'compact', maximumFractionDigits: 2 }).format(value);
+    return `≈ ${money(Number(node.dataset[`${metric}_low`]))} – ${money(Number(node.dataset[`${metric}_high`]))}`;
+  }
+  return new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 2 }).format(Number(node.dataset[metric] || 0));
+};
 if (countryMetric) {
   const marks = [...document.querySelectorAll('.country-mark circle')];
   const rows = [...document.querySelectorAll('.country-rank')];
   const title = document.querySelector('#country-ranking-title > span');
   const coverage = document.querySelector('#country-ranking-coverage');
   const note = document.querySelector('.rank-count-note');
-  const labels = { profiles: 'Profiles', comments: 'Average comments / profile', likes: 'Average likes / profile', views: 'Average views / profile', comments_total: 'Total comments', likes_total: 'Total likes', views_total: 'Total views / plays' };
-  const format = (value) => new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 2 }).format(value);
+  const labels = { profiles: 'Profiles', comments: 'Average comments / profile', likes: 'Average likes / profile', views: 'Average views / profile', comments_total: 'Total comments', likes_total: 'Total likes', views_total: 'Total views / plays', earnings_total: 'Historical payout equivalent — total (USD)', earnings: 'Historical payout equivalent / profile (USD)' };
   const update = () => {
     const metric = countryMetric.value;
     const values = [...marks, ...rows].map((node) => Number(node.dataset[metric] || 0));
-    const max = Math.max(...values, 1);
+    const max = Math.max(...values, Number.EPSILON);
     for (const mark of marks) {
       const value = Number(mark.dataset[metric] || 0);
       mark.setAttribute('r', String(5 + Math.sqrt(value / max) * 27));
-      mark.parentElement.setAttribute('aria-label', `${mark.parentElement.dataset.country}: ${format(value)} ${labels[metric]}`);
+      mark.parentElement.setAttribute('aria-label', `${mark.parentElement.dataset.country}: ${countryProfileCount(mark, metric) ? formatCountryMetric(mark, metric) : 'Unavailable'} ${labels[metric]}`);
     }
     const ordered = rows.filter((row) => countryProfileCount(row, metric) > 0)
       .sort((a, b) => Number(b.dataset[metric]) - Number(a.dataset[metric]));
@@ -144,7 +151,7 @@ if (countryMetric) {
     for (const [index, row] of ordered.entries()) {
       const value = Number(row.dataset[metric] || 0);
       row.hidden = index >= 7;
-      row.querySelector('.country-rank-number').textContent = format(value);
+      row.querySelector('.country-rank-number').textContent = formatCountryMetric(row, metric);
       const profileNote = row.querySelector('.country-rank-value small');
       profileNote.textContent = `(${countryProfileCount(row, metric).toLocaleString('en-IN')})`;
       profileNote.hidden = metric === 'profiles';
@@ -155,6 +162,7 @@ if (countryMetric) {
     title.textContent = labels[metric];
     const count = metric === 'profiles' ? Number(coverage.dataset.profilesCount) : countryProfileCount(coverage, metric);
     coverage.textContent = `${count.toLocaleString('en-IN')} profile${count === 1 ? '' : 's'}`;
+    document.querySelector('#country-payout-note')?.toggleAttribute('hidden', !isPayoutMetric(metric));
   };
   countryMetric.addEventListener('change', update);
   update();
@@ -228,14 +236,14 @@ if (countryMap && countryMapLayer) {
   const mapFrame = countryMap.closest('.map-viewport');
   const mapTooltip = document.createElement('div');
   mapTooltip.className = 'map-tooltip'; mapTooltip.hidden = true; mapFrame.append(mapTooltip);
-  const metricLabels = { profiles: 'profiles', comments: 'avg comments/profile', likes: 'avg likes/profile', views: 'avg views/profile', comments_total: 'total comments', likes_total: 'total likes', views_total: 'total views/plays' };
+  const metricLabels = { profiles: 'profiles', comments: 'avg comments/profile', likes: 'avg likes/profile', views: 'avg views/profile', comments_total: 'total comments', likes_total: 'total likes', views_total: 'total views/plays', earnings_total: 'USD historical payout equivalent (total)', earnings: 'USD historical payout equivalent/profile' };
   const metricControl = document.querySelector('#country-metric');
   const mapCountries = [...countryMapLayer.querySelectorAll('.map-country')];
   const mapLabels = [...countryMapLayer.querySelectorAll('.map-country-label')];
   const updateMapLabels = () => {
     const metric = metricControl?.value || 'profiles';
     const fontSize = compactLayout.matches ? 15 : 8;
-    const max = Math.max(...mapCountries.map((country) => Number(country.dataset[metric] || 0)), 1);
+    const max = Math.max(...mapCountries.map((country) => Number(country.dataset[metric] || 0)), Number.EPSILON);
     const rankedCountries = mapCountries
       .filter((country) => Number(country.dataset[metric] || 0) > 0)
       .sort((a, b) => Number(b.dataset[metric] || 0) - Number(a.dataset[metric] || 0)
@@ -268,7 +276,7 @@ if (countryMap && countryMapLayer) {
   };
   const shadeMap = () => {
     const metric = metricControl?.value || 'profiles';
-    const max = Math.max(...mapCountries.map((country) => Number(country.dataset[metric] || 0)), 1);
+    const max = Math.max(...mapCountries.map((country) => Number(country.dataset[metric] || 0)), Number.EPSILON);
     mapCountries.forEach((country) => {
       const value = Number(country.dataset[metric] || 0);
       country.style.fill = value ? `rgba(17, 17, 17, ${0.16 + Math.sqrt(value / max) * 0.72})` : '';
@@ -282,7 +290,7 @@ if (countryMap && countryMapLayer) {
     const source = circle || mark;
     const value = Number(source.dataset[metric] || 0);
     const profiles = countryProfileCount(source, metric);
-    mapTooltip.textContent = profiles === 0 ? `${mark.dataset.country}: No saved value for this metric` : `${mark.dataset.country}: ${new Intl.NumberFormat('en-IN', { notation: 'compact', maximumFractionDigits: 2 }).format(value)} ${metricLabels[metric]} · ${profiles} profile${profiles === 1 ? '' : 's'}`;
+    mapTooltip.textContent = profiles === 0 ? `${mark.dataset.country}: No saved value for this metric` : `${mark.dataset.country}: ${formatCountryMetric(source, metric)} ${metricLabels[metric]} · ${profiles} profile${profiles === 1 ? '' : 's'}${isPayoutMetric(metric) ? ' · Hypothetical; actual payouts may be zero.' : ''}`;
     const rect = mapFrame.getBoundingClientRect();
     const point = event?.clientX ? { x: event.clientX - rect.left, y: event.clientY - rect.top } : { x: rect.width / 2, y: rect.height / 2 };
     mapTooltip.hidden = false;

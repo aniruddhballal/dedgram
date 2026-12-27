@@ -92,6 +92,18 @@ Calendar dates retain their precision. Timeline estimates from relative labels u
 
 Country metrics use saved account countries and report the profile coverage for the selected value. Engagement averages include profiles with a saved metric value, including zeroes. Rankings show profile counts for engagement metrics. Summary values include full totals in tooltips; mobile summary cards can reveal their descriptions on tap.
 
+The same overview grid includes **Hypothetical economic benchmarks**, recalculated from the prepared snapshot during every changed build. No current dataset totals are hardcoded. `npm run sync` followed by `npm run build` refreshes them with the other stats. Rates live in `lib/economic-benchmarks.mjs`; source links, formulas and limitations are available beneath the cards.
+
+- Advertising-equivalent value: saved reel views / 1,000 × USD 2.10–4.29 CPM, treating organic views as equivalent paid impressions.
+- Historical creator payout equivalent: each reel's saved views / 1,000 × USD 0.017–0.16 RPM, added per profile and globally without rounding intermediate amounts. Also shows the average per profile with saved views and the average of the ten highest profile totals (or all measured profiles if fewer than ten). Unknown views stay unavailable; recorded zero views count toward coverage and averages. These historical bonus examples do not establish eligibility, qualified views, bonus periods or caps; actual payouts may be zero.
+- Meta advertising revenue scenario: saved views / 1,000 × the CPM range × 0.10, assuming one ad per ten organic views. The frequency is unverified, and attributable Meta revenue is unknown.
+- Account resale benchmark: all tracked profiles × USD 298 median advertised Instagram account price. Asking prices are not transactions; unavailable accounts may have no resale value.
+- Engagement acquisition cost equivalents: saved followers / 1,000 × EUR 4.30 and saved reel likes / 1,000 × EUR 1.30, displayed separately. Follower totals retain the existing saved peak rules. Historical artificial-engagement market costs do not imply that this dataset's engagement was purchased.
+
+These benchmarks describe different economic concepts and must not be added together. USD and EUR are not converted. They describe stored observations, not revenue earned within the site's analysis period. Counts can be partial or approximate. The CPM range compares different historical samples rather than a single current market rate.
+
+The country map has nine views, including total historical payout equivalent and payout equivalent per measured profile. Both display USD ranges; shading and ranking use range midpoints. Country averages divide by profiles with saved views, including recorded zeroes. Global totals retain profiles without a stated country, while country totals omit them. Countries identify accounts, not audience locations or monetization eligibility; the same hypothetical RPM range applies everywhere.
+
 ## Original profile photos
 
 Profile photos must use original square image bytes, never screenshots of Instagram's circular UI. The collector downloads the loaded image URL and saves `collector/data/<username>/profile.jpg` with `profile-picture.json` provenance (source, dimensions and SHA-256). Website sync only copies a collector avatar when those bytes match the original-image provenance. Failed downloads preserve the existing image; there is no screenshot fallback. A circular avatar already baked into a legacy screenshot cannot be uncropped.

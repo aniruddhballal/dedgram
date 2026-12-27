@@ -87,6 +87,15 @@ main { max-width: 1360px; min-width: 0; margin: auto; padding: 0 32px; }
 .combined-stats-heading { grid-column: 1 / -1; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 2px; }
 .combined-stats-heading h2 { margin: 7px 0 2px; font-size: 22px; font-weight: 740; letter-spacing: -.03em; }
 .combined-stats-heading p { margin: 0; color: var(--muted); font-size: 12px; }
+.combined-stats > .economic-heading { border-left: 0; border-top: 1px solid #000; padding-left: 0; margin-top: 12px; }
+.stat-strip strong .economic-value { font-size: clamp(18px, 1.8vw, 25px); font-weight: inherit; letter-spacing: -.04em; line-height: 1.35; }
+.combined-stats > .economic-methodology { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--line); padding: 16px 0; color: var(--muted); font-size: 12px; }
+.economic-methodology p { margin: 0 0 10px; }
+.economic-methodology details { width: 100%; }
+.economic-methodology summary { cursor: pointer; color: var(--ink); font-weight: 650; }
+.economic-methodology ul { padding-left: 20px; margin-bottom: 0; }
+.economic-methodology li + li { margin-top: 8px; }
+.economic-methodology a { text-decoration: underline; text-underline-offset: 2px; }
 .country-explorer { display: block; margin: 68px 0 40px; scroll-margin-top: 90px; }
 .overview-jump, .mobile-table-toggle { display: none; }
 .country-map-panel { min-width: 0; border-top: 2px solid #000; padding-top: 16px; }

@@ -1,5 +1,6 @@
 import { coverSignature } from '../lib/cover-state.mjs';
 import { summarizeSuperalbums } from '../lib/superalbum-totals.mjs';
+import { economicRates, summarizeEconomicBenchmarks } from '../lib/economic-benchmarks.mjs';
 import { analysisPeriod } from '../lib/analysis-period.mjs';
 import { buildContext } from '../lib/build-context.mjs';
 import { digest, writeChanged, copyChanged } from '../lib/incremental.mjs';
@@ -475,6 +476,8 @@ const countValues = (values) => Object.entries(values.reduce((counts, value) => 
 }, {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 const countryRows = countValues(publishedSnapshotProfiles.map((username) => snapshotData.get(username).profile.account_based_in));
 const countryCentroids = { India:[77,22], 'United States':[-100,38], Canada:[-106,57], Mexico:[-102,23], Brazil:[-52,-10], Argentina:[-64,-34], Colombia:[-74,4], Peru:[-76,-10], Russia:[90,60], China:[104,35], Japan:[138,36], Uzbekistan:[64,41], Pakistan:[69,30], Bangladesh:[90,24], Indonesia:[117,-2], Australia:[134,-25], 'United Kingdom':[-3,55], France:[2,46], Germany:[10,51], Spain:[-4,40], Italy:[12,42], Turkey:[35,39], Egypt:[30,27], Nigeria:[8,9], 'South Africa':[24,-30], Kenya:[37,0], Ukraine:[32,49] };
+const tableTotals = summarizeProfileTable(profileTableData);
+const economics = summarizeEconomicBenchmarks(profileTableData, tableTotals);
 const countryMetricFields = ['comments', 'likes', 'views'];
 const countryMetricMap = new Map();
 for (const { profile, observations } of profileTableData) {
@@ -496,12 +499,17 @@ const countryProfileRanks = new Map(countryMetricRows.map((row, index) => [row.n
 // aliases in the direction used by the map geometry (map name -> data name).
 const countryAliases = { 'united states of america': 'united states' };
 const countryMetricByName = new Map(countryMetricRows.map((row) => [row.name.toLowerCase(), row]));
-const countryCoverage = Object.fromEntries(['profiles', ...countryMetricFields].map((metric) => [
-  metric, countryMetricRows.reduce((sum, row) => sum + (metric === 'profiles' ? row.profiles : row.coverage[metric]), 0)
+const countryCoverage = Object.fromEntries(['profiles', ...countryMetricFields, 'earnings'].map((metric) => [
+  metric, countryMetricRows.reduce((sum, row) => sum + (metric === 'profiles' ? row.profiles : metric === 'earnings' ? economics.countries.get(row.name)?.profiles || 0 : row.coverage[metric]), 0)
 ]));
 const countryCoverageAttrs = (coverage) => Object.entries(coverage)
   .map(([metric, count]) => `data-${metric}-count="${count}"`).join(' ');
-const countryMetricAttrs = (row) => `data-profiles="${row.profiles}" ${countryCoverageAttrs(row.coverage)} ${countryMetricFields.map((field) =>
+const countryEarningsAttrs = (row) => {
+  const country = economics.countries.get(row.name);
+  const total = country?.payout || [0, 0], average = country?.average || [0, 0];
+  return `data-earnings-count="${country?.profiles || 0}" data-earnings="${(average[0] + average[1]) / 2}" data-earnings_total="${(total[0] + total[1]) / 2}" data-earnings_low="${average[0]}" data-earnings_high="${average[1]}" data-earnings_total_low="${total[0]}" data-earnings_total_high="${total[1]}"`;
+};
+const countryMetricAttrs = (row) => `data-profiles="${row.profiles}" ${countryCoverageAttrs(row.coverage)} ${countryEarningsAttrs(row)} ${countryMetricFields.map((field) =>
   `data-${field}="${row[field] / Math.max(row.coverage[field], 1)}" data-${field}_total="${row[field]}"`
 ).join(' ')}`;
 const countryLabelAnchors = { 'United States of America': [-100, 38] };
@@ -516,7 +524,6 @@ const hashtagRows = countValues(completeReels.flatMap((item) => item.hashtags ||
 const topReels = [...publishedReelRows].filter((item) => numberMetric(item.views) !== null)
   .sort((a, b) => numberMetric(b.views) - numberMetric(a.views)).slice(0, 10);
 const exactPostRows = publishedSnapshotProfiles.map((username) => snapshotData.get(username).profile.posts_count).filter((value) => numberMetric(value) !== null);
-const tableTotals = summarizeProfileTable(profileTableData);
 const primaryAnalysisReels = publishedReelRows.filter(hasPrimaryAnalysis);
 const deepAnalysisReels = publishedReelRows.filter((item) => isCompleteReel(item) || isResolvedReel(item) || item.previously_analyzed);
 const overview = {
@@ -675,14 +682,14 @@ const countryChangeRows = countryChanges.map(({ username, from, to }) => `<tr><t
 const countryChangePanel = `<section class="overview-panel country-change-panel"><h2 id="country-change-title">Profile country changes</h2>${countryChangeRows ? `<table class="country-change-table" aria-labelledby="country-change-title"><thead><tr><th scope="col">Profile</th><th scope="col">Before</th><th scope="col">After</th></tr></thead><tbody>${countryChangeRows}</tbody></table>` : '<p class="muted">No saved country changes.</p>'}</section>`;
 const hashtagLimit = 15;
 const hashtagPanel = `<section class="overview-panel hashtag-panel"><span class="overline">REEL LANGUAGE / TOP ${hashtagLimit}</span><h2>Frequent hashtags</h2>${overviewBars(hashtagRows.slice(0, hashtagLimit))}<p class="panel-foot">From completed reel captions.</p></section>`;
-const metricLabels = { profiles: 'Profiles', comments: 'Average comments / profile', likes: 'Average likes / profile', views: 'Average views / profile', comments_total: 'Total comments', likes_total: 'Total likes', views_total: 'Total views / plays' };
+const metricLabels = { profiles: 'Profiles', comments: 'Average comments / profile', likes: 'Average likes / profile', views: 'Average views / profile', comments_total: 'Total comments', likes_total: 'Total likes', views_total: 'Total views / plays', earnings_total: 'Historical payout equivalent — total (USD)', earnings: 'Historical payout equivalent / profile (USD)' };
 const countryMapMarks = countryMetricRows.map((row) => {
   const point = countryCentroids[row.name]; if (!point) return '';
   const x = 480 + point[0] * 2.05, y = 188 - point[1] * 1.65;
   return `<g class="country-mark" data-country="${esc(row.name)}" tabindex="0" role="img" aria-label="${esc(row.name)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" ${countryMetricAttrs(row)}></circle><text x="${x.toFixed(1)}" y="${(y - 11).toFixed(1)}">${esc(row.name)}</text></g>`;
 }).join('');
 const countryRankingRows = countryMetricRows.map((row, index) => `<div class="country-rank"${index >= 7 ? ' hidden' : ''} ${countryMetricAttrs(row)}><div><span>${esc(row.name)}</span><strong class="country-rank-value"><span class="country-rank-number">${fmt(row.profiles)}</span> <small hidden>(${fmt(row.profiles)} ${row.profiles === 1 ? 'profile' : 'profiles'})</small></strong></div><div class="bar-track"><span></span></div></div>`).join('');
-const countryExplorer = `<section class="country-explorer" id="geography"><div class="country-map-panel"><div class="section-head"><div><span class="overline">PROFILE ORIGINS</span><h2>Where the profiles come from</h2></div></div><div class="world-map"><div class="map-sidebar"><label class="metric-select map-metric" for="country-metric">SHADE BY<select id="country-metric">${Object.entries(metricLabels).map(([value, label]) => `<option value="${value}">${label}</option>`).join('')}</select></label><aside class="country-ranking map-ranking"><span class="overline">PROFILE COMPARISON / TOP 7</span><h2 id="country-ranking-title"><span>Profiles</span> <small id="country-ranking-coverage" ${countryCoverageAttrs(countryCoverage)}>${fmt(countryCoverage.profiles)} profiles</small></h2>${countryRankingRows}<p class="rank-count-note" hidden>Numbers in parentheses are profile counts for the selected metric.</p></aside></div><div class="map-viewport"><svg id="country-map" viewBox="115 12 730 356" role="img" aria-label="World map showing profile origins"><g id="country-map-layer">${worldMapCountryPaths}${countryMapMarks}</g></svg><div class="map-toolbar" aria-label="Map controls"><button type="button" data-map-zoom="out" aria-label="Zoom out">−</button><button type="button" data-map-zoom="reset" aria-label="Reset map zoom">Reset</button><button type="button" data-map-zoom="in" aria-label="Zoom in">+</button></div></div></div><p class="panel-foot">Country fill intensity uses the selected metric. Hover or tap a country for its value. Coverage includes profiles with a stated country and a saved value for the selected metric.</p></div></section>`;
+const countryExplorer = `<section class="country-explorer" id="geography"><div class="country-map-panel"><div class="section-head"><div><span class="overline">PROFILE ORIGINS</span><h2>Where the profiles come from</h2></div></div><div class="world-map"><div class="map-sidebar"><label class="metric-select map-metric" for="country-metric">SHADE BY<select id="country-metric">${Object.entries(metricLabels).map(([value, label]) => `<option value="${value}">${label}</option>`).join('')}</select></label><aside class="country-ranking map-ranking"><span class="overline">PROFILE COMPARISON / TOP 7</span><h2 id="country-ranking-title"><span>Profiles</span> <small id="country-ranking-coverage" ${countryCoverageAttrs(countryCoverage)}>${fmt(countryCoverage.profiles)} profiles</small></h2>${countryRankingRows}<p class="rank-count-note" hidden>Numbers in parentheses are profile counts for the selected metric.</p></aside></div><div class="map-viewport"><svg id="country-map" viewBox="115 12 730 356" role="img" aria-label="World map showing profile origins"><g id="country-map-layer">${worldMapCountryPaths}${countryMapMarks}</g></svg><div class="map-toolbar" aria-label="Map controls"><button type="button" data-map-zoom="out" aria-label="Zoom out">−</button><button type="button" data-map-zoom="reset" aria-label="Reset map zoom">Reset</button><button type="button" data-map-zoom="in" aria-label="Zoom in">+</button></div></div></div><p class="panel-foot">Country fill intensity uses the selected metric. Hover or tap a country for its value. Coverage includes profiles with a stated country and a saved value for the selected metric.</p><p class="panel-foot" id="country-payout-note" hidden>Historical payout equivalents use $0.017?$0.16 per 1,000 saved reel views. Shading and ranking use the range midpoint; displayed values retain both bounds. Per-profile values divide by profiles with saved views, including zeroes. Countries describe accounts, not audiences or monetization eligibility. Hypothetical only; actual payouts may be zero.</p></div></section>`;
 const overviewAccountRows = profileTableData.map(({ username, profile, discovery, items, observations }) => {
   const reels = observations;
   const handled = observations.filter(item => isCompleteReel(item) || isResolvedReel(item) || item.previously_analyzed).length;
@@ -771,6 +778,33 @@ const analysisCoverageNote = (reels) => {
   return `Reels from ${fmt(profileCount)} ${profileCount === 1 ? 'profile' : 'profiles'}`;
 };
 const collectedMetricCard = (label, value, note) => `<div class="summary-card"><div class="summary-face"><span>${label}</span><strong>${value}</strong></div><small class="summary-description">${note}</small></div>`;
+const moneyValue = (amount, currency, compact = false) => new Intl.NumberFormat('en-US', {
+  style: 'currency', currency, ...(compact ? { notation: 'compact', maximumFractionDigits: 2 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+}).format(amount);
+const moneyMetric = (amount, currency = 'USD') => {
+  if (amount === null) return '<span class="economic-value">Unavailable</span>';
+  const values = Array.isArray(amount) ? amount : [amount];
+  const full = values.map(value => moneyValue(value, currency)).join(' – ');
+  return `<span class="economic-value compact-total" title="Hypothetical benchmark: ${esc(full)} ${currency}" aria-label="Hypothetical benchmark: ${esc(full)} ${currency}">≈ ${values.map(value => esc(moneyValue(value, currency, true))).join(' – ')}</span>`;
+};
+const payoutCoverage = `${fmt(economics.reelCoverage)} reels with saved views across ${fmt(economics.profileCoverage)} profiles`;
+const economicStatsHtml = `<div class="combined-stats-heading economic-heading"><span class="overline">HYPOTHETICAL ECONOMIC BENCHMARKS</span><h2>What the stored activity could be worth</h2><p>Historical comparisons in USD, except acquisition costs in EUR. These measure different economic concepts and must not be added together. They are not verified revenue.</p></div>${[
+  collectedMetricCard('ADVERTISING-EQUIVALENT VALUE (EMV)', moneyMetric(economics.emv), `Saved reel views ÷ 1,000 × $${economicRates.cpm[0].toFixed(2)}–$${economicRates.cpm[1].toFixed(2)} CPM. Organic views are treated as equivalent paid ad impressions. ${payoutCoverage}.`),
+  collectedMetricCard('HISTORICAL CREATOR PAYOUT EQUIVALENT', moneyMetric(economics.payout), `Each reel’s saved views ÷ 1,000 × $${economicRates.rpm[0]}–$${economicRates.rpm[1]} RPM, summed per profile. ${payoutCoverage}. Historical invitation-only bonuses; actual payouts may be zero.`),
+  collectedMetricCard('PAYOUT EQUIVALENT / PROFILE', moneyMetric(economics.averagePayout), `Total historical payout equivalent ÷ ${fmt(economics.profileCoverage)} profiles with saved reel views. Includes recorded zero views; profiles without view data are omitted. Actual payouts may be zero.`),
+  collectedMetricCard('PAYOUT EQUIVALENT / TOP-10 PROFILE', moneyMetric(economics.topAveragePayout), `Average of the ${fmt(economics.topProfiles.length)} highest profile payout equivalents${economics.topProfiles.length < 10 ? ' (fewer than 10 profiles have saved views)' : ''}. Ranked by accumulated reel views. Actual payouts may be zero.`),
+  collectedMetricCard('META ADVERTISING REVENUE SCENARIO', moneyMetric(economics.metaRevenue), `Saved reel views ÷ 1,000 × $${economicRates.cpm[0].toFixed(2)}–$${economicRates.cpm[1].toFixed(2)} CPM × ${economicRates.adFrequency}. Assumes one ad per 10 organic views; this frequency is unverified. Actual attributable Meta revenue is unknown.`),
+  collectedMetricCard('ACCOUNT RESALE VALUE BENCHMARK', moneyMetric(economics.resale), `${fmt(tableTotals.profiles)} tracked profiles × $${economicRates.accountPrice} median advertised Instagram account price (IMC 2025). Asking prices, not completed transactions. Includes unavailable profiles, which may no longer hold resale value.`),
+  collectedMetricCard('FOLLOWER ACQUISITION COST EQUIVALENT', moneyMetric(economics.followerCost, 'EUR'), `${fmt(tableTotals.followers.value)} saved followers across ${fmt(tableTotals.followers.covered)} profiles ÷ 1,000 × €${economicRates.followersPerThousand.toFixed(2)}. Historical artificial-engagement market prices; does not imply these followers were purchased.`),
+  collectedMetricCard('LIKE ACQUISITION COST EQUIVALENT', moneyMetric(economics.likeCost, 'EUR'), `${fmt(tableTotals.likes.value)} saved reel likes across ${fmt(tableTotals.likes.covered)} reels ÷ 1,000 × €${economicRates.likesPerThousand.toFixed(2)}. Historical artificial-engagement market prices; does not imply these likes were purchased.`)
+].join('')}<div class="economic-methodology"><p>Hypothetical benchmarks, not verified earnings. Actual creator payouts may be zero. Missing data is omitted; saved counts can be partial or approximate. These values cover stored observations, not revenue earned during the analysis period. Do not add these benchmarks together.</p><details><summary>Rates, sources and calculation notes</summary><ul>
+<li><strong>Advertising equivalent:</strong> views ÷ 1,000 × $2.10–$4.29. The brief’s comparison range draws on different historical samples: <a href="https://static1.squarespace.com/static/6750cbc654f019724aa77bef/t/699778673dabb31d6f07b00f/1771534440001/Emplifi-Social-Media-Benchmarks-Report.pdf#page=18">Emplifi’s 2026 placement benchmarks (p. 18)</a> and <a href="https://www.guptamedia.com/insights/instagram-ads-cost">Gupta Media’s January 2025 Reels CPM</a>. It is not a current universal CPM or an observed Dedgram ad rate. Organic views are assumed equivalent to paid impressions.</li>
+<li><strong>Historical creator payout:</strong> views ÷ 1,000 × $0.017–$0.16, based on <a href="https://medium.com/@jncelee/how-much-instagram-paid-me-for-4-million-views-with-screenshots-43282d7ad591">one creator’s 2024 report</a> and <a href="https://www.tubefilter.com/2024/04/05/instagram-spring-bonus-creator-monetization/">Tubefilter’s 2024 bonus reporting</a>. These are historical examples, not a guaranteed payout range. Invitations, eligibility, qualified views, bonus windows and caps are unknown here. Actual payouts may be zero. Reel equivalents are added without intermediate rounding. Averages divide by profiles with saved views, including zeroes; the top 10 are ranked by their profile sums and use the actual number available if fewer than 10.</li>
+<li><strong>Meta advertising scenario:</strong> views ÷ 1,000 × CPM × 0.10. One ad per 10 organic views is an unverified modelling assumption. <a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm">Meta’s 2025 annual report</a> provides company-level context, not this ad frequency or attributable revenue for these profiles.</li>
+<li><strong>Resale benchmark:</strong> tracked profiles × $298, the median advertised Instagram account price in <a href="https://scnps.co/papers/social_media_trade_imc25.pdf">IMC 2025’s account-trading study</a>. This is not an appraisal or evidence of a sale; unavailable accounts may have no resale value.</li>
+<li><strong>Engagement acquisition:</strong> followers ÷ 1,000 × €4.30 and likes ÷ 1,000 × €1.30, shown separately using <a href="https://www.uc3m.es/ss/Satellite/UC3MInstitucional/en/Detalle/Comunicacion_C/1371353770494/1371303851915/A_study_analyses_fake_interaction_services_on_social_media">UC3M/IMDEA’s 2023 study summary</a>. These are historical cost comparisons, not evidence of purchased engagement. EUR is kept separate from USD; no exchange rate is assumed.</li>
+<li><strong>Country views:</strong> group profile payout equivalents by saved account country. Use the same global RPM range everywhere; account country does not identify audience geography or monetization eligibility. Profiles without a stated country stay in global totals and are omitted from the map.</li>
+</ul></details></div>`;
 const collectedMetricsHtml = `<section class="stat-strip overview-stat-strip secondary-stats combined-stats" aria-label="Public collection statistics"><div class="combined-stats-heading"><span class="overline">ACTUAL STORED NUMBERS</span><h2>Saved profile and reel totals</h2><p>Collection status and stored totals from the current public snapshot.</p></div>${[
   collectedMetricCard('PROFILES WITH DEEP ANALYSIS', `${fmt(availableAnalyzedProfiles)}/${fmt(overview.availableProfiles)}`, 'Available profiles with completed deep analysis on record'),
   collectedMetricCard('REELS DISCOVERED', fmt(overview.reelUrls), `${fmt(overview.reelDiscoveryProfileCount)} profiles with saved reel URL inventories`),
@@ -782,7 +816,7 @@ const collectedMetricsHtml = `<section class="stat-strip overview-stat-strip sec
   collectedMetricCard('TOTAL REEL VIEWS', profileTotalMetric(tableTotals.views, 'Total reel views'), `${fmt(tableTotals.views.covered)} reels with readable views`),
   collectedMetricCard('TOTAL REEL LIKES', profileTotalMetric(tableTotals.likes, 'Total reel likes'), `${fmt(tableTotals.likes.covered)} reels with readable likes`),
   collectedMetricCard('TOTAL REEL COMMENTS', profileTotalMetric(tableTotals.comments, 'Total reel comments'), `${fmt(tableTotals.comments.covered)} reels with readable comments`),
-].join('')}</section>`;
+].join('')}${economicStatsHtml}</section>`;
 const overviewAccountTotals = `<tfoot><tr><th scope="row">TOTALS<small class="cell-note">${fmt(tableTotals.profiles)} profiles</small></th><td>${fmt(tableTotals.countries)} countries<small class="cell-note">${fmt(tableTotals.countryCoverage)} profiles with a shared country</small></td><td>${fmt(tableTotals.joinedCoverage)} saved<small class="cell-note">Join-date records</small></td><td>${fmt(tableTotals.posts.value)}</td><td>${fmt(tableTotals.reelsFound)}</td><td>${fmt(tableTotals.reelsPrimary)}</td><td>${fmt(tableTotals.reelsAnalyzed)}</td><td>${profileTotalMetric(tableTotals.likes,'Total reel likes')}</td><td>${profileTotalMetric(tableTotals.comments,'Total reel comments')}</td><td>${profileTotalMetric(tableTotals.views,'Total reel views')}</td><td>${profileTotalMetric(tableTotals.followers,'Total followers')}</td></tr></tfoot>`;
 
 const period = analysisPeriod((await readJson('analysis-period.json').catch(error => {
