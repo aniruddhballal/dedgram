@@ -22,7 +22,8 @@ npm run serve
 | `npm run build` | Incrementally builds `dist/` from the prepared snapshot. |
 | `npm run deploy` | Publishes the validated local build without rebuilding on Vercel. |
 | `npm run deploy:check` | Validates and packages deployment output without uploading. |
-| `npm test` | Tests coverage totals, dates, reel filters, and manual cover publication. |
+| `npm test` | Tests coverage totals, dates, reel filters, manual cover publication, superalbum totals, and the analysis period. |
+| `npm run covers` | Opens the resumable local cover matcher and album/superalbum organizer. |
 | `npm run serve` | Serves the existing `dist/` through the Python preview server. |
 | `npm run dev` | Builds the existing prepared snapshot and starts the alternate Node preview server. It does not sync or prepare cover analysis. |
 
@@ -54,6 +55,7 @@ Website sync uses `data/database/profiles/index.json` to choose the published us
 | `.cache/cover-similarity.json` | Local-only matching-helper fingerprints; not website publication data. |
 | `snapshot/manual-cover-publication.json` | Completed collection membership and validated reference image digests. |
 | `snapshot/cover-collections.json` | Completed manual collections and shared reference mappings consumed by build. |
+| `snapshot/analysis-period.json` | Project start and latest known local batch timestamp for the overview's analysis period. |
 | `src/` | Site styles, scripts, icons, and other source assets. |
 | `lib/`, `test/` | Shared metric/date/text/image logic and its tests. |
 | `dist/` | Generated deployment output. |
@@ -73,6 +75,10 @@ All indexed profiles appear in the public directory, including complete, partial
 The overview distinguishes primary reel analysis from deep analysis. Primary analysis measures saved core engagement observations; deep analysis includes complete/resolved captures and retained prior analysis. A profile's completed-analysis history can remain recorded after a later interrupted scan. Pending work and partial current inventories remain visible on profile pages. Explicitly excluded accounts remain represented, and designated unavailable accounts retain saved historical metrics in totals.
 
 The overview also includes profile performance, top viewed reels, country rankings/map controls, country changes, posting activity and join dates, common hashtags, bio/caption word frequencies, exact and similar text matches, saved profile photos, and reused reel covers. Word-frequency controls can omit filler words, links, mentions, and hashtags. Text-match groups use the saved 80% character-pair similarity threshold; this is a textual comparison, not proof of common ownership.
+
+Beside **View all profiles**, the analysis period runs from the project's start on October 17, 2026 through the latest saved batch start date, with an inclusive calendar-day count in Asia/Kolkata. Sync reads `collector/.auth/profile-batch.json` and retains the published timestamp when local batch state is missing or older. This date does not establish that every account completed collection; the label is omitted when no valid batch date is available.
+
+The **Superalbum totals** table includes assigned completed albums, drafts, and the active album. It counts distinct reel shortcodes and profiles per superalbum, sums saved likes, comments and views, and divides each engagement total by the distinct profile count for its average. Missing metrics are omitted from sums, so totals can be partial; albums without a superalbum are excluded. Rows initially sort by descending reel count. Click numeric column headings to sort and reverse the order; compact values expose full numbers on hover. Published cover collections also sort by descending reel count.
 
 Profile pages distinguish saved header/grid data from deep reel analysis. Full reel pages support searching by shortcode/caption, sorting by views or date, and filtering complete, resolved, pending, or review records. Long observation tables on mobile initially show five rows with an option to expand. Missing/excluded data has evidence notes rather than invented values.
 
@@ -98,12 +104,12 @@ Profile photos must use original square image bytes, never screenshots of Instag
 
 `npm run sync` copies one original reference per completed collection to `snapshot/media/collection-<reference>.jpg`, writes the member-to-reference mappings in `media-aliases.json`, and writes `manual-cover-publication.json` and `cover-collections.json`. All member reels use the same reference wherever the site displays a cover. Singleton completed collections also publish one image. Separate collections retain separate references even if their bytes match. The website no longer downloads individual reel thumbnails or copies individual collector covers. Obsolete website covers, legacy cover analysis and legacy fingerprint metadata are removed after validating every reference source.
 
-`npm run build` verifies the completed decisions against the published manifest and refuses stale references or mappings. It copies only the allowed references into `dist/` and removes obsolete output. If completed groups change, run sync before building. Edits limited to miscellaneous or in-progress work do not invalidate publication. `npm run publish-covers` can republish decisions without reprocessing profile records. The old `deduplicate-cover` command and automatic grouping implementation have been removed. Sorting suggestions in the localhost matching helper remain independent of website publication.
+`npm run build` verifies the manual publication plan against the published manifest and refuses stale references or mappings. It copies only the allowed references into `dist/` and removes obsolete output. If completed groups or superalbum names, membership or assignments change, run sync before building; superalbum metrics include assigned drafts and the active album. Miscellaneous decisions do not publish images. `npm run publish-covers` can republish decisions without reprocessing profile records. The old `deduplicate-cover` command and automatic grouping implementation have been removed. Sorting suggestions in the localhost matching helper remain independent of website publication.
 
 
 ## Incremental updates
 
-Local cache files live in ignored `.cache/`. Losing the cache causes a cold preparation/build, never loss of snapshot data. The first run after upgrading establishes the cache and can still take time. Source JSON is content checked; unchanged binary images reuse digests while size, modification time and change time match. Collector history and manually changed snapshot files invalidate the relevant profile. New or missing images are fetched; existing remote thumbnails are retained unless explicitly refreshed.
+Local cache files live in ignored `.cache/`. Losing the cache causes a cold preparation/build, never loss of snapshot data. The first run after upgrading establishes the cache and can still take time. Source JSON is content checked; unchanged binary images reuse digests while size, modification time and change time match. Collector history and manually changed snapshot files invalidate the relevant profile. Completed manual collections supply reel-cover images; verified original collector avatars supply profile photos.
 
 ```sh
 npm run sync
@@ -151,9 +157,9 @@ Reviewed - miscellaneous is separate from matching groups: select unrelated cove
 
 Use **Albums & superalbums** in the header to switch the same 30% left / 70% right workspace to album organization (no modal). The left pane holds assignment controls and saved superalbums; the right pane lets you browse named album cards (the existing matching groups), search album names, and select a superalbum in the left sidebar to see its albums in the visual grid on the right, and filter by completion status. The sidebar shows cover previews and album counts, with a separate superalbum name search. Open an album card to review its reels. Search for a name such as `ronaldo`, click **Select all matching**, choose a destination in the left pane and click **Move selected**. Click album covers or their checkboxes to toggle selection. Shift+click and Shift+arrow select ranges; arrows move focus, Space toggles selection, Ctrl+A selects all matching albums and Ctrl+Shift+A clears them. Text inputs retain their normal shortcuts. To create a parent and assign the selection together, enter a name and click **Create & add selected**. Choose **Without a superalbum** as the destination to remove assignments. Selection is limited to the current search and filters; changing them drops hidden selections. Bulk changes save together in one revision. To rename or remove a superalbum, select it in the left sidebar first. Removing a superalbum preserves its albums and their reels.
 
-This adds one level: **superalbum → album → reels**. The hierarchy saves immediately in `data/database/manual-cover-groups.json`: `superalbums` contains `{ id, name }` records, and each assigned group has a `superalbum_id`. Albums receive stable `id` values so changing a reference cover or reopening a group preserves its parent. Completed albums, drafts and the active album all support assignments. Existing files load without a migration command; the new fields are written on the next saved change. Superalbum organization is currently used by this local helper.
+This adds one level: **superalbum → album → reels**. The hierarchy saves immediately in `data/database/manual-cover-groups.json`: `superalbums` contains `{ id, name }` records, and each assigned group has a `superalbum_id`. Albums receive stable `id` values so changing a reference cover or reopening a group preserves its parent. Completed albums, drafts and the active album all support assignments. Existing files load without a migration command; the new fields are written on the next saved change. Sync publishes the hierarchy for the overview's superalbum metrics table.
 
-The resumable session and explicit reel-to-cover mappings live in `data/database/manual-cover-groups.json`. Each mapping includes the reel URL, representative reel URL and local cover path. One catalog entry is shown per distinct reel shortcode; repeated captures of the same reel across collector folders do not create extra entries. This version records manual decisions separately; public website build/sync do not consume them yet. Original image files are preserved. The helper binds to the loopback interface and is not part of the deployed website.
+The resumable session and explicit reel-to-cover mappings live in `data/database/manual-cover-groups.json`. Each mapping includes the reel URL, representative reel URL and local cover path. One catalog entry is shown per distinct reel shortcode; repeated captures of the same reel across collector folders do not create extra entries. Website sync publishes completed collection references and superalbum membership; build validates and consumes that publication. Original image files are preserved. The helper binds to the loopback interface and is not part of the deployed website.
 
 ## Logs
 

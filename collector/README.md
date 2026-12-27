@@ -19,6 +19,8 @@ npm run import-firefox
 
 This reads only Instagram cookies, clears stale Instagram cookies in the collector browser, imports the Firefox session, and checks an authenticated page. Cookie values are not printed. Python 3 is required. If multiple Firefox profiles exist, specify one with `npm run import-firefox -- --profile=/path/to/firefox/profile`. `DEDGRAM_PYTHON` can select a Python interpreter. Close other collector browser operations before importing a session. Browser credentials are ignored by Git.
 
+For a deliberate Firefox Instagram logout, `npm run clear-firefox` closes Firefox and deletes Instagram cookies from every Firefox profile listed in its standard `profiles.ini`. It creates no backup and leaves the collector's imported session unchanged. Sign in again in Firefox and rerun `npm run import-firefox` when you need to replace the collector session. This utility uses `python` on Windows and `python3` elsewhere.
+
 ## Everyday commands
 
 | Command | Purpose |
@@ -155,4 +157,4 @@ The saved-record username-change and reel-availability helpers are also retained
 
 Run `npm test`. Tests cover parsing, local browser fixtures, engagement/access evidence, batch sequencing, and mobile imports. They do not collect from live Instagram. For a quick progress check, use `npm run batch-progress`.
 
-Every npm command writes a transcript and summary under the repository's ignored `.logs/collector/` directory, with heartbeats for long runs. Logs preserve output and exit status; structured records remain the evidence for actual collection outcomes. Credentials and local browser profiles must not be committed.
+Commands using `scripts/run-logged.mjs` write a transcript and summary under the repository's ignored `.logs/collector/` directory, with heartbeats for long runs. `clear-firefox` and `check-availability` run directly without that wrapper. Logs preserve output and exit status; structured records remain the evidence for actual collection outcomes. Credentials and local browser profiles must not be committed.

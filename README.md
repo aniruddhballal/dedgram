@@ -10,7 +10,7 @@ Desktop batch collection is the default for profile details, reel inventories, g
 2. From `collector/`, run `npm run batch`. It collects reel-grid metrics and covers together in one scan, verifies the saved cover files, and then moves to the next account. Use `npm run batch-progress` in another terminal to inspect progress.
 3. If you captured reel details on the phone, copy its `reels-<username>.json` files to your Desktop and run `npm run app-data` from `collector/`. It imports all matching Desktop files independently of the batch list. Each account needs saved collector profile details first. For an urgent phone profile save, use the full-workspace import described in the [collector README](collector/README.md#import-a-phone-workspace).
 4. From `collector/`, run `npm run sync` to update shared `data/` records for the profiles still listed in `batch.md`. Keep that list until this step finishes. This completes the data preparation stage.
-5. From `website/`, run `npm run sync`, then `npm run build`. Sync prepares analysis automatically and skips unchanged profiles.
+5. From `website/`, run `npm run sync`, then `npm run build`. Sync publishes completed manual cover collections, prepares text analysis, and skips unchanged profiles. Review and organize covers with `npm run covers` before syncing when needed.
 6. Run `npm run serve`, review the local site, and run the collector and website tests.
 7. Review the Git diff, commit the intended code/data/snapshot changes, and publish the reviewed local build with `npm run deploy` from `website/`. Git pushes skip remote builds by default.
 
@@ -61,7 +61,7 @@ Collector records live under `collector/data/<username>/`. Profile fields, curre
 
 Phone imports validate account identities and capture checkpoints, preserve newer observations, and archive original exports with hashes. Changed accounts receive before/after snapshots. These archives and histories are currently tracked repository data; unchanged imports do not create another archive. Review and commit genuine data changes together with their import receipts.
 
-The website builds only from `website/snapshot/`; it does not collect live Instagram data. Snapshot sync retains earlier valid observations when later scans expose less data. The site includes profile/grid and deep-analysis coverage, engagement totals, geographic and activity charts, repeated text, profile photos, and reused reel covers. The [website README](website/README.md) explains metric and publication rules.
+The website renders saved records from `website/snapshot/` and validates cover publication against `data/database/manual-cover-groups.json`; it does not collect live Instagram data. Snapshot sync retains earlier valid observations when later scans expose less data. The site includes profile/grid and deep-analysis coverage, engagement totals, geographic and activity charts, repeated text, original square profile photos, completed manual cover collections, and superalbum metrics. The overview also shows the analysis period through the latest saved batch date. The [website README](website/README.md) explains metric and publication rules.
 
 `website/dist/` is generated output. Commit the refreshed snapshot, including prepared cover analysis and media changes. The normal deployment uploads the reviewed local output with `npm run deploy`. Both Vercel configurations skip Git builds by default; `DEDGRAM_GIT_BUILD=1` opts into a change-filtered remote build fallback. See [deployment instructions](website/README.md#deployment).
 
@@ -72,7 +72,7 @@ npm --prefix collector test
 npm --prefix website test
 ```
 
-Collector tests cover parsing, browser adapters against local fixtures, batch sequencing, imports, and evidence handling. Website tests cover dates, coverage totals, reel filters, and cover deduplication. Tests do not replace reviewing the generated pages and source records.
+Collector tests cover parsing, browser adapters against local fixtures, batch sequencing, imports, and evidence handling. Website tests cover dates, coverage totals, reel filters, manual cover publication, superalbum totals, and the analysis period. Tests do not replace reviewing the generated pages and source records.
 
 ## Android development
 
