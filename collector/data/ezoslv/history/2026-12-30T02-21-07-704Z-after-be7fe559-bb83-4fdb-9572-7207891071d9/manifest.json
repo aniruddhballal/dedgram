@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "ezoslv",
+  "phase": "after",
+  "snapshot_at": "2026-12-30T02:21:07.704Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-30T02:21:07.632Z",
+  "profile_fetched_at": "2026-12-30T02:20:51.817Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 40,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-30T02:21:07.612Z"
+    }
+  }
+}
