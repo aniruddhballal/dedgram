@@ -1,5 +1,3 @@
-https://www.instagram.com/beznaq/
-https://www.instagram.com/bezneq/
 https://www.instagram.com/wiberxz/
 https://www.instagram.com/ia7crx/
 https://www.instagram.com/doeset_m/
@@ -21,11 +19,7 @@ https://www.instagram.com/samgmx08/
 https://www.instagram.com/univerz.edit/
 https://www.instagram.com/boltaboyevv.73/
 https://www.instagram.com/moonslade/
-https://www.instagram.com/neptune.3k/
-https://www.instagram.com/zili.x10/
-https://www.instagram.com/rxz.enzo25/
 https://www.instagram.com/editfor100k/
-https://www.instagram.com/rxz.spydr7/
 https://www.instagram.com/santa_9x/
 https://www.instagram.com/vision.mkv/
 https://www.instagram.com/a4xty4/
@@ -34,12 +28,10 @@ https://www.instagram.com/toji.aep7/
 https://www.instagram.com/duke7aep/
 https://www.instagram.com/faronixedit/
 https://www.instagram.com/onegrdy/
-https://www.instagram.com/appeal.maxing/
 https://www.instagram.com/xancot09/
 https://www.instagram.com/vir.cri67/
 https://www.instagram.com/scxeo/
 https://www.instagram.com/wellixg.tom/
-https://www.instagram.com/gallery.fyp/
 https://www.instagram.com/blackwidoww_official/
 https://www.instagram.com/film_clips_uk/
 https://www.instagram.com/meme.win0/
