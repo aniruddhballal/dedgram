@@ -1,4 +1,5 @@
 import { spawnSync } from 'node:child_process';
+import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { itemAnalysisHandled, profileLevelComplete } from './model.mjs';
@@ -6,6 +7,25 @@ import { paths, readJson, readProfileList, writeJson } from './store.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const jobPath = join(root, '.auth', 'reel-detail-batch.json');
+const batch2Path = join(root, '..', 'profiles', 'batch2.md');
+const botsPath = join(root, '..', 'profiles', 'bots.md');
+
+async function moveCompletedProfileToBots(username) {
+  const batch2 = await readFile(batch2Path, 'utf8');
+  const bots = await readFile(botsPath, 'utf8');
+  const escaped = username.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const profilePattern = new RegExp(`^https://(?:www\\.)?instagram\\.com/${escaped}/?\\s*$`, 'i');
+  const remaining = batch2.split(/\r?\n/).filter(line => !profilePattern.test(line)).join('\n');
+  const botProfiles = new Set([...bots.split(/\r?\n/)].flatMap(line => {
+    const match = line.trim().match(/^https:\/\/(?:www\.)?instagram\.com\/([a-z0-9_](?:[a-z0-9._]{0,28}[a-z0-9_])?)\/?$/i);
+    return match ? [match[1].toLowerCase()] : [];
+  }));
+  const nextBots = botProfiles.has(username.toLowerCase()) || !bots.trim()
+    ? bots
+    : `${bots.replace(/\s*$/, '')}\nhttps://www.instagram.com/${username}/\n`;
+  await writeFile(botsPath, nextBots, 'utf8');
+  await writeFile(batch2Path, remaining.replace(/\s*$/, '') + '\n', 'utf8');
+}
 
 export function detailCoverage(discovery, items) {
   const reels = discovery.reel?.items || [];
@@ -56,6 +76,7 @@ async function collectBatch2() {
           throw new Error(run.error || `Deep analysis incomplete: ${coverage.handled}/${coverage.total} reels handled${result.signal ? `; process stopped by ${result.signal}` : ''}.`);
         }
         job.results[username] = { status: 'complete', ...coverage };
+        await moveCompletedProfileToBots(username);
         await writeJson(jobPath, job);
         console.log(`@${username}: deep analysis complete (${coverage.handled}/${coverage.total} reels).`);
       } catch (error) {

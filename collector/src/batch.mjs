@@ -1,12 +1,31 @@
 import { spawnSync } from 'node:child_process';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { mkdir, readdir, rename, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, rename, rm, readFile, writeFile } from 'node:fs/promises';
 import { paths, readJson, readProfileList, writeJson } from './store.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const repo = join(root, '..');
 const jobPath = join(root, '.auth', 'profile-batch.json');
+const batchPath = join(repo, 'profiles', 'batch.md');
+const botsPath = join(repo, 'profiles', 'bots.md');
+
+async function moveCompletedProfileToBots(username) {
+  const batch = await readFile(batchPath, 'utf8');
+  const bots = await readFile(botsPath, 'utf8');
+  const escaped = username.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const profilePattern = new RegExp(`^https://(?:www\\.)?instagram\\.com/${escaped}/?\\s*$`, 'i');
+  const remaining = batch.split(/\r?\n/).filter(line => !profilePattern.test(line)).join('\n');
+  const botProfiles = new Set([...bots.split(/\r?\n/)].flatMap(line => {
+    const match = line.trim().match(/^https:\/\/(?:www\.)?instagram\.com\/([a-z0-9_](?:[a-z0-9._]{0,28}[a-z0-9_])?)\/?$/i);
+    return match ? [match[1].toLowerCase()] : [];
+  }));
+  const nextBots = botProfiles.has(username.toLowerCase()) || !bots.trim()
+    ? bots
+    : `${bots.replace(/\s*$/, '')}\nhttps://www.instagram.com/${username}/\n`;
+  await writeFile(botsPath, nextBots, 'utf8');
+  await writeFile(batchPath, remaining.replace(/\s*$/, '') + '\n', 'utf8');
+}
 
 async function downloadCover(page, url, gridResponse) {
   const host = new URL(url).hostname;
@@ -234,6 +253,7 @@ async function collectBatch() {
             await writeJson(jobPath, job);
           }
         });
+        await moveCompletedProfileToBots(username);
       } catch (error) {
         throw new Error(`Stopped at @${username}: ${error.message}`, { cause: error });
       }
