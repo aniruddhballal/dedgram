@@ -30,6 +30,7 @@ async function collectBatch2() {
   const job = { profiles, pid: process.pid, started_at: new Date().toISOString(), status: 'running', results: {} };
   await writeJson(jobPath, job);
   try {
+    let failed = 0;
     for (const [index, username] of profiles.entries()) {
       console.log(`[${index + 1}/${profiles.length}] @${username}: collecting reel details.`);
       job.results[username] = { status: 'running' };
@@ -59,10 +60,13 @@ async function collectBatch2() {
         console.log(`@${username}: deep analysis complete (${coverage.handled}/${coverage.total} reels).`);
       } catch (error) {
         job.results[username] = { status: 'partial', error: error.message };
-        throw new Error(`Stopped at @${username}: ${error.message}`, { cause: error });
+        failed += 1;
+        await writeJson(jobPath, job);
+        console.error(`@${username}: deep analysis incomplete; continuing to the next profile: ${error.message}`);
       }
     }
     job.status = 'finished';
+    if (failed) job.error = `${failed} profile${failed === 1 ? '' : 's'} incomplete; remaining profiles were processed.`;
   } catch (error) {
     job.status = 'stopped';
     job.error = error.message;
