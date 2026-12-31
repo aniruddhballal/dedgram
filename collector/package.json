@@ -9,6 +9,7 @@
     "user-id": "node ../scripts/run-logged.mjs user-id scripts/user-id.mjs",
     "import-firefox": "node ../scripts/run-logged.mjs import-firefox scripts/import-firefox.mjs",
     "batch": "node ../scripts/run-logged.mjs batch src/batch.mjs",
+    "batch2": "node ../scripts/run-logged.mjs batch2 src/batch2.mjs",
     "app-data": "node ../scripts/run-logged.mjs app-data scripts/app-data.mjs",
     "batch-progress": "node ../scripts/run-logged.mjs batch-progress src/batch.mjs progress",
     "sync": "node ../scripts/run-logged.mjs sync scripts/sync-shared-data.mjs",

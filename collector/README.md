@@ -26,6 +26,7 @@ For a deliberate Firefox Instagram logout, `npm run clear-firefox` closes Firefo
 | Command | Purpose |
 | --- | --- |
 | `npm run batch` | Collect profiles, reel grids, grid metrics, avatars, and reel covers from `profiles/batch.md`. |
+| `npm run batch2` | Collect individual reel details for profiles in `profiles/batch2.md`. |
 | `npm run batch-progress` | Read the current batch's saved progress from another terminal. |
 | `npm run app-data` | Import mobile `reels-*.json` exports directly on the Desktop. |
 | `npm run sync` | Mirror collector records for `profiles/batch.md` into shared `data/`. |
@@ -74,6 +75,14 @@ Every batch run refreshes profile fields and rescans the full reel grid, even wh
 Grid scans save partial inventories. During a loaded reel-grid scan, HTTP 429 recovery waits briefly and makes at most three recovery attempts; persistent limits stop collection. Profile requests and initial grid navigation retain their own failure handling. A partial grid is not a verified total. Batch collection runs headlessly; do not assume an interactive browser window is available to resolve a checkpoint.
 
 The internal `src/collect.mjs` engine is called by batch with an explicit username. Its additional collection modes remain available for maintenance, but the supported default is `npm run batch`.
+
+## Collect deep analysis
+
+Put one Instagram profile URL per line in `profiles/batch2.md`, then run `npm run batch2` from `collector/`. Each profile must already have saved profile details, an exact post count and a complete reel grid from the initial batch.
+
+This runs the existing Chromium detail collector headlessly for every unfinished reel. It attempts publication dates, complete captions (with derived hashtags and mentions), likes, comments, views, available shares/reshares, like-count visibility, thumbnail/video URLs and supporting capture evidence. Optional fields are not guaranteed to be available. Completed/resolved reels are skipped on subsequent runs; saved observations and history are preserved by the collection engine.
+
+Profiles are processed sequentially. Completion requires a successful collector run and a completed or explicitly resolved detail record for every reel in the verified grid. Missing dates/counts or unresolved access issues remain incomplete. Errors, rate limits and partial results stop the batch after saving progress in `.auth/reel-detail-batch.json`; rerunning resumes unfinished work. Transcripts are saved under `.logs/collector/`. This command collects locally; syncing shared data and deploying the website remain separate steps.
 
 ## Import reel exports from Desktop
 
