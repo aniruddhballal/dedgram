@@ -6,10 +6,27 @@
     "cover_url": "https://instagram.fixe1-4.fna.fbcdn.net/v/t51.71878-15/958154539_1891252395341813_1010874516709160679_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDQ0OTkwMDgzNjk2OTU2NjE3MTE3NDg4MjcwMjUwMDY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMyLiFBYkNRdmtyc19vVyJ9&_nc_ohc=mkQ-mnDrC7MQ7kNvwHcQdlT&_nc_oc=Adq5ln04A01vf98Zd-HFAJXEyKpH4rlFOMTj4xDaSoCfsVYqsC3dVRsuLTIVxj5h4OffQ05nXt4dxx2Pr1AnE6sw&_nc_zt=23&_nc_ht=instagram.fixe1-4.fna&_nc_gid=6SnFT2V6lY7l3HIz5GWlBw&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUKJQQAAAA&oh=00_AQX6IPzeLz98T5FUIGxwfK_5mmMXvcMQO4-h0rbNCZDhQQ&oe=6B35354B",
     "grid_views_raw": "1,586",
     "grid_views_issue": null,
-    "status": "failed",
+    "status": "partial",
     "last_error": "Instagram reports this page is unavailable.",
-    "last_attempt_at": "2026-12-31T03:37:43.161Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-31T05:13:44.521Z",
+    "attempts": 3,
+    "views": {
+      "value": 1586,
+      "raw": "1,586",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [
+      "date",
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "date": "No readable timestamp or calendar date was found on the content page or in its metadata.",
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    }
   },
   {
     "kind": "reel",
@@ -193,7 +210,8 @@
       "value": 26800,
       "raw": "26.8K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/968954046_1194370286339251_1096015078259171845_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=aPxv55Jd-3wQ7kNvwEoYV2e&_nc_oc=AdqTGFp5oSYOccmKodo2iIuZRrS_Lhn3ZrkR0mmWA77vR21-kym2NqXXsNyrEuB18yQbDTYJrHF9z4mT1CjkttnR&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=8omrBA2GGxNDNxp-uZE9nw&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQaOlY5SB0aw62US3R01xHyVe50bWInXgTgLgp6ChMsZMQ&oe=6B3BBB81",
     "media_url": null,
@@ -422,7 +440,8 @@
       "value": 7988,
       "raw": "7,988",
       "approximate": false,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/969805461_2671141876682541_7912983154201401230_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=FQFV4vcPbh0Q7kNvwFoy_zz&_nc_oc=AdpEO4WkR0-sMFVUjt8B-pxXCuMGKKhJ9ge1piK8f-u0s05vL6KDYzMzubM-Lj0sw9c-bYJ-tJCCGf_ZVzFVhWN3&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=3i_isV44QH_oC5G3cuFtJQ&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQYGQAETG22b1GJfCIS1gL0cYl3gY5q5gPPQicIDc8N24g&oe=6B3B8CFC",
     "media_url": null,
@@ -535,7 +554,8 @@
       "value": 5922,
       "raw": "5,922",
       "approximate": false,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/958761105_1557740386241627_2724157778505038904_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ULxJO76fVL8Q7kNvwF5xDfM&_nc_oc=AdqD4GkBAat2hb1bVCmYedw-VRvskHS0YGtvMKQmo1OEU9Ai1GPdCtO-GajBg3KX7XBC-OhRJ1B6GZFFTm4Gttuk&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=fKuYT7lmdxd5JXbPg6257g&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQYUbU2Tbwxv4ZFZ11zvfOcc305iMu9AC598zGBZKDbaMQ&oe=6B3B9E3D",
     "media_url": null,
@@ -666,7 +686,8 @@
       "value": 19700,
       "raw": "19.7K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/958761130_1813163963318211_7628149270293482335_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=sOAA2LU4y88Q7kNvwHSUwJd&_nc_oc=AdqVpuDmOId0bmZTBO-sSVY9-aX3H4XmRliBqZgqxk0PioasKgFql1IBm8UUORAovamS48aSOTtkPA0pZeNhWM-k&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=9XmaSxvh_x9dFhTAlqERbQ&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQYE2gfYwxcy4eop3HRmMkg53Lp87ggncaDv7Z8aJA88Xg&oe=6B3B8D63",
     "media_url": null,
@@ -1027,7 +1048,8 @@
       "value": 15200,
       "raw": "15.2K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/980138102_4382471688563249_8720278349681760805_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=jes2bhPbZLMQ7kNvwE3I-bn&_nc_oc=AdoEEqyxRmFVBugSyDZFPp_S0bbnZV2Z0SMF0OLcvBiP5jntzRj0xIAUtT4yt5yA71Ox-sX7_VpOnPxVHwklOedS&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=PL6onKwUKitAeYsztIY4Sg&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQbJ3_fmhnLh35IOknMM-LFyNOlMHI4D5EXNShm1ULj52w&oe=6B3B8CDE",
     "media_url": null,
@@ -1156,7 +1178,8 @@
       "value": 25200,
       "raw": "25.2K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/970010941_2570869280078681_5389465183469878064_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Se-FICCrPvQQ7kNvwFpZZx5&_nc_oc=AdqTl_E--BIT8cpD-dnc3kX2v7l_3KQ2x0Iw8UlcjpaRQaXnySel30HreaNYby0RiN79iWxKONWAmhXfiAjpCIi_&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=dLyC_dDTw-Qc_0waJ6AxcQ&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQYaR2_aqIqaHBr4j7Us7U1xPAv1kNPmqAuXP6nOXjZiUA&oe=6B3B9A35",
     "media_url": null,
@@ -1285,7 +1308,8 @@
       "value": 20900,
       "raw": "20.9K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/961424665_29436299132718979_3702998337960897765_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=LnRqZjGeMDkQ7kNvwEQQYs2&_nc_oc=AdoFXcww50P02Qfmtu1GCn8TPQDNqvmqdaLwFjLTOW5U0_Uk0Imyz6sDfsGRWx65Q-L3dKrUOZcR6QJ7Ub4gf-NY&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=D-lTLuGTkCTviICwOif8fg&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQa7_wPHig9JLhZOjHyY0NAHjtRHJndUH9LggUHidkNL8w&oe=6B3B9BD6",
     "media_url": null,
@@ -1530,7 +1554,8 @@
       "value": 61100,
       "raw": "61.1K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/975970834_1901779051240752_7816682615840467048_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6MGbsrxuu-0Q7kNvwFpiok_&_nc_oc=Adp2cVlAZ36cHfD8HqOcmYmwaZiN5wazDH0gO2uqC4sUZREv1zmjvx0s6zpgGpH0eM3_aSpko6REL60alaARVhVM&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=cmI2SKDuoAG2qwzzbL3nQQ&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQYcmM_50FX2bvG-812sW6A8ZcKu3MDjIw0PL-lk1fdqHg&oe=6B3BA2D8",
     "media_url": null,
@@ -1775,7 +1800,8 @@
       "value": 26200,
       "raw": "26.2K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/985641940_1208104098830104_4711260898160999283_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=KFe5aIwqn5wQ7kNvwFDL7dk&_nc_oc=AdrcY7qLFhtcBsJFP1t9uDRSwjCWkdn5UcIponzmq5K0EuXMwn9ndUV4cGFeVN7bQzrJcWu4D3yJwx5blQJHyOEC&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=376ghzobXlXcaOevhOPvIg&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQYIyMxs2GpjLNcHGoivcmoOCubzthYaRPejIgW04RNhfg&oe=6B3B918A",
     "media_url": null,
@@ -1845,10 +1871,27 @@
     "cover_url": "https://instagram.fixe1-2.fna.fbcdn.net/v/t51.71878-15/971844437_1507930664641951_164708786580879202_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTg0NTA1OTM2MDI5NDk5MzI3ODg1NzM2NTQ5MDYyMzg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMyLiFBYkNRdmtyc19vVyJ9&_nc_ohc=BxNPr3mOopAQ7kNvwFjxJUA&_nc_oc=Ado17Il9S0-xRlRWVkrVXDy8YdNmip_91qOwCq8jen81bKkxk85GKN49yuIb2lhgcK7GG5lPbB8loSLUaZ0aUDgp&_nc_zt=23&_nc_ht=instagram.fixe1-2.fna&_nc_gid=reGJ7-lQ9iiso-v2dBYF-A&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUKJQQAAAA&oh=00_AQVm52uVnZKhCbVCnuMv4iThBaC20CrnPJJa7fMI465_qA&oe=6B352B7E",
     "grid_views_raw": "1,613",
     "grid_views_issue": null,
-    "status": "failed",
+    "status": "partial",
     "last_error": "Instagram reports this page is unavailable.",
-    "last_attempt_at": "2026-12-31T03:39:16.009Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-31T05:13:47.595Z",
+    "attempts": 3,
+    "views": {
+      "value": 1613,
+      "raw": "1,613",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [
+      "date",
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "date": "No readable timestamp or calendar date was found on the content page or in its metadata.",
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    }
   },
   {
     "kind": "reel",
@@ -1916,7 +1959,8 @@
       "value": 18600,
       "raw": "18.6K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/969803512_1167024896076010_4283831841188542934_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=CJZ2gfx04SgQ7kNvwGSirpo&_nc_oc=Adq8D_iaKCRRW4UCnslmVChJAhkLN-QAGwLW1qBVbsDn3S5vFfxUyp0fLLljw3mcf0V6SRCHznHdyk7DAFr4mhRv&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=PLkJJOQ1C0B0QY-IkJDZzg&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQa2hd8iw2PtzYtilTMVHBLgcJIX77h_7Gl-ztDUmrbaSA&oe=6B3B8698",
     "media_url": null,
@@ -2161,7 +2205,8 @@
       "value": 20200,
       "raw": "20.2K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/958298389_29476615735331298_374204800689534568_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=jf6RZRlfSEAQ7kNvwH3lbHM&_nc_oc=Adrzr9Prl5U58ST_usQT1CgxCvlS5giJxxZ5cGnRUgWhRQx3930e7j7cV9D8GcJ1tPJRd5BUaMfwyQJcChQAMR4G&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VrcxwDpt3it-yCFQKlk9RA&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQa7Y6W65mWxDha8a3S7Br95N1I9ouIH7ewCp2QSDeQF_g&oe=6B3BB184",
     "media_url": null,
@@ -2406,7 +2451,8 @@
       "value": 6824,
       "raw": "6,824",
       "approximate": false,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/958760932_1740150937466278_8426517789662901291_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xcqBGxRu1ZUQ7kNvwGBUGLF&_nc_oc=AdrECkjBP751HAU30e-Edalra0B7nfegBiMyYYew2Fc_FGEbrZf0dy7jHjVTBrRvF4uwwavWjVJJsRo3OSk-2dQY&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=XU-igug6IHyh5xD1bM0asw&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQaCPXz-unZWmF_6cQcl7Dkn_TQg1OSrJ9JSmWvIVHsaFg&oe=6B3BB157",
     "media_url": null,
@@ -2537,7 +2583,8 @@
       "value": 32000,
       "raw": "32K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/958369948_2302119654013722_5809773238743671979_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=T1wlO5UaC2AQ7kNvwGMCNHv&_nc_oc=Adr-Ulh6ENCPE4OxiWaKX70kTsGmWxu-RPVvTd8BoLnrlO9lo6a0EcZMT4fEdrOoHHbReM-RZNgrNMcaSYRGIDcO&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=9wDT3pp_a6Fieb5SIqKK7Q&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQb3gXmu0bNWC9rfQdkp3dziq-uOZVSrEsA9KDc_sovKag&oe=6B3B9EB2",
     "media_url": null,
@@ -2782,7 +2829,8 @@
       "value": 12400,
       "raw": "12.4K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/958686287_1171963582147362_7068864645158372083_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=F-BbiO5PKDAQ7kNvwHESicE&_nc_oc=AdpfSZtaKFo3z0-Krk-iaqoXQAIDNbWnXx2qSuqUPO2Bqa8lgpHWoTgGAGe0nX0i0-Ij8qfma_ZXKsqLVRvIVrPh&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=dDE1Qt3aPkuVa8ZMzHdTRg&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQY0xDkIVEYYAI97lAFB59C7yaBH5iXXjinSjshA1xfYiw&oe=6B3B9936",
     "media_url": null,
@@ -3027,7 +3075,8 @@
       "value": 164000,
       "raw": "164K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/958164197_1741946417547127_1710668330106946996_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=inrisQW7yiAQ7kNvwGiaihU&_nc_oc=Ado_lNSyx9iAo1blcnsL4kVpqbHWfEhSivqJJBBI7YJug0CXDgCdrej265LHgyJvloMVmLmfHLN2QymnQSdG1o_O&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=QnhIhsXbGlnbpNjP_DgTBA&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQbQLWXd1WYAOzlGBVzqxQQb3-rQeT9hG3z_QM_aOuU3Sg&oe=6B3BAD45",
     "media_url": null,
@@ -3274,7 +3323,8 @@
       "value": 23700,
       "raw": "23.7K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/964633475_1176551591437899_5469612302759594094_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=CZuFkCU3NegQ7kNvwHu8oB1&_nc_oc=AdpdtZzSMkDXo0w-9sMwIFo8tLOT7x-KWEs4JZGKRxhw5MjF2XRYRgh-39wq0qruvNDltKctD8OeV6l7OvZW1-6h&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=ZPeNU9TikmnXmQHM90b2Vg&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQbokJHEEd3lfGmm-Un6-1-isPojKVjVVJe-OygO-PfUSQ&oe=6B3B9130",
     "media_url": null,
@@ -3403,7 +3453,8 @@
       "value": 128000,
       "raw": "128K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/970222819_1689377945899937_9149128831075413022_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ibKU9qyrpbYQ7kNvwEGjldq&_nc_oc=AdoUe4fy-Ig5OMNuv0UnC-VpE-qkZufSGF8BdJ7f-MaNQeTxQh_UZLKMVgXO2l8XNPSd_hQ21JlRjPORAnkcIi7j&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=WVQILxc3ghrGWv8U_WaXNQ&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYJH5CSEaMqIku84qnikuIovyFCITYHD8R1crZP3EVQBA&oe=6B3B8A08",
     "media_url": null,
@@ -3650,7 +3701,8 @@
       "value": 123000,
       "raw": "123K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/963107839_2626491464495600_83895489621077096_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8jelaUduRE4Q7kNvwHXKLdw&_nc_oc=AdpgUgUBxM3bnwwfj2qftLbAhVbiNsyT-YV0v6wmMMYHFPbrGeYZkfUSQabJXFNe8IL44kyD6Hr0BENz7zyO_Fz-&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=cHEyH_4q7yyQFGrNUOH8cQ&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQbtkuGTGBoX9n1_0PeP53XG3w0rMiprNnfZ5VH-war72w&oe=6B3B87DC",
     "media_url": null,
@@ -4011,7 +4063,8 @@
       "value": 34200,
       "raw": "34.2K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/961433744_1864315997935964_3073573426663687383_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=yhwKfi7-nsoQ7kNvwEjWiHf&_nc_oc=AdppuarnO2nZD6qziqyLLbqT6MvIOG8gARxMfn8ObL_i1JZ7KHjbeXJ3VBaXAIIq232QgE0TxDYpFouLT9MCNtm9&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=-G1kAuJAHvSfBYBS0TvXBg&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQZ3zKHNKU5CfzbCUB0rxShD_5V4oT_7v7kUreTSqZi9Jw&oe=6B3B8DDC",
     "media_url": null,
@@ -4142,7 +4195,8 @@
       "value": 444000,
       "raw": "444K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/968996180_2268772274054013_3685870236522991296_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=o_z6dRycOfsQ7kNvwGi9OJn&_nc_oc=AdpJGWMAvxvElaI8Ayq4WFdqygt_S1-xH2hko3nd7u9IUJKPi8--iliIKmUt60O3l2wFX4zXvDMrVmEQDcUpfSAD&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=HDg_yIuoXvPAXJpWFb-igw&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQZPc80qOqDwYh_mFtj7TivGjnU7vWFu35gaziQGtc7KOQ&oe=6B3B8FFE",
     "media_url": null,
@@ -4344,10 +4398,115 @@
         "observed_at": "2026-12-26T06:53:05.474Z"
       }
     },
-    "status": "failed",
-    "last_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/reel/DhUKQzVKS-U/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/reel/DhUKQzVKS-U/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "last_attempt_at": "2026-12-31T03:41:19.901Z",
-    "attempts": 1
+    "status": "complete",
+    "last_error": null,
+    "last_attempt_at": "2026-12-31T05:04:27.724Z",
+    "attempts": 1,
+    "views": {
+      "value": 291000,
+      "raw": "291K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "fetched_at": "2026-12-31T05:04:27.723Z",
+    "access_review": null,
+    "extraction_review": null,
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "date_source": "og_description",
+    "caption": "La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES",
+    "hashtags": [
+      "#SPRINKLES"
+    ],
+    "mentions": [],
+    "likes": {
+      "value": 53700,
+      "raw": "53.7K",
+      "approximate": true,
+      "source": "dom_action_control",
+      "label": "Like"
+    },
+    "comments": {
+      "value": 174,
+      "raw": "174",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Comment"
+    },
+    "reshares": {
+      "value": 5004,
+      "raw": "5,004",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Repost"
+    },
+    "shares": {
+      "value": 6721,
+      "raw": "6,721",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Share"
+    },
+    "likes_visibility": "count_available",
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/963956180_2110684066275598_30557412073346675_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ppOYqGpVUkMQ7kNvwGhsva6&_nc_oc=AdqhksT8M1qQnGxRL3M-lKGQCTeqsZMeE1t8f34uw5MZzFCGUaqmonk83mKZVx4HAo0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=dhLqeHUvh__4GhHTpl9bzQ&_nc_ss=7fbaf&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQbHf_qzj5pxtlcWd7aH2UzXzy1VqLzZgC9dKagDghkPbw&oe=6B3BCBC5",
+    "media_url": null,
+    "raw": {
+      "description": "54K likes, 174 comments - appeal.maxing on December 23, 2026: \"La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\". ",
+      "article_text": "appeal.maxing\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\n53.7K\n174\n5,004\n6,721\ndura_to_pleura\nFollow\nRay-Ban Meta glasses\nEndoscopic Tympanoplasty is the minimal invasive surgery for eardrum perforation which can be done as a daycare procedure\n\n#eardrumperforation #patientcare #ent\n191\n4\n7\n31",
+      "aria_text": "appeal.maxing reels\nappeal.maxing reels\nVerified\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by appeal.maxing\nShare\nSave\nMore\ndura_to_pleura reels\ndura_to_pleura reels\nVerified\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by dura_to_pleura\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "measured",
+            "evidence": "Like"
+          },
+          "comments": {
+            "state": "measured",
+            "evidence": "Comment"
+          },
+          "reshares": {
+            "state": "measured",
+            "evidence": "Repost"
+          },
+          "shares": {
+            "state": "measured",
+            "evidence": "Share"
+          }
+        },
+        "likes": {
+          "raw": "53.7K",
+          "source": "dom_action_control",
+          "label": "Like"
+        },
+        "comments": {
+          "raw": "174",
+          "source": "dom_action_control",
+          "label": "Comment"
+        },
+        "reshares": {
+          "raw": "5,004",
+          "source": "dom_action_control",
+          "label": "Repost"
+        },
+        "shares": {
+          "raw": "6,721",
+          "source": "dom_action_control",
+          "label": "Share"
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "read_passes": 2,
+        "access_attempts": [],
+        "metric_panels": []
+      }
+    }
   },
   {
     "kind": "reel",
@@ -4372,10 +4531,113 @@
         "observed_at": "2026-12-26T06:53:05.474Z"
       }
     },
-    "status": "failed",
-    "last_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/reel/DhUJzkxyi0B/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/reel/DhUJzkxyi0B/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "last_attempt_at": "2026-12-31T03:41:21.528Z",
-    "attempts": 1
+    "status": "complete",
+    "last_error": null,
+    "last_attempt_at": "2026-12-31T05:04:32.113Z",
+    "attempts": 1,
+    "views": {
+      "value": 16400,
+      "raw": "16.4K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "fetched_at": "2026-12-31T05:04:32.112Z",
+    "access_review": null,
+    "extraction_review": null,
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "date_source": "og_description_localized",
+    "caption": null,
+    "hashtags": [],
+    "mentions": [],
+    "likes": {
+      "value": 3351,
+      "raw": "3,351",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Like"
+    },
+    "comments": {
+      "value": 8,
+      "raw": "8",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Comment"
+    },
+    "reshares": {
+      "value": 296,
+      "raw": "296",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Repost"
+    },
+    "shares": {
+      "value": 284,
+      "raw": "284",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Share"
+    },
+    "likes_visibility": "count_available",
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/964813874_2685595898572474_1683249904599955141_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fOQzMy8FI1sQ7kNvwG-NyMa&_nc_oc=AdoVSaHQ5l_o1gQWSpYTAODhX3wnNAG3_DOX5NesHCPJ0ARKNBiNDm8mnjODVUaxam4&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=3vNP3ASEbqgmJOsxrRkH-w&_nc_ss=7fbaf&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQZMUe_z52Ssf811EtoO40RNQjXlRpkWx_WqhTeukDh4nA&oe=6B3BC825",
+    "media_url": null,
+    "raw": {
+      "description": "「La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES」 - 2026年12月23日、「いいね！」3,351件、コメント8件 - appeal.maxing",
+      "article_text": "appeal.maxing\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\n3,351\n8\n296\n284\npsll.edits\nFollow\nAI content\nTag your bro#🌹\n구독해 주세요 🧸\n​❄️ 2026 #SBS가요대전 🩷 스페셜 무대 비하인드와 아티스트들의 친필 사인까지 공개됩니다 ✨\nSee translation\n15.8K\n524\n808\n16K",
+      "aria_text": "appeal.maxing reels\nappeal.maxing reels\nVerified\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by appeal.maxing\nShare\nSave\nMore\npsll.edits reels\npsll.edits reels\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by psll.edits\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "measured",
+            "evidence": "Like"
+          },
+          "comments": {
+            "state": "measured",
+            "evidence": "Comment"
+          },
+          "reshares": {
+            "state": "measured",
+            "evidence": "Repost"
+          },
+          "shares": {
+            "state": "measured",
+            "evidence": "Share"
+          }
+        },
+        "likes": {
+          "raw": "3,351",
+          "source": "dom_action_control",
+          "label": "Like"
+        },
+        "comments": {
+          "raw": "8",
+          "source": "dom_action_control",
+          "label": "Comment"
+        },
+        "reshares": {
+          "raw": "296",
+          "source": "dom_action_control",
+          "label": "Repost"
+        },
+        "shares": {
+          "raw": "284",
+          "source": "dom_action_control",
+          "label": "Share"
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "read_passes": 2,
+        "access_attempts": [],
+        "metric_panels": []
+      }
+    }
   },
   {
     "kind": "reel",
@@ -4400,10 +4662,113 @@
         "observed_at": "2026-12-26T06:53:06.364Z"
       }
     },
-    "status": "failed",
-    "last_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/reel/DhUJCJzysk5/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/reel/DhUJCJzysk5/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "last_attempt_at": "2026-12-31T03:41:23.176Z",
-    "attempts": 1
+    "status": "complete",
+    "last_error": null,
+    "last_attempt_at": "2026-12-31T05:04:36.384Z",
+    "attempts": 1,
+    "views": {
+      "value": 171000,
+      "raw": "171K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "fetched_at": "2026-12-31T05:04:36.383Z",
+    "access_review": null,
+    "extraction_review": null,
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "date_source": "og_description_localized",
+    "caption": null,
+    "hashtags": [],
+    "mentions": [],
+    "likes": {
+      "value": 13100,
+      "raw": "13.1K",
+      "approximate": true,
+      "source": "dom_action_control",
+      "label": "Like"
+    },
+    "comments": {
+      "value": 40,
+      "raw": "40",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Comment"
+    },
+    "reshares": {
+      "value": 448,
+      "raw": "448",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Repost"
+    },
+    "shares": {
+      "value": 5252,
+      "raw": "5,252",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Share"
+    },
+    "likes_visibility": "count_available",
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/958936093_1636622594966025_8025373149673734483_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=68Sn3MvHS7AQ7kNvwH_9qpQ&_nc_oc=Adqfb0iNb052tH7qxXYb9W5dHb61sU8TItaGY4frAVzFgDzyOCqCojZ5k7Vnf9FVLZI&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=ljswAoL5GTLYQQ1BcAa9og&_nc_ss=7fbaf&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQYZvdoR-6Ha_SJoChQDALDLcFNJVgD6bNgxJKei2bHcxA&oe=6B3B9EE5",
+    "media_url": null,
+    "raw": {
+      "description": "「La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES」 - 2026年12月23日、「いいね！」13K件、コメント40件 - wellixg.tom",
+      "article_text": "wellixg.tom and appeal.maxing\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\n13.1K\n40\n448\n5,252\nlifebylaisa\nFollow\npauloweslley\nAre you the same? 🤣\n\n#meme #memesdaily #funnycouples\n776\n4\n27\n15",
+      "aria_text": "wellixg.tom reels\nwellixg.tom reels\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by wellixg.tom\nShare\nSave\nMore\nlifebylaisa reels\nlifebylaisa reels\nTagged users\nLocation\nTagged users\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by lifebylaisa\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "measured",
+            "evidence": "Like"
+          },
+          "comments": {
+            "state": "measured",
+            "evidence": "Comment"
+          },
+          "reshares": {
+            "state": "measured",
+            "evidence": "Repost"
+          },
+          "shares": {
+            "state": "measured",
+            "evidence": "Share"
+          }
+        },
+        "likes": {
+          "raw": "13.1K",
+          "source": "dom_action_control",
+          "label": "Like"
+        },
+        "comments": {
+          "raw": "40",
+          "source": "dom_action_control",
+          "label": "Comment"
+        },
+        "reshares": {
+          "raw": "448",
+          "source": "dom_action_control",
+          "label": "Repost"
+        },
+        "shares": {
+          "raw": "5,252",
+          "source": "dom_action_control",
+          "label": "Share"
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "read_passes": 2,
+        "access_attempts": [],
+        "metric_panels": []
+      }
+    }
   },
   {
     "kind": "reel",
@@ -4428,10 +4793,113 @@
         "observed_at": "2026-12-26T06:53:06.364Z"
       }
     },
-    "status": "failed",
-    "last_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/reel/DhTA3lVy-Zz/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/reel/DhTA3lVy-Zz/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "last_attempt_at": "2026-12-31T03:41:24.814Z",
-    "attempts": 1
+    "status": "complete",
+    "last_error": null,
+    "last_attempt_at": "2026-12-31T05:04:42.852Z",
+    "attempts": 1,
+    "views": {
+      "value": 890000,
+      "raw": "890K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "fetched_at": "2026-12-31T05:04:42.851Z",
+    "access_review": null,
+    "extraction_review": null,
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "date_source": "og_description_localized",
+    "caption": null,
+    "hashtags": [],
+    "mentions": [],
+    "likes": {
+      "value": 194000,
+      "raw": "194K",
+      "approximate": true,
+      "source": "dom_action_control",
+      "label": "Like"
+    },
+    "comments": {
+      "value": 289,
+      "raw": "289",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Comment"
+    },
+    "reshares": {
+      "value": 17500,
+      "raw": "17.5K",
+      "approximate": true,
+      "source": "dom_action_control",
+      "label": "Repost"
+    },
+    "shares": {
+      "value": 26600,
+      "raw": "26.6K",
+      "approximate": true,
+      "source": "dom_action_control",
+      "label": "Share"
+    },
+    "likes_visibility": "count_available",
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/958218361_1624008186408335_6112908691713635293_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=dLg3k1gYhIQQ7kNvwELPtJV&_nc_oc=AdqUtLJHP14Zkbf748kGF8JHAOUssKUwhzhNjbUaf5pf_yfZFd945coOkDLoBo5_Dkg&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=8dB-VQlM6CswvP4NshqZ6Q&_nc_ss=7fbaf&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQY9KpRyDF6a0obqNVmYaTFT9y4bLEmElVYmMUOBCAFm6g&oe=6B3B9B3B",
+    "media_url": null,
+    "raw": {
+      "description": "「La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES」 - 2026年12月23日、「いいね！」194K件、コメント289件 - wellixg.tom",
+      "article_text": "wellixg.tom and appeal.maxing\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\n194K\n289\n17.5K\n26.6K\nroma_icecream.uz\nFollow\nRay-Ban Meta glasses\nманзилимиз хамма учун корастим бердим#andijon #roma_icecream #uzbekistan🇺🇿 #yangibozor #milano\n124\n10\n7\n54",
+      "aria_text": "wellixg.tom reels\nwellixg.tom reels\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by wellixg.tom\nShare\nSave\nMore\nroma_icecream.uz reels\nroma_icecream.uz reels\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by roma_icecream.uz\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "measured",
+            "evidence": "Like"
+          },
+          "comments": {
+            "state": "measured",
+            "evidence": "Comment"
+          },
+          "reshares": {
+            "state": "measured",
+            "evidence": "Repost"
+          },
+          "shares": {
+            "state": "measured",
+            "evidence": "Share"
+          }
+        },
+        "likes": {
+          "raw": "194K",
+          "source": "dom_action_control",
+          "label": "Like"
+        },
+        "comments": {
+          "raw": "289",
+          "source": "dom_action_control",
+          "label": "Comment"
+        },
+        "reshares": {
+          "raw": "17.5K",
+          "source": "dom_action_control",
+          "label": "Repost"
+        },
+        "shares": {
+          "raw": "26.6K",
+          "source": "dom_action_control",
+          "label": "Share"
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "read_passes": 2,
+        "access_attempts": [],
+        "metric_panels": []
+      }
+    }
   },
   {
     "kind": "reel",
@@ -4440,10 +4908,126 @@
     "cover_url": "https://instagram.fixe1-5.fna.fbcdn.net/v/t51.82787-15/961933779_2114792425906337_8818401657684725751_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODUwNjA2ODA5NjU3OTUxODIxMTQ3OTI0MTkyMzk2NzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=aop7OwlcfZQQ7kNvwEjo8P8&_nc_oc=AdpZqw3rVwXnT_F62i4LXTNs2VuC5f2Sbk0a8gEYkXBSec-rnIV_8_74aM5Ymw48Dv_VXhHp8Hnp_5Mdh-K5W1x3&_nc_zt=23&_nc_ht=instagram.fixe1-5.fna&_nc_gid=mYZaglwrrCSnaObta7m8iA&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQX5AlWpCRn1ETfVGCEm1TNcO5QN4nirQfqRJJD_D1bNag&oe=6B354C95",
     "grid_views_raw": "1,069",
     "grid_views_issue": null,
-    "status": "failed",
-    "last_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/reel/DhStcQbqfe-/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/reel/DhStcQbqfe-/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "last_attempt_at": "2026-12-31T03:41:26.434Z",
-    "attempts": 1
+    "status": "metrics_unavailable",
+    "last_error": null,
+    "last_attempt_at": "2026-12-31T05:04:51.900Z",
+    "attempts": 1,
+    "views": {
+      "value": 1069,
+      "raw": "1,069",
+      "approximate": false,
+      "source": "profile_grid"
+    },
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "The like control displayed no numeric like count; nearby comment or reshare counts are not likes."
+    },
+    "fetched_at": "2026-12-31T05:04:51.900Z",
+    "access_review": null,
+    "extraction_review": null,
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "date_source": "og_description_localized",
+    "caption": null,
+    "hashtags": [],
+    "mentions": [],
+    "likes": null,
+    "comments": {
+      "value": 0,
+      "raw": "0",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "No comments yet."
+    },
+    "reshares": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Repost"
+    },
+    "shares": null,
+    "likes_visibility": "not_shown",
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/961933779_2114792425906337_8818401657684725751_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=jA7xq8jFD_cQ7kNvwFVK6Gn&_nc_oc=AdoFr9wtRDD_P0-Cf90-N6fVGHSDfRJOoOoATjTGO2S2FpX0f4fj3G5blZ5HwkjO3_Q&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=M-rKPQLBFRav7yVRfw_w3w&_nc_ss=7fbaf&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQZaiYt2MvW1ffsEFoqv2EBqDGmuyx28OzDbemHaeg2Hxw&oe=6B3BABD5",
+    "media_url": null,
+    "raw": {
+      "description": "「La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES」 - 2026年12月23日、appeal.maxing",
+      "article_text": "appeal.maxing\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\nLikes\n1\nferuz_avtomir\nFollow\nAI content\nSamarkand Uzbezkistan\n📞955303353\n🚗Chery Tiggo 7 pro 2023 full\n📟37.000km\n🎨Toza\n⛽️Propan\n#top #rek #sales #sale #скидки\n171\n12\n9\n28",
+      "aria_text": "appeal.maxing reels\nappeal.maxing reels\nVerified\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by appeal.maxing\nShare\nSave\nMore\nferuz_avtomir reels\nferuz_avtomir reels\nLocation\nLocation\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by feruz_avtomir\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "source": "metric_dialog"
+          },
+          "comments": {
+            "state": "measured",
+            "evidence": "No comments yet.",
+            "raw": "0",
+            "source": "metric_dialog"
+          },
+          "reshares": {
+            "state": "measured",
+            "evidence": "Repost"
+          },
+          "shares": {
+            "state": "not_captured",
+            "evidence": "Control located but no reliable numeric value parsed."
+          }
+        },
+        "likes_visibility": "not_shown",
+        "reshares": {
+          "raw": "1",
+          "source": "dom_action_control",
+          "label": "Repost"
+        },
+        "comments": {
+          "raw": "0",
+          "source": "dom_comments_panel",
+          "label": "No comments yet."
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "read_passes": 2,
+        "access_attempts": [],
+        "metric_panels": [
+          {
+            "field": "likes",
+            "stable": true,
+            "access_clear": true,
+            "evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "repeated_evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "panel_changed": false,
+            "read_passes": 3
+          },
+          {
+            "field": "comments",
+            "stable": true,
+            "access_clear": true,
+            "evidence": "No comments yet.",
+            "repeated_evidence": "No comments yet.",
+            "panel_changed": false,
+            "read_passes": 2
+          }
+        ]
+      }
+    },
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-31T05:04:51.900Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    }
   },
   {
     "kind": "reel",
@@ -4452,10 +5036,115 @@
     "cover_url": "https://instagram.fixe1-4.fna.fbcdn.net/v/t51.82787-15/958163867_1029255743571592_221350075071926145_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODUwNTgxNjM0NTk4MjkxNzEwMjkyNTU3MzY5MDQ5MjY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=BbMNFPOwl0UQ7kNvwGcoTDL&_nc_oc=AdowtUszbSLV_dz4x9BK9OTDKjYhSvPrRPCar9Dds8-GPLr6HGuKkh1wuZR1B21E6FndEcrS-OsoOQIUuYsVH4hs&_nc_zt=23&_nc_ht=instagram.fixe1-4.fna&_nc_gid=ou47PCwCdKUWN8Bf6dsdiw&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQXMYq75Wg3VpdgDSRpyts1Rn5UX5sLX3ObECuc1b4wJzw&oe=6B3545B0",
     "grid_views_raw": "2,322",
     "grid_views_issue": null,
-    "status": "failed",
-    "last_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/reel/DhStYl-KLfF/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/reel/DhStYl-KLfF/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "last_attempt_at": "2026-12-31T03:41:28.067Z",
-    "attempts": 1
+    "status": "metrics_unavailable",
+    "last_error": null,
+    "last_attempt_at": "2026-12-31T05:05:00.942Z",
+    "attempts": 1,
+    "views": {
+      "value": 2322,
+      "raw": "2,322",
+      "approximate": false,
+      "source": "profile_grid"
+    },
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "The like control displayed no numeric like count; nearby comment or reshare counts are not likes."
+    },
+    "fetched_at": "2026-12-31T05:05:00.942Z",
+    "access_review": null,
+    "extraction_review": null,
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "date_source": "og_description_localized",
+    "caption": null,
+    "hashtags": [],
+    "mentions": [],
+    "likes": null,
+    "comments": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Comment"
+    },
+    "reshares": {
+      "value": 8,
+      "raw": "8",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Repost"
+    },
+    "shares": null,
+    "likes_visibility": "not_shown",
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/958163867_1029255743571592_221350075071926145_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=irahPqEgYBcQ7kNvwEi8wVT&_nc_oc=Adqc-4hpfLnvnI_yCjsQkyW1R-JnruS3ErNHOmVk7s4qyXNuztrby6Z2oIkE7770jgw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=y-Z7O6tb7VTOKYu1DjX4SQ&_nc_ss=7fbaf&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQbShkQJDgspSkw-9BfcoUswjwn85vrrebrIfzUpILMMMw&oe=6B3BA4F0",
+    "media_url": null,
+    "raw": {
+      "description": "「La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES」 - 2026年12月23日、appeal.maxing",
+      "article_text": "appeal.maxing\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\nLikes\n1\n8\naurafarmhoops\nFollow\nRay-Ban Meta glasses\n#Viralreels #reelsintagram #reelsviral #explorepage #trendingreels\n98\n2\n2\n2",
+      "aria_text": "appeal.maxing reels\nappeal.maxing reels\nVerified\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by appeal.maxing\nShare\nSave\nMore\naurafarmhoops reels\naurafarmhoops reels\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by aurafarmhoops\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "source": "metric_dialog"
+          },
+          "comments": {
+            "state": "measured",
+            "evidence": "Comment"
+          },
+          "reshares": {
+            "state": "measured",
+            "evidence": "Repost"
+          },
+          "shares": {
+            "state": "not_captured",
+            "evidence": "Control located but no reliable numeric value parsed."
+          }
+        },
+        "likes_visibility": "not_shown",
+        "comments": {
+          "raw": "1",
+          "source": "dom_action_control",
+          "label": "Comment"
+        },
+        "reshares": {
+          "raw": "8",
+          "source": "dom_action_control",
+          "label": "Repost"
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "read_passes": 2,
+        "access_attempts": [],
+        "metric_panels": [
+          {
+            "field": "likes",
+            "stable": true,
+            "access_clear": true,
+            "evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "repeated_evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "panel_changed": false,
+            "read_passes": 4
+          }
+        ]
+      }
+    },
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-31T05:05:00.942Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    }
   },
   {
     "kind": "reel",
@@ -4464,10 +5153,113 @@
     "cover_url": "https://instagram.fixe1-1.fna.fbcdn.net/v/t51.71878-15/963204966_1361480292726286_6747774885317964711_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODQ5NTA0ODU3OTg1MTI0MzIyNzg4NzMzNzU5OTMwNzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzIuIUFiQ1F2a3JzX29XIn0%3D&_nc_ohc=CWKegp1excgQ7kNvwF9__Dp&_nc_oc=Ado40FQJ01VJL1BOgmaDF6F8dJZVxV-eJ3k5G1ryUyWugXpGMan2d7O9j-42dbbxuqv2AN5oXa7ZrK4xUf9GfwDq&_nc_zt=23&_nc_ht=instagram.fixe1-1.fna&_nc_gid=ou47PCwCdKUWN8Bf6dsdiw&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUOJQQAAAA&oh=00_AQVyTx1OomIWj__S1QCnLiGl78WjqNR-n8DSK58IREv2_Q&oe=6B35269F",
     "grid_views_raw": "25.2K",
     "grid_views_issue": null,
-    "status": "failed",
-    "last_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/reel/DhSq75tSKPr/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/reel/DhSq75tSKPr/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "last_attempt_at": "2026-12-31T03:41:29.702Z",
-    "attempts": 1
+    "status": "complete",
+    "last_error": null,
+    "last_attempt_at": "2026-12-31T05:05:05.563Z",
+    "attempts": 1,
+    "views": {
+      "value": 25200,
+      "raw": "25.2K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "fetched_at": "2026-12-31T05:05:05.563Z",
+    "access_review": null,
+    "extraction_review": null,
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "date_source": "og_description_localized",
+    "caption": null,
+    "hashtags": [],
+    "mentions": [],
+    "likes": {
+      "value": 12000,
+      "raw": "12K",
+      "approximate": true,
+      "source": "dom_action_control",
+      "label": "Like"
+    },
+    "comments": {
+      "value": 60,
+      "raw": "60",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Comment"
+    },
+    "reshares": {
+      "value": 489,
+      "raw": "489",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Repost"
+    },
+    "shares": {
+      "value": 1079,
+      "raw": "1,079",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Share"
+    },
+    "likes_visibility": "count_available",
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/963204966_1361480292726286_6747774885317964711_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=O9G01Y918VsQ7kNvwHoDbmY&_nc_oc=Ado-V52GofUNNj1adEcVprrea4z9N6EsLWw9rMH7lmaP6kn5HzqMqHOI1SOMXml055A&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=iazpzfhJA-ZDHKVqoOynSA&_nc_ss=7fbaf&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQYww4zKbbDhpxrgt1RkznC4Bh-gNAL5gZbKAMAksbQ1kQ&oe=6B3BBE1F",
+    "media_url": null,
+    "raw": {
+      "description": "「La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES」 - 2026年12月23日、「いいね！」12K件、コメント60件 - wellixg.tom",
+      "article_text": "wellixg.tom and appeal.maxing\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\n12K\n60\n489\n1,079\nmywardrobe.find\nFollow\nSajid Wajid, Mika Singh, Wajid Khan · Chinta Ta Ta Chita Chita (From \"Rowdy Rathore\")\nSajid Wajid, Mika Singh, Wajid Khan · Chinta Ta Ta Chita Chita (From \"Rowdy Rathore\")\nTiny tees, cozy sleeves & all-day winter comfort for your little ones!\n@meeshoapp @meeshocreatorclub @meesho.app__\n.\n.\nBaby full sleeves T-shirts, baby winter wear, winter T-shirt combo, newborn baby clothes, cute baby outfits, baby winter essentials, comfortable baby clothing, affordable baby clothes, baby shopping, Meesho baby finds, baby clothing haul, budget-friendly baby wear, winter collection for babies.\n.\n.\n#meesho #babywinterwear #babytshirt #babyclothing #ᴛʀᴇɴᴅɪɴɢʀᴇᴇʟs\nLikes\n5,077\n82",
+      "aria_text": "wellixg.tom reels\nwellixg.tom reels\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by wellixg.tom\nShare\nSave\nMore\nmywardrobe.find reels\nmywardrobe.find reels\nAudio image\nAudio image\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by mywardrobe.find\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "measured",
+            "evidence": "Like"
+          },
+          "comments": {
+            "state": "measured",
+            "evidence": "Comment"
+          },
+          "reshares": {
+            "state": "measured",
+            "evidence": "Repost"
+          },
+          "shares": {
+            "state": "measured",
+            "evidence": "Share"
+          }
+        },
+        "likes": {
+          "raw": "12K",
+          "source": "dom_action_control",
+          "label": "Like"
+        },
+        "comments": {
+          "raw": "60",
+          "source": "dom_action_control",
+          "label": "Comment"
+        },
+        "reshares": {
+          "raw": "489",
+          "source": "dom_action_control",
+          "label": "Repost"
+        },
+        "shares": {
+          "raw": "1,079",
+          "source": "dom_action_control",
+          "label": "Share"
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "read_passes": 2,
+        "access_attempts": [],
+        "metric_panels": []
+      }
+    }
   },
   {
     "kind": "reel",
@@ -4476,10 +5268,115 @@
     "cover_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.71878-15/958137164_1515985100496560_3961379859674052447_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODQ3MzQxNjY0Nzk2MDUzMzE0ODIyNjMwNjczMDMzMzY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzIuIUFiQ1F2a3JzX29XIn0%3D&_nc_ohc=hvvZpjgNrXkQ7kNvwHuiTP9&_nc_oc=AdrH5raSUzCiwi5xxOJBU7thz8yPQWChQBF__sKiL8yQYLG5FR5FYnBYEzdLqUYN58LoMU1CYEItjhAkbLq1ffws&_nc_zt=23&_nc_ht=instagram.fixe1-3.fna&_nc_gid=ou47PCwCdKUWN8Bf6dsdiw&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUOJQQAAAA&oh=00_AQUUbd8V01M5DFgYnc3ARRb0FQRNXiPIm8wYtjCQam8isw&oe=6B3525AF",
     "grid_views_raw": "3,879",
     "grid_views_issue": null,
-    "status": "failed",
-    "last_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/reel/DhSmBHZqufV/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/reel/DhSmBHZqufV/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "last_attempt_at": "2026-12-31T03:41:31.326Z",
-    "attempts": 1
+    "status": "metrics_unavailable",
+    "last_error": null,
+    "last_attempt_at": "2026-12-31T05:05:12.282Z",
+    "attempts": 1,
+    "views": {
+      "value": 3879,
+      "raw": "3,879",
+      "approximate": false,
+      "source": "profile_grid"
+    },
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "The like control displayed no numeric like count; nearby comment or reshare counts are not likes."
+    },
+    "fetched_at": "2026-12-31T05:05:12.282Z",
+    "access_review": null,
+    "extraction_review": null,
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "date_source": "og_description_localized",
+    "caption": null,
+    "hashtags": [],
+    "mentions": [],
+    "likes": null,
+    "comments": {
+      "value": 3,
+      "raw": "3",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Comment"
+    },
+    "reshares": {
+      "value": 23,
+      "raw": "23",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Repost"
+    },
+    "shares": null,
+    "likes_visibility": "not_shown",
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/958137164_1515985100496560_3961379859674052447_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=c82AQ5lrhw0Q7kNvwHFt2UM&_nc_oc=AdoLwrA2ZQxIBQjHzZQ5ymfQb38ua3SoVB0GfZEz6l_1Fq1jFZth86fa4f1z0obIhCA&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=Oy73dhMps-5MbAgK526Ecw&_nc_ss=7fbaf&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQZjuwUGZI3pavlr5ScH2ENPXMF7TSMrdQcaFmCC2tAQBA&oe=6B3BBD2F",
+    "media_url": null,
+    "raw": {
+      "description": "「La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES」 - 2026年12月23日、appeal.maxing",
+      "article_text": "appeal.maxing\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\nLikes\n3\n23\nkambam_harsha\nFollow\nSai Abhyankkar · O.M Special Duty\nSai Abhyankkar · O.M Special Duty\n✨Happy Last dat of Last month 2026..\n#31st #2027 #trending #virals #today\n76.3K\n23\n1,403",
+      "aria_text": "appeal.maxing reels\nappeal.maxing reels\nVerified\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by appeal.maxing\nShare\nSave\nMore\nkambam_harsha reels\nkambam_harsha reels\nAudio image\nAudio image\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "source": "metric_dialog"
+          },
+          "comments": {
+            "state": "measured",
+            "evidence": "Comment"
+          },
+          "reshares": {
+            "state": "measured",
+            "evidence": "Repost"
+          },
+          "shares": {
+            "state": "not_captured",
+            "evidence": "Control located but no reliable numeric value parsed."
+          }
+        },
+        "likes_visibility": "not_shown",
+        "comments": {
+          "raw": "3",
+          "source": "dom_action_control",
+          "label": "Comment"
+        },
+        "reshares": {
+          "raw": "23",
+          "source": "dom_action_control",
+          "label": "Repost"
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "read_passes": 2,
+        "access_attempts": [],
+        "metric_panels": [
+          {
+            "field": "likes",
+            "stable": true,
+            "access_clear": true,
+            "evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "repeated_evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "panel_changed": false,
+            "read_passes": 3
+          }
+        ]
+      }
+    },
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-31T05:05:12.282Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    }
   },
   {
     "kind": "reel",
@@ -4504,10 +5401,113 @@
         "observed_at": "2026-12-26T06:53:08.148Z"
       }
     },
-    "status": "failed",
-    "last_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/reel/DhSe1EWR7I2/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/reel/DhSe1EWR7I2/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "last_attempt_at": "2026-12-31T03:41:32.962Z",
-    "attempts": 1
+    "status": "complete",
+    "last_error": null,
+    "last_attempt_at": "2026-12-31T05:05:16.907Z",
+    "attempts": 1,
+    "views": {
+      "value": 114000,
+      "raw": "114K",
+      "approximate": true,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [],
+    "missing_reasons": {},
+    "fetched_at": "2026-12-31T05:05:16.907Z",
+    "access_review": null,
+    "extraction_review": null,
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "date_source": "og_description_localized",
+    "caption": null,
+    "hashtags": [],
+    "mentions": [],
+    "likes": {
+      "value": 18600,
+      "raw": "18.6K",
+      "approximate": true,
+      "source": "dom_action_control",
+      "label": "Like"
+    },
+    "comments": {
+      "value": 91,
+      "raw": "91",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Comment"
+    },
+    "reshares": {
+      "value": 982,
+      "raw": "982",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Repost"
+    },
+    "shares": {
+      "value": 6348,
+      "raw": "6,348",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Share"
+    },
+    "likes_visibility": "count_available",
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/958936118_4233036560329916_7352625152949045922_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=TRyIOtnGf8gQ7kNvwEcY6vi&_nc_oc=AdqIZBzuR50tOMQSitDhDHMGYYxCI1zDU8-DUbpQ2Wse42quW9xo19fmTVnlyLo6MeI&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=jw0ePnq8lPKgqBa0ugIKBQ&_nc_ss=7fbaf&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQYx7MkrC5pgpZ1JpK4Hy55bdMSOUj1OpGveJx-xWuN55A&oe=6B3BB65E",
+    "media_url": null,
+    "raw": {
+      "description": "「La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES」 - 2026年12月23日、「いいね！」19K件、コメント91件 - wellixg.tom",
+      "article_text": "wellixg.tom and appeal.maxing\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\n18.6K\n91\n982\n6,348\nruzimuratovcc\nFollow\nAI content\nВидео в топ\n구독해 주세요 🧸\n❄️ 2026 #SBS가요대전 💗 스페셜 무대 비하인드와 아티스트들의 친필 사인까지 공개됩니다 ✨\nSee translation\nLikes\n63\n1,293",
+      "aria_text": "wellixg.tom reels\nwellixg.tom reels\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by wellixg.tom\nShare\nSave\nMore\nruzimuratovcc reels\nruzimuratovcc reels\nLocation\nLocation\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by ruzimuratovcc\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "measured",
+            "evidence": "Like"
+          },
+          "comments": {
+            "state": "measured",
+            "evidence": "Comment"
+          },
+          "reshares": {
+            "state": "measured",
+            "evidence": "Repost"
+          },
+          "shares": {
+            "state": "measured",
+            "evidence": "Share"
+          }
+        },
+        "likes": {
+          "raw": "18.6K",
+          "source": "dom_action_control",
+          "label": "Like"
+        },
+        "comments": {
+          "raw": "91",
+          "source": "dom_action_control",
+          "label": "Comment"
+        },
+        "reshares": {
+          "raw": "982",
+          "source": "dom_action_control",
+          "label": "Repost"
+        },
+        "shares": {
+          "raw": "6,348",
+          "source": "dom_action_control",
+          "label": "Share"
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "read_passes": 2,
+        "access_attempts": [],
+        "metric_panels": []
+      }
+    }
   },
   {
     "kind": "reel",
@@ -4516,10 +5516,126 @@
     "cover_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-15/961424659_1492286846428438_4276340772385759206_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODQyNjIyNDY2Mjg4ODQwMjE0OTIyODY4NDMwOTUxMDU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=WAix-gOwNiUQ7kNvwGJSV1s&_nc_oc=AdrTzqNuRMnJVpBTFJ0CWgJupHZvb9GAYzplLD98MBEgr2iUUnNqQdpbTA79lc-aHkRt-sp_dOiiUQOI3vRUSVhg&_nc_zt=23&_nc_ht=instagram.fixe1-3.fna&_nc_gid=vcSKHJtZsEuMRWMzkeSw8Q&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQVEe7hqtvJ1LgwTfn00VNeyyHpY4hp67vOK3Q_U1e7GZw&oe=6B353740",
     "grid_views_raw": "1,470",
     "grid_views_issue": null,
-    "status": "failed",
-    "last_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/reel/DhSbSYcKT_S/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/reel/DhSbSYcKT_S/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "last_attempt_at": "2026-12-31T03:41:34.591Z",
-    "attempts": 1
+    "status": "metrics_unavailable",
+    "last_error": null,
+    "last_attempt_at": "2026-12-31T05:05:24.802Z",
+    "attempts": 1,
+    "views": {
+      "value": 1470,
+      "raw": "1,470",
+      "approximate": false,
+      "source": "profile_grid"
+    },
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "The like control displayed no numeric like count; nearby comment or reshare counts are not likes."
+    },
+    "fetched_at": "2026-12-31T05:05:24.802Z",
+    "access_review": null,
+    "extraction_review": null,
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "date_source": "og_description_localized",
+    "caption": null,
+    "hashtags": [],
+    "mentions": [],
+    "likes": null,
+    "comments": {
+      "value": 0,
+      "raw": "0",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "No comments yet."
+    },
+    "reshares": {
+      "value": 6,
+      "raw": "6",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Repost"
+    },
+    "shares": null,
+    "likes_visibility": "not_shown",
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/961424659_1492286846428438_4276340772385759206_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-Hw2tj4Vfz8Q7kNvwGIw7X3&_nc_oc=AdqIXVW5ovveYdLqp0GSJX9AyJmv2Aof-mNeV2YUBlgldayAuFEB785Obx7qd-3RAfo&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=XcEoF_IgcPU7wq0EOOaNyA&_nc_ss=7fbaf&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQY1CzjWd72jaXkRrXydkUHtl-Cxc_23PH_Hhm71qCBA8w&oe=6B3BCEC0",
+    "media_url": null,
+    "raw": {
+      "description": "「La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES」 - 2026年12月23日、appeal.maxing",
+      "article_text": "appeal.maxing\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\nLikes\n6\nwellixg.tom\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\n2,372\n6\n164\n225",
+      "aria_text": "appeal.maxing reels\nappeal.maxing reels\nVerified\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by appeal.maxing\nShare\nSave\nMore\nwellixg.tom reels\nwellixg.tom reels\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by wellixg.tom\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "source": "metric_dialog"
+          },
+          "comments": {
+            "state": "measured",
+            "evidence": "No comments yet.",
+            "raw": "0",
+            "source": "metric_dialog"
+          },
+          "reshares": {
+            "state": "measured",
+            "evidence": "Repost"
+          },
+          "shares": {
+            "state": "not_captured",
+            "evidence": "Control located but no reliable numeric value parsed."
+          }
+        },
+        "likes_visibility": "not_shown",
+        "reshares": {
+          "raw": "6",
+          "source": "dom_action_control",
+          "label": "Repost"
+        },
+        "comments": {
+          "raw": "0",
+          "source": "dom_comments_panel",
+          "label": "No comments yet."
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "read_passes": 2,
+        "access_attempts": [],
+        "metric_panels": [
+          {
+            "field": "likes",
+            "stable": true,
+            "access_clear": true,
+            "evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "repeated_evidence": "appeal.maxing can see the total number of people who liked this post.",
+            "panel_changed": false,
+            "read_passes": 3
+          },
+          {
+            "field": "comments",
+            "stable": true,
+            "access_clear": true,
+            "evidence": "No comments yet.",
+            "repeated_evidence": "No comments yet.",
+            "panel_changed": false,
+            "read_passes": 2
+          }
+        ]
+      }
+    },
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-31T05:05:24.802Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    }
   },
   {
     "kind": "reel",
@@ -4528,10 +5644,115 @@
     "cover_url": "https://instagram.fixe1-4.fna.fbcdn.net/v/t51.82787-15/963150047_1833771161219671_8989838686947320888_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODQwMDcxMzUyNDA3NDI5NDE4MzM3NzExNTc4ODYzMzg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=kmHW7rPOA0kQ7kNvwGDGVxI&_nc_oc=Adp95CzC_wQ9pHaiyEhyjTFCZcbejckH3rFps5vPCGgBCHiiWMZbezgRDkjSvhEi9Ya1Iye6F3kEtkH4uQ5rydfc&_nc_zt=23&_nc_ht=instagram.fixe1-4.fna&_nc_gid=vcSKHJtZsEuMRWMzkeSw8Q&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQUrqthpqkUTA6qN-iNTrLV8PRErXNTylzlIEl3_q5bWMA&oe=6B354711",
     "grid_views_raw": "2,291",
     "grid_views_issue": null,
-    "status": "failed",
-    "last_error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.instagram.com/reel/DhSVfJVy1c2/\nCall log:\n\u001b[2m  - navigating to \"https://www.instagram.com/reel/DhSVfJVy1c2/\", waiting until \"domcontentloaded\"\u001b[22m\n",
-    "last_attempt_at": "2026-12-31T03:41:36.224Z",
-    "attempts": 1
+    "status": "metrics_unavailable",
+    "last_error": null,
+    "last_attempt_at": "2026-12-31T05:05:30.858Z",
+    "attempts": 1,
+    "views": {
+      "value": 2291,
+      "raw": "2,291",
+      "approximate": false,
+      "source": "profile_grid"
+    },
+    "missing": [
+      "likes"
+    ],
+    "missing_reasons": {
+      "likes": "The like control displayed no numeric like count; nearby comment or reshare counts are not likes."
+    },
+    "fetched_at": "2026-12-31T05:05:30.858Z",
+    "access_review": null,
+    "extraction_review": null,
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "date_source": "og_description_localized",
+    "caption": null,
+    "hashtags": [],
+    "mentions": [],
+    "likes": null,
+    "comments": {
+      "value": 1,
+      "raw": "1",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Comment"
+    },
+    "reshares": {
+      "value": 8,
+      "raw": "8",
+      "approximate": false,
+      "source": "dom_action_control",
+      "label": "Repost"
+    },
+    "shares": null,
+    "likes_visibility": "not_shown",
+    "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/963150047_1833771161219671_8989838686947320888_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9VgfSFK6eaYQ7kNvwF8K8dU&_nc_oc=AdoVN688WZGXKhA3S5qbKhfAvPG5h5chWtw05AIWA7aRz_a7-kzpsvapoIIEWlWbWXQ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=D7COrLpK_WyiriIrne4XYQ&_nc_ss=7fbaf&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQbE_BUioFhvtkbpE_cRPZP54JJQKv0_An-fz8ntTWblVg&oe=6B3BA651",
+    "media_url": null,
+    "raw": {
+      "description": "「La pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES」 - 2026年12月23日、wellixg.tom",
+      "article_text": "wellixg.tom and appeal.maxing\nFollow\nLa pasion\nCartoon Network で毎日放送中。\n映画はデジタル配でもお楽しみいただけます。\nBlu-ray & DVDも好評発売中。 #SPRINKLES\nSee translation\nLikes\n1\n8\n185edit\nFollow\nAI content\nAnyone can tell me who is he ?\n\nWatch #PyaarKaPressure Cooker, Mon to Sun, 9PM\n\non #JioHotstar & 10:30PM on #colors TV.\n\n#PyaarKaPressureCooker #ClarityKiSeeti\n33.5K\n405\n491\n5,356",
+      "aria_text": "wellixg.tom reels\nwellixg.tom reels\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by wellixg.tom\nShare\nSave\nMore\n185edit reels\n185edit reels\nVideo player\nPause reel\nAudio is muted\nAdjust volume\nPress to play\nPlay button icon\nLike\nComment\nRepost\nShare post by 185edit\nShare\nSave\nMore\nLoading...\nLoading...\nLoading...\nLoading...\nReels navigation controls\nNavigate to previous Reel\n\nNavigate to next Reel\n",
+      "json_ld": {},
+      "engagement": {
+        "scope": "reel_action_controls",
+        "availability": {
+          "likes": {
+            "state": "explicitly_hidden",
+            "evidence": "wellixg.tom can see the total number of people who liked this post.",
+            "source": "metric_dialog"
+          },
+          "comments": {
+            "state": "measured",
+            "evidence": "Comment"
+          },
+          "reshares": {
+            "state": "measured",
+            "evidence": "Repost"
+          },
+          "shares": {
+            "state": "not_captured",
+            "evidence": "Control located but no reliable numeric value parsed."
+          }
+        },
+        "likes_visibility": "not_shown",
+        "comments": {
+          "raw": "1",
+          "source": "dom_action_control",
+          "label": "Comment"
+        },
+        "reshares": {
+          "raw": "8",
+          "source": "dom_action_control",
+          "label": "Repost"
+        }
+      },
+      "capture_checks": {
+        "access_clear": true,
+        "stable": true,
+        "read_passes": 2,
+        "access_attempts": [],
+        "metric_panels": [
+          {
+            "field": "likes",
+            "stable": true,
+            "access_clear": true,
+            "evidence": "wellixg.tom can see the total number of people who liked this post.",
+            "repeated_evidence": "wellixg.tom can see the total number of people who liked this post.",
+            "panel_changed": false,
+            "read_passes": 3
+          }
+        ]
+      }
+    },
+    "analysis_resolution": {
+      "status": "resolved",
+      "source": "explicit_visibility_evidence",
+      "recorded_at": "2026-12-31T05:05:30.858Z",
+      "reason": "Unavailable metrics resolved using explicit visibility evidence or user assessment. Saved observations remain valid; missing values are unknown, not zero.",
+      "unavailable_fields": [
+        "likes"
+      ]
+    }
   },
   {
     "kind": "reel",
@@ -4831,7 +6052,8 @@
       "value": 131000,
       "raw": "131K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/958232613_2505635073301250_2692193640846318816_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=rrFfqyCGLkoQ7kNvwGYL8gK&_nc_oc=AdpkivjcWgQgJ50pHWerJGiOu7sO35jgz9zVGHWXPk8pW4DAwdsS9T-etQdqfHg22mjFkDX_0lW0ulNmqx9E4h17&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=CX8DgiGl-BR1jdJdVZYnpg&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQbd02rMkcK27fqGrv16l72B434yPwHSDwUuLuifPmrw3g&oe=6B3B8ED5",
     "media_url": null,
@@ -5078,7 +6300,8 @@
       "value": 105000,
       "raw": "105K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/960730142_2134148410637049_7508931305325119266_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VLLxz_8L-MIQ7kNvwGWl9ts&_nc_oc=AdptLRjMuMgSVYmVVcAPyx3SXMW8ieiWx-E7Eh-WEgLlV6IRlxnaTfBRFNIj871gSU22At_XqbKnwOv-QHB2h0jC&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=QxcTHYFcVFG3cecWyhE4vA&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQb7gldvuwlD6ZC0w6IWnIbWlGxJU3652Ttgv9nfNykL6g&oe=6B3B87B4",
     "media_url": null,
@@ -5207,7 +6430,8 @@
       "value": 46400,
       "raw": "46.4K",
       "approximate": true,
-      "source": "profile_grid"
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
     },
     "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.71878-15/961575025_3227053097625595_9006544304730423526_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mxGsqQEegjwQ7kNvwEcPGmB&_nc_oc=AdqAtmbf1Dvxp1pw1_7Lk2gX2ldInaK9eHKv6kXCuS1fJmWNw-3gXyfR4oHuZeRLvOUfGYcXzzP9y8KM3IYx3Mff&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=rWmh2YgQdflDR5VUDOpX-g&_nc_ss=7f7a8&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYtTpDXi09Of3Idttf4vHmRC_AdYxB40aE0-xf2eJYwAg&oe=6B3B89EF",
     "media_url": null,
@@ -5395,10 +6619,27 @@
     "cover_url": "https://instagram.fixe1-3.fna.fbcdn.net/v/t51.82787-15/961633617_1172729822065238_1220257809778175541_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzc3MDM0OTUyMDYzMjQ3NDExNzI3Mjk4MTg3MzE5MDU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=d0jrPSu4NUMQ7kNvwEPZ3WX&_nc_oc=AdqkGrza0hbVmc4IRzVNvnsTBQmPKbj9BpsoB4ADo6fTnHdmz04uLFRP0sVM3xRwHdo8KvP_HskCOJtCih_H9ZYp&_nc_zt=23&_nc_ht=instagram.fixe1-3.fna&_nc_gid=89VD30Cqz-k-K07DM10Y8w&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQXltHTbTuODoknbyVaM9oU7_FCXArDRsUrhkWgYJ__07A&oe=6B353098",
     "grid_views_raw": "234",
     "grid_views_issue": null,
-    "status": "failed",
+    "status": "partial",
     "last_error": "Instagram reports this page is unavailable.",
-    "last_attempt_at": "2026-12-31T03:42:33.820Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-31T05:13:50.641Z",
+    "attempts": 3,
+    "views": {
+      "value": 234,
+      "raw": "234",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [
+      "date",
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "date": "No readable timestamp or calendar date was found on the content page or in its metadata.",
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    }
   },
   {
     "kind": "reel",
@@ -5407,10 +6648,27 @@
     "cover_url": "https://instagram.fixe1-4.fna.fbcdn.net/v/t51.82787-15/958232466_4807214139522302_6496935643662426886_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzczMjc2MjY3NjQ4Njk5ODQ4MDcyMTQxMzYxODg5Njk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=rhNLyP3tJKoQ7kNvwE6pJOc&_nc_oc=AdofW8V0256mgUYUMO1Vie7geURsBXt6Y0mjr37JCzrowC2TlzuKZVJqtu24dRDlfmGn9JY3DH5lAS-Qu7xqDilD&_nc_zt=23&_nc_ht=instagram.fixe1-4.fna&_nc_gid=89VD30Cqz-k-K07DM10Y8w&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQUR7ADgqF6uZfKq3mGmozyF1fAL_LXs5aGa31HYYSfK9Q&oe=6B355256",
     "grid_views_raw": "227",
     "grid_views_issue": null,
-    "status": "failed",
+    "status": "partial",
     "last_error": "Instagram reports this page is unavailable.",
-    "last_attempt_at": "2026-12-31T03:42:37.329Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-31T05:13:53.739Z",
+    "attempts": 3,
+    "views": {
+      "value": 227,
+      "raw": "227",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [
+      "date",
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "date": "No readable timestamp or calendar date was found on the content page or in its metadata.",
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    }
   },
   {
     "kind": "reel",
@@ -5419,10 +6677,27 @@
     "cover_url": "https://instagram.fixe1-4.fna.fbcdn.net/v/t51.82787-15/962268131_1880132130101851_4437360309618352740_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzczMTEwMzcxMTU3MTQzMDE4ODAxMzIxMjY3Njg1MTg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=IFk0Ptpwc7wQ7kNvwGpBA_T&_nc_oc=AdpzE2pCR6badVpE3KEpWB_dNl_kKVG23jmRWxWsuUU56mh4zRdWwe1kW7h5UUkWW764Q-I2FSBlAKaYZ2y4elP0&_nc_zt=23&_nc_ht=instagram.fixe1-4.fna&_nc_gid=y4k5m8TLyOwfFSFfR-jlAg&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQWH8o1hPZmG6i1HaPl9uPAgGgc1mQwSos6hp3iTbsMouw&oe=6B352A8E",
     "grid_views_raw": "307",
     "grid_views_issue": null,
-    "status": "failed",
+    "status": "partial",
     "last_error": "Instagram reports this page is unavailable.",
-    "last_attempt_at": "2026-12-31T03:42:41.013Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-31T05:13:56.765Z",
+    "attempts": 3,
+    "views": {
+      "value": 307,
+      "raw": "307",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [
+      "date",
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "date": "No readable timestamp or calendar date was found on the content page or in its metadata.",
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    }
   },
   {
     "kind": "reel",
@@ -5431,10 +6706,27 @@
     "cover_url": "https://instagram.fixe1-2.fna.fbcdn.net/v/t51.82787-15/965738927_1147610554705864_7533761488419610331_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzY5NzkwMTYyNjQ1OTY5NjExNDc2MTA1NDgwMzkxOTg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=zD3oXkmtrtIQ7kNvwFeLwau&_nc_oc=Adqmv90v-8LBTK3g9oW0r2qNjesRFRSF73ZlqTfeuHn4Evb3muEfL-XxbLUYNLumArelpECEIZVZA7pxQSpW3ucV&_nc_zt=23&_nc_ht=instagram.fixe1-2.fna&_nc_gid=y4k5m8TLyOwfFSFfR-jlAg&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQWiZIstxSFXEYUPa2xiPl6MAaG6Z3sLV-AeYIyngmJfig&oe=6B354D5A",
     "grid_views_raw": "295",
     "grid_views_issue": null,
-    "status": "failed",
+    "status": "partial",
     "last_error": "Instagram reports this page is unavailable.",
-    "last_attempt_at": "2026-12-31T03:42:44.469Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-31T05:13:59.991Z",
+    "attempts": 3,
+    "views": {
+      "value": 295,
+      "raw": "295",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [
+      "date",
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "date": "No readable timestamp or calendar date was found on the content page or in its metadata.",
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    }
   },
   {
     "kind": "reel",
@@ -5443,10 +6735,27 @@
     "cover_url": "https://instagram.fixe1-1.fna.fbcdn.net/v/t51.82787-15/960661621_1695375651945788_5975493326232630767_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzY5NjE3Njg1MzE3MTAxNzE2OTUzNzU2Mzg2MTI0NTY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=kChTCgZeu9QQ7kNvwElC-IR&_nc_oc=AdqVKeu707VQiYv6-B-AlLZVznfhGQDd6S3lOgL2lbIquCf_Q2BmTP1F9olzLa2YhWvlaBV8vd189Lal9i1fxgQb&_nc_zt=23&_nc_ht=instagram.fixe1-1.fna&_nc_gid=y4k5m8TLyOwfFSFfR-jlAg&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQUP92JKIHnthcLXfOSqnVecq99xJ0XMbxT694piQkeevQ&oe=6B3531D2",
     "grid_views_raw": "229",
     "grid_views_issue": null,
-    "status": "failed",
+    "status": "partial",
     "last_error": "Instagram reports this page is unavailable.",
-    "last_attempt_at": "2026-12-31T03:42:48.606Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-31T05:14:03.187Z",
+    "attempts": 3,
+    "views": {
+      "value": 229,
+      "raw": "229",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [
+      "date",
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "date": "No readable timestamp or calendar date was found on the content page or in its metadata.",
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    }
   },
   {
     "kind": "reel",
@@ -5584,10 +6893,27 @@
     "cover_url": "https://instagram.fixe1-1.fna.fbcdn.net/v/t51.82787-15/964813869_1848379866470558_141659169398148952_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzY1OTc3NjkwMjA1NDYzNDE4NDgzNzk4NTk4MDM4OTI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=_6YgFn4rP3QQ7kNvwFx0zaa&_nc_oc=AdpK9_2ahVAANWFCsYrRkOVN4qtUtvawYEolPHxFIfayVYxLgieINbhs3lOLjRvvQ8eIsCP1AT6LwbQbztlS5sCt&_nc_zt=23&_nc_ht=instagram.fixe1-1.fna&_nc_gid=133Brh3HhJqYH7YNIQA31g&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQW9wBWxfa9sqDSRgQO22NrHktEUGz3qGt_iHW2A3_OcNg&oe=6B3538FA",
     "grid_views_raw": "237",
     "grid_views_issue": null,
-    "status": "failed",
+    "status": "partial",
     "last_error": "Instagram reports this page is unavailable.",
-    "last_attempt_at": "2026-12-31T03:43:01.452Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-31T05:14:06.407Z",
+    "attempts": 3,
+    "views": {
+      "value": 237,
+      "raw": "237",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [
+      "date",
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "date": "No readable timestamp or calendar date was found on the content page or in its metadata.",
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    }
   },
   {
     "kind": "reel",
@@ -5723,10 +7049,27 @@
     "cover_url": "https://instagram.fixe1-4.fna.fbcdn.net/v/t51.82787-15/980138095_1589091790085535_4746743406091775858_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzY1MjA0NDAwMDU2NzczMDE1ODkwOTE3ODM0MTg4Njk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=FZSIkKDGiagQ7kNvwHpcqIF&_nc_oc=AdrSpZqzeTvLk7I8QcgTC4O1eQvoIXNAokvWpmH0Ze9nsWZaXjhj65WEgzq7PmGh1knbpqxKBGDOtFKPXAR8GdDJ&_nc_zt=23&_nc_ht=instagram.fixe1-4.fna&_nc_gid=pDz66NmqudahhXi3baL-9A&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQVCw22gXk8Reyfa2pXUTElxz7Im4npmb5O0ujkrW7g0IA&oe=6B352DC7",
     "grid_views_raw": "214",
     "grid_views_issue": null,
-    "status": "failed",
+    "status": "partial",
     "last_error": "Instagram reports this page is unavailable.",
-    "last_attempt_at": "2026-12-31T03:43:13.839Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-31T05:14:09.467Z",
+    "attempts": 3,
+    "views": {
+      "value": 214,
+      "raw": "214",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [
+      "date",
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "date": "No readable timestamp or calendar date was found on the content page or in its metadata.",
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    }
   },
   {
     "kind": "reel",
@@ -5956,9 +7299,26 @@
     "cover_url": "https://instagram.fixe1-2.fna.fbcdn.net/v/t51.82787-15/970804134_1131254109950259_4869114432434741716_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzQ3NTE5MDM0Nzc4NTE3MTExMzEyNTQwOTk5NTAyNjA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=kv00fxp1XycQ7kNvwEgpZJ7&_nc_oc=AdpBMTM1P2-whRqLExCLtrUhPSKfs93nLMmLkNb5ceieOJhZrJvxe05IiT991gO5QtLuwK4wDRbcl0b-pFNmf0hm&_nc_zt=23&_nc_ht=instagram.fixe1-2.fna&_nc_gid=xmqj4Sh3-uUc1KrpgwjSqg&_nc_ss=7f7a8&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQV94hcLcrWe2DlnZYsXPMKP2lqBdqITazvBr4yQGkQ7Bg&oe=6B351F7B",
     "grid_views_raw": "267",
     "grid_views_issue": null,
-    "status": "failed",
+    "status": "partial",
     "last_error": "Instagram reports this page is unavailable.",
-    "last_attempt_at": "2026-12-31T03:43:31.717Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-31T05:14:12.547Z",
+    "attempts": 3,
+    "views": {
+      "value": 267,
+      "raw": "267",
+      "approximate": false,
+      "source": "profile_grid",
+      "observed_at": "2026-12-26T06:53:18.769Z"
+    },
+    "missing": [
+      "date",
+      "likes",
+      "comments"
+    ],
+    "missing_reasons": {
+      "date": "No readable timestamp or calendar date was found on the content page or in its metadata.",
+      "likes": "No readable like count was found on the content page or in its metadata.",
+      "comments": "No readable comment count was found on the content page or in its metadata."
+    }
   }
 ]

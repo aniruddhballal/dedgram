@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "gallery.fyp",
+  "phase": "before",
+  "snapshot_at": "2026-12-31T05:04:16.221Z",
+  "run_status": "complete",
+  "run_updated_at": "2026-12-31T03:37:37.415Z",
+  "profile_fetched_at": "2026-12-26T06:54:59.142Z",
+  "item_count": 23,
+  "complete_item_count": 23,
+  "discovery": {
+    "reel": {
+      "count": 23,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-26T06:55:09.738Z"
+    }
+  }
+}

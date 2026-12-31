@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "appeal.maxing",
+  "phase": "before",
+  "snapshot_at": "2026-12-31T05:04:16.641Z",
+  "run_status": "partial",
+  "run_updated_at": "2026-12-31T03:43:33.331Z",
+  "profile_fetched_at": "2026-12-26T06:52:55.018Z",
+  "item_count": 67,
+  "complete_item_count": 23,
+  "discovery": {
+    "reel": {
+      "count": 67,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2026-12-26T06:53:18.769Z"
+    }
+  }
+}
