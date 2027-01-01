@@ -40,3 +40,7 @@ https://www.instagram.com/werexlyy.ae/
 https://www.instagram.com/ruzimuratovcc/
 https://www.instagram.com/ezoslv/
 https://www.instagram.com/mostlypop/
+https://www.instagram.com/ftzbl.editz/
+https://www.instagram.com/unculturedclips/
+https://www.instagram.com/cr7rzx/
+https://www.instagram.com/onzxao/
