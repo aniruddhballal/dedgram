@@ -135,6 +135,17 @@ function mergeReels(previous, items, discovery, username, observedAt) {
 
 const importedAt = new Date().toISOString();
 const usernames = await readProfileList(join(repo, 'profiles', 'batch.md'));
+const batchPath = join(repo, 'profiles', 'batch.md');
+
+async function clearSyncedBatch() {
+  const batch = await readFile(batchPath, 'utf8');
+  const usernamesSet = new Set(usernames.map(username => username.toLowerCase()));
+  const remaining = batch.split(/\r?\n/).filter(line => {
+    const match = line.trim().match(/^https:\/\/(?:www\.)?instagram\.com\/([a-z0-9_](?:[a-z0-9._]{0,28}[a-z0-9_])?)\/?$/i);
+    return !match || !usernamesSet.has(match[1].toLowerCase());
+  }).join('\n');
+  await writeFile(batchPath, remaining.replace(/\s*$/, '') + '\n', 'utf8');
+}
 
 const catalog = await readJson(catalogPath, { version: 1, profiles: [] });
 const index = await readJson(indexPath, { profile_keys: [] });
@@ -183,6 +194,8 @@ if (!sourceProfiles) {
       discovered_reel_urls: discoveredReels, detailed_reel_records: detailedReels };
     await writeIfChanged(metaPath, meta);
   }
+
+  await clearSyncedBatch();
 
   console.log(JSON.stringify({ source_profiles: sourceProfiles, skipped_profiles: skippedProfiles, changedProfiles, changedReels,
     discoveredReels, detailedReels, catalogChanged, indexChanged, syncedAt: changed ? importedAt : null }, null, 2));

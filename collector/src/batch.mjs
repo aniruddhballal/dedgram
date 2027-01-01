@@ -7,15 +7,10 @@ import { paths, readJson, readProfileList, writeJson } from './store.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const repo = join(root, '..');
 const jobPath = join(root, '.auth', 'profile-batch.json');
-const batchPath = join(repo, 'profiles', 'batch.md');
 const botsPath = join(repo, 'profiles', 'bots.md');
 
 async function moveCompletedProfileToBots(username) {
-  const batch = await readFile(batchPath, 'utf8');
   const bots = await readFile(botsPath, 'utf8');
-  const escaped = username.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const profilePattern = new RegExp(`^https://(?:www\\.)?instagram\\.com/${escaped}/?\\s*$`, 'i');
-  const remaining = batch.split(/\r?\n/).filter(line => !profilePattern.test(line)).join('\n');
   const botProfiles = new Set([...bots.split(/\r?\n/)].flatMap(line => {
     const match = line.trim().match(/^https:\/\/(?:www\.)?instagram\.com\/([a-z0-9_](?:[a-z0-9._]{0,28}[a-z0-9_])?)\/?$/i);
     return match ? [match[1].toLowerCase()] : [];
@@ -24,7 +19,6 @@ async function moveCompletedProfileToBots(username) {
     ? bots
     : `${bots.replace(/\s*$/, '')}\nhttps://www.instagram.com/${username}/\n`;
   await writeFile(botsPath, nextBots, 'utf8');
-  await writeFile(batchPath, remaining.replace(/\s*$/, '') + '\n', 'utf8');
 }
 
 async function downloadCover(page, url, gridResponse) {
