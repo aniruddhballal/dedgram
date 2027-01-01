@@ -1399,6 +1399,7 @@
     "attempted_at": "2027-01-01T02:28:00.453Z",
     "engagement_scan_complete": true,
     "engagement_scan_version": 2,
-    "engagement_scan_error": null
+    "engagement_scan_error": null,
+    "previously_completed_analysis": true
   }
 }

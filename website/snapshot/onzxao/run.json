@@ -1,24 +1,23 @@
 {
-  "started_at": "2027-01-01T02:27:26.036Z",
-  "updated_at": "2027-01-01T02:28:00.506Z",
+  "started_at": "2027-01-01T03:05:45.596Z",
+  "updated_at": "2027-01-01T03:10:56.321Z",
   "status": "complete",
   "phase": "done",
   "scope": [
-    "profile",
-    "reel_grid"
+    "reel"
   ],
   "current_url": null,
   "error": null,
   "progress": {
-    "task": "reel_grid",
-    "label": "Reel URL discovery",
-    "action": "Finding every reel URL in the profile grid",
-    "completed": 1,
-    "total": 1,
+    "task": "item_details",
+    "label": "Reel details",
+    "action": "Opening reel pages and extracting dates, captions, views, likes and comments",
+    "completed": 58,
+    "total": 58,
     "percent": 100,
     "remaining": 0,
     "current_item": null,
     "detail": "Stage complete",
-    "updated_at": "2027-01-01T02:28:00.506Z"
+    "updated_at": "2027-01-01T03:10:56.322Z"
   }
 }
