@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "onzxao",
+  "phase": "before",
+  "snapshot_at": "2027-01-01T03:05:45.545Z",
+  "run_status": "complete",
+  "run_updated_at": "2027-01-01T02:28:00.506Z",
+  "profile_fetched_at": "2027-01-01T02:27:34.778Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 58,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2027-01-01T02:28:00.453Z"
+    }
+  }
+}
