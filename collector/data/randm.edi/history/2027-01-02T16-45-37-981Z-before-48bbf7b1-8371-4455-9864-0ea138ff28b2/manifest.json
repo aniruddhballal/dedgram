@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "username": "randm.edi",
+  "phase": "before",
+  "snapshot_at": "2027-01-02T16:45:37.981Z",
+  "run_status": "complete",
+  "run_updated_at": "2027-01-02T16:42:55.009Z",
+  "profile_fetched_at": "2027-01-02T16:42:13.776Z",
+  "item_count": 0,
+  "complete_item_count": 0,
+  "discovery": {
+    "reel": {
+      "count": 130,
+      "complete": true,
+      "error": null,
+      "attempted_at": "2027-01-02T16:42:55.000Z"
+    }
+  }
+}
